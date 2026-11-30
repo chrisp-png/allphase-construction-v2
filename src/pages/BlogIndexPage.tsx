@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Calendar, User, ArrowRight, Tag, Award } from 'lucide-react';
 import { Helmet } from 'react-helmet-async';
 import { supabase } from '../lib/supabase';
+import { pvcFirst, HIDDEN_BLOG_SLUGS } from '../utils/blogDisplayFixes';
 
 interface BlogPost {
   id: string;
@@ -71,6 +72,8 @@ export default function BlogIndexPage() {
   const mergePosts = (db: BlogPost[], repo: BlogPost[]): BlogPost[] => {
     const seen = new Set(db.map(p => p.slug));
     return [...db, ...repo.filter(p => !seen.has(p.slug))]
+      .filter(p => !HIDDEN_BLOG_SLUGS.has(p.slug))
+      .map(p => ({ ...p, title: pvcFirst(p.title), excerpt: pvcFirst(p.excerpt) }))
       .sort((a, b) => (b.published_date || '').localeCompare(a.published_date || ''));
   };
 

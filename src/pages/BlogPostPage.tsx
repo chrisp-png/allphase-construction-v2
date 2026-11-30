@@ -1,3 +1,4 @@
+import { pvcFirst, HIDDEN_BLOG_SLUGS } from '../utils/blogDisplayFixes';
 import { useEffect, useState } from 'react';
 import AISearchRail from '../components/AISearchRail';
 import { useParams, Link } from 'react-router-dom';
@@ -459,7 +460,7 @@ export default function BlogPostPage() {
         }
       }
 
-      setPost(supabaseData);
+      setPost({ ...supabaseData, title: pvcFirst(supabaseData.title), content: pvcFirst(supabaseData.content), excerpt: pvcFirst(supabaseData.excerpt) });
       if (supabaseData.related_post_ids && supabaseData.related_post_ids.length > 0) {
         fetchRelatedPosts(supabaseData.related_post_ids);
       } else {
@@ -476,7 +477,7 @@ export default function BlogPostPage() {
     // entries survive a Supabase outage with full content + FAQs + images.
     const cached = await tryLoadFromBuildCache(slug);
     if (cached) {
-      setPost(cached);
+      setPost({ ...cached, title: pvcFirst(cached.title), content: pvcFirst(cached.content), excerpt: pvcFirst(cached.excerpt) });
       if (cached.related_post_ids && cached.related_post_ids.length > 0) {
         fetchRelatedPosts(cached.related_post_ids);
       } else {
@@ -491,7 +492,7 @@ export default function BlogPostPage() {
     // Supabase and thus aren't in the build cache above).
     const synthesized = await trySynthesizeFromStaticContent(slug);
     if (synthesized) {
-      setPost(synthesized);
+      setPost({ ...synthesized, title: pvcFirst(synthesized.title), content: pvcFirst(synthesized.content), excerpt: pvcFirst(synthesized.excerpt) });
       fetchRelatedPostsByCategory(synthesized.categories);
       console.log(`Loaded static-only blog post: ${slug}`);
       setLoading(false);
@@ -518,7 +519,7 @@ export default function BlogPostPage() {
       if (error) throw error;
 
       if (data && data.length >= 3) {
-        setRelatedPosts(data);
+        setRelatedPosts((data || []).filter((p: { slug?: string }) => !HIDDEN_BLOG_SLUGS.has(p.slug || "")));
       } else {
         await fetchRelatedPostsByCategory(post?.categories || []);
       }
@@ -567,7 +568,7 @@ export default function BlogPostPage() {
         }
 
         console.log(`Related posts for "${post?.title}": Found ${selectedPosts.length} posts`);
-        setRelatedPosts(selectedPosts);
+        setRelatedPosts(selectedPosts.filter((p: { slug?: string }) => !HIDDEN_BLOG_SLUGS.has(p.slug || "")));
       } else {
         console.warn('No published blog posts found for related articles');
       }
