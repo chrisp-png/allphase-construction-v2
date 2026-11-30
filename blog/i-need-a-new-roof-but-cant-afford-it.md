@@ -43,7 +43,7 @@ Be careful with these ads. A real government program has published eligibility r
 
 If you aren't sure whether something is real, call us. We'll tell you what we know, even if it doesn't lead to a job for us.
 
-## Our Senior Discount: $750 Off Roof Projects of $25,000 or More
+## Roof Replacement for Seniors: $750 Off Projects of $25,000 or More
 
 We can't give anyone a free roof, and we won't pretend to. What we can do is help our older neighbors in a way that's clear and real.
 

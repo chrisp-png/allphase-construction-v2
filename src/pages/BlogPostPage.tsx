@@ -197,6 +197,18 @@ export default function BlogPostPage() {
   // Hoisted so the static-synthesis path can be reached from multiple branches
   // (Supabase returned null OR Supabase threw).
   const staticPostMeta: Record<string, Partial<BlogPost>> = {
+    'metal-roof-replacement-coral-springs-dry-season': {
+      title: 'Metal Roof Replacement in Coral Springs: Why Dry Season Is Re-Roof Season',
+      excerpt: 'Why the dry months between hurricane seasons are the time to re-roof in Coral Springs, what HVHZ rules mean for a metal roof, and how a recent Coral Springs tile-to-standing-seam metal replacement went.',
+      author: 'All Phase Construction USA Team',
+      published_date: '2026-12-01',
+      categories: ['Roofing Education'],
+      tags: ['Metal Roofing', 'Coral Springs', 'Roof Replacement', 'HVHZ', 'Broward County'],
+      featured_image: '/projects/coral-springs-standing-seam-metal-roof-replacement-all-phase-usa.webp',
+      meta_title: 'Metal Roof Replacement Coral Springs | Dry-Season Guide',
+      meta_description: 'Planning a metal roof replacement in Coral Springs? Why dry season is the time to re-roof before June 1, and how a recent Coral Springs job went.',
+      faqs: [],
+    },
     'i-need-a-new-roof-but-cant-afford-it': {
       title: "I Need a New Roof but Can't Afford It: Real Options for Broward and Palm Beach Homeowners",
       excerpt: 'Real options when a new roof feels out of reach: our $750 senior discount for homeowners 65+, My Safe Florida Home, city and county repair programs, USDA Section 504, financing, co-signers, PACE, and the "free senior roof" ads to avoid.',
