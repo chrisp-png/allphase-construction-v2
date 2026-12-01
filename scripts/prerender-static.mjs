@@ -4758,15 +4758,17 @@ ${companyAuthorityFooter()}
         // posts 301-redirected away in _redirects are not prerendered/listed.
         {
           const HIDDEN = new Set(['top-roofers-in-broward-and-palm-beach-counties']);
-          const PAIR = /\bTPO(, | and | or | & | &amp; |\/)PVC\b/g;
+          const LIST = /\bTPO(, |\/)PVC\b/g;
+          const PAIR = /\bTPO( and | or | & | &amp; )PVC\b/g;
           const CMP = /\bvs\b|versus|difference|compar|\bwhich\b|better/i;
           const fix = (t) => (typeof t === 'string' && t
-            ? t.replace(/[^.!?\n]+[.!?]?/g, (s) => (CMP.test(s) ? s : s.replace(PAIR, (_m, sep) => `PVC${sep}TPO`)))
+            ? t.replace(LIST, (_m, sep) => `PVC${sep}TPO`)
+               .replace(/[^.!?\n]+[.!?]?/g, (s) => (CMP.test(s) ? s : s.replace(PAIR, (_m, sep) => `PVC${sep}TPO`)))
             : t);
           for (let i = supabasePosts.length - 1; i >= 0; i--) {
             const p = supabasePosts[i];
             if (HIDDEN.has(p.slug)) { supabasePosts.splice(i, 1); continue; }
-            p.title = fix(p.title); p.content = fix(p.content); p.excerpt = fix(p.excerpt);
+            p.title = fix(p.title); p.content = fix(p.content); p.excerpt = fix(p.excerpt); p.meta_title = fix(p.meta_title); p.meta_description = fix(p.meta_description);
           }
         }
         console.log(`  ✓ Supabase returned ${supabasePosts.length} published posts`);
