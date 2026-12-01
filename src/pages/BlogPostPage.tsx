@@ -197,6 +197,30 @@ export default function BlogPostPage() {
   // Hoisted so the static-synthesis path can be reached from multiple branches
   // (Supabase returned null OR Supabase threw).
   const staticPostMeta: Record<string, Partial<BlogPost>> = {
+    'what-2026-taught-us-about-south-florida-roofs': {
+      title: 'What 2026 Taught Us About South Florida Roofs: Sideways Rain, Old Flashing and Gutters That Were Too Small',
+      excerpt: "Roofs that leak only in wind-driven rain, valleys and old flashing giving out, and rotted fascia from gutters that couldn't keep up: what a year of extreme rain in Broward and Palm Beach showed us.",
+      author: 'All Phase Construction USA Team',
+      published_date: '2026-12-02',
+      categories: ['Roofing Education'],
+      tags: ['Roof Leaks', 'Flashing', 'Roof Valleys', 'Fascia', 'Gutters', 'Broward County', 'Palm Beach County'],
+      featured_image: '/images/valley-repair-in-progress-all-phase-usa.webp',
+      meta_title: 'Roof Leaks Only in Heavy Wind and Rain? What 2026 Taught Us',
+      meta_description: 'A roof that leaks only in wind-driven rain, leaking valleys and old flashing, rotted fascia from small gutters: what South Florida\'s wet 2026 showed us.',
+      faqs: [],
+    },
+    'private-equity-roofing-companies-why-we-stay-private': {
+      title: "Private Equity Is Buying Roofing Companies. Here's Why We're Staying Private.",
+      excerpt: "Private equity is buying roofing companies. Why we've chosen to stay privately owned, and the questions to ask any roofer about who owns it, who holds the license and who backs the warranty.",
+      author: 'All Phase Construction USA Team',
+      published_date: '2026-12-03',
+      categories: ['Roofing Education'],
+      tags: ['Locally Owned', 'Hiring a Roofer', 'Private Equity', 'Broward County', 'Palm Beach County'],
+      featured_image: '/projects/boca-raton-metal-crew-finishing-all-phase-usa.webp',
+      meta_title: 'Private Equity Roofing Company vs. Local Roofer | All Phase',
+      meta_description: "Private equity is buying roofing companies. Why we've chosen to stay privately owned, and the questions to ask any roofer about who owns it.",
+      faqs: [],
+    },
     'metal-roof-replacement-coral-springs-dry-season': {
       title: 'Metal Roof Replacement in Coral Springs: Why Dry Season Is Re-Roof Season',
       excerpt: 'Why the dry months between hurricane seasons are the time to re-roof in Coral Springs, what HVHZ rules mean for a metal roof, and how a recent Coral Springs tile-to-standing-seam metal replacement went.',
