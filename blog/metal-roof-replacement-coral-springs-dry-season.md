@@ -15,7 +15,9 @@
 
 ## Why the Dry Season Is the Right Time to Re-Roof
 
-In South Florida, the months from late fall through spring bring less rain and calmer weather than summer does. That matters for a roof replacement. Every replacement opens the roof deck to the weather between tear-off and dry-in, so stretches of dry weather make planning and scheduling easier.
+In South Florida, the months from late fall through spring usually bring less rain than summer. That matters for a roof replacement. Every replacement opens the roof deck to the weather between tear-off and dry-in, so stretches of dry weather make planning and scheduling easier.
+
+This year comes with an asterisk. The dry season opened with record-setting rain in Broward on November 17 and 18, when parts of the county got more than a foot of rain, and 2026 is a strong El Niño year. Strong El Niño winters have historically been wetter than normal in Florida, and the official outlook for this winter leans wet. So expect a few rain days in any schedule. Even so, winter rain tends to arrive with passing fronts rather than as daily afternoon storms, the dry months are still a better window than summer, and June 1 doesn't move.
 
 There's a second reason. If your roof is old or already giving you trouble, you don't want to go into another hurricane season wondering whether it will hold. If you start planning now, you have time to get an assessment and compare options. You also have time to get HOA approval if your community requires it, and to have the work finished before June 1.
 
