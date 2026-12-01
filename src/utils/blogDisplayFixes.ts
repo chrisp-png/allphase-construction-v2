@@ -15,15 +15,20 @@ export const HIDDEN_BLOG_SLUGS = new Set<string>([
   'top-roofers-in-broward-and-palm-beach-counties',
 ]);
 
-const PAIR = /\bTPO(, | and | or | & | &amp; |\/)PVC\b/g;
+// List-style pairs ("TPO, PVC", "TPO/PVC") are always swapped. Paired words
+// ("TPO and PVC", "TPO or PVC", "TPO & PVC") are swapped only outside
+// comparison sentences, so "the difference between TPO and PVC" stays put.
+const LIST = /\bTPO(, |\/)PVC\b/g;
+const PAIR = /\bTPO( and | or | & | &amp; )PVC\b/g;
 const COMPARISON = /\bvs\b|versus|difference|compar|\bwhich\b|better/i;
 
 export function pvcFirst(text: string | null | undefined): string {
   if (!text) return text || '';
-  if (!PAIR.test(text)) return text;
-  PAIR.lastIndex = 0;
+  let out = text.replace(LIST, (_m, sep) => `PVC${sep}TPO`);
+  if (!/\bTPO( and | or | & | &amp; )PVC\b/.test(out)) return out;
   // Work sentence by sentence so comparison sentences keep their order.
-  return text.replace(/[^.!?\n]+[.!?]?/g, (sentence) =>
+  out = out.replace(/[^.!?\n]+[.!?]?/g, (sentence) =>
     COMPARISON.test(sentence) ? sentence : sentence.replace(PAIR, (_m, sep) => `PVC${sep}TPO`),
   );
+  return out;
 }

@@ -496,7 +496,7 @@ export default function BlogPostPage() {
         }
       }
 
-      setPost({ ...supabaseData, title: pvcFirst(supabaseData.title), content: pvcFirst(supabaseData.content), excerpt: pvcFirst(supabaseData.excerpt) });
+      setPost({ ...supabaseData, title: pvcFirst(supabaseData.title), content: pvcFirst(supabaseData.content), excerpt: pvcFirst(supabaseData.excerpt), meta_title: supabaseData.meta_title ? pvcFirst(supabaseData.meta_title) : supabaseData.meta_title, meta_description: supabaseData.meta_description ? pvcFirst(supabaseData.meta_description) : supabaseData.meta_description });
       if (supabaseData.related_post_ids && supabaseData.related_post_ids.length > 0) {
         fetchRelatedPosts(supabaseData.related_post_ids);
       } else {
@@ -513,7 +513,7 @@ export default function BlogPostPage() {
     // entries survive a Supabase outage with full content + FAQs + images.
     const cached = await tryLoadFromBuildCache(slug);
     if (cached) {
-      setPost({ ...cached, title: pvcFirst(cached.title), content: pvcFirst(cached.content), excerpt: pvcFirst(cached.excerpt) });
+      setPost({ ...cached, title: pvcFirst(cached.title), content: pvcFirst(cached.content), excerpt: pvcFirst(cached.excerpt), meta_title: cached.meta_title ? pvcFirst(cached.meta_title) : cached.meta_title, meta_description: cached.meta_description ? pvcFirst(cached.meta_description) : cached.meta_description });
       if (cached.related_post_ids && cached.related_post_ids.length > 0) {
         fetchRelatedPosts(cached.related_post_ids);
       } else {
@@ -528,7 +528,7 @@ export default function BlogPostPage() {
     // Supabase and thus aren't in the build cache above).
     const synthesized = await trySynthesizeFromStaticContent(slug);
     if (synthesized) {
-      setPost({ ...synthesized, title: pvcFirst(synthesized.title), content: pvcFirst(synthesized.content), excerpt: pvcFirst(synthesized.excerpt) });
+      setPost({ ...synthesized, title: pvcFirst(synthesized.title), content: pvcFirst(synthesized.content), excerpt: pvcFirst(synthesized.excerpt), meta_title: synthesized.meta_title ? pvcFirst(synthesized.meta_title) : synthesized.meta_title, meta_description: synthesized.meta_description ? pvcFirst(synthesized.meta_description) : synthesized.meta_description });
       fetchRelatedPostsByCategory(synthesized.categories);
       console.log(`Loaded static-only blog post: ${slug}`);
       setLoading(false);
