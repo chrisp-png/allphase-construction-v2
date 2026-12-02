@@ -37,6 +37,19 @@ export default function LpRoofReplacementPage() {
     document.title = 'Roof Replacement — Broward & Palm Beach | All Phase USA';
   }, []);
 
+  // PR-276: if the browser restores this page from its back/forward cache
+  // after a successful submit, re-enable the form and start a fresh event_id.
+  useEffect(() => {
+    const onShow = (ev: PageTransitionEvent) => {
+      if (ev.persisted) {
+        openAiEventId.current = '';
+        setSubmitting(false);
+      }
+    };
+    window.addEventListener('pageshow', onShow);
+    return () => window.removeEventListener('pageshow', onShow);
+  }, []);
+
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (submitting) return;
@@ -54,7 +67,10 @@ export default function LpRoofReplacementPage() {
       if (!response.ok) throw new Error('submit failed');
       trackLeadConversion(FORM_ID, extractLeadUserData(form));
       // PR-275: give the OpenAI pixel a moment to send before we leave the page.
-      if (trackOpenAiLead(openAiEventId.current)) await new Promise((r) => setTimeout(r, 1000));
+      const fired = trackOpenAiLead(openAiEventId.current);
+      // PR-276: this lead is done; any later submission is a new lead with a new ID.
+      openAiEventId.current = '';
+      if (fired) await new Promise((r) => setTimeout(r, 1000));
       window.location.assign('/roof-calculator-thank-you.html');
     } catch {
       setSubmitting(false);
