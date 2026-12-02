@@ -1,8 +1,9 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Phone, Star, CheckCircle2, Shield, ClipboardCheck, Home } from 'lucide-react';
 import { appendClickIds } from '../utils/clickId';
 import { trackLeadConversion, extractLeadUserData } from '../utils/leadConversion';
+import { newOpenAiEventId, trackOpenAiLead, OPENAI_EVENT_ID_FIELD } from '../utils/openaiAds';
 
 /**
  * PPC landing page for the general roof-replacement ad group (PR-233).
@@ -20,6 +21,8 @@ import { trackLeadConversion, extractLeadUserData } from '../utils/leadConversio
  *   once on confirmed 2xx, full first-touch attribution via appendClickIds
  * - NOT in the PR-228 static-fallback set: shows the landline, which is
  *   the CallRail swap hook, exactly like /lp/roof-repair
+ * - PR-275: OpenAI Ads "Roof Replacement LP Form" conversion (lead_created)
+ *   fired once on confirmed 2xx, with an event_id also sent to Formspree
  */
 
 const FORMSPREE_ENDPOINT = 'https://formspree.io/f/mzdpvrre';
@@ -27,6 +30,8 @@ const FORM_ID = 'lp-roof-replacement';
 
 export default function LpRoofReplacementPage() {
   const [submitting, setSubmitting] = useState(false);
+  // PR-275: one OpenAI event_id per form fill, reused if a submit is retried.
+  const openAiEventId = useRef<string>('');
 
   useEffect(() => {
     document.title = 'Roof Replacement — Broward & Palm Beach | All Phase USA';
@@ -38,13 +43,18 @@ export default function LpRoofReplacementPage() {
     setSubmitting(true);
     try {
       const form = e.currentTarget;
+      if (!openAiEventId.current) openAiEventId.current = newOpenAiEventId();
+      const fd = new FormData(form);
+      fd.append(OPENAI_EVENT_ID_FIELD, openAiEventId.current);
       const response = await fetch(FORMSPREE_ENDPOINT, {
         method: 'POST',
-        body: appendClickIds(new FormData(form)),
+        body: appendClickIds(fd),
         headers: { Accept: 'application/json' },
       });
       if (!response.ok) throw new Error('submit failed');
       trackLeadConversion(FORM_ID, extractLeadUserData(form));
+      // PR-275: give the OpenAI pixel a moment to send before we leave the page.
+      if (trackOpenAiLead(openAiEventId.current)) await new Promise((r) => setTimeout(r, 1000));
       window.location.assign('/roof-calculator-thank-you.html');
     } catch {
       setSubmitting(false);
