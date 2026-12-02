@@ -32,6 +32,26 @@
  * SOURCE block gets an "OpenAI click ID" row. The OpenAI pixel separately
  * keeps its own __oppref cookie; this copy is for the lead email / JobNimbus.
  *
+ * PR-276: click IDs are now stored PER NETWORK. A ChatGPT click (oppref) no
+ * longer wipes an earlier Google click (gclid/gbraid/wbraid) or vice versa;
+ * each keeps its own 90-day clock. A new Google click still replaces the old
+ * Google IDs, and a new oppref replaces the old oppref.
+ *
+ * CREDIT RULE when a visitor has both a Google click and a ChatGPT click
+ * inside 90 days (deliberate, PR-264 + PR-276):
+ *   - lead_source / traffic_source / the email subject / the "JobNimbus lead
+ *     source" line = the FIRST tagged visit (first touch). A Google click on
+ *     week 1 then a ChatGPT click on week 2 is credited to Google Ads, and the
+ *     reverse is credited to ChatGPT Ads.
+ *   - "Google click ID" line = the first-touch visit's Google ID, else the
+ *     most recent stored Google ID. "OpenAI click ID" line = the first-touch
+ *     visit's oppref, else the most recent stored oppref. Both lines can be
+ *     filled at once, so the desk sees both clicks.
+ *   - "Latest ad click" line = the most recent tagged visit, when it differs
+ *     from the first touch.
+ *   - Machine fields gclid / gbraid / wbraid / oppref = most recent value per
+ *     network.
+ *
  * Storage failures (private browsing, blocked storage) are swallowed:
  * attribution must never break a page or block a lead.
  */
@@ -82,10 +102,24 @@ export function captureClickIds(): void {
     }
     const hasPaidClick = Object.keys(found).length > 0;
     if (hasPaidClick) {
-      window.localStorage.setItem(
-        STORAGE_KEY,
-        JSON.stringify({ ts: Date.now(), ids: found })
-      );
+      // PR-276: merge per network instead of replacing the whole record.
+      const now = Date.now();
+      const prev = readClickIdRecord();
+      const ids: Record<string, string> = { ...prev.ids };
+      const idTs: Record<string, number> = { ...prev.idTs };
+      const newGoogle = GOOGLE_CLICK_ID_PARAMS.some((p) => found[p]);
+      for (const k of Object.keys(ids)) {
+        const isGoogle = (GOOGLE_CLICK_ID_PARAMS as readonly string[]).includes(k);
+        if ((isGoogle && newGoogle) || (k === 'oppref' && found.oppref)) {
+          delete ids[k];
+          delete idTs[k];
+        }
+      }
+      for (const [k, v] of Object.entries(found)) {
+        ids[k] = v;
+        idTs[k] = now;
+      }
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify({ ts: now, ids, idTs }));
     }
 
     // ---- PR-227 / PR-264: first-touch attribution ----
@@ -118,19 +152,41 @@ export function captureClickIds(): void {
   }
 }
 
-/** Stored click IDs, or {} if none / expired past the 90-day window. */
-export function getStoredClickIds(): Record<string, string> {
-  if (typeof window === 'undefined') return {};
+/** Unexpired click IDs with their own timestamps (PR-276: 90 days per ID). */
+function readClickIdRecord(): { ids: Record<string, string>; idTs: Record<string, number> } {
+  const empty = { ids: {}, idTs: {} };
+  if (typeof window === 'undefined') return empty;
   try {
     const raw = window.localStorage.getItem(STORAGE_KEY);
-    if (!raw) return {};
-    const parsed = JSON.parse(raw) as { ts?: number; ids?: Record<string, string> };
-    if (!parsed || typeof parsed.ts !== 'number' || !parsed.ids) return {};
-    if (Date.now() - parsed.ts > NINETY_DAYS_MS) return {};
-    return parsed.ids;
+    if (!raw) return empty;
+    const parsed = JSON.parse(raw) as { ts?: number; ids?: Record<string, string>; idTs?: Record<string, number> };
+    if (!parsed || typeof parsed.ts !== 'number' || !parsed.ids) return empty;
+    const ids: Record<string, string> = {};
+    const idTs: Record<string, number> = {};
+    for (const [k, v] of Object.entries(parsed.ids)) {
+      // Records written before PR-276 have one shared timestamp.
+      const t = typeof parsed.idTs?.[k] === 'number' ? parsed.idTs[k] : parsed.ts;
+      if (v && Date.now() - t <= NINETY_DAYS_MS) {
+        ids[k] = v;
+        idTs[k] = t;
+      }
+    }
+    return { ids, idTs };
   } catch {
-    return {};
+    return empty;
   }
+}
+
+/** Stored click IDs, or {} if none / expired past the 90-day window. */
+export function getStoredClickIds(): Record<string, string> {
+  return readClickIdRecord().ids;
+}
+
+/** Only Google's click IDs from a set (PR-276). */
+function googleOnly(ids: Record<string, string>): Record<string, string> {
+  const out: Record<string, string> = {};
+  for (const p of GOOGLE_CLICK_ID_PARAMS) if (ids[p]) out[p] = ids[p];
+  return out;
 }
 
 /** Stored first-touch attribution, or null if none / expired. */
@@ -185,7 +241,9 @@ export function mapLeadSource(
   const paid = PAID_MEDIUMS.includes(med);
   // Pre-PR-264 records have no clickIds of their own; fall back to the
   // separately stored gclid only when the journey itself carries no utm.
-  const ids = attr?.clickIds ?? (Object.keys(utm).length ? {} : fallbackClickIds);
+  // PR-276: the fallback only ever meant a Google click, so a later oppref in
+  // storage must not turn an old Google first touch into a ChatGPT lead.
+  const ids = attr?.clickIds ?? (Object.keys(utm).length ? {} : googleOnly(fallbackClickIds));
   const host = hostOf(attr?.referrer || '');
 
   if (src.startsWith('chatgpt') && paid) return { label: JN_SOURCE.chatgptAds, detail: 'ChatGPT ad click' };
@@ -246,15 +304,20 @@ export function buildSourceBlock(
     : m.detail;
   // The first-touch visit's own click ID; pre-PR-264 records fall back to the
   // separately stored one. A later ad click shows on the "Latest ad click" row.
-  const ids = first?.clickIds ?? storedClickIds;
-  const gclid = ids.gclid || ids.gbraid || ids.wbraid || '';
+  const ids = first?.clickIds ?? googleOnly(storedClickIds);
+  // PR-276: each line shows the first-touch visit's ID for that network, else
+  // the most recent stored one, so a click is never shown as "(none)" while
+  // it is sitting in storage.
+  const gclid = ids.gclid || ids.gbraid || ids.wbraid
+    || storedClickIds.gclid || storedClickIds.gbraid || storedClickIds.wbraid || '';
+  const oppref = ids.oppref || storedClickIds.oppref || '';
   const rows: Array<[string, string]> = [
     ['---- SOURCE ----', `JobNimbus lead source: ${m.label}`],
     ['Source', srcLine],
     ['Ad / content (utm_content)', utm.utm_content || none],
     ['Keyword (utm_term)', utm.utm_term || none],
     ['Google click ID', gclid || none],
-    ['OpenAI click ID', ids.oppref || none],
+    ['OpenAI click ID', oppref || none],
     ['Landing page', first?.landing || none],
     ['Referrer', first?.referrer || none],
     ['First visit', first ? fmtWhen(first.ts) : none],
