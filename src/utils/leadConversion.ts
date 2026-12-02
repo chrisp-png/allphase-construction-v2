@@ -6,6 +6,7 @@
  */
 import type { FormEvent } from 'react';
 import { appendClickIds } from './clickId';
+import { trackOpenAiOtherForm } from './openaiAds';
 
 const CONVERSION_SEND_TO = 'AW-10809361088/cbljCMCBvvUaEMCFp6Io';
 
@@ -67,6 +68,11 @@ export function extractLeadUserData(
 }
 
 export function trackLeadConversion(formId: string, userData?: LeadUserData): void {
+  // PR-277: OpenAI Ads custom event "other_website_form" for every form except
+  // /lp/roof-replacement (which sends lead_created itself). Placed first so it
+  // counts every confirmed lead on its own event_id guard, independent of the
+  // Google per-form guard below. The Google and Meta calls are unchanged.
+  trackOpenAiOtherForm(formId);
   if (fired.has(formId)) return;
   if (typeof window === 'undefined' || typeof window.gtag !== 'function') return;
   fired.add(formId);

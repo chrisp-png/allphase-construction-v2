@@ -55,6 +55,8 @@
  * Storage failures (private browsing, blocked storage) are swallowed:
  * attribution must never break a page or block a lead.
  */
+import { stageOpenAiEventId } from './openaiAds';
+
 const STORAGE_KEY = 'apc_click_ids';
 const ATTR_KEY = 'apc_attribution';
 const LATEST_KEY = 'apc_attribution_latest';
@@ -352,6 +354,8 @@ export function appendClickIds(fd: FormData): FormData {
   } catch {
     /* never block a lead */
   }
+  // PR-277: OpenAI event_id on every lead payload (see openaiAds.ts).
+  stageOpenAiEventId(fd);
   const ids = getStoredClickIds();
   for (const [k, v] of Object.entries(ids)) {
     if (!fd.has(k)) fd.append(k, v);
