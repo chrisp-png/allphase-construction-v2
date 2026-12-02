@@ -26,6 +26,12 @@
  * The gclid capture / append (PR-205) and the conversion path (PR-188) are
  * unchanged.
  *
+ * PR-275: also captures `oppref`, the OpenAI (ChatGPT Ads) click ID, with the
+ * same 90-day persistence in apc_click_ids. It rides the existing path onto
+ * every Formspree submission as a machine field named `oppref`, and the
+ * SOURCE block gets an "OpenAI click ID" row. The OpenAI pixel separately
+ * keeps its own __oppref cookie; this copy is for the lead email / JobNimbus.
+ *
  * Storage failures (private browsing, blocked storage) are swallowed:
  * attribution must never break a page or block a lead.
  */
@@ -33,7 +39,9 @@ const STORAGE_KEY = 'apc_click_ids';
 const ATTR_KEY = 'apc_attribution';
 const LATEST_KEY = 'apc_attribution_latest';
 const NINETY_DAYS_MS = 90 * 24 * 60 * 60 * 1000;
-const CLICK_ID_PARAMS = ['gclid', 'gbraid', 'wbraid'] as const;
+const CLICK_ID_PARAMS = ['gclid', 'gbraid', 'wbraid', 'oppref'] as const;
+/** Google's click IDs only (oppref is OpenAI's, PR-275). */
+const GOOGLE_CLICK_ID_PARAMS = ['gclid', 'gbraid', 'wbraid'] as const;
 const UTM_PARAMS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'] as const;
 
 interface StoredAttribution {
@@ -181,7 +189,10 @@ export function mapLeadSource(
   const host = hostOf(attr?.referrer || '');
 
   if (src.startsWith('chatgpt') && paid) return { label: JN_SOURCE.chatgptAds, detail: 'ChatGPT ad click' };
-  if (Object.keys(ids).length > 0) return { label: JN_SOURCE.googleAds, detail: 'Google Ads click ID present' };
+  // PR-275: an OpenAI click ID is a ChatGPT ad click even if the utm tags were
+  // lost; it must never fall through to the Google Ads rule below.
+  if (ids.oppref) return { label: JN_SOURCE.chatgptAds, detail: 'OpenAI click ID present' };
+  if (GOOGLE_CLICK_ID_PARAMS.some((p) => ids[p])) return { label: JN_SOURCE.googleAds, detail: 'Google Ads click ID present' };
   if (src === 'google' && paid) return { label: JN_SOURCE.googleAds, detail: 'google / cpc tagged link' };
   if ((src && AI_UTM_SOURCES.test(src) && !paid) || (!src && AI_HOSTS.some((h) => host === h || host.endsWith('.' + h)))) {
     return { label: JN_SOURCE.aiChat, detail: `organic AI referral (${src || host})` };
@@ -243,6 +254,7 @@ export function buildSourceBlock(
     ['Ad / content (utm_content)', utm.utm_content || none],
     ['Keyword (utm_term)', utm.utm_term || none],
     ['Google click ID', gclid || none],
+    ['OpenAI click ID', ids.oppref || none],
     ['Landing page', first?.landing || none],
     ['Referrer', first?.referrer || none],
     ['First visit', first ? fmtWhen(first.ts) : none],

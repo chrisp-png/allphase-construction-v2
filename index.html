@@ -186,6 +186,30 @@
       }, true);
     </script>
 
+    <!-- PR-275: OpenAI Ads (ChatGPT Ads) measurement pixel XqZcNy5CX5E9W9hmJR5H2h.
+         Deferred to window.load like gtag / CallRail / Meta. Safe to defer:
+         nothing on this site rewrites the query string, so the SDK still
+         finds ?oppref= in the live URL and sets its __oppref cookie. The only
+         conversion is lead_created on /lp/roof-replacement (src/utils/openaiAds.ts).
+         Add ?oaiq_debug=1 to any URL to log SDK activity in the console. -->
+    <script>
+      window.addEventListener('load', function() {
+        (function (w, d, s, u) {
+          if (w.oaiq) return;
+          var q = function () { q.q.push(arguments); };
+          q.q = [];
+          w.oaiq = q;
+          var js = d.createElement(s);
+          js.async = true;
+          js.src = u;
+          var f = d.getElementsByTagName(s)[0];
+          f.parentNode.insertBefore(js, f);
+        })(window, document, "script", "https://bzrcdn.openai.com/sdk/oaiq.min.js");
+
+        oaiq("init", { pixelId: "XqZcNy5CX5E9W9hmJR5H2h", debug: /[?&]oaiq_debug=1/.test(location.search) });
+      });
+    </script>
+
     <!-- Conversion Event Tracking — deferred via requestIdleCallback -->
   </body>
 </html>
