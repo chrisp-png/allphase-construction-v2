@@ -87,3 +87,57 @@ export function trackOpenAiLead(eventId: string): boolean {
     return false;
   }
 }
+
+// ---------------------------------------------------------------------------
+// PR-277: the OTHER main-site forms (everything except /lp/roof-replacement)
+// report a separate custom event, "other_website_form", so the
+// "Roof Replacement LP Form" conversion keeps meaning the LP form only.
+//
+// How the event_id gets onto both the Formspree payload and the event without
+// touching every form: appendClickIds() (run by every form just before it
+// posts) calls stageOpenAiEventId(fd), which adds `openai_event_id` to the
+// payload and remembers it. trackLeadConversion() (run by every form only on a
+// confirmed 2xx) calls trackOpenAiOtherForm(formId), which sends the event with
+// that ID and clears it, so the next lead gets a new ID. A failed submit keeps
+// the staged ID, so its retry reuses it.
+// ---------------------------------------------------------------------------
+export const OPENAI_OTHER_FORM_EVENT = 'other_website_form';
+/** Form IDs that report their own OpenAI event and must not send this one. */
+const OWN_EVENT_FORMS = new Set(['lp-roof-replacement']);
+let stagedEventId = '';
+
+/** Put an event_id on an outgoing lead payload (reusing one the page set). */
+export function stageOpenAiEventId(fd: FormData): void {
+  try {
+    const existing = fd.get(OPENAI_EVENT_ID_FIELD);
+    if (typeof existing === 'string' && existing) {
+      stagedEventId = existing;
+      return;
+    }
+    if (!stagedEventId) stagedEventId = newOpenAiEventId();
+    fd.append(OPENAI_EVENT_ID_FIELD, stagedEventId);
+  } catch {
+    /* never block a lead */
+  }
+}
+
+/**
+ * Report a confirmed lead from any form other than the LP form. Returns true
+ * if a measure call was made. Same synchronous, event_id-keyed guard as
+ * trackOpenAiLead. Never throws.
+ */
+export function trackOpenAiOtherForm(formId: string): boolean {
+  const eventId = stagedEventId;
+  stagedEventId = ''; // this lead is done; the next one gets a new ID
+  try {
+    if (OWN_EVENT_FORMS.has(formId)) return false;
+    if (!eventId || alreadyFired(eventId)) return false;
+    const oaiq = (window as unknown as { oaiq?: Oaiq }).oaiq;
+    if (typeof oaiq !== 'function') return false;
+    markFired(eventId);
+    oaiq('measure', 'custom', { type: 'custom' }, { event_id: eventId, custom_event_name: OPENAI_OTHER_FORM_EVENT });
+    return true;
+  } catch {
+    return false;
+  }
+}
