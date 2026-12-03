@@ -18,6 +18,7 @@ import { getCityCoordinates } from '../../data/cityCoordinates';
 import { generateSEOMetadata } from '../../config/seoTitles';
 
 import CityProjectGallery from '../../components/CityProjectGallery';
+import CityProofJob from '../../components/CityProofJob';
 export default function CoralSpringsMoneyPage() {
   const cityName = 'Coral Springs';
   const county = 'Broward County';
@@ -124,6 +125,25 @@ export default function CoralSpringsMoneyPage() {
         </section>
 
         {/* PR-73: Real city project photos from public/projects/ */}
+        {/* PR-279: one real finished Coral Springs job + local specifics
+            (facts as published in /blog/metal-roof-replacement-coral-springs-dry-season) */}
+        <CityProofJob
+          heading="A Recent Coral Springs Job: Tile and Flat Roof to Standing-Seam Metal and PVC"
+          photo="/projects/coral-springs-standing-seam-metal-roof-replacement-all-phase-usa.webp"
+          alt="Finished standing-seam metal roof on a single-story Coral Springs home, with an All Phase Construction USA truck in front"
+          caption="The finished standing-seam metal roof. Coral Springs, early November 2026."
+          facts={[
+            ['Job', 'Roof replacement, single-story home'],
+            ['What we did', 'Removed the old tile roof and the flat section. Installed standing-seam metal on the sloped areas and a white PVC membrane on the flat section, after replacing every soft or damaged deck sheet with new plywood.'],
+            ['Finished', 'Early November 2026'],
+          ]}
+          localNotes={[
+            'Coral Springs is in Broward County, which is in the High-Velocity Hurricane Zone (HVHZ). Roofing products used here must be approved for the HVHZ, such as products with a Miami-Dade Notice of Acceptance (NOA).',
+            'Many Coral Springs neighborhoods have HOA architectural rules, so plan time for HOA review before the permit.',
+          ]}
+          link={{ to: '/blog/metal-roof-replacement-coral-springs-dry-season', label: 'Read the full story of this job' }}
+        />
+
         <CityProjectGallery slug="coral-springs" />
 
         {/* The Dual-License Advantage */}

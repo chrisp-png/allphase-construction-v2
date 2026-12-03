@@ -20,6 +20,7 @@ import ChamberBadges from '../../components/ChamberBadges';
 import { getLocationBySlug } from '../../data/locations';
 import { buildLocationSeo, generateDeerfieldBeachSchema } from '../../lib/locationSeo';
 import InlineSchema from '../../components/InlineSchema';
+import CityProofJob from '../../components/CityProofJob';
 
 export default function DeerfieldBeachCityPage() {
   // Get location data and SEO from single source of truth
@@ -416,6 +417,24 @@ export default function DeerfieldBeachCityPage() {
             </form>
             </div>
           </div>
+
+          {/* PR-279: one real finished Deerfield Beach job + local specifics */}
+          <CityProofJob
+            heading="A Recent Deerfield Beach Job: A Flat Roof Beside a Metal Roof"
+            photo="/projects/deerfield-beach-pvc-flat-roof-next-to-standing-seam-metal-all-phase-usa.webp"
+            alt="Finished 60 mil PVC flat roof section beside a standing-seam metal roof on a Deerfield Beach home, with an All Phase truck in the background"
+            caption="The finished PVC section where it meets the existing standing-seam metal roof. Deerfield Beach, October 2026."
+            facts={[
+              ['Job', 'Flat roof replacement, residential'],
+              ['What we did', 'Tore off the flat section and installed 60 mil PVC, then flashed and sealed it where it meets the existing standing-seam metal roof.'],
+              ['Inspection', 'Final roof inspection passed October 28, 2026.'],
+            ]}
+            localNotes={[
+              'Deerfield Beach is in Broward County, which is in the High-Velocity Hurricane Zone (HVHZ). Roofing products used here must be approved for the HVHZ, such as products with a Miami-Dade Notice of Acceptance (NOA).',
+              'Our office is here in Deerfield Beach, so jobs like this one are close to home.',
+            ]}
+            link={{ to: '/flat-roofing', label: 'More about flat roof replacement' }}
+          />
 
           {/* Introduction to Roofing Services Section */}
           <div className="mb-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
