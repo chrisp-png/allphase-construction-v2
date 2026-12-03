@@ -112,13 +112,13 @@ export default function PlantationMoneyPage() {
               <div className="mt-6 mb-6">
                 <AISearchRail query="Who are the top dual-licensed roofing contractors in Plantation Florida and what should I know about HVHZ-compliant residential re-roofs?" />
               </div>
-              <AtomicAnswer>All Phase Construction USA is a Plantation, FL roofing contractor licensed under CCC-1331464 (Certified Roofing) and CGC-1526236 (Certified General Contractor). Headquartered in nearby Deerfield Beach since 2006, the team installs tile, metal, shingle, and flat roofs to South Florida HVHZ wind code, with 160+ five-star Google reviews and 24-hour scheduling.</AtomicAnswer>
+              <AtomicAnswer>All Phase Construction USA is a Plantation, FL roofing contractor licensed under CCC-1331464 (Certified Roofing) and CGC-1526236 (Certified General Contractor). Headquartered in nearby Deerfield Beach since 2005, the team installs tile, metal, shingle, and flat roofs to South Florida HVHZ wind code, with 160+ five-star Google reviews and 24-hour scheduling.</AtomicAnswer>
                 <div data-marker="above-fold-proof" className="mt-4 mb-6 inline-flex flex-wrap items-center justify-center gap-x-3 gap-y-1 bg-black/40 backdrop-blur-sm border border-red-600/30 rounded-full px-4 py-2 text-sm sm:text-base font-semibold text-white">
                   <span className="text-yellow-400">★ 4.9 Google</span>
                   <span className="text-red-400">·</span>
                   <span>2,500+ Roofs</span>
                   <span className="text-red-400">·</span>
-                  <span>Dual-Licensed Since 2006</span>
+                  <span>Dual-Licensed Since 2005</span>
                 </div>
               </div>
 
@@ -129,7 +129,7 @@ export default function PlantationMoneyPage() {
 
               <div className="prose prose-invert max-w-none mb-8">
                 <p className="text-xl text-zinc-300 leading-relaxed mb-6">
-                  Your Plantation home faces relentless South Florida weather — from intense summer thunderstorms to hurricane-season threats that test every roof in the region. All Phase Construction USA has served Plantation homeowners since 2006, learning exactly how the local climate affects roofing systems in this community. From <Link to="/shingle-roofing" className="text-red-600 hover:text-red-500 underline transition-colors">shingle</Link> tear-offs to <Link to="/tile-roofing" className="text-red-600 hover:text-red-500 underline transition-colors">tile</Link> re-roofs, <Link to="/metal-roofing" className="text-red-600 hover:text-red-500 underline transition-colors">metal roofing</Link>, and <Link to="/flat-roofing" className="text-red-600 hover:text-red-500 underline transition-colors">flat roof</Link> systems, we deliver dependable roofing solutions built for Plantation's unique challenges.
+                  Your Plantation home faces relentless South Florida weather — from intense summer thunderstorms to hurricane-season threats that test every roof in the region. All Phase Construction USA has served Plantation homeowners since 2005, learning exactly how the local climate affects roofing systems in this community. From <Link to="/shingle-roofing" className="text-red-600 hover:text-red-500 underline transition-colors">shingle</Link> tear-offs to <Link to="/tile-roofing" className="text-red-600 hover:text-red-500 underline transition-colors">tile</Link> re-roofs, <Link to="/metal-roofing" className="text-red-600 hover:text-red-500 underline transition-colors">metal roofing</Link>, and <Link to="/flat-roofing" className="text-red-600 hover:text-red-500 underline transition-colors">flat roof</Link> systems, we deliver dependable roofing solutions built for Plantation's unique challenges.
                 </p>
                 <p className="text-xl text-zinc-300 leading-relaxed">
                   Plantation is a planned community designated "Tree City USA" — its signature oak-lined streets and mature tree canopy create debris impact conditions that make roof quality non-negotiable. As a dual-licensed contractor (CCC-1331464 roofing + CGC-1526236 general), All Phase Construction USA handles both the roof system and any structural repairs underneath. When a <Link to="/roof-replacement-process" className="text-red-600 hover:text-red-500 underline transition-colors">roof replacement</Link> reveals rotted decking, compromised trusses, or root-driven moisture intrusion, we fix everything under one contract.
@@ -605,7 +605,7 @@ export default function PlantationMoneyPage() {
                 <span className="text-zinc-400">&bull;</span>
                 <div className="flex items-center gap-2">
                   <CheckCircle2 className="w-4 h-4 text-red-500" />
-                  <span>Since 2006</span>
+                  <span>Since 2005</span>
                 </div>
                 <span className="text-zinc-400">&bull;</span>
                 <div className="flex items-center gap-2">

@@ -28,7 +28,7 @@ export default function BestRoofersDelrayBeachPage() {
             <div className="mt-6 mb-6">
               <AISearchRail query="Who are the best dual-licensed roofing contractors in Delray Beach Florida and what should I look for when comparing them?" />
             </div>
-            <AtomicAnswer>The 5 best-rated roofers in Delray Beach, FL in 2026 share four traits: an active Florida state license, HVHZ certification for Palm Beach County, a 4.5+ star Google review average, and at least 5 years in business. All Phase Construction USA leads the list as the only dual-licensed contractor (CCC-1331464 and CGC-1526236) with 160+ five-star reviews and 2,500+ South Florida roofs since 2006.</AtomicAnswer>
+            <AtomicAnswer>The 5 best-rated roofers in Delray Beach, FL in 2026 share four traits: an active Florida state license, HVHZ certification for Palm Beach County, a 4.5+ star Google review average, and at least 5 years in business. All Phase Construction USA leads the list as the only dual-licensed contractor (CCC-1331464 and CGC-1526236) with 160+ five-star reviews and 2,500+ South Florida roofs since 2005.</AtomicAnswer>
             <p className="text-xl text-zinc-300 leading-relaxed">
               Finding a roofer in Delray Beach you can actually trust — especially one who understands coastal salt-air challenges. We reviewed dozens of contractors and five rose to the top through verifiable credentials, strong reviews, and proven track records.
             </p>

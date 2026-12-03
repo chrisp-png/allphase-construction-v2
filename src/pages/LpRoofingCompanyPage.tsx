@@ -26,7 +26,7 @@ export default function LpRoofingCompanyPage() {
     <>
       <Helmet>
         <title>Top-Rated Roofing Company — Broward &amp; Palm Beach | All Phase</title>
-        <meta name="description" content="Dual-licensed, GAF Certified Contractor in Deerfield Beach — 4.9 stars, 160+ reviews, 2,500+ roofs across Broward & Palm Beach since 2006. Answered 24/7." />
+        <meta name="description" content="Dual-licensed, GAF Certified Contractor in Deerfield Beach — 4.9 stars, 160+ reviews, 2,500+ roofs across Broward & Palm Beach since 2005. Answered 24/7." />
         <meta name="robots" content="noindex, follow" />
         <link rel="canonical" href="https://allphaseconstructionfl.com/lp/roofing-company" />
       </Helmet>
@@ -51,7 +51,7 @@ export default function LpRoofingCompanyPage() {
             <div>
               <h1 className="text-4xl md:text-5xl font-bold mb-5 leading-tight">The Roofing Company Your Neighbors Already Use.</h1>
               <p className="text-xl text-zinc-300 leading-relaxed mb-5">
-                All Phase Construction USA has installed and repaired more than 2,500 roofs across Broward &amp; Palm Beach County from our Deerfield Beach headquarters since 2006 — every one under both a state roofing license and a general contractor license.
+                All Phase Construction USA has installed and repaired more than 2,500 roofs across Broward &amp; Palm Beach County from our Deerfield Beach headquarters since 2005 — every one under both a state roofing license and a general contractor license.
               </p>
               <div className="inline-flex flex-wrap items-center gap-x-3 gap-y-1 bg-black/40 border border-red-600/30 rounded-full px-4 py-2 text-sm sm:text-base font-semibold mb-6">
                 <span className="text-yellow-400 inline-flex items-center gap-1"><Star className="w-4 h-4 fill-yellow-400" /> 4.9 Google</span>

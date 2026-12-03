@@ -74,7 +74,7 @@ export default function RoofPermitsBrowardPalmBeachPage() {
               Roof Permits in Broward and Palm Beach County — <span className="text-yellow-400">What Actually Happens and How Long It Takes</span>
             </h1>
             <p className="text-xl text-zinc-300 mb-4 leading-relaxed">
-              Permitting is the slowest, least predictable phase of a roofing job — and the one almost nobody explains honestly. Here is how it really works, from a contractor who has pulled roofing permits across both counties since 2006.
+              Permitting is the slowest, least predictable phase of a roofing job — and the one almost nobody explains honestly. Here is how it really works, from a contractor who has pulled roofing permits across both counties since 2005.
             </p>
           </div>
         </div>

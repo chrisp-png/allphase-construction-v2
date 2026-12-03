@@ -198,10 +198,10 @@ export default function SunrisePage() {
                   <span className="text-red-400">·</span>
                   <span>2,500+ Roofs</span>
                   <span className="text-red-400">·</span>
-                  <span>Dual-Licensed Since 2006</span>
+                  <span>Dual-Licensed Since 2005</span>
                 </div>
             <p className="text-lg text-zinc-400 mb-8 leading-relaxed">
-              All Phase Construction USA has served Sunrise homeowners and businesses since 2006 — nearly two decades of roofing excellence delivered from our Deerfield Beach headquarters. As a dual-licensed Florida Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236), we bring capabilities to every Sunrise roofing project that standard roofing-only contractors cannot match. From the established communities near Sawgrass Mills to the canal-front homes of Sunrise Lakes and the family neighborhoods of Welleby, our team delivers comprehensive roofing solutions engineered for Broward County's demanding HVHZ requirements.
+              All Phase Construction USA has served Sunrise homeowners and businesses since 2005 — nearly two decades of roofing excellence delivered from our Deerfield Beach headquarters. As a dual-licensed Florida Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236), we bring capabilities to every Sunrise roofing project that standard roofing-only contractors cannot match. From the established communities near Sawgrass Mills to the canal-front homes of Sunrise Lakes and the family neighborhoods of Welleby, our team delivers comprehensive roofing solutions engineered for Broward County's demanding HVHZ requirements.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
@@ -414,7 +414,7 @@ export default function SunrisePage() {
               Call (754) 227-5605 or Request Free Estimate
             </h2>
             <p className="text-zinc-400 text-lg mb-8 max-w-2xl mx-auto">
-              Serving all of Sunrise from our Deerfield Beach headquarters — protecting South Florida properties since 2006.
+              Serving all of Sunrise from our Deerfield Beach headquarters — protecting South Florida properties since 2005.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-6">
               <Link
@@ -444,7 +444,7 @@ export default function SunrisePage() {
               <span className="text-zinc-400">•</span>
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-red-500" />
-                <span>Since 2006</span>
+                <span>Since 2005</span>
               </div>
             </div>
           </div>

@@ -115,7 +115,7 @@ export default function SeniorRoofDiscountPage() {
 
           <section className="bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-2xl p-8 lg:p-12 text-center">
             <h2 className="text-3xl font-bold mb-4">Find Out What Your Roof Really Needs</h2>
-            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">Free, no-obligation assessments across Broward and Palm Beach County since 2006. A live person answers every call, and we guarantee scheduling within 24 hours.</p>
+            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">Free, no-obligation assessments across Broward and Palm Beach County since 2005. A live person answers every call, and we guarantee scheduling within 24 hours.</p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link to="/roof-inspection" className="inline-flex items-center px-8 py-4 bg-red-600 text-white font-bold rounded-lg hover:bg-red-700 transition-colors text-lg">Request a Free Roof Assessment</Link>
               <a href="tel:+17542275605" className="inline-flex items-center px-8 py-4 border-2 border-white text-white font-bold rounded-lg hover:bg-zinc-900/10 transition-colors text-lg">Call (754) 227-5605</a>

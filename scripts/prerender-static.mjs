@@ -1510,7 +1510,7 @@ function generateRoofingServicesContent() {
     <section id="seo-static-content">
       <h1>Roofing Services | Broward &amp; Palm Beach County</h1>
 
-      <p>All Phase Construction USA is a dual-licensed roofing contractor serving Broward and Palm Beach Counties since 2006. With over 2,500 completed projects and certifications from Owens Corning, CertainTeed, and Tamko, we specialize in HVHZ-compliant roofing built to South Florida&rsquo;s 146 mph wind load requirements.</p>
+      <p>All Phase Construction USA is a dual-licensed roofing contractor serving Broward and Palm Beach Counties since 2005. With over 2,500 completed projects and certifications from Owens Corning, CertainTeed, and Tamko, we specialize in HVHZ-compliant roofing built to South Florida&rsquo;s 146 mph wind load requirements.</p>
 
       <h2>Residential Roofing Services</h2>
       <p>Complete roof replacement, repair, and inspection services for South Florida homeowners. Every residential project includes HVHZ-compliant installation, proper permitting, and manufacturer warranty documentation.</p>
@@ -2017,7 +2017,7 @@ function generateCommunityContent() {
 <section id="seo-static-content">
   <h1>Rooted in South Florida</h1>
 
-  <p>All Phase Construction USA has been headquartered in Deerfield Beach since 2006 — we started the year Hurricane Wilma reminded South Florida what a roof is really for. Two decades later, the people who work here still live here. Our kids play in these leagues. Our neighbors are the ones calling at 2 a.m. with a leak.</p>
+  <p>All Phase Construction USA has been headquartered in Deerfield Beach since 2005 — we started the year Hurricane Wilma reminded South Florida what a roof is really for. Two decades later, the people who work here still live here. Our kids play in these leagues. Our neighbors are the ones calling at 2 a.m. with a leak.</p>
 
   <p>Community involvement isn't a marketing program for us. It's a short list of organizations we actually put money and hours behind — and we'd rather show you exactly who they are than post a wall of logos.</p>
 
@@ -2322,7 +2322,7 @@ function generateHoaRoofFinancingContent() {
 function generateLpRoofingCompanyContent() {
   return `
   <h1>Top-Rated Roofing Company in Broward &amp; Palm Beach County</h1>
-  <p>All Phase Construction USA, LLC is a dual-licensed roofing contractor (CCC-1331464 &amp; CGC-1526236), a GAF Certified Contractor &#8212; GAF GoldElite&#8482; Commercial Contractor for commercial and low-slope systems &#8212;, with more than 2,500 roofs installed and repaired across Broward and Palm Beach County since 2006 &#8212; 4.9 stars across 160+ Google reviews and an A+ BBB rating. Headquarters: 590 Goolsby Blvd, Deerfield Beach, FL 33442. A live person answers every call, 24/7, and scheduling is guaranteed within 24 hours.</p>
+  <p>All Phase Construction USA, LLC is a dual-licensed roofing contractor (CCC-1331464 &amp; CGC-1526236), a GAF Certified Contractor &#8212; GAF GoldElite&#8482; Commercial Contractor for commercial and low-slope systems &#8212;, with more than 2,500 roofs installed and repaired across Broward and Palm Beach County since 2005 &#8212; 4.9 stars across 160+ Google reviews and an A+ BBB rating. Headquarters: 590 Goolsby Blvd, Deerfield Beach, FL 33442. A live person answers every call, 24/7, and scheduling is guaranteed within 24 hours.</p>
   <p>Repairs, replacements, and inspections for tile, metal, shingle and flat roofs. Free inspection with photo documentation and a written, line-item estimate.</p>
 `;
 }
@@ -2331,7 +2331,7 @@ function generateLpRoofingCompanyContent() {
 function generateLpRoofReplacementContent() {
   return `
   <h1>Roof Replacement in Broward &amp; Palm Beach County</h1>
-  <p>Complete tear-off and roof replacement — tile, metal, shingle and flat systems — built to South Florida&#39;s hurricane wind code by All Phase Construction USA, a dual-licensed roofing contractor (CCC-1331464 &amp; CGC-1526236). Free inspection with photo documentation and a written, line-item estimate. Over 2,500 roofs since 2006, 4.9 stars across 160+ Google reviews.</p>
+  <p>Complete tear-off and roof replacement — tile, metal, shingle and flat systems — built to South Florida&#39;s hurricane wind code by All Phase Construction USA, a dual-licensed roofing contractor (CCC-1331464 &amp; CGC-1526236). Free inspection with photo documentation and a written, line-item estimate. Over 2,500 roofs since 2005, 4.9 stars across 160+ Google reviews.</p>
   <h2>Typical Installed Ranges (2026, HVHZ-spec)</h2>
   <ul style="line-height: 1.75; margin-bottom: 1.5rem;">
     <li><strong>Asphalt shingle</strong> — roughly $14,000 to $22,000.</li>
@@ -2356,7 +2356,7 @@ function generateLpRoofCalculatorContent() {
     <li><strong>Metal (snap-lock to premium aluminum)</strong> — roughly $8 to $25 per square foot installed.</li>
     <li><strong>Flat / low-slope systems</strong> — roughly $5 to $18 per square foot installed.</li>
   </ul>
-  <p>All Phase Construction USA is dual-licensed (CCC-1331464 roofing &amp; CGC-1526236 general contractor), serving Broward and Palm Beach County from Deerfield Beach since 2006 — 4.9 stars across 160+ Google reviews. Call <strong>(754) 227-5605</strong> — a real person answers 24/7.</p>
+  <p>All Phase Construction USA is dual-licensed (CCC-1331464 roofing &amp; CGC-1526236 general contractor), serving Broward and Palm Beach County from Deerfield Beach since 2005 — 4.9 stars across 160+ Google reviews. Call <strong>(754) 227-5605</strong> — a real person answers 24/7.</p>
 `;
 }
 
@@ -2367,7 +2367,7 @@ function generateLpRoofRepairContent() {
     <h2>Why Is My Roof Leaking?</h2>
     <p>In South Florida, four culprits cause most of the leaks we repair — and all four are usually repairs, not full replacements: cracked rubber boots around vent pipes, wind-lifted shingles or slipped tiles, failed flashing at walls and valleys, and ponding water on flat roofs.</p>
     <h2>What Happens When You Call</h2>
-    <p>A licensed pro performs a free inspection with photo documentation, you receive a written line-item price, and the repair is completed to Florida code with permits handled. Rated 4.9 out of 5 across 160+ Google reviews. Serving Deerfield Beach, Boca Raton, Pompano Beach, Fort Lauderdale, Coral Springs, Delray Beach and 50+ South Florida cities since 2006.</p>
+    <p>A licensed pro performs a free inspection with photo documentation, you receive a written line-item price, and the repair is completed to Florida code with permits handled. Rated 4.9 out of 5 across 160+ Google reviews. Serving Deerfield Beach, Boca Raton, Pompano Beach, Fort Lauderdale, Coral Springs, Delray Beach and 50+ South Florida cities since 2005.</p>
   `;
 }
 
@@ -2376,7 +2376,7 @@ function generateFreeRoofEstimateContent() {
 <section id="seo-static-content">
   <h1>Free Roof Estimate in Broward &amp; Palm Beach County</h1>
 
-  <p><strong>All Phase Construction USA provides free, no-obligation roof estimates across Broward County and Palm Beach County.</strong> A licensed estimator comes to your home, measures and inspects the roof, and gives you a written, line-item quote &mdash; whether you need a full roof replacement estimate or a roof repair estimate. We are a dual-licensed roofing contractor (CCC-1331464 &amp; CGC-1526236) headquartered in Deerfield Beach, and we have quoted thousands of South Florida roofs since 2006.</p>
+  <p><strong>All Phase Construction USA provides free, no-obligation roof estimates across Broward County and Palm Beach County.</strong> A licensed estimator comes to your home, measures and inspects the roof, and gives you a written, line-item quote &mdash; whether you need a full roof replacement estimate or a roof repair estimate. We are a dual-licensed roofing contractor (CCC-1331464 &amp; CGC-1526236) headquartered in Deerfield Beach, and we have quoted thousands of South Florida roofs since 2005.</p>
 
   <img src="/projects/boca-raton-metal-crew-finishing-all-phase-usa.webp" alt="All Phase Construction USA crew finishing a standing-seam metal roof in Boca Raton" width="1600" height="1200" style="width:100%;height:auto;border-radius:8px;margin:1rem 0;" />
 
@@ -2422,7 +2422,7 @@ function generateLicensedRoofingContractorContent() {
 <section id="seo-static-content">
   <h1>Licensed &amp; Certified Roofing Contractor in South Florida</h1>
 
-  <p><strong>All Phase Construction USA is a Florida State Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236)</strong> serving Broward County and Palm Beach County from Deerfield Beach since 2006. This page explains what a roofing license actually covers, how to verify any Florida roofer&rsquo;s license in under two minutes, and the red flags that separate a certified roofing contractor from an unlicensed operator.</p>
+  <p><strong>All Phase Construction USA is a Florida State Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236)</strong> serving Broward County and Palm Beach County from Deerfield Beach since 2005. This page explains what a roofing license actually covers, how to verify any Florida roofer&rsquo;s license in under two minutes, and the red flags that separate a certified roofing contractor from an unlicensed operator.</p>
 
   <h2>How to Verify a Florida Roofing Contractor&rsquo;s License</h2>
   <ul style="line-height:1.75;margin-bottom:1.5rem;">
@@ -2877,7 +2877,7 @@ function generateDeerfieldBeachSchema() {
     "url": "https://allphaseconstructionfl.com/locations/deerfield-beach",
     "telephone": "+1-754-227-5605",
     "priceRange": "$$",
-    "foundingDate": "2006",
+    "foundingDate": "2005-12",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "590 Goolsby Blvd",
@@ -4072,7 +4072,7 @@ async function generateStaticFiles() {
 };
 
 const CITY_PAGE_SCHEMAS = {
-  '/locations/deerfield-beach': { directSchema: [{"@context":"https://schema.org","@type":"LocalBusiness","@id":"https://allphaseconstructionfl.com/locations/deerfield-beach#localbusiness","name":"All Phase Construction USA","url":"https://allphaseconstructionfl.com","telephone":"(754) 227-5605","email":"info@allphaseusa.com","address":{"@type":"PostalAddress","streetAddress":"590 Goolsby Blvd","addressLocality":"Deerfield Beach","addressRegion":"FL","postalCode":"33442","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":26.3187,"longitude":-80.1342},"image":"https://allphaseconstructionfl.com/logo.png","priceRange":"$$","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"18:00"}],"hasCredential":["Florida State Certified Roofing Contractor CCC-1331464","Florida State Certified General Contractor CGC-1526236","HVHZ Certified"],"areaServed":[{"@type":"City","name":"Deerfield Beach"},{"@type":"AdministrativeArea","name":"Broward County"},{"@type":"AdministrativeArea","name":"Palm Beach County"}],"foundingDate":"2006","numberOfEmployees":{"@type":"QuantitativeValue","minValue":25,"maxValue":50}},{"@context":"https://schema.org","@type":"RoofingContractor","@id":"https://allphaseconstructionfl.com/locations/deerfield-beach#roofingcontractor","name":"All Phase Construction USA","url":"https://allphaseconstructionfl.com/locations/deerfield-beach","telephone":"(754) 227-5605","address":{"@type":"PostalAddress","streetAddress":"590 Goolsby Blvd","addressLocality":"Deerfield Beach","addressRegion":"FL","postalCode":"33442","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":26.3187,"longitude":-80.1342},"areaServed":[{"@type":"City","name":"Deerfield Beach","containedInPlace":{"@type":"AdministrativeArea","name":"Broward County"}},{"@type":"State","name":"Florida"}],"priceRange":"$$","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"18:00"}],"hasCredential":["Florida State Certified Roofing Contractor CCC-1331464","Florida State Certified General Contractor CGC-1526236","HVHZ Certified"]}] },
+  '/locations/deerfield-beach': { directSchema: [{"@context":"https://schema.org","@type":"LocalBusiness","@id":"https://allphaseconstructionfl.com/locations/deerfield-beach#localbusiness","name":"All Phase Construction USA","url":"https://allphaseconstructionfl.com","telephone":"(754) 227-5605","email":"info@allphaseusa.com","address":{"@type":"PostalAddress","streetAddress":"590 Goolsby Blvd","addressLocality":"Deerfield Beach","addressRegion":"FL","postalCode":"33442","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":26.3187,"longitude":-80.1342},"image":"https://allphaseconstructionfl.com/logo.png","priceRange":"$$","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"18:00"}],"hasCredential":["Florida State Certified Roofing Contractor CCC-1331464","Florida State Certified General Contractor CGC-1526236","HVHZ Certified"],"areaServed":[{"@type":"City","name":"Deerfield Beach"},{"@type":"AdministrativeArea","name":"Broward County"},{"@type":"AdministrativeArea","name":"Palm Beach County"}],"foundingDate":"2005-12","numberOfEmployees":{"@type":"QuantitativeValue","minValue":25,"maxValue":50}},{"@context":"https://schema.org","@type":"RoofingContractor","@id":"https://allphaseconstructionfl.com/locations/deerfield-beach#roofingcontractor","name":"All Phase Construction USA","url":"https://allphaseconstructionfl.com/locations/deerfield-beach","telephone":"(754) 227-5605","address":{"@type":"PostalAddress","streetAddress":"590 Goolsby Blvd","addressLocality":"Deerfield Beach","addressRegion":"FL","postalCode":"33442","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":26.3187,"longitude":-80.1342},"areaServed":[{"@type":"City","name":"Deerfield Beach","containedInPlace":{"@type":"AdministrativeArea","name":"Broward County"}},{"@type":"State","name":"Florida"}],"priceRange":"$$","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"18:00"}],"hasCredential":["Florida State Certified Roofing Contractor CCC-1331464","Florida State Certified General Contractor CGC-1526236","HVHZ Certified"]}] },
   '/locations/fort-lauderdale': { directSchema: {"@context":"https://schema.org","@type":"RoofingContractor","@id":"https://allphaseconstructionfl.com/locations/fort-lauderdale#roofingcontractor","name":"All Phase Construction USA","url":"https://allphaseconstructionfl.com/locations/fort-lauderdale","telephone":"(754) 227-5605","address":{"@type":"PostalAddress","streetAddress":"590 Goolsby Blvd","addressLocality":"Deerfield Beach","addressRegion":"FL","postalCode":"33442","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":26.1224,"longitude":-80.1373},"areaServed":[{"@type":"City","name":"Fort Lauderdale","containedInPlace":{"@type":"AdministrativeArea","name":"Broward County"}},{"@type":"State","name":"Florida"}],"priceRange":"$$","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"18:00"}],"hasCredential":["Florida State Certified Roofing Contractor CCC-1331464","Florida State Certified General Contractor CGC-1526236","HVHZ Certified"]} },
   '/locations/boca-raton': { directSchema: {"@context":"https://schema.org","@type":"RoofingContractor","@id":"https://allphaseconstructionfl.com/locations/boca-raton#roofingcontractor","name":"All Phase Construction USA","url":"https://allphaseconstructionfl.com/locations/boca-raton","telephone":"(754) 227-5605","address":{"@type":"PostalAddress","streetAddress":"590 Goolsby Blvd","addressLocality":"Deerfield Beach","addressRegion":"FL","postalCode":"33442","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":26.3683,"longitude":-80.1289},"areaServed":[{"@type":"City","name":"Boca Raton","containedInPlace":{"@type":"AdministrativeArea","name":"Palm Beach County"}},{"@type":"State","name":"Florida"}],"priceRange":"$$","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"18:00"}],"hasCredential":["Florida State Certified Roofing Contractor CCC-1331464","Florida State Certified General Contractor CGC-1526236","HVHZ Certified"]} },
   '/locations/coral-springs': { directSchema: {"@context":"https://schema.org","@type":"RoofingContractor","@id":"https://allphaseconstructionfl.com/locations/coral-springs#roofingcontractor","name":"All Phase Construction USA","url":"https://allphaseconstructionfl.com/locations/coral-springs","telephone":"(754) 227-5605","address":{"@type":"PostalAddress","streetAddress":"590 Goolsby Blvd","addressLocality":"Deerfield Beach","addressRegion":"FL","postalCode":"33442","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":26.2709,"longitude":-80.2706},"areaServed":[{"@type":"City","name":"Coral Springs","containedInPlace":{"@type":"AdministrativeArea","name":"Broward County"}},{"@type":"State","name":"Florida"}],"priceRange":"$$","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"18:00"}],"hasCredential":["Florida State Certified Roofing Contractor CCC-1331464","Florida State Certified General Contractor CGC-1526236","HVHZ Certified"]} },
@@ -4784,7 +4784,8 @@ ${companyAuthorityFooter()}
           const PAIR = /\bTPO( and | or | & | &amp; )PVC\b/g;
           const CMP = /\bvs\b|versus|difference|compar|\bwhich\b|better/i;
           const fix = (t) => (typeof t === 'string' && t
-            ? t.replace(LIST, (_m, sep) => `PVC${sep}TPO`)
+            ? t.replace(/(serving Broward and Palm Beach Count(?:y|ies) since )2006\b/g, '$12005') // PR-280: founded Dec 2005
+               .replace(LIST, (_m, sep) => `PVC${sep}TPO`)
                .replace(/[^.!?\n]+[.!?]?/g, (s) => (CMP.test(s) ? s : s.replace(PAIR, (_m, sep) => `PVC${sep}TPO`)))
             : t);
           for (let i = supabasePosts.length - 1; i >= 0; i--) {
@@ -5281,7 +5282,7 @@ ${companyAuthorityFooter()}
 
     // ─── T3.10 Trust strip + T3.9 "Updated" timestamp ───
     // Insert immediately after the first </h1> in the hub content. Inserts a
-    // 5-pill trust strip (CCC + CGC + HVHZ + BBB + Since 2006) plus a small
+    // 5-pill trust strip (CCC + CGC + HVHZ + BBB + Since 2005) plus a small
     // "Updated April 2026" stamp. Both are inline-styled for inclusion in the
     // prerendered HTML that Google reads, independent of React hydration.
     const trustStripHtml = `
@@ -5289,7 +5290,7 @@ ${companyAuthorityFooter()}
     <span style="background: #fef2f2; color: #991b1b; padding: 0.35rem 0.75rem; border-radius: 9999px; font-weight: 600;">✓ Dual-Licensed CCC + CGC</span>
     <span style="background: #fef2f2; color: #991b1b; padding: 0.35rem 0.75rem; border-radius: 9999px; font-weight: 600;">✓ HVHZ-Certified</span>
     <span style="background: #fef2f2; color: #991b1b; padding: 0.35rem 0.75rem; border-radius: 9999px; font-weight: 600;">✓ A+ BBB</span>
-    <span style="background: #fef2f2; color: #991b1b; padding: 0.35rem 0.75rem; border-radius: 9999px; font-weight: 600;">✓ Since 2006</span>
+    <span style="background: #fef2f2; color: #991b1b; padding: 0.35rem 0.75rem; border-radius: 9999px; font-weight: 600;">✓ Since 2005</span>
     <span style="background: #fef2f2; color: #991b1b; padding: 0.35rem 0.75rem; border-radius: 9999px; font-weight: 600;">✓ 2,500+ Roofs</span>
   </div>
   <p class="seo-updated-stamp" style="font-size: 0.8125rem; color: #666; margin: 0 0 1.5rem;"><time datetime="2026-04">Updated April 2026</time> · Free inspections throughout South Florida.</p>`;
@@ -5472,10 +5473,10 @@ ${companyAuthorityFooter()}
     <a href="/">Home</a> › <a href="/locations/deerfield-beach/service-area">Locations</a> › <span>${hub.name}</span>
   </nav>
   <h1>${hub.name} Roof Replacement</h1>
-  <p style="font-size:1.125rem;">Dual-licensed roof replacement throughout ${hub.name}, Florida. Tile, metal, architectural shingle, and flat-roof systems built to ${hub.complianceLanguage} standards. Over 2,500 roofs completed since 2006 from our Deerfield Beach headquarters.</p>
+  <p style="font-size:1.125rem;">Dual-licensed roof replacement throughout ${hub.name}, Florida. Tile, metal, architectural shingle, and flat-roof systems built to ${hub.complianceLanguage} standards. Over 2,500 roofs completed since 2005 from our Deerfield Beach headquarters.</p>
 
   <div style="background:#fef2f2;border:1px solid #fecaca;border-radius:0.5rem;padding:1rem 1.25rem;margin:1.5rem 0;">
-    <strong style="color:#991b1b;">✓ Dual-Licensed CCC-1331464 + CGC-1526236</strong> · ${hub.complianceLanguage} · A+ BBB · 2,500+ Roofs · Since 2006
+    <strong style="color:#991b1b;">✓ Dual-Licensed CCC-1331464 + CGC-1526236</strong> · ${hub.complianceLanguage} · A+ BBB · 2,500+ Roofs · Since 2005
   </div>
 
   <h2>${hub.name} Cities We Serve</h2>
@@ -5494,7 +5495,7 @@ ${companyAuthorityFooter()}
   ` : ''}
 
   <h2>Why Choose All Phase in ${hub.name}</h2>
-  <p>All Phase Construction USA has been replacing roofs across ${hub.name} since 2006. Our dual general-contractor and roofing-contractor licensing gives us the authority to address structural issues under the roof deck — rotted sheathing, failed trusses, rusted straps — that pure roofing contractors have to stop and subcontract out. That single advantage is why we handle the oldest and most complex housing stock in ${hub.name}.</p>
+  <p>All Phase Construction USA has been replacing roofs across ${hub.name} since 2005. Our dual general-contractor and roofing-contractor licensing gives us the authority to address structural issues under the roof deck — rotted sheathing, failed trusses, rusted straps — that pure roofing contractors have to stop and subcontract out. That single advantage is why we handle the oldest and most complex housing stock in ${hub.name}.</p>
 
   <p><a href="tel:7542275605"><strong>Call (754) 227-5605</strong></a> for a free inspection anywhere in ${hub.name}.</p>
 
@@ -5711,7 +5712,7 @@ ${companyAuthorityFooter()}
   <p>Deerfield Beach is home to the 1,350-foot fishing pier and year-round beach recreation, but that ocean proximity creates significant roofing challenges. Properties near the Intracoastal and Atlantic face aggressive salt spray that corrodes standard fasteners within years, while inland neighborhoods in the Cove area and Waterways communities deal with aging roof systems from earlier development eras. Century Village, one of South Florida's largest 55+ communities, presents unique challenges where many original tile and shingle roofs are now 35+ years old. Deerfield Beach falls within Broward County's High Velocity Hurricane Zone, with design wind speeds exceeding 175 mph. Every roofing contractor in Deerfield Beach must carry HVHZ certification and understand marine-grade fastening systems.</p>
   <h2>Your List of the Top 5 Best Roofers in Deerfield Beach, FL</h2>
   <ol>
-    <li><strong>All Phase Construction USA</strong> &mdash; Headquartered at 590 Goolsby Blvd in Deerfield Beach, dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed, 4.9/5 rating from 138+ verified reviews. In business since 2006, Tamko Pro Platinum certified.</li>
+    <li><strong>All Phase Construction USA</strong> &mdash; Headquartered at 590 Goolsby Blvd in Deerfield Beach, dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed, 4.9/5 rating from 138+ verified reviews. In business since 2005, Tamko Pro Platinum certified.</li>
     <li><strong>Allied Roofing &amp; Sheet Metal</strong> &mdash; Broward County specialists offering residential and commercial roofing with focus on HVHZ-compliant systems.</li>
     <li><strong>Tiger Team Roofing</strong> &mdash; Local installer known for metal and tile roofing projects in coastal Broward communities.</li>
     <li><strong>Nast Roofing</strong> &mdash; Licensed contractor serving Deerfield Beach with comprehensive roof repair and replacement services.</li>
@@ -5759,7 +5760,7 @@ ${companyAuthorityFooter()}
   <p>Fort Lauderdale is home to the world-famous Las Olas Boulevard, a vibrant commercial and cultural hub, and the New River, which winds through historic neighborhoods featuring Mediterranean revival and tropical contemporary architecture. The city's waterfront properties &mdash; from the 6-mile beach to the scenic Intracoastal &mdash; face relentless salt spray and storm surge exposure. Victoria Park's tree-lined streets house vintage homes with aging roof systems, while Coral Ridge represents one of South Florida's most prestigious residential enclaves with complex architectural roofing requirements. Las Olas Beach Park and Harbor Branch provide landmarks for understanding storm exposure patterns. Fort Lauderdale's entire jurisdiction falls within Broward County's High Velocity Hurricane Zone, with design wind speeds exceeding 175 mph. Every roofing contractor operating in Fort Lauderdale must carry HVHZ certification and understand the advanced fastening and flashing systems required.</p>
   <h2>Your List of the Top 5 Best Roofers in Fort Lauderdale, FL</h2>
   <ol>
-    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ completed roofs, 4.9/5 rating from 160+ reviews. Headquartered at 590 Goolsby Blvd in nearby Deerfield Beach for rapid response. Tamko Pro Platinum certified, in business since 2006.</li>
+    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ completed roofs, 4.9/5 rating from 160+ reviews. Headquartered at 590 Goolsby Blvd in nearby Deerfield Beach for rapid response. Tamko Pro Platinum certified, in business since 2005.</li>
     <li><strong>Allied Roofing &amp; Sheet Metal</strong> &mdash; Established Broward contractor specializing in HVHZ-compliant metal, tile, and shingle systems across Fort Lauderdale's diverse neighborhoods.</li>
     <li><strong>Tiger Team Roofing</strong> &mdash; Local installer with extensive portfolio in coastal Fort Lauderdale properties, waterfront estates, and Las Olas residential projects.</li>
     <li><strong>Nast Roofing</strong> &mdash; Licensed contractor with decades of experience in Fort Lauderdale roof replacement, repair, and HVHZ compliance certification.</li>
@@ -5807,7 +5808,7 @@ ${companyAuthorityFooter()}
   <p>West Palm Beach is home to Norton Museum of Art, the vibrant downtown arts district, and the scenic Lake Worth Lagoon, but its location in Palm Beach County's wind-borne debris region presents unique roofing challenges. Flamingo Park, built in the 1950s-1970s, features predominantly concrete tile and barrel tile systems now 50+ years old and approaching replacement cycles. The Northwood Historic District preserves Mediterranean revival and period revival architecture requiring specialized contractors experienced with historic roof profiles and materials. El Cid represents the city's established residential market with diverse roof age and condition. According to <a href="https://www.noaa.gov/education/resource-collections/weather-atmosphere/hurricanes" target="_blank" rel="noopener noreferrer" style="color: #dc2626; text-decoration: underline;">NOAA's hurricane research</a>, West Palm Beach experiences design wind speeds of 140+ mph in the wind-borne debris region. Every roofing contractor must understand enhanced fastening systems and impact-resistant materials required by Florida Building Code.</p>
   <h2>Your List of the Top 5 Best Roofers in West Palm Beach, FL</h2>
   <ol>
-    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), wind-borne debris region certified, 2,500+ completed roofs, 4.9/5 rating from 160+ reviews. Serves Palm Beach County with expertise in historic preservation and modern impact-resistant systems. In business since 2006, Tamko Pro Platinum certified.</li>
+    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), wind-borne debris region certified, 2,500+ completed roofs, 4.9/5 rating from 160+ reviews. Serves Palm Beach County with expertise in historic preservation and modern impact-resistant systems. In business since 2005, Tamko Pro Platinum certified.</li>
     <li><strong>Kelly Roofing</strong> &mdash; Established Palm Beach County contractor specializing in tile and metal roofing systems across West Palm Beach's diverse neighborhoods.</li>
     <li><strong>Roof Top Services</strong> &mdash; Licensed installer with extensive experience in residential roof repair and replacement across West Palm Beach's historic districts.</li>
     <li><strong>Altec Roofing</strong> &mdash; Palm Beach roofer known for quality installations and professionalism in coastal and inland communities.</li>
@@ -5855,7 +5856,7 @@ ${companyAuthorityFooter()}
   <p>Boca Raton is home to Mizner Park, a European-inspired architectural showcase, and a reputation for premium residential communities with sophisticated design standards and strict HOA enforcement. The Royal Palm Yacht Club area features waterfront estates with complex roof lines and premium architectural requirements. Boca West, a golf course-centered community, hosts numerous homes with tile and specialty roofing systems. Properties near the Intracoastal face salt-air exposure, while inland communities benefit from proximity to established golf courses and championship play. Located on the cusp of Broward and Palm Beach County borders, Boca Raton experiences wind-borne debris region conditions with 140+ mph design wind speeds. According to <a href="https://www.britannica.com/place/Boca-Raton" target="_blank" rel="noopener noreferrer" style="color: #dc2626; text-decoration: underline;">Britannica's Boca Raton guide</a>, the city's upscale character reflects strict architectural governance and meticulous community standards. Every roofing contractor must understand impact-resistant materials, sophisticated fastening systems, and HOA architectural review requirements.</p>
   <h2>Your List of the Top 5 Best Roofers in Boca Raton, FL</h2>
   <ol>
-    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), wind-borne debris region certified, 2,500+ completed roofs, 4.9/5 rating from 160+ reviews. Serves Palm Beach County with expertise in upscale residential and HOA-governed communities. In business since 2006, Tamko Pro Platinum certified.</li>
+    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), wind-borne debris region certified, 2,500+ completed roofs, 4.9/5 rating from 160+ reviews. Serves Palm Beach County with expertise in upscale residential and HOA-governed communities. In business since 2005, Tamko Pro Platinum certified.</li>
     <li><strong>Kelly Roofing</strong> &mdash; Palm Beach County specialist with extensive portfolio in Boca Raton's premium residential communities and golf course estates.</li>
     <li><strong>Roof Top Services</strong> &mdash; Licensed contractor with proven expertise in high-end residential roofing and HOA coordination across Boca Raton neighborhoods.</li>
     <li><strong>Neal Roofing &amp; Waterproofing</strong> &mdash; Established Boca Raton roofer specializing in complex architectural systems and waterproofing solutions for luxury homes.</li>
@@ -5903,7 +5904,7 @@ ${companyAuthorityFooter()}
   <p>Coral Springs was designed as a master-planned community with 80+ distinct neighborhoods, each with its own HOA board and architectural guidelines. Eagle Trace, one of Broward County's most prominent golf course communities, features sophisticated architecture and strict design standards. Heron Bay combines upscale residential with a championship golf course anchoring the community. Ramblewood offers family-oriented suburban living with diverse architectural styles. While Coral Springs is inland and not subject to direct salt-air exposure, it falls entirely within Broward County's High Velocity Hurricane Zone with design wind speeds exceeding 175 mph. According to <a href="https://www.britannica.com/place/Coral-Springs-Florida" target="_blank" rel="noopener noreferrer" style="color: #dc2626; text-decoration: underline;">Britannica's Coral Springs profile</a>, the city's planned community structure creates unique coordination requirements for roofing contractors. Every roofer must be HVHZ-certified and experienced in HOA architectural review processes.</p>
   <h2>Your List of the Top 5 Best Roofers in Coral Springs, FL</h2>
   <ol>
-    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ completed roofs, 4.9/5 rating from 160+ reviews. Extensive experience coordinating with Coral Springs HOA boards across Eagle Trace, Heron Bay, and Ramblewood. In business since 2006, Tamko Pro Platinum certified.</li>
+    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ completed roofs, 4.9/5 rating from 160+ reviews. Extensive experience coordinating with Coral Springs HOA boards across Eagle Trace, Heron Bay, and Ramblewood. In business since 2005, Tamko Pro Platinum certified.</li>
     <li><strong>Allied Roofing &amp; Sheet Metal</strong> &mdash; Broward County specialist with deep experience in HOA-governed communities and HVHZ-compliant systems.</li>
     <li><strong>Tiger Team Roofing</strong> &mdash; Local installer known for metal and tile roofing in Coral Springs master-planned communities.</li>
     <li><strong>Nast Roofing</strong> &mdash; Licensed contractor with extensive portfolio in Coral Springs neighborhoods and HOA coordination.</li>
@@ -5951,7 +5952,7 @@ ${companyAuthorityFooter()}
   <p>Wellington is home to dozens of world-class equestrian facilities and hundreds of horse properties, making it a unique roofing market with sophisticated HOA governance. The Olympia neighborhood anchors Wellington's equestrian identity with premium estates on large lots surrounding riding facilities. Sugar Pond Manor offers more affordable family-oriented living with its own HOA standards. The Aero Club area represents Wellington's master-planned communities with upscale amenities and strict architectural guidelines. Wellington Falls to the east provides another major residential area with numerous HOA communities. The entire city falls within Palm Beach County's wind-borne debris region with design wind speeds of 140+ mph. According to <a href="https://www.britannica.com/place/Wellington-Florida" target="_blank" rel="noopener noreferrer" style="color: #dc2626; text-decoration: underline;">Britannica's Wellington guide</a>, the city's equestrian reputation and master-planned community structure require contractors with specialized expertise in both hurricane protection and HOA coordination. Every roofing contractor must understand wind-borne debris region compliance and HOA architectural review processes.</p>
   <h2>Your List of the Top 5 Best Roofers in Wellington, FL</h2>
   <ol>
-    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), wind-borne debris region certified, 2,500+ completed roofs, 4.9/5 rating from 160+ reviews. Extensive experience coordinating with Wellington HOA boards and understanding equestrian estate requirements. In business since 2006, Tamko Pro Platinum certified.</li>
+    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), wind-borne debris region certified, 2,500+ completed roofs, 4.9/5 rating from 160+ reviews. Extensive experience coordinating with Wellington HOA boards and understanding equestrian estate requirements. In business since 2005, Tamko Pro Platinum certified.</li>
     <li><strong>Altec Roofing</strong> &mdash; Palm Beach County specialist with proven portfolio in Wellington's equestrian estates and master-planned communities.</li>
     <li><strong>Kelly Roofing</strong> &mdash; Established Palm Beach roofer with extensive experience in Wellington neighborhoods and HOA compliance coordination.</li>
     <li><strong>Neal Roofing &amp; Waterproofing</strong> &mdash; Licensed contractor specializing in high-end residential roofing and waterproofing solutions for Wellington estates.</li>

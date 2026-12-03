@@ -144,7 +144,7 @@ You can still get a free, no-obligation roof assessment from us, look at financi
 
 ## Take the Next Step
 
-Whether you are waiting on a My Safe Florida Home inspection, holding an approved grant, or just trying to find out what your roof really needs, start with a free, no-obligation assessment. All Phase Construction USA has served Broward and Palm Beach County since 2006 from our office in Deerfield Beach. We are a GAF Certified Contractor and we install hurricane-rated roofs to the Florida Building Code. Find your city on our [service areas page](/locations/service-areas), or call (754) 227-5605. A live person answers every call, and we guarantee scheduling within 24 hours.
+Whether you are waiting on a My Safe Florida Home inspection, holding an approved grant, or just trying to find out what your roof really needs, start with a free, no-obligation assessment. All Phase Construction USA has served Broward and Palm Beach County since 2005 from our office in Deerfield Beach. We are a GAF Certified Contractor and we install hurricane-rated roofs to the Florida Building Code. Find your city on our [service areas page](/locations/service-areas), or call (754) 227-5605. A live person answers every call, and we guarantee scheduling within 24 hours.
 
 [Request a free roof assessment](/roof-inspection)
 

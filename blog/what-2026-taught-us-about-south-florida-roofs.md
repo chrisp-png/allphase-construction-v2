@@ -96,11 +96,11 @@ Yes. When a gutter is too small or set too high, it overflows backward, under th
 No, and we recommend you don't. Check ceilings, gutters, fascia and soffit from the ground or inside, and leave the roof itself to a professional.
 
 **Do you serve my area?**
-We work throughout Broward and Palm Beach County from our office in Deerfield Beach, and we've done so since 2006.
+We work throughout Broward and Palm Beach County from our office in Deerfield Beach, and we've done so since 2005.
 
 ## Talk to Us Before Next Rainy Season
 
-All Phase Construction USA is a licensed roofing contractor (CCC-1331464) based in Deerfield Beach, serving Broward and Palm Beach County since 2006. If this year's rain left you with a stain, a drip or rotted fascia, request a free assessment and we'll find out where the water is getting in.
+All Phase Construction USA is a licensed roofing contractor (CCC-1331464) based in Deerfield Beach, serving Broward and Palm Beach County since 2005. If this year's rain left you with a stain, a drip or rotted fascia, request a free assessment and we'll find out where the water is getting in.
 
 [Request a free roof assessment](/roof-inspection)
 

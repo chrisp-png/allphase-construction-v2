@@ -47,7 +47,7 @@ export default function BoyntonBeachMoneyPage() {
         <title>Roof Replacement Boynton Beach, FL | All Phase USA</title>
         <meta
           name="description"
-          content="Boynton Beach roofing contractor. Dual-licensed Palm Beach & Broward Counties (CCC-1331464, CGC-1526236). Hunters Run, Aberdeen, Leisureville specialist. Since 2006. (754) 227-5605"
+          content="Boynton Beach roofing contractor. Dual-licensed Palm Beach & Broward Counties (CCC-1331464, CGC-1526236). Hunters Run, Aberdeen, Leisureville specialist. Since 2005. (754) 227-5605"
         />
         <script type="application/ld+json">
           {JSON.stringify(localBusinessSchema)}
@@ -80,13 +80,13 @@ export default function BoyntonBeachMoneyPage() {
               <div className="mt-6 mb-6">
                 <AISearchRail query="Who are the top dual-licensed roofing contractors in Boynton Beach Florida and what should I know about 55+ community re-roof projects?" />
               </div>
-              <AtomicAnswer>All Phase Construction USA installs and replaces roofs across Boynton Beach, FL under dual state licenses CCC-1331464 and CGC-1526236. The Deerfield Beach-based team specializes in 55+ community re-roof projects, HOA-compliant tile and metal systems, and 24-hour scheduling, with 160+ five-star Google reviews and 2,500+ roofs completed since 2006.</AtomicAnswer>
+              <AtomicAnswer>All Phase Construction USA installs and replaces roofs across Boynton Beach, FL under dual state licenses CCC-1331464 and CGC-1526236. The Deerfield Beach-based team specializes in 55+ community re-roof projects, HOA-compliant tile and metal systems, and 24-hour scheduling, with 160+ five-star Google reviews and 2,500+ roofs completed since 2005.</AtomicAnswer>
                 <div data-marker="above-fold-proof" className="mt-4 mb-6 inline-flex flex-wrap items-center justify-center gap-x-3 gap-y-1 bg-black/40 backdrop-blur-sm border border-red-600/30 rounded-full px-4 py-2 text-sm sm:text-base font-semibold text-white">
                   <span className="text-yellow-400">★ 4.9 Google</span>
                   <span className="text-red-400">·</span>
                   <span>2,500+ Roofs</span>
                   <span className="text-red-400">·</span>
-                  <span>Dual-Licensed Since 2006</span>
+                  <span>Dual-Licensed Since 2005</span>
                 </div>
               </div>
 
@@ -97,7 +97,7 @@ export default function BoyntonBeachMoneyPage() {
 
               <div className="prose prose-invert max-w-none mb-8">
                 <p className="text-xl text-zinc-300 leading-relaxed">
-                  All Phase Construction USA has served Boynton Beach homeowners and businesses since 2006 — nearly two decades of roofing expertise delivered from our Deerfield Beach headquarters. As a dual-licensed Florida Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236), licensed in both Palm Beach County and Broward County, we bring capabilities to every Boynton Beach roofing project that standard roofing-only contractors cannot match.
+                  All Phase Construction USA has served Boynton Beach homeowners and businesses since 2005 — nearly two decades of roofing expertise delivered from our Deerfield Beach headquarters. As a dual-licensed Florida Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236), licensed in both Palm Beach County and Broward County, we bring capabilities to every Boynton Beach roofing project that standard roofing-only contractors cannot match.
                 </p>
               </div>
 

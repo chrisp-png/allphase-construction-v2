@@ -570,7 +570,7 @@ export default function RoofReplacementPage() {
                     Why Choose All Phase Construction USA for Roof Replacement
                   </h2>
                   <p className="text-gray-700 mb-6 leading-relaxed">
-                    All Phase Construction USA has protected South Florida properties since 2006 with dual-licensed expertise,
+                    All Phase Construction USA has protected South Florida properties since 2005 with dual-licensed expertise,
                     manufacturer-certified installation, and owner-operator accountability that large franchise operations cannot match.
                     Here's what sets us apart:
                   </p>
@@ -711,7 +711,7 @@ export default function RoofReplacementPage() {
                         <CheckCircle2 className="w-5 h-5 text-green-600 flex-shrink-0 mt-0.5" />
                         <div>
                           <div className="font-semibold text-gray-900">20+ Years in Business</div>
-                          <div className="text-gray-600">Serving South Florida since 2006</div>
+                          <div className="text-gray-600">Serving South Florida since 2005</div>
                         </div>
                       </div>
                       <div className="flex items-start gap-3">

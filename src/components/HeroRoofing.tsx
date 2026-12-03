@@ -138,7 +138,7 @@ export default function HeroRoofing() {
         <div className="hero-grid grid lg:grid-cols-2 gap-8 lg:items-start" style={{ overflow: 'visible', pointerEvents: 'auto' }}>
           <div className="hero-content-left" style={{ width: '100%', maxWidth: '100%', boxSizing: 'border-box', overflow: 'visible', pointerEvents: 'auto' }}>
             <h1 className="hero-headline text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-4 sm:mb-3 leading-[1.2] sm:leading-tight">
-              Free Roof Inspection in 48 Hours — Dual-Licensed South Florida Roofer Since 2006
+              Free Roof Inspection in 48 Hours — Dual-Licensed South Florida Roofer Since 2005
             </h1>
 
             <h2 className="text-lg sm:text-xl md:text-2xl text-[#C5A572] mb-5 sm:mb-4 font-semibold leading-[1.5] sm:leading-snug">
@@ -146,7 +146,7 @@ export default function HeroRoofing() {
             </h2>
 
             <p className="text-base sm:text-lg md:text-xl text-gray-200 sm:text-gray-300 mb-6 leading-[1.6] sm:leading-relaxed">
-              All Phase Construction USA is a dual-licensed roofing contractor (CCC-1331464 / CGC-1526236) protecting South Florida homes and businesses since 2006 — tile, metal, shingle, flat and commercial systems, all installed to HVHZ wind code. Call <a href="tel:+17542275605" className="text-white underline hover:text-red-400">(754) 227-5605</a> or request your free assessment.
+              All Phase Construction USA is a dual-licensed roofing contractor (CCC-1331464 / CGC-1526236) protecting South Florida homes and businesses since 2005 — tile, metal, shingle, flat and commercial systems, all installed to HVHZ wind code. Call <a href="tel:+17542275605" className="text-white underline hover:text-red-400">(754) 227-5605</a> or request your free assessment.
             </p>
 
             {/* PR-71: AI Search Rail — deep-links into ChatGPT, Google AI Mode, Bing Copilot
@@ -340,7 +340,7 @@ export default function HeroRoofing() {
               </button>
 
               <p className="text-center text-xs text-gray-600 leading-relaxed">
-                ★ 4.9 Google · A+ BBB · Licensed CCC-1331464 / CGC-1526236 · Since 2006
+                ★ 4.9 Google · A+ BBB · Licensed CCC-1331464 / CGC-1526236 · Since 2005
               </p>
 
               <p className="text-center text-sm text-gray-600">
