@@ -2227,6 +2227,8 @@ function generateRoofReplacementCostFloridaContent() {
 
   <p><strong>A full roof replacement in Florida runs roughly $6,500 to $45,000 in 2026</strong>, depending on the material you choose, the size and pitch of your roof, and whether your home sits inside the High-Velocity Hurricane Zone (HVHZ). All Phase Construction USA is a dual-licensed roofing contractor (CCC-1331464 & CGC-1526236) serving Broward County and Palm Beach County from our Deerfield Beach headquarters, and we quote every roof line-by-line so you can see exactly what drives the number.</p>
 
+  <p style="background:#fef2f2;border:1px solid #dc2626;border-radius:8px;padding:1rem 1.25rem;margin:1.5rem 0;"><strong>Want your number, not an average?</strong> Our free calculator gives a price range for your home's size and the roof you want. <a href="/roof-cost-calculator" style="color:#dc2626;font-weight:700;text-decoration:underline;">Get your number</a></p>
+
   <h2>2026 Roof Replacement Cost by Material</h2>
   <p>Ranges below are for a typical 2,000-square-foot single-family roof, installed to South Florida code:</p>
   <table style="width:100%;border-collapse:collapse;margin:1rem 0;">
@@ -2262,7 +2264,7 @@ function generateRoofReplacementCostFloridaContent() {
   <h2>Why a Dual-Licensed Contractor Saves You Money</h2>
   <p>A standard roofing license (CCC) only covers the roof covering. When tear-off reveals damaged trusses, failed roof-to-wall connections, or rotted fascia, a roofing-only contractor has to bring in a separate general contractor — adding cost and delay. Because we hold both the roofing (CCC-1331464) and general contractor (CGC-1526236) licenses, we handle the structural work and the roof under one contract, one crew, and one warranty. No change-order surprises from a second trade.</p>
 
-  <h2>Get an Exact Number for Your Roof</h2>
+  <h2>Get Your Number</h2>
   <p>Every roof is different. Use our <a href="/roof-cost-calculator" style="color:#dc2626;text-decoration:underline;">free Roof Cost Calculator</a> for an instant ballpark, or book a <a href="/free-roof-estimate" style="color:#dc2626;text-decoration:underline;">free roof estimate</a> for a free in-person measurement and a written, line-item quote. Call <strong>(754) 227-5605</strong>. Prefer to read first? See our <a href="/broward-county-roof-replacement-guide" style="color:#dc2626;text-decoration:underline;">Broward County</a> and <a href="/palm-beach-county-roof-replacement-guide" style="color:#dc2626;text-decoration:underline;">Palm Beach County</a> replacement guides, or our <a href="/blog/tile-roof-cost-florida-2026" style="color:#dc2626;text-decoration:underline;">2026 tile roof cost guide</a>. Weighing a repair against a replacement? Our <a href="/blog/what-is-25-percent-rule-roofing-florida" style="color:#dc2626;text-decoration:underline;">guide to Florida's 25% roof rule</a> explains when a partial repair triggers full code compliance.</p>
 
   ${companyAuthorityFooter()}
@@ -2963,6 +2965,23 @@ function loadProductionTemplate() {
  */
 // Build BlogPosting JSON-LD for a blog post (prerendered into <head>).
 // Named author = Christopher Porosky (E-E-A-T), publisher = the company.
+
+// PR-278: "Get your number" calculator links on the cost blog posts, in the
+// static HTML too (matches src/components/GetYourNumberCta.tsx). Keep this
+// slug list in sync with COST_PAGE_BLOG_SLUGS there.
+const COST_PAGE_BLOG_SLUGS = new Set([
+  'roof-replacement-cost-broward-county-2026',
+  'roof-replacement-cost-palm-beach-county-2026',
+  'tile-roof-cost-florida-2026',
+]);
+function getYourNumberHtml(slug, position) {
+  if (!COST_PAGE_BLOG_SLUGS.has(slug)) return '';
+  if (position === 'top') {
+    return `<p style="background: #fef2f2; border: 1px solid #dc2626; border-radius: 8px; padding: 1rem 1.25rem; margin: 0 0 2rem; color: #111827; font-size: 1.05rem; line-height: 1.6;"><strong>Want your number, not an average?</strong> Our free calculator gives a price range for your home's size and the roof you want. <a href="/roof-cost-calculator" style="color: #dc2626; font-weight: 700; text-decoration: underline;">Get your number</a></p>`;
+  }
+  return `<div style="background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 8px; padding: 1.5rem; margin: 2rem 0; text-align: center;"><h2 style="color: #111827; font-size: 1.5rem; font-weight: 700; margin: 0 0 0.75rem;">Get your number</h2><p style="color: #374151; margin: 0 0 1rem;">The prices on this page are ranges. The free calculator narrows them to your home: pick its size and the roof you want.</p><a href="/roof-cost-calculator" style="display: inline-block; background: #dc2626; color: white; padding: 0.875rem 1.75rem; border-radius: 6px; text-decoration: none; font-weight: 600;">Open the roof cost calculator</a></div>`;
+}
+
 function blogPostingSchema({ slug, title, description, image, published, modified, content, tags = [], categories = [] }) {
   const abs = (u) => !u ? '' : (String(u).startsWith('http') ? u : `https://allphaseconstructionfl.com${String(u).startsWith('/') ? '' : '/'}${u}`);
   const plain = String(content || '').replace(/<[^>]*>/g, ' ');
@@ -4536,6 +4555,7 @@ ${companyAuthorityFooter()}
     <h1 style="color: #111827; font-size: 2.5rem; font-weight: 700; margin-bottom: 1rem; line-height: 1.2;">${blogTitle}</h1>
 
     <p style="color: #6b7280; font-size: 1.1rem; line-height: 1.75; margin-bottom: 2rem;">${blogDescription}</p>
+    ${getYourNumberHtml(slug, 'top')}
 
     <div style="background: #f9fafb; padding: 2rem; border-left: 4px solid #dc2626; margin: 2rem 0;">
       <p style="color: #374151; font-size: 1rem; line-height: 1.75; margin: 0;">
@@ -4583,7 +4603,9 @@ ${companyAuthorityFooter()}
   <article>
     <h1 style="color: #111827; font-size: 2.5rem; font-weight: 700; margin-bottom: 1rem; line-height: 1.2;">${blogTitle}</h1>
     <p style="color: #6b7280; font-size: 1.1rem; line-height: 1.75; margin-bottom: 2rem;">${blogDescription}</p>
+    ${getYourNumberHtml(slug, 'top')}
     <div style="color: #374151; font-size: 1.05rem; line-height: 1.75;">${mdBody}</div>
+    ${getYourNumberHtml(slug, 'end')}
     <div style="background: #111827; color: white; padding: 2rem; border-radius: 8px; margin: 2rem 0;">
       <h3 style="color: white; font-size: 1.5rem; font-weight: 600; margin-bottom: 1rem;">Need Professional Roofing Service?</h3>
       <p style="color: #e5e7eb; margin-bottom: 1.5rem;">Contact All Phase Construction USA for expert roofing services in Broward and Palm Beach County.</p>
@@ -4908,7 +4930,9 @@ ${companyAuthorityFooter()}
   <article>
     <h1 style="color: #111827; font-size: 2.5rem; font-weight: 700; margin-bottom: 1rem; line-height: 1.2;">${escapeAttr(blogTitle)}</h1>
     <p style="color: #6b7280; font-size: 1.1rem; line-height: 1.75; margin-bottom: 2rem;">${escapeAttr(leadParagraph)}</p>
+    ${getYourNumberHtml(slug, 'top')}
     <div style="color: #374151; font-size: 1.05rem; line-height: 1.75;">${supabaseContent}</div>
+    ${getYourNumberHtml(slug, 'end')}
     <div style="background: #111827; color: white; padding: 2rem; border-radius: 8px; margin: 2rem 0;">
       <h3 style="color: white; font-size: 1.5rem; font-weight: 600; margin-bottom: 1rem;">Need Professional Roofing Service?</h3>
       <p style="color: #e5e7eb; margin-bottom: 1.5rem;">Contact All Phase Construction USA for expert roofing services in Broward and Palm Beach County.</p>
@@ -4928,6 +4952,7 @@ ${companyAuthorityFooter()}
   <article>
     <h1 style="color: #111827; font-size: 2.5rem; font-weight: 700; margin-bottom: 1rem; line-height: 1.2;">${escapeAttr(blogTitle)}</h1>
     <p style="color: #6b7280; font-size: 1.1rem; line-height: 1.75; margin-bottom: 2rem;">${escapeAttr(leadParagraph)}</p>
+    ${getYourNumberHtml(slug, 'top')}
     <div style="background: #f9fafb; padding: 2rem; border-left: 4px solid #dc2626; margin: 2rem 0;">
       <p style="color: #374151; font-size: 1rem; line-height: 1.75; margin: 0;">
         <strong>Expert Roofing Insights</strong> from All Phase Construction USA ✅ Your trusted dual-licensed roofing contractor serving Broward and Palm Beach County.
