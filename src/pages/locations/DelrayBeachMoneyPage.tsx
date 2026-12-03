@@ -11,6 +11,7 @@ import { EXTERNAL_LINKS } from '../../config/links';
 import { generateSEOMetadata } from '../../config/seoTitles';
 
 import CityProjectGallery from '../../components/CityProjectGallery';
+import CityProofJob from '../../components/CityProofJob';
 export default function DelrayBeachMoneyPage() {
   useEffect(() => {
     const seoMeta = generateSEOMetadata('/locations/delray-beach');
@@ -531,6 +532,22 @@ export default function DelrayBeachMoneyPage() {
           />
         </div>
       </div>
+
+      {/* PR-279: one real finished Delray Beach job + local specifics */}
+      <CityProofJob
+        heading="A Recent Delray Beach Job: A Concrete Tile Roof Replacement"
+        photo="/projects/delray-beach-tile-roof-replacement-finished-all-phase-usa.webp"
+        alt="Finished red concrete tile roof on a Delray Beach home, with a tree canopy behind it"
+        caption="The finished concrete tile roof. Delray Beach, June 2026."
+        facts={[
+          ['Job', 'Concrete tile roof replacement, residential'],
+          ['Finished', 'June 2026'],
+        ]}
+        localNotes={[
+          'Delray Beach is in Palm Beach County, which is not in the High-Velocity Hurricane Zone. Tile roofs here are still installed to the Florida Building Code wind requirements for the area.',
+        ]}
+        link={{ to: '/tile-roofing', label: 'More about tile roofing' }}
+      />
 
       {/* PR-73: Real city project photos */}
       <CityProjectGallery slug="delray-beach" />

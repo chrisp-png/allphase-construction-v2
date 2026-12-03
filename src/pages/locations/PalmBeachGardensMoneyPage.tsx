@@ -11,6 +11,7 @@ import StickyConversionBar from '../../components/StickyConversionBar';
 import { MapPin, Phone, Clock, CheckCircle2 } from 'lucide-react';
 import { generateLocalBusinessSchema } from '../../utils/localBusinessSchema';
 import { getCityCoordinates } from '../../data/cityCoordinates';
+import CityProofJob from '../../components/CityProofJob';
 
 export default function PalmBeachGardensMoneyPage() {
   const coordinates = getCityCoordinates('Palm Beach Gardens');
@@ -45,6 +46,22 @@ export default function PalmBeachGardensMoneyPage() {
             </div>
           </div>
         </section>
+        {/* PR-279: one real finished Palm Beach Gardens job + local specifics */}
+        <CityProofJob
+          heading="A Recent Palm Beach Gardens Job: A Roof Replacement"
+          photo="/projects/palm-beach-gardens-roof-replacement-finished-all-phase-usa.webp"
+          alt="Palm Beach Gardens home seen from the street after its roof replacement"
+          caption="The home after the new roof went on. Palm Beach Gardens, February 2026."
+          facts={[
+            ['Job', 'Roof replacement, residential'],
+            ['Completed', 'February 2026'],
+          ]}
+          localNotes={[
+            'Palm Beach Gardens is in northern Palm Beach County, outside the High-Velocity Hurricane Zone. Re-roofs here follow the Florida Building Code wind requirements for the area.',
+          ]}
+          link={{ to: '/roof-replacement', label: 'More about roof replacement' }}
+        />
+
         <CityProjectGallery slug="palm-beach-gardens" />
 
         <section className="py-20 bg-zinc-950">

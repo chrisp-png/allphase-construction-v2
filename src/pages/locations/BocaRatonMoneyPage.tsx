@@ -19,6 +19,7 @@ import { getCityCoordinates } from '../../data/cityCoordinates';
 import { generateSEOMetadata } from '../../config/seoTitles';
 
 import CityProjectGallery from '../../components/CityProjectGallery';
+import CityProofJob from '../../components/CityProofJob';
 export default function BocaRatonMoneyPage() {
   const cityName = 'Boca Raton';
   const county = 'Palm Beach County';
@@ -156,6 +157,21 @@ export default function BocaRatonMoneyPage() {
         </section>
 
         {/* PR-73: Real city project photos from public/projects/ */}
+        {/* PR-279: one real finished Boca Raton job + local specifics */}
+        <CityProofJob
+          heading="A Recent Boca Raton Job: A Metal Roof Replacement"
+          photo="/projects/boca-raton-metal-roof-replacement-finished-all-phase-usa.webp"
+          alt="Single-story Boca Raton home with its finished metal roof, seen from the street"
+          caption="The finished metal roof, seen from the street. Boca Raton."
+          facts={[
+            ['Job', 'Metal roof replacement, residential'],
+          ]}
+          localNotes={[
+            'Boca Raton is in Palm Beach County, which is not in the High-Velocity Hurricane Zone. Every re-roof here still has to meet the Florida Building Code wind requirements for the area.',
+          ]}
+          link={{ to: '/metal-roofing', label: 'More about metal roofing' }}
+        />
+
         <CityProjectGallery slug="boca-raton" />
 
         <MoneyPageStatBar />

@@ -7,6 +7,7 @@ import { generateLocalBusinessSchema, generateBreadcrumbSchema } from '../utils/
 import { getCityCoordinates } from '../data/cityCoordinates';
 
 import CityProjectGallery from '../components/CityProjectGallery';
+import CityProofJob from '../components/CityProofJob';
 interface PhotoBreakProps {
   src: string;
   alt: string;
@@ -407,6 +408,24 @@ export default function WellingtonPage() {
           </div>
         </div>
       </div>
+
+      {/* PR-279: one real finished Wellington job + local specifics */}
+      <CityProofJob
+        heading="A Recent Wellington Job: A New PVC Flat Roof on a Townhome"
+        photo="/projects/wellington-townhome-pvc-flat-roof-replacement-all-phase-usa.webp"
+        alt="Wide view of a finished white PVC flat roof on a Wellington townhome, with the membrane's PVC print visible"
+        caption="The finished PVC roof. The membrane's printed 'PVC poly, made in the USA' marking is visible in the lower right. Wellington, September 2026."
+        facts={[
+          ['Job', 'Flat roof replacement, townhome'],
+          ['What we did', "Installed a new PVC flat roof (the 'PVC poly, made in the USA' print shows on the membrane)."],
+          ['Inspection', 'Village of Wellington roof final approved September 22, 2026.'],
+        ]}
+        localNotes={[
+          'Wellington is in Palm Beach County, which is not in the High-Velocity Hurricane Zone. Roofs here are built to the Florida Building Code wind requirements for the area.',
+          'Wellington is a village, and this roof was permitted and given its final approval through the Village of Wellington.',
+        ]}
+        link={{ to: '/flat-roofing', label: 'More about flat roof replacement' }}
+      />
 
       {/* PR-73: Real city project photos */}
       <CityProjectGallery slug="wellington" />
