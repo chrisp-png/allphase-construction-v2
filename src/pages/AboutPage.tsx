@@ -128,11 +128,11 @@ export default function AboutPage() {
 
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute('content', "Dual-licensed roofer (CCC & CGC) serving South Florida since 2006. 2,500+ roofs installed. HVHZ certified. 4.9 stars across 160+ reviews.");
+      metaDescription.setAttribute('content', "Dual-licensed roofer (CCC & CGC) serving South Florida since 2005. 2,500+ roofs installed. HVHZ certified. 4.9 stars across 160+ reviews.");
     } else {
       const meta = document.createElement('meta');
       meta.name = 'description';
-      meta.content = 'Meet the All Phase Construction USA team — dual-licensed roofing & general contractors (CCC-1331464, CGC-1526236) serving Broward & Palm Beach since 2006.';
+      meta.content = 'Meet the All Phase Construction USA team — dual-licensed roofing & general contractors (CCC-1331464, CGC-1526236) serving Broward & Palm Beach since 2005.';
       document.head.appendChild(meta);
     }
   }, []);
@@ -192,13 +192,13 @@ export default function AboutPage() {
     '@id': 'https://allphaseconstructionfl.com/#organization',
     name: 'All Phase Construction USA',
     alternateName: 'All Phase Roofing',
-    description: 'Dual-licensed roofing contractor (CCC-1331464, CGC-1526236) serving Broward and Palm Beach Counties since 2006. Over 2,500 roofs installed. HVHZ certified.',
+    description: 'Dual-licensed roofing contractor (CCC-1331464, CGC-1526236) serving Broward and Palm Beach Counties since 2005. Over 2,500 roofs installed. HVHZ certified.',
     url: 'https://allphaseconstructionfl.com',
     logo: 'https://allphaseconstructionfl.com/logo.png',
     image: 'https://allphaseconstructionfl.com/images/og-default.jpg',
     telephone: '+17542275605',
     email: 'info@allphaseusa.com',
-    foundingDate: '2006',
+    foundingDate: '2005-12',
     founder: {
       '@type': 'Person',
       name: 'Christopher Porosky',

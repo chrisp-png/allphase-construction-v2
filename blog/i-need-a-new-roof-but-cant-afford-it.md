@@ -47,7 +47,7 @@ If you aren't sure whether something is real, call us. We'll tell you what we kn
 
 We can't give anyone a free roof, and we won't pretend to. What we can do is help our older neighbors in a way that's clear and real.
 
-Homeowners age 65 and older automatically receive a $750 senior discount on any project of $25,000 or more. You don't need a coupon or a promo code, and the discount doesn't expire at the end of the month. We've served Broward and Palm Beach Counties since 2006, and this is one way we're giving back to the community that has supported us.
+Homeowners age 65 and older automatically receive a $750 senior discount on any project of $25,000 or more. You don't need a coupon or a promo code, and the discount doesn't expire at the end of the month. We've served Broward and Palm Beach Counties since 2005, and this is one way we're giving back to the community that has supported us.
 
 - $750 off any project of $25,000 or more, measured before the discount
 - Applied automatically for homeowners 65 and older
@@ -140,7 +140,7 @@ Whichever way you pay, the work itself follows our [10-step roof replacement pro
 
 *A metal roof going on in Fort Lauderdale after tear-off.*
 
-We're a GAF Certified Contractor, dual-licensed (CCC-1331464 / CGC-1526236), and we've served Broward and Palm Beach Counties since 2006, working on shingle, tile, metal and flat roofs. See our [Fort Lauderdale service area page](/locations/fort-lauderdale) for local details.
+We're a GAF Certified Contractor, dual-licensed (CCC-1331464 / CGC-1526236), and we've served Broward and Palm Beach Counties since 2005, working on shingle, tile, metal and flat roofs. See our [Fort Lauderdale service area page](/locations/fort-lauderdale) for local details.
 
 ## Frequently Asked Questions
 
@@ -188,7 +188,7 @@ Don't sign. Real programs have published rules and timelines, and none of them d
 
 ## Your Next Step
 
-Not being able to afford a roof right now doesn't mean you're out of options. Start with an honest assessment so you know what your roof actually needs. Then we'll walk you through the program, financing or repair path that fits your situation, with transparent pricing and no pressure. Homeowners 65 and older automatically receive $750 off projects of $25,000 or more. All Phase Construction USA, 590 Goolsby Blvd, Deerfield Beach, has protected homes across Broward and Palm Beach Counties since 2006. A live person answers every call, and we guarantee scheduling within 24 hours. Call (754) 227-5605.
+Not being able to afford a roof right now doesn't mean you're out of options. Start with an honest assessment so you know what your roof actually needs. Then we'll walk you through the program, financing or repair path that fits your situation, with transparent pricing and no pressure. Homeowners 65 and older automatically receive $750 off projects of $25,000 or more. All Phase Construction USA, 590 Goolsby Blvd, Deerfield Beach, has protected homes across Broward and Palm Beach Counties since 2005. A live person answers every call, and we guarantee scheduling within 24 hours. Call (754) 227-5605.
 
 [Request a free roof assessment](/roof-inspection)
 

@@ -57,7 +57,7 @@ Many Coral Springs neighborhoods have HOA architectural rules. If yours does, pl
 
 Coral Springs is in Broward County, which falls under the Florida Building Code's High-Velocity Hurricane Zone (HVHZ) provisions. A metal roof replacement in Coral Springs has to meet those stricter requirements. That includes using roofing products approved for use in the HVHZ, such as products with a Miami-Dade County Notice of Acceptance (NOA).
 
-All Phase Construction USA is a licensed roofing contractor (CCC-1331464), with a Certified General Contractor license (CGC-1526236) for roof structural work, and we've worked in Broward and Palm Beach County since 2006. Every replacement we do is permitted and inspected, and built to the code that applies where your home is.
+All Phase Construction USA is a licensed roofing contractor (CCC-1331464), with a Certified General Contractor license (CGC-1526236) for roof structural work, and we've worked in Broward and Palm Beach County since 2005. Every replacement we do is permitted and inspected, and built to the code that applies where your home is.
 
 ## A Coral Springs Metal Roof Replacement, Start to Finish
 

@@ -118,4 +118,4 @@ If your community is staring down a roof decision — because of a milestone ins
 
 ---
 
-*All Phase Construction USA is a dual-licensed roofing contractor (CCC-1331464 & CGC-1526236) headquartered in Deerfield Beach, serving Broward and Palm Beach County since 2006. Rated 4.9 stars across 160+ Google reviews.*
+*All Phase Construction USA is a dual-licensed roofing contractor (CCC-1331464 & CGC-1526236) headquartered in Deerfield Beach, serving Broward and Palm Beach County since 2005. Rated 4.9 stars across 160+ Google reviews.*

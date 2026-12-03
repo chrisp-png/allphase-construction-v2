@@ -139,7 +139,7 @@ export default function TamaracMoneyPage() {
     },
     {
       title: 'Nearly Two Decades of Experience',
-      description: 'All Phase Construction USA has served Tamarac homeowners and businesses since 2006 — nearly two decades of roofing expertise delivered from our Deerfield Beach headquarters, just minutes away on Commercial Boulevard.'
+      description: 'All Phase Construction USA has served Tamarac homeowners and businesses since 2005 — nearly two decades of roofing expertise delivered from our Deerfield Beach headquarters, just minutes away on Commercial Boulevard.'
     },
     {
       title: 'Flexible Financing',
@@ -211,10 +211,10 @@ export default function TamaracMoneyPage() {
                   <span className="text-red-400">·</span>
                   <span>2,500+ Roofs</span>
                   <span className="text-red-400">·</span>
-                  <span>Dual-Licensed Since 2006</span>
+                  <span>Dual-Licensed Since 2005</span>
                 </div>
             <p className="text-lg text-zinc-400 mb-6 leading-relaxed">
-              All Phase Construction USA has served Tamarac homeowners and businesses since 2006 — nearly two decades of roofing expertise from our Deerfield Beach headquarters, just minutes away. As a dual-licensed Florida Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236), we bring capabilities to every Tamarac roofing project that standard roofing-only contractors cannot match. Tamarac was incorporated in 1963 and its housing stock reflects that history — homes and 55+ communities built in the 1960s and 1970s now entering second and third replacement cycles, where structural findings during tear-off are common and where our CGC license makes all the difference.
+              All Phase Construction USA has served Tamarac homeowners and businesses since 2005 — nearly two decades of roofing expertise from our Deerfield Beach headquarters, just minutes away. As a dual-licensed Florida Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236), we bring capabilities to every Tamarac roofing project that standard roofing-only contractors cannot match. Tamarac was incorporated in 1963 and its housing stock reflects that history — homes and 55+ communities built in the 1960s and 1970s now entering second and third replacement cycles, where structural findings during tear-off are common and where our CGC license makes all the difference.
             </p>
             <div className="flex flex-wrap justify-center gap-4 text-sm text-zinc-300 mb-8">
               <div className="flex items-center gap-2">
@@ -431,7 +431,7 @@ export default function TamaracMoneyPage() {
 
           <div className="bg-gradient-to-r from-red-600/10 to-red-500/10 border border-red-600/20 rounded-2xl p-8 sm:p-12 text-center">
             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">Call (754) 227-5605 or Request Free Estimate</h2>
-            <p className="text-zinc-400 text-lg mb-8 max-w-2xl mx-auto">Serving all of Tamarac from our Deerfield Beach headquarters since 2006. Licenses CCC-1331464 | CGC-1526236.</p>
+            <p className="text-zinc-400 text-lg mb-8 max-w-2xl mx-auto">Serving all of Tamarac from our Deerfield Beach headquarters since 2005. Licenses CCC-1331464 | CGC-1526236.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-6">
               <Link to="/contact/" className="px-8 py-4 bg-red-600 text-white rounded-lg font-semibold hover:bg-red-700 transition-all duration-300 text-lg">Request Free Estimate</Link>
               <a href="tel:+17542275605" className="px-8 py-4 bg-zinc-800 text-white rounded-lg font-semibold hover:bg-zinc-700 transition-all duration-300 text-lg flex items-center justify-center gap-2 border border-zinc-700">
@@ -443,7 +443,7 @@ export default function TamaracMoneyPage() {
               <span className="text-zinc-400">•</span>
               <div className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-red-500" /><span>HVHZ Certified</span></div>
               <span className="text-zinc-400">•</span>
-              <div className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-red-500" /><span>Since 2006</span></div>
+              <div className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-red-500" /><span>Since 2005</span></div>
             </div>
           </div>
 

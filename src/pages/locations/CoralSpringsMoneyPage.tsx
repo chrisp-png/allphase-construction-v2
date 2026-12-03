@@ -85,7 +85,7 @@ export default function CoralSpringsMoneyPage() {
                   <span className="text-red-400">·</span>
                   <span>2,500+ Roofs</span>
                   <span className="text-red-400">·</span>
-                  <span>Dual-Licensed Since 2006</span>
+                  <span>Dual-Licensed Since 2005</span>
                 </div>
               </div>
 

@@ -22,9 +22,15 @@ const LIST = /\bTPO(, |\/)PVC\b/g;
 const PAIR = /\bTPO( and | or | & | &amp; )PVC\b/g;
 const COMPARISON = /\bvs\b|versus|difference|compar|\bwhich\b|better/i;
 
+// PR-280: founding year is December 2005. Two Supabase posts (database text,
+// not editable from the repo) say "serving Broward and Palm Beach County since
+// 2006"; correct that exact phrase at display time. Runs on every field that
+// goes through pvcFirst (title, content, excerpt, meta title/description).
+const FOUNDING = /(serving Broward and Palm Beach Count(?:y|ies) since )2006\b/g;
+
 export function pvcFirst(text: string | null | undefined): string {
   if (!text) return text || '';
-  let out = text.replace(LIST, (_m, sep) => `PVC${sep}TPO`);
+  let out = text.replace(FOUNDING, '$12005').replace(LIST, (_m, sep) => `PVC${sep}TPO`);
   if (!/\bTPO( and | or | & | &amp; )PVC\b/.test(out)) return out;
   // Work sentence by sentence so comparison sentences keep their order.
   out = out.replace(/[^.!?\n]+[.!?]?/g, (sentence) =>

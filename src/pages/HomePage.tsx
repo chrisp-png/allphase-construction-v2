@@ -41,7 +41,7 @@ export default function HomePage() {
       {/* PR-74: AI Overview atomic answer */}
       <section className="bg-[#0a0a0a] border-b border-gray-800/50 py-8">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-          <AtomicAnswer>All Phase Construction USA is a dual-licensed roofing contractor based in Deerfield Beach, FL serving Broward and Palm Beach County since 2006. Holding state licenses CCC-1331464 and CGC-1526236, the team has completed over 2,500 roofs across tile, metal, shingle, flat, and commercial systems, with a 4.9-star Google rating from 160+ verified reviews.</AtomicAnswer>
+          <AtomicAnswer>All Phase Construction USA is a dual-licensed roofing contractor based in Deerfield Beach, FL serving Broward and Palm Beach County since 2005. Holding state licenses CCC-1331464 and CGC-1526236, the team has completed over 2,500 roofs across tile, metal, shingle, flat, and commercial systems, with a 4.9-star Google rating from 160+ verified reviews.</AtomicAnswer>
         </div>
       </section>
       {/* Social Proof Trust Bar — visible without scrolling on most screens */}
@@ -68,7 +68,7 @@ export default function HomePage() {
             <div className="hidden sm:block w-px h-5 bg-red-400/50" />
             <div className="flex items-center gap-2">
               <Clock className="w-5 h-5 text-white/90" />
-              <span className="font-bold">Since 2006</span>
+              <span className="font-bold">Since 2005</span>
             </div>
           </div>
         </div>
@@ -729,7 +729,7 @@ export default function HomePage() {
               </p>
 
               <p>
-                <span className="text-orange-400 font-semibold">All Phase Construction USA</span> has been rooted in Deerfield Beach since 2006. We're <span className="text-blue-400 font-medium">dual-licensed in Florida</span>, backed by <span className="text-blue-400 font-medium">manufacturer certifications</span>, and accountable to our community. We don't chase storms—<span className="text-orange-400 font-medium">we protect homes from them</span>.
+                <span className="text-orange-400 font-semibold">All Phase Construction USA</span> has been rooted in Deerfield Beach since 2005. We're <span className="text-blue-400 font-medium">dual-licensed in Florida</span>, backed by <span className="text-blue-400 font-medium">manufacturer certifications</span>, and accountable to our community. We don't chase storms—<span className="text-orange-400 font-medium">we protect homes from them</span>.
               </p>
             </div>
 

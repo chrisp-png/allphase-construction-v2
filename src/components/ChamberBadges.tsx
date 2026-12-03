@@ -88,7 +88,7 @@ export default function ChamberBadges() {
             Broward County Chamber of Commerce Member
           </h3>
           <p className="text-gray-400 mb-4">
-            Official member of the Broward County Chamber of Commerce, listed as a licensed roofing contractor serving Deerfield Beach since 2006. Our membership reinforces our commitment to local accountability and professional standards.
+            Official member of the Broward County Chamber of Commerce, listed as a licensed roofing contractor serving Deerfield Beach since 2005. Our membership reinforces our commitment to local accountability and professional standards.
           </p>
           <a
             href="https://www.browardbiz.com/united-states/deerfield-beach/roofing/all-phase-construction-usa?from=badge"

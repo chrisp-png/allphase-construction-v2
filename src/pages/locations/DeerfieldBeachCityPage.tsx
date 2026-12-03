@@ -198,7 +198,7 @@ export default function DeerfieldBeachCityPage() {
               </h1>
 
               <p className="text-xl text-gray-400 mb-8">
-                All Phase Construction USA has been the Deerfield Beach local roofing HQ since 2006 — 2,500+ completed roofs, dual state licenses (CCC-1331464 & CGC-1526236), and 160+ five-star Google reviews. We diagnose before we quote: every project starts with a free inspection-first assessment.
+                All Phase Construction USA has been the Deerfield Beach local roofing HQ since 2005 — 2,500+ completed roofs, dual state licenses (CCC-1331464 & CGC-1526236), and 160+ five-star Google reviews. We diagnose before we quote: every project starts with a free inspection-first assessment.
               </p>
 
               {/* PR-71: AI Search Rail — Deerfield Beach city query */}
@@ -207,7 +207,7 @@ export default function DeerfieldBeachCityPage() {
                 className="mb-6"
               />
 
-              <AtomicAnswer>All Phase Construction USA is a Deerfield Beach roofing contractor headquartered in the city since 2006, licensed under CCC-1331464 (Certified Roofing) and CGC-1526236 (Certified General Contractor). The team installs tile, metal, shingle, and flat roofing for Deerfield Beach homes, holds 4.9 stars across 160+ Google reviews, and answers calls 24 hours a day.</AtomicAnswer>
+              <AtomicAnswer>All Phase Construction USA is a Deerfield Beach roofing contractor headquartered in the city since 2005, licensed under CCC-1331464 (Certified Roofing) and CGC-1526236 (Certified General Contractor). The team installs tile, metal, shingle, and flat roofing for Deerfield Beach homes, holds 4.9 stars across 160+ Google reviews, and answers calls 24 hours a day.</AtomicAnswer>
                             {/* Credential Box */}
               <div className="mt-6 bg-white/5 border border-white/10 rounded-xl p-5 max-w-md">
                 <div className="flex items-center gap-2 mb-3">
@@ -216,7 +216,7 @@ export default function DeerfieldBeachCityPage() {
                 </div>
                 <div className="text-[#C5A572] text-sm font-medium mb-1">CCC-1331464 - Florida Certified Roofing Contractor</div>
                 <div className="text-[#C5A572] text-sm font-medium mb-3">CGC-1526236 - Certified General Contractor</div>
-                <div className="text-gray-400 text-xs">HVHZ Certified • Serving South Florida Since 2006 • 2,500+ Projects</div>
+                <div className="text-gray-400 text-xs">HVHZ Certified • Serving South Florida Since 2005 • 2,500+ Projects</div>
                 <div className="flex items-center gap-3 mt-3 pt-3 border-t border-white/10">
                   <img src="/tri-alliance-logo.jpg" alt="TRI Alliance Florida High Wind Certified" width="40" height="40" loading="lazy" decoding="async" />
                   <span className="text-[#C5A572] text-xs font-medium">TRI Alliance Florida High Wind Certified</span>
@@ -999,7 +999,7 @@ export default function DeerfieldBeachCityPage() {
               Deerfield Beach Headquarters - Serving Broward & Palm Beach Counties
             </h3>
             <p className="text-gray-400 text-lg leading-relaxed mb-8 max-w-3xl">
-              All Phase Construction USA is headquartered at 590 Goolsby Blvd, Deerfield Beach, FL 33442. Established in 2006, our office serves as the operational base for roof inspections, roof repair, and roof replacement projects throughout Deerfield Beach, Boca Raton, and surrounding communities in Broward and Palm Beach Counties.
+              All Phase Construction USA is headquartered at 590 Goolsby Blvd, Deerfield Beach, FL 33442. Established in 2005, our office serves as the operational base for roof inspections, roof repair, and roof replacement projects throughout Deerfield Beach, Boca Raton, and surrounding communities in Broward and Palm Beach Counties.
             </p>
             <p className="text-gray-400 text-lg leading-relaxed mb-8 max-w-3xl">
               Located near the Deerfield Beach and Boca Raton border, our team provides fast response times for homeowners seeking hurricane-compliant roofing systems and wind mitigation documentation.

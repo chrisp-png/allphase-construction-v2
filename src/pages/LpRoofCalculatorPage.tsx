@@ -151,7 +151,7 @@ export default function LpRoofCalculatorPage() {
             <div className="inline-flex flex-wrap items-center justify-center gap-x-3 gap-y-1 bg-black/40 border border-red-600/30 rounded-full px-4 py-2 text-sm sm:text-base font-semibold">
               <span className="text-yellow-400 inline-flex items-center gap-1"><Star className="w-4 h-4 fill-yellow-400" /> 4.9 Google</span>
               <span className="text-red-400">·</span><span>160+ Reviews</span>
-              <span className="text-red-400">·</span><span>Since 2006</span>
+              <span className="text-red-400">·</span><span>Since 2005</span>
             </div>
           </div>
         </section>
@@ -287,7 +287,7 @@ export default function LpRoofCalculatorPage() {
           {/* Trust strip */}
           <div className="max-w-3xl mx-auto mt-8 grid sm:grid-cols-3 gap-4 text-center text-sm text-zinc-400">
             <p><CheckCircle2 className="w-5 h-5 text-red-500 inline mr-1" /> Dual-licensed: CCC-1331464 &amp; CGC-1526236</p>
-            <p><CheckCircle2 className="w-5 h-5 text-red-500 inline mr-1" /> 2,500+ South Florida roofs since 2006</p>
+            <p><CheckCircle2 className="w-5 h-5 text-red-500 inline mr-1" /> 2,500+ South Florida roofs since 2005</p>
             <p><CheckCircle2 className="w-5 h-5 text-red-500 inline mr-1" /> A real person answers 24/7</p>
           </div>
         </section>

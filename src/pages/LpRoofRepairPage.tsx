@@ -51,7 +51,7 @@ export default function LpRoofRepairPage() {
               <div className="inline-flex flex-wrap items-center gap-x-3 gap-y-1 bg-black/40 border border-red-600/30 rounded-full px-4 py-2 text-sm sm:text-base font-semibold mb-6">
                 <span className="text-yellow-400 inline-flex items-center gap-1"><Star className="w-4 h-4 fill-yellow-400" /> 4.9 Google</span>
                 <span className="text-red-400">·</span><span>160+ Reviews</span>
-                <span className="text-red-400">·</span><span>Since 2006</span>
+                <span className="text-red-400">·</span><span>Since 2005</span>
                 <span className="text-red-400">·</span><span>GAF Certified Contractor</span>
               </div>
               <div className="space-y-3 text-lg text-zinc-300">

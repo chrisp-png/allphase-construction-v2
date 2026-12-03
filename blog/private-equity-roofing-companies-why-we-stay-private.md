@@ -19,7 +19,7 @@ I want to be fair about this. Who owns a company doesn't, by itself, make a roof
 
 ## Why I Said No
 
-I've been approached by private equity. What I didn't like was how employees get treated as a number. Our crews and our office staff are the reason we've been able to do this work in Broward and Palm Beach County since 2006. That's a big part of why we're remaining private.
+I've been approached by private equity. What I didn't like was how employees get treated as a number. Our crews and our office staff are the reason we've been able to do this work in Broward and Palm Beach County since 2005. That's a big part of why we're remaining private.
 
 ## What We've Seen Happen After a Purchase
 
@@ -58,7 +58,7 @@ A good roofer will answer all of these without hesitating.
 
 ## Who We Are
 
-All Phase Construction USA is privately owned and has worked in Broward and Palm Beach County since 2006. We're a licensed roofing contractor (CCC-1331464), and we also hold a Certified General Contractor license (CGC-1526236) for roof structural work. We work in Broward and Palm Beach County only, and our crews know tile, metal, shingle and flat roofs under South Florida's codes.
+All Phase Construction USA is privately owned and has worked in Broward and Palm Beach County since 2005. We're a licensed roofing contractor (CCC-1331464), and we also hold a Certified General Contractor license (CGC-1526236) for roof structural work. We work in Broward and Palm Beach County only, and our crews know tile, metal, shingle and flat roofs under South Florida's codes.
 
 If you'd like a straight answer about your roof, request a free, no-obligation assessment. We'll tell you what we find, including when the right answer is a repair.
 
@@ -79,7 +79,7 @@ It depends on the warranty. Manufacturer coverage may continue, but the contract
 Broward County is in the High-Velocity Hurricane Zone, Palm Beach County has its own wind code requirements, and tile roofs are common here. A system designed around shingle roofs elsewhere doesn't automatically fit.
 
 **Is All Phase locally owned?**
-Yes. We're privately owned, based in Deerfield Beach, and we've served Broward and Palm Beach County since 2006.
+Yes. We're privately owned, based in Deerfield Beach, and we've served Broward and Palm Beach County since 2005.
 
 ---
 

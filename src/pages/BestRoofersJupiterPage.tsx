@@ -151,7 +151,7 @@ export default function BestRoofersJupiterPage() {
                     <td className="px-4 py-4 text-zinc-300">⭐ 4.9</td>
                     <td className="px-4 py-4 text-zinc-300">(754) 227-5605</td>
                     <td className="px-4 py-4 text-zinc-300">Wind Mitigation Upgrades + Full Roof Systems</td>
-                    <td className="px-4 py-4 text-zinc-300">20 years (est. 2006)</td>
+                    <td className="px-4 py-4 text-zinc-300">20 years (est. 2005)</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-4 font-medium text-white">Embick Enterprises</td>

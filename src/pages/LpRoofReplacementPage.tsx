@@ -107,7 +107,7 @@ export default function LpRoofReplacementPage() {
             <div>
               <h1 className="text-4xl md:text-5xl font-bold mb-5 leading-tight">Roof Replacement, Done Right the First Time.</h1>
               <p className="text-xl text-zinc-300 leading-relaxed mb-5">
-                Complete tear-off and replacement — tile, metal, shingle and flat — built to South Florida&apos;s hurricane wind code by a dual-licensed contractor (CCC-1331464 &amp; CGC-1526236). Over 2,500 roofs across Broward &amp; Palm Beach County since 2006.
+                Complete tear-off and replacement — tile, metal, shingle and flat — built to South Florida&apos;s hurricane wind code by a dual-licensed contractor (CCC-1331464 &amp; CGC-1526236). Over 2,500 roofs across Broward &amp; Palm Beach County since 2005.
               </p>
               <div className="inline-flex flex-wrap items-center gap-x-3 gap-y-1 bg-black/40 border border-red-600/30 rounded-full px-4 py-2 text-sm sm:text-base font-semibold mb-6">
                 <span className="text-yellow-400 inline-flex items-center gap-1"><Star className="w-4 h-4 fill-yellow-400" /> 4.9 Google</span>

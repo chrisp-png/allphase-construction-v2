@@ -233,7 +233,7 @@ export const SEO_TITLES: Record<string, SEOMetadata> = {
   },
   '/': {
     title: 'Roofing Contractor | Broward & Palm Beach | All Phase USA',
-    description: 'Free roof inspection in 48 hours. Dual-licensed South Florida roofer since 2006. 2,500+ roofs, A+ BBB, HVHZ-certified.',
+    description: 'Free roof inspection in 48 hours. Dual-licensed South Florida roofer since 2005. 2,500+ roofs, A+ BBB, HVHZ-certified.',
     canonical: 'https://allphaseconstructionfl.com/'
   },
   '/contact': {
@@ -248,7 +248,7 @@ export const SEO_TITLES: Record<string, SEOMetadata> = {
   },
   '/about-us': {
     title: 'About All Phase Construction | Expert Roofing Specialist',
-    description: 'Dual-licensed roofer (CCC & CGC) serving South Florida since 2006. 2,500+ roofs installed. HVHZ certified. 4.9 stars across 160+ reviews.',
+    description: 'Dual-licensed roofer (CCC & CGC) serving South Florida since 2005. 2,500+ roofs installed. HVHZ certified. 4.9 stars across 160+ reviews.',
     canonical: 'https://allphaseconstructionfl.com/about-us'
   },
   '/team/chris-porosky': {
@@ -483,8 +483,8 @@ export const SEO_TITLES: Record<string, SEOMetadata> = {
     canonical: 'https://allphaseconstructionfl.com/locations/deerfield-beach/service-area'
   },
         '/locations/deerfield-beach': {
-    title: 'Deerfield Beach Roofing Contractor (HQ Since 2006)',
-    description: "Deerfield Beach local roofing HQ since 2006. 2,500+ roofs, dual-licensed (CCC + CGC), 160+ five-star Google reviews. Free inspection.",
+    title: 'Deerfield Beach Roofing Contractor (HQ Since 2005)',
+    description: "Deerfield Beach local roofing HQ since 2005. 2,500+ roofs, dual-licensed (CCC + CGC), 160+ five-star Google reviews. Free inspection.",
     canonical: 'https://allphaseconstructionfl.com/locations/deerfield-beach'
   },
   '/how-to-hire-roofing-contractor': {
@@ -1098,7 +1098,7 @@ export function generateSEOMetadata(path: string): SEOMetadata {
   // Without this the dynamic handler below stomps the prerendered title at runtime.
   if (normalizedPath === '/roof-inspection/deerfield-beach') {
     const title = 'Free Deerfield Beach Roof Inspection — 21-Point Report';
-    const description = 'Free roof inspection in Deerfield Beach, FL, scheduled within 24 hours. 21-point report with photos. Licensed roofer since 2006.';
+    const description = 'Free roof inspection in Deerfield Beach, FL, scheduled within 24 hours. 21-point report with photos. Licensed roofer since 2005.';
     return {
       title,
       description,
