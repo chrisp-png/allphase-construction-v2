@@ -3,6 +3,7 @@ import AISearchRail from '../components/AISearchRail';
 import AtomicAnswer from '../components/AtomicAnswer';
 import InlineSchema from '../components/InlineSchema';
 import { Link } from 'react-router-dom';
+import GetYourNumberCta from '../components/GetYourNumberCta';
 import RelatedBlogResources from '../components/RelatedBlogResources';
 
 export default function MetalRoofingCostFortLauderdalePage() {
@@ -70,6 +71,8 @@ export default function MetalRoofingCostFortLauderdalePage() {
               <AISearchRail query="How much does a metal roof cost in Fort Lauderdale Florida?" />
             </div>
             <AtomicAnswer>Metal roof costs in Fort Lauderdale 2026 — standing seam $26,000-$45,000, 5V crimp $18,000-$28,000, ribbed $15,000-$22,000 for a typical 2,000 sq ft home. HVHZ-compliant installation and coastal-grade aluminum upgrades add 10-20%. All Phase Construction USA installs to Miami-Dade NOA spec with 50-year manufacturer warranty options.</AtomicAnswer>
+            {/* PR-278: calculator link in the first screen */}
+            <GetYourNumberCta position="top" />
           </div>
         </div>
       </div>
@@ -155,9 +158,13 @@ export default function MetalRoofingCostFortLauderdalePage() {
             </div>
           </section>
 
+          {/* PR-278: second calculator link near the end */}
+          <GetYourNumberCta position="end" />
+          {/* REAL-JOBS PLACEHOLDER (PR-278): a short "real jobs" section goes here ONLY when Chris supplies actual job figures. Do not invent prices. */}
+
           <section className="bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-2xl p-8 lg:p-12 text-center">
             <h2 className="text-3xl font-bold mb-4">Get Your Free Fort Lauderdale Metal Roof Quote</h2>
-            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">An All Phase project manager will be on your roof within 48 hours and your fixed quote will be in your inbox within 24 hours after that.</p>
+            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">A live person answers every call, and we guarantee scheduling within 24 hours.</p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link to="/contact" className="inline-flex items-center px-8 py-4 bg-yellow-500 text-white font-bold rounded-lg hover:bg-yellow-500 transition-colors text-lg">Schedule Free Inspection</Link>
               <a href="tel:+17542275605" className="inline-flex items-center px-8 py-4 border-2 border-white text-white font-bold rounded-lg hover:bg-zinc-900/10 transition-colors text-lg">Call (754) 227-5605</a>

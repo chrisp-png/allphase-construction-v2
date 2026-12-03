@@ -1,4 +1,5 @@
 import { pvcFirst, HIDDEN_BLOG_SLUGS } from '../utils/blogDisplayFixes';
+import GetYourNumberCta, { COST_PAGE_BLOG_SLUGS } from '../components/GetYourNumberCta';
 import { useEffect, useState } from 'react';
 import AISearchRail from '../components/AISearchRail';
 import { useParams, Link } from 'react-router-dom';
@@ -917,6 +918,9 @@ export default function BlogPostPage() {
               </div>
             </div>
 
+            {/* PR-278: cost posts get a calculator link in the first screen */}
+            {COST_PAGE_BLOG_SLUGS.has(post.slug) && <GetYourNumberCta position="top" />}
+
             {/* PR-72: AI Search Rail — pre-formed query about this blog topic */}
             <div className="mt-6">
               <AISearchRail
@@ -946,6 +950,9 @@ export default function BlogPostPage() {
               className="prose prose-lg prose-invert max-w-none prose-headings:font-bold prose-headings:text-white prose-p:text-gray-200 prose-li:text-gray-200 prose-strong:text-white prose-a:text-white prose-a:underline hover:prose-a:text-gray-300 prose-img:rounded-lg prose-img:shadow-lg"
               dangerouslySetInnerHTML={{ __html: enrichBlogContent(stripLeadingH1(post.content), post.slug) }}
             />
+
+            {/* PR-278: and once more near the end */}
+            {COST_PAGE_BLOG_SLUGS.has(post.slug) && <GetYourNumberCta position="end" />}
 
             {post.tags && post.tags.length > 0 && (
               <div className="mt-12 pt-8 border-t border-zinc-800">

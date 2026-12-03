@@ -71,7 +71,7 @@ export default function PricingGuidePage() {
             className="inline-flex items-center gap-2 text-base font-semibold hover:underline"
           >
             <Calculator className="w-5 h-5" />
-            Want a number, not just a guide? Use the Free 2026 Roof Cost Calculator →
+            Want your number, not just a guide? Get your number with the free 2026 Roof Cost Calculator →
           </Link>
         </div>
         {/* Hero Section */}
@@ -872,7 +872,7 @@ export default function PricingGuidePage() {
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <Calculator className="w-16 h-16 mx-auto mb-6 text-white" />
             <h2 className="text-3xl font-bold mb-4">
-              Get an Instant Roof Cost Estimate
+              Get Your Number
             </h2>
             <p className="text-xl text-red-100 mb-8 max-w-2xl mx-auto">
               Use our free roof cost calculator to get an estimated price range for your specific home and material preferences.
