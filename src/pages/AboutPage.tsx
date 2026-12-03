@@ -191,7 +191,7 @@ export default function AboutPage() {
     '@type': 'RoofingContractor',
     '@id': 'https://allphaseconstructionfl.com/#organization',
     name: 'All Phase Construction USA',
-    alternateName: 'All Phase Roofing',
+    alternateName: ['All Phase Roofing', 'All Phase Construction of South Florida, Inc.'],
     description: 'Dual-licensed roofing contractor (CCC-1331464, CGC-1526236) serving Broward and Palm Beach Counties since 2005. Over 2,500 roofs installed. HVHZ certified.',
     url: 'https://allphaseconstructionfl.com',
     logo: 'https://allphaseconstructionfl.com/logo.png',
@@ -279,6 +279,9 @@ export default function AboutPage() {
             {/* AI-Extraction Direct-Answer Opening */}
             <p className="text-xl text-gray-200 max-w-4xl mx-auto drop-shadow-lg mb-4">
               All Phase Construction USA is a family-owned, dual-licensed roofing contractor (CCC-1331464) and certified general contractor (CGC-1526236) based in Deerfield Beach, Florida. Founded by Chris Porosky with over 20 years of experience, our team of dedicated professionals has completed 2,500+ roofing projects across Broward and Palm Beach Counties.
+            </p>
+            <p className="text-lg text-gray-300 max-w-3xl mx-auto drop-shadow-lg mb-4">
+              We started roofing in South Florida in December 2005 as All Phase Construction of South Florida, Inc., and became All Phase Construction USA in 2017.
             </p>
             <p className="text-lg text-gray-300 max-w-3xl mx-auto drop-shadow-lg">
               We specialize in tile, metal, shingle, flat, and commercial roofing systems — all built to South Florida's HVHZ wind code standards.
