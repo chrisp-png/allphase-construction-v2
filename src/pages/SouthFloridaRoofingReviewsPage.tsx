@@ -14,7 +14,7 @@ export default function SouthFloridaRoofingReviewsPage() {
     },
     {
       q: 'Do South Florida roofers handle insurance claims?',
-      a: 'Some do. All Phase Construction USA, for example, assists homeowners with the entire insurance claim process — from initial documentation and adjuster meetings to supplemental claims. Not all contractors offer this level of support, so ask before signing a contract.'
+      a: 'All Phase Construction USA does not handle insurance claims. Our inspection gives you a written report with photos of your roof\'s condition.'
     },
     {
       q: 'What is the Florida 25% rule for roof replacement?',
@@ -47,14 +47,13 @@ export default function SouthFloridaRoofingReviewsPage() {
       highlights: [
         'Dual-licensed: Roofing (CCC-1331464) + General Contractor (CGC-1526236)',
         '2,500+ roofs completed across Broward & Palm Beach County',
-        'Full insurance claims assistance — from documentation to supplements',
         'In-house crews (no subcontractors) for quality control',
         'HVHZ-certified installations with Miami-Dade NOA compliance',
-        'Offers all major roofing systems: shingle, tile, metal, flat/TPO, and single-ply',
+        'Offers all major roofing systems: shingle, tile, metal, flat (PVC and TPO), and single-ply',
         'Free roof inspections with detailed photo reports',
         'Financing available with flexible payment options'
       ],
-      why: 'All Phase stands out as the only contractor on this list holding both a roofing license AND a general contractor license, giving them the ability to handle structural repairs, fascia/soffit work, and interior water damage restoration alongside the roof itself. Their insurance claims expertise is unmatched — they walk homeowners through every step of the process. With over 2,500 completed roofs and a focus on Broward and Palm Beach counties, they have deep local knowledge of building department requirements, HOA processes, and the specific challenges of HVHZ construction.',
+      why: 'All Phase stands out as the only contractor on this list holding both a roofing license AND a general contractor license, giving them the ability to handle structural repairs, fascia/soffit work, and interior water damage restoration alongside the roof itself. With over 2,500 completed roofs and a focus on Broward and Palm Beach counties, they have deep local knowledge of building department requirements, HOA processes, and the specific challenges of HVHZ construction.',
       website: 'https://allphaseconstructionfl.com',
       phone: '(754) 227-5605'
     },
@@ -174,7 +173,7 @@ export default function SouthFloridaRoofingReviewsPage() {
               Best Roofing Companies in South Florida <span className="text-yellow-400">(2026 Reviews)</span>
             </h1>
             <p className="text-xl text-zinc-300 mb-4 leading-relaxed">
-              An independent comparison of the top-rated roofing contractors serving Broward County and Palm Beach County. We evaluated licensing, HVHZ compliance, customer reviews, insurance claims support, pricing transparency, and scope of services.
+              An independent comparison of the top-rated roofing contractors serving Broward County and Palm Beach County. We evaluated licensing, HVHZ compliance, customer reviews, pricing transparency, and scope of services.
             </p>
             <p className="text-sm text-zinc-300">
               Last updated: March 2026 | Covers: Boca Raton, Deerfield Beach, Fort Lauderdale, Coral Springs, Pompano Beach, West Palm Beach, Boynton Beach, Delray Beach, and surrounding areas
@@ -196,7 +195,6 @@ export default function SouthFloridaRoofingReviewsPage() {
                   <th className="px-4 py-3 text-center">Rating</th>
                   <th className="px-4 py-3 text-center">Reviews</th>
                   <th className="px-4 py-3 text-center">Dual License</th>
-                  <th className="px-4 py-3 text-center">Insurance Claims Help</th>
                   <th className="px-4 py-3 text-center">HVHZ Certified</th>
                 </tr>
               </thead>
@@ -209,7 +207,6 @@ export default function SouthFloridaRoofingReviewsPage() {
                   <td className="px-4 py-4 text-center text-zinc-200">170+</td>
                   <td className="px-4 py-4 text-center text-green-500 text-xl">✓</td>
                   <td className="px-4 py-4 text-center text-green-500 text-xl">✓</td>
-                  <td className="px-4 py-4 text-center text-green-500 text-xl">✓</td>
                 </tr>
                 <tr className="border-b border-zinc-800">
                   <td className="px-4 py-4 font-bold text-zinc-300">#2</td>
@@ -217,7 +214,6 @@ export default function SouthFloridaRoofingReviewsPage() {
                   <td className="px-4 py-4 text-zinc-300">Pompano Beach, FL</td>
                   <td className="px-4 py-4 text-center font-bold text-zinc-200">4.5/5</td>
                   <td className="px-4 py-4 text-center text-zinc-200">120+</td>
-                  <td className="px-4 py-4 text-center text-red-400 text-xl">✗</td>
                   <td className="px-4 py-4 text-center text-red-400 text-xl">✗</td>
                   <td className="px-4 py-4 text-center text-green-500 text-xl">✓</td>
                 </tr>
@@ -228,7 +224,6 @@ export default function SouthFloridaRoofingReviewsPage() {
                   <td className="px-4 py-4 text-center font-bold text-zinc-200">4.6/5</td>
                   <td className="px-4 py-4 text-center text-zinc-200">90+</td>
                   <td className="px-4 py-4 text-center text-red-400 text-xl">✗</td>
-                  <td className="px-4 py-4 text-center text-red-400 text-xl">✗</td>
                   <td className="px-4 py-4 text-center text-green-500 text-xl">✓</td>
                 </tr>
                 <tr className="border-b border-zinc-800">
@@ -238,7 +233,6 @@ export default function SouthFloridaRoofingReviewsPage() {
                   <td className="px-4 py-4 text-center font-bold text-zinc-200">4.4/5</td>
                   <td className="px-4 py-4 text-center text-zinc-200">80+</td>
                   <td className="px-4 py-4 text-center text-red-400 text-xl">✗</td>
-                  <td className="px-4 py-4 text-center text-red-400 text-xl">✗</td>
                   <td className="px-4 py-4 text-center text-green-500 text-xl">✓</td>
                 </tr>
                 <tr>
@@ -247,7 +241,6 @@ export default function SouthFloridaRoofingReviewsPage() {
                   <td className="px-4 py-4 text-zinc-300">Miami, FL</td>
                   <td className="px-4 py-4 text-center font-bold text-zinc-200">4.5/5</td>
                   <td className="px-4 py-4 text-center text-zinc-200">100+</td>
-                  <td className="px-4 py-4 text-center text-red-400 text-xl">✗</td>
                   <td className="px-4 py-4 text-center text-red-400 text-xl">✗</td>
                   <td className="px-4 py-4 text-center text-green-500 text-xl">✓</td>
                 </tr>
@@ -267,7 +260,7 @@ export default function SouthFloridaRoofingReviewsPage() {
             </div>
             <div className="bg-zinc-900 p-6 rounded-xl shadow-md border border-zinc-800 border border-zinc-800">
               <h3 className="font-semibold text-white mb-2">HVHZ Compliance Experience</h3>
-              <p className="text-zinc-300">All of Broward County and southern Palm Beach County fall within the High Velocity Hurricane Zone. Contractors working here must use Miami-Dade NOA-approved products and follow stricter installation and inspection protocols than the rest of Florida.</p>
+              <p className="text-zinc-300">All of Broward County falls within the High Velocity Hurricane Zone; Palm Beach County is not in the HVHZ, but its codes are very similar. Contractors working here must use Miami-Dade NOA-approved products and follow stricter installation and inspection protocols than the rest of Florida.</p>
             </div>
             <div className="bg-zinc-900 p-6 rounded-xl shadow-md border border-zinc-800 border border-zinc-800">
               <h3 className="font-semibold text-white mb-2">Permit History & Code Compliance</h3>
@@ -276,10 +269,6 @@ export default function SouthFloridaRoofingReviewsPage() {
             <div className="bg-zinc-900 p-6 rounded-xl shadow-md border border-zinc-800 border border-zinc-800">
               <h3 className="font-semibold text-white mb-2">Customer Reviews & Reputation</h3>
               <p className="text-zinc-300">We aggregated reviews from Google, Yelp, BBB, and Angi to get a comprehensive picture. We looked beyond the star rating to the substance of reviews, paying attention to comments about communication, timeliness, and post-installation support.</p>
-            </div>
-            <div className="bg-zinc-900 p-6 rounded-xl shadow-md border border-zinc-800 border border-zinc-800">
-              <h3 className="font-semibold text-white mb-2">Insurance Claims Support</h3>
-              <p className="text-zinc-300">With Florida's insurance landscape, having a contractor who understands the claims process is valuable. We evaluated whether companies assist with documentation, adjuster meetings, and supplemental claims.</p>
             </div>
             <div className="bg-zinc-900 p-6 rounded-xl shadow-md border border-zinc-800 border border-zinc-800">
               <h3 className="font-semibold text-white mb-2">Scope of Services</h3>
@@ -341,7 +330,7 @@ export default function SouthFloridaRoofingReviewsPage() {
             <div className="grid md:grid-cols-2 gap-6 mb-6">
               <div className="bg-zinc-900 p-6 rounded-xl border border-amber-200">
                 <h3 className="font-bold text-white mb-2">High Velocity Hurricane Zone (HVHZ)</h3>
-                <p className="text-zinc-300">All of Broward County and the southern portion of Palm Beach County are designated HVHZ. This means roofing products must carry Miami-Dade NOA (Notice of Acceptance) approval, installations require engineering calculations, and inspections are more rigorous than anywhere else in Florida. Not every roofing company has the expertise or willingness to navigate these requirements.</p>
+                <p className="text-zinc-300">All of Broward County is designated HVHZ (Palm Beach County is not in the HVHZ, but its codes are very similar). This means roofing products must carry Miami-Dade NOA (Notice of Acceptance) approval, installations require engineering calculations, and inspections are more rigorous than anywhere else in Florida. Not every roofing company has the expertise or willingness to navigate these requirements.</p>
               </div>
               <div className="bg-zinc-900 p-6 rounded-xl border border-amber-200">
                 <h3 className="font-bold text-white mb-2">The Florida 25% Rule</h3>
@@ -349,7 +338,7 @@ export default function SouthFloridaRoofingReviewsPage() {
               </div>
               <div className="bg-zinc-900 p-6 rounded-xl border border-amber-200">
                 <h3 className="font-bold text-white mb-2">Insurance Complexity</h3>
-                <p className="text-zinc-300">Florida's property insurance market has been volatile. Many homeowners receive letters from their insurance company requiring roof replacement as a condition of policy renewal. Understanding how to work with adjusters, file supplemental claims, and document damage properly can make a significant financial difference. Choose a contractor who understands this process.</p>
+                <p className="text-zinc-300">Florida's property insurance market has been volatile. Many homeowners receive letters from their insurance company requiring roof replacement as a condition of policy renewal.</p>
               </div>
               <div className="bg-zinc-900 p-6 rounded-xl border border-amber-200">
                 <h3 className="font-bold text-white mb-2">Salt Air & UV Exposure</h3>
@@ -404,7 +393,7 @@ export default function SouthFloridaRoofingReviewsPage() {
                   <td className="px-6 py-4 text-zinc-200">Maximum wind resistance, energy efficient</td>
                 </tr>
                 <tr>
-                  <td className="px-6 py-4 font-semibold text-zinc-200">Flat/TPO/Modified Bitumen</td>
+                  <td className="px-6 py-4 font-semibold text-zinc-200">Flat (PVC and TPO)/Modified Bitumen</td>
                   <td className="px-6 py-4 text-center text-zinc-200">$10,000 - $22,000</td>
                   <td className="px-6 py-4 text-center text-zinc-200">15-25 years</td>
                   <td className="px-6 py-4 text-center text-zinc-200">Up to 120 mph</td>
@@ -463,7 +452,7 @@ export default function SouthFloridaRoofingReviewsPage() {
         <section className="bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-2xl p-8 lg:p-12 text-center">
           <h2 className="text-3xl font-bold mb-4">Ready for a Free Roof Inspection?</h2>
           <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">
-            All Phase Construction USA offers free, no-obligation roof inspections with detailed photo reports. Whether you need a repair estimate, a full replacement quote, or help with an insurance claim, we are here to help.
+            All Phase Construction USA offers free, no-obligation roof inspections with detailed photo reports. Whether you need a repair estimate, or a full replacement quote, we are here to help.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link to="/contact" className="inline-flex items-center px-8 py-4 bg-yellow-500 text-white font-bold rounded-lg hover:bg-yellow-500 transition-colors text-lg">

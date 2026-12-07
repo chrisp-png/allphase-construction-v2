@@ -96,7 +96,7 @@ When homeowners choose clay:
 
 **What HVHZ compliance means:**
 
-**High Velocity Hurricane Zone (HVHZ)** covers Broward and Palm Beach Counties, requiring all roofing products to have **Miami-Dade Product Control approval (NOA)** demonstrating:
+**High Velocity Hurricane Zone (HVHZ)** covers Broward County (Palm Beach County is not in the HVHZ, but its codes are very similar), requiring all roofing products to have **Miami-Dade Product Control approval (NOA)** demonstrating:
 
 ✓ **180mph wind resistance** through testing
 ✓ **TAS 100 (wind-driven rain)** — Water infiltration resistance

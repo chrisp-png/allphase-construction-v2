@@ -76,7 +76,7 @@ export default function CalculatorPage() {
           "name": "Does insurance cover roof replacement in Florida?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Insurance covers roof replacement in Florida only when damage results from a covered peril (wind, hail, fire) rather than normal wear and age-related deterioration. Wind damage from hurricanes or tropical storms is commonly covered, subject to deductibles and policy limits. Age-related granule loss, UV degradation, and general wear are not covered. Many Florida policies now include special hurricane deductibles (percentage of dwelling coverage) and depreciation schedules that reduce coverage as roofs age. Always obtain a professional roof inspection to document storm damage before filing claims."
+            "text": "Insurance covers roof replacement in Florida only when damage results from a covered peril (wind, hail, fire) rather than normal wear and age-related deterioration. Wind damage from hurricanes or tropical storms is commonly covered, subject to deductibles and policy limits. Age-related granule loss, UV degradation, and general wear are not covered. Many Florida policies now include special hurricane deductibles (percentage of dwelling coverage) and depreciation schedules that reduce coverage as roofs age. Always document storm damage with photos and contact your insurance company; a professional roof inspection gives you a written report of your roof's condition."
           }
         },
         {
@@ -168,10 +168,10 @@ export default function CalculatorPage() {
           {/* PR-72: AI Search Rail */}
           <div className="mb-4">
             <AISearchRail query="How much does a new roof cost in South Florida and how should I estimate the cost for my home?" />
-            <AtomicAnswer>A new roof in Florida costs $6,500 to $45,000 in 2026 depending on system. Shingle roofs run $6,500–$16,000, tile roofs $12,000–$38,000, standing-seam metal $15,000–$45,000, and flat roofs $9,000–$22,000. HVHZ areas (Broward and southern Palm Beach) run 15-25% higher. Final pricing depends on home size, deck condition, and code upgrades.</AtomicAnswer>
+            <AtomicAnswer>A new roof in Florida costs $6,500 to $45,000 in 2026 depending on system. Shingle roofs run $6,500–$16,000, tile roofs $12,000–$38,000, standing-seam metal $15,000–$45,000, and flat roofs $9,000–$22,000. HVHZ areas (Broward County) run 15-25% higher. Final pricing depends on home size, deck condition, and code upgrades.</AtomicAnswer>
           </div>
           <p className="text-zinc-300 leading-relaxed mb-4">
-            This free South Florida roof cost calculator gives you a real roof replacement estimate based on 2026 Florida pricing across Broward County and Palm Beach County — the two HVHZ markets we've worked in for decades. Unlike generic national roofing calculators, every number is built from actual South Florida jobs and priced against the High Velocity Hurricane Zone code requirements your roof will be inspected under.
+            This free South Florida roof cost calculator gives you a real roof replacement estimate based on 2026 Florida pricing across Broward County and Palm Beach County — the two markets we've worked in since 2005. Unlike generic national roofing calculators, every number is built from actual South Florida jobs and priced against the High Velocity Hurricane Zone code requirements your roof will be inspected under.
           </p>
           <p className="text-zinc-300 leading-relaxed mb-6">
             Whether you're searching for a roof estimate in Fort Lauderdale, a roof replacement estimate in Boca Raton, a roofing calculator for Palm Beach County, or a new roof cost in Deerfield Beach, Coral Springs, Boynton Beach, Delray Beach, Wellington, or West Palm Beach — the same South Florida pricing model applies. Select your roof size, pitch, and material system to see shingle, tile, metal, and flat roof costs side by side.
@@ -194,7 +194,7 @@ export default function CalculatorPage() {
                   <strong className="text-white">Calculator results are estimates only.</strong> Final pricing requires a professional roof inspection to evaluate roof condition, decking integrity, <span className="text-amber-400 font-semibold">code compliance requirements</span>, and site-specific installation factors.
                 </p>
                 <p className="text-zinc-300 leading-relaxed">
-                  Broward and most coastal Palm Beach County properties are located in the <HVHZText variant="south-florida" className="text-amber-400" />, which requires enhanced fastening patterns, approved underlayment systems, and <span className="text-amber-400 font-semibold">Florida Building Code compliance</span>. <HVHZText variant="acronym" showIcon={false} className="text-amber-400" /> requirements typically add $1–$3 per square foot to installation costs compared to standard installations.
+                  Broward County properties are located in the <HVHZText variant="south-florida" className="text-amber-400" />, which requires enhanced fastening patterns, approved underlayment systems, and <span className="text-amber-400 font-semibold">Florida Building Code compliance</span>. <HVHZText variant="acronym" showIcon={false} className="text-amber-400" /> requirements typically add $1–$3 per square foot to installation costs compared to standard installations.
                 </p>
               </div>
             </div>
@@ -381,7 +381,7 @@ export default function CalculatorPage() {
             When homeowners in South Florida use a roof cost calculator, they're usually focused on the price of shingles or tiles. But the real cost of a roof — and the real savings — goes much deeper than what's on the surface.
           </p>
           <p className="text-zinc-300 leading-relaxed mb-4">
-            In our 20+ years of re-roofing homes across Broward County, we've found that 99% of homes are under-insulated in their attic. Most homeowners don't think about what's happening in that attic space, but it directly affects how long your roof lasts, what your energy bills look like, and how hard your A/C system has to work.
+            Re-roofing homes across Broward County since 2005, we've found that 99% of homes are under-insulated in their attic. Most homeowners don't think about what's happening in that attic space, but it directly affects how long your roof lasts, what your energy bills look like, and how hard your A/C system has to work.
           </p>
           <p className="text-zinc-300 leading-relaxed mb-4">
             Here's what happens: whether you have a tile roof or asphalt shingles, your roof covering absorbs heat directly from the Florida sun and transfers it into the attic. When that attic gets extremely hot, the underlayment — the protective layer between your roof covering and the plywood decking — is affected by what's called <strong className="text-white">thermal shock</strong>. This repeated heating and cooling cycle deteriorates the underlayment much faster than normal, which means your roof fails sooner than it should.
@@ -736,7 +736,7 @@ export default function CalculatorPage() {
               {openFaqIndex === 6 && (
                 <div className="px-6 pb-6">
                   <p className="text-zinc-300 leading-relaxed">
-                    Insurance covers roof replacement in Florida only when damage results from a covered peril (wind, hail, fire) rather than normal wear and age-related deterioration. Wind damage from hurricanes or tropical storms is commonly covered, subject to deductibles and policy limits. Age-related granule loss, UV degradation, and general wear are not covered. Many Florida policies now include special hurricane deductibles (percentage of dwelling coverage) and depreciation schedules that reduce coverage as roofs age. Always obtain a professional <Link to="/roof-inspection/" className="text-white font-semibold hover:text-zinc-100 underline">roof inspection</Link> to document storm damage before filing claims.
+                    Insurance covers roof replacement in Florida only when damage results from a covered peril (wind, hail, fire) rather than normal wear and age-related deterioration. Wind damage from hurricanes or tropical storms is commonly covered, subject to deductibles and policy limits. Age-related granule loss, UV degradation, and general wear are not covered. Many Florida policies now include special hurricane deductibles (percentage of dwelling coverage) and depreciation schedules that reduce coverage as roofs age. Always document storm damage with photos and contact your insurance company; a professional <Link to="/roof-inspection/" className="text-white font-semibold hover:text-zinc-100 underline">roof inspection</Link> gives you a written report of your roof's condition.
                   </p>
                 </div>
               )}

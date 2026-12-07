@@ -86,12 +86,12 @@ export default function RoofMaintenanceTipsMiramarPage() {
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">The Quarterly Checklist</h2>
-            <p className="text-lg text-zinc-300">Every 3 months, walk around the home and look up. Clear leaves and debris from gutters and visible valleys. Photograph anything that looks new — a dropped ridge cap, a lifted shingle, a cracked tile. Walk the attic with a flashlight after the next heavy rain. Twenty minutes per quarter prevents the vast majority of unexpected leaks and gives you a dated record if you ever need to file a claim.</p>
+            <p className="text-lg text-zinc-300">Every 3 months, walk around the home and look up. Clear leaves and debris from gutters and visible valleys. Photograph anything that looks new — a dropped ridge cap, a lifted shingle, a cracked tile. Walk the attic with a flashlight after the next heavy rain. Twenty minutes per quarter prevents the vast majority of unexpected leaks and gives you a dated record of your roof's condition.</p>
           </section>
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Pre-Hurricane Season (April–May) Priority List</h2>
-            <p className="text-lg text-zinc-300">Before June 1 every year: schedule a professional roof inspection, trim any tree branches within 6 feet of the roof, clear all gutters and downspouts, photograph the roof from all four sides, and verify your wind mitigation report is current. These five tasks — together — are the difference between a routine claim experience after the next storm and a long, painful fight with the carrier.</p>
+            <p className="text-lg text-zinc-300">Before June 1 every year: schedule a professional roof inspection, trim any tree branches within 6 feet of the roof, clear all gutters and downspouts, photograph the roof from all four sides, and verify your wind mitigation report is current.</p>
           </section>
 
           <section className="mb-16">
@@ -101,7 +101,7 @@ export default function RoofMaintenanceTipsMiramarPage() {
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Why Choose All Phase for Miramar Roof Maintenance</h2>
-            <p className="text-lg text-zinc-300">All Phase Construction USA provides scheduled maintenance and inspection service across Miramar, Pembroke Pines, and the entire Broward County footprint. Every visit produces a written punch-list and a dated photo report. For the broader picture of how we work, see our <Link to="/florida-roof-insurance-claims-guide" className="text-yellow-400 underline">Florida roof insurance claims guide</Link>.</p>
+            <p className="text-lg text-zinc-300">All Phase Construction USA provides scheduled maintenance and inspection service across Miramar, Pembroke Pines, and the entire Broward County footprint. Every visit produces a written punch-list and a dated photo report.</p>
           </section>
 
           <section className="mb-16">

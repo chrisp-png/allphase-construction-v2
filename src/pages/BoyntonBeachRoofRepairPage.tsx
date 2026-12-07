@@ -39,8 +39,8 @@ export default function BoyntonBeachRoofRepairPage() {
       answer: "Many Boynton Beach HOAs require review or approval, especially for visible exterior repairs."
     },
     {
-      question: "How can roof repairs impact insurance claims?",
-      answer: "Insurance impacts vary by policy. Inspection documentation may help support claim discussions."
+      question: "Do you help with insurance claims?",
+      answer: "We don't handle insurance claims, and coverage decisions are made by your insurer. Our inspection gives you a written report with photos of your roof's condition."
     }
   ];
 

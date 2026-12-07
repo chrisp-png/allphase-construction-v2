@@ -8,7 +8,7 @@ import AtomicAnswer from '../../components/AtomicAnswer';
 import CityProjectGallery from '../../components/CityProjectGallery';
 import Contact from '../../components/Contact';
 import StickyConversionBar from '../../components/StickyConversionBar';
-import { MapPin, Phone, Clock, CheckCircle2 } from 'lucide-react';
+import { MapPin, Phone, CheckCircle2 } from 'lucide-react';
 import { generateLocalBusinessSchema } from '../../utils/localBusinessSchema';
 import { getCityCoordinates } from '../../data/cityCoordinates';
 
@@ -19,7 +19,7 @@ export default function LantanaMoneyPage() {
     { q: 'How much does a roof replacement cost in Lantana?', a: 'A roof replacement in Lantana typically runs $11,000 to $35,000 in 2026. Modest mainland homes in neighborhoods like Southwinds are often straightforward shingle at the lower end; waterfront tile and metal on Hypoluxo Island sit higher.' },
     { q: 'My Lantana home is old — is it time to replace the roof?', a: 'Lantana was incorporated in 1921 and is one of the older communities on the Palm Beach coast, so many homes are on very old roofs. If yours is past 15 to 20 years, it is likely due — and roof age is now the top reason Florida insurers issue non-renewals. A free inspection tells you exactly where you stand.' },
     { q: 'How do you protect a Lantana waterfront roof from salt air?', a: 'For waterfront homes on Hypoluxo Island and along the Intracoastal, we use marine-grade stainless fasteners, corrosion-resistant flashing, and fully sealed underlayment, because the salt corrodes the metal components long before the tile or panel wears out.' },
-    { q: 'Is Lantana in the High-Velocity Hurricane Zone?', a: "Palm Beach County is not legally HVHZ, but Lantana's coastal and Intracoastal exposure sees real wind, so we voluntarily build every roof to Miami-Dade HVHZ spec for maximum protection and insurance eligibility." }
+    { q: 'Is Lantana in the High-Velocity Hurricane Zone?', a: "Palm Beach County is not legally HVHZ, but Lantana's coastal and Intracoastal exposure sees real wind, so we voluntarily build every roof to HVHZ (High Velocity Hurricane Zone) standards for maximum protection and insurance eligibility." }
   ];
   const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
   return (
@@ -37,7 +37,7 @@ export default function LantanaMoneyPage() {
             <div className="max-w-4xl">
               <div className="flex items-center gap-3 mb-6"><MapPin className="w-8 h-8 text-red-600" /><h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">Roofing Contractor in Lantana, FL</h1></div>
               <div className="mt-6 mb-6"><AISearchRail query="Who is the best roofing contractor in Lantana Florida for older fishing-village homes and Hypoluxo Island waterfront estates?" /></div>
-              <AtomicAnswer>Lantana, FL is a historic fishing village in Palm Beach County — incorporated in 1921, once home to the National Enquirer’s world headquarters, and still anchored by Florida’s oldest and largest waterfront tiki bar. Its housing runs from century-old cottages to waterfront estates on Hypoluxo Island. All Phase Construction USA is a licensed roofing contractor (CCC-1331464, with CGC-1526236 for roof structural work) that installs shingle, tile, and coastal-grade metal, voluntarily built to Miami-Dade HVHZ spec. Roof replacements run $11,000 to $35,000.</AtomicAnswer>
+              <AtomicAnswer>Lantana, FL is a historic fishing village in Palm Beach County — incorporated in 1921, once home to the National Enquirer’s world headquarters, and still anchored by Florida’s oldest and largest waterfront tiki bar. Its housing runs from century-old cottages to waterfront estates on Hypoluxo Island. All Phase Construction USA is a licensed roofing contractor (CCC-1331464, with CGC-1526236 for roof structural work) that installs shingle, tile, and coastal-grade metal, voluntarily built to HVHZ (High Velocity Hurricane Zone) standards. Roof replacements run $11,000 to $35,000.</AtomicAnswer>
               <div className="flex flex-col sm:flex-row gap-4 mt-8">
                 <a href="/contact" className="inline-flex items-center justify-center gap-2 bg-red-600 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-red-700 transition-all"><CheckCircle2 className="w-6 h-6" />Get a Free Inspection</a>
                 <a href="tel:754-227-5605" className="inline-flex items-center justify-center gap-2 bg-zinc-800 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-zinc-700 transition-all border border-zinc-700"><Phone className="w-6 h-6" />Call (754) 227-5605</a>
@@ -68,8 +68,8 @@ export default function LantanaMoneyPage() {
         <section className="py-20 bg-zinc-950">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="inline-flex items-center gap-2 bg-blue-500/10 text-blue-300 px-4 py-2 rounded-lg text-sm font-semibold mb-6 border border-blue-500/20 uppercase tracking-wide">HVHZ</div>
-            <h2 className="text-3xl md:text-4xl font-bold mb-6">Voluntarily Built to Miami-Dade Spec</h2>
-            <p className="text-zinc-300 leading-relaxed mb-4">Palm Beach County is not legally within the High-Velocity Hurricane Zone the way Broward and Miami-Dade are — but Lantana’s coastal and Intracoastal exposure means real wind, so we voluntarily build every roof here to Miami-Dade HVHZ spec, the strictest wind standard in the country.</p>
+            <h2 className="text-3xl md:text-4xl font-bold mb-6">Voluntarily Built to HVHZ Standards</h2>
+            <p className="text-zinc-300 leading-relaxed mb-4">Palm Beach County is not legally within the High-Velocity Hurricane Zone the way Broward and Miami-Dade are — but Lantana’s coastal and Intracoastal exposure means real wind, so we voluntarily build every roof here to HVHZ (High Velocity Hurricane Zone) standards, the strictest wind standard in the country.</p>
             <p className="text-zinc-300 leading-relaxed mb-4">That upgrade is also what qualifies your home for wind-mitigation insurance credits. On Lantana’s older homes especially, replacing a tired roof with a code-current one can meaningfully lower your premium — and we document every feature your insurer needs to apply the savings.</p>
           </div>
         </section>
@@ -88,7 +88,6 @@ export default function LantanaMoneyPage() {
         </section>
         <section className="py-16 bg-gradient-to-b from-zinc-900 to-black text-center">
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="inline-flex items-center gap-2 text-red-400 text-sm font-semibold mb-4"><Clock className="w-4 h-4" />24/7 Emergency Service</div>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready for a Straight Answer on Your Lantana Roof?</h2>
             <p className="text-zinc-300 mb-8">Free inspection and honest guidance. Serving Lantana and all of Palm Beach County.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

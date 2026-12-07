@@ -125,13 +125,6 @@ export default function CityMoneyPage({ city }: CityMoneyPageProps) {
               <FileCheck className="w-6 h-6" />
               Schedule 21-Point Inspection
             </Link>
-            <Link
-              to={`/roof-repair/${city.slug}`}
-              className="inline-flex items-center gap-2 bg-red-600 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-red-700 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
-            >
-              <Phone className="w-6 h-6" />
-              Emergency Roof Repair
-            </Link>
           </div>
 
           {/* Quick Contact */}
@@ -140,7 +133,7 @@ export default function CityMoneyPage({ city }: CityMoneyPageProps) {
               (754) 227-5605
             </a>
             <p className="text-gray-300 mt-2">
-              24/7 Emergency Service Available • Free Estimates
+              Free Estimates
             </p>
           </div>
         </div>
@@ -168,7 +161,7 @@ export default function CityMoneyPage({ city }: CityMoneyPageProps) {
 
             <div className="prose prose-lg max-w-none text-gray-700 space-y-6">
               <p className="text-xl leading-relaxed">
-                Dispatched from our Deerfield Beach HQ to provide rapid roofing services in {city.name}, All Phase Construction USA is a dual-licensed roofing contractor with unmatched structural authority. We hold both <strong>Florida Certified Roofing Contractor (CCC-1331464)</strong> and <strong>Certified General Contractor (CGC-1526236)</strong> licenses, providing comprehensive roofing and structural expertise that standard roofing contractors cannot match.
+                Dispatched from our Deerfield Beach HQ to provide roofing services in {city.name}, All Phase Construction USA is a dual-licensed roofing contractor with unmatched structural authority. We hold both <strong>Florida Certified Roofing Contractor (CCC-1331464)</strong> and <strong>Certified General Contractor (CGC-1526236)</strong> licenses, providing comprehensive roofing and structural expertise that standard roofing contractors cannot match.
               </p>
 
               <h3 className="text-2xl font-bold text-gray-900 mt-8 mb-4">
@@ -188,7 +181,11 @@ export default function CityMoneyPage({ city }: CityMoneyPageProps) {
               </h3>
 
               <p className="leading-relaxed">
-                {city.name} is located in South Florida's High Velocity Hurricane Zone (HVHZ), where building codes mandate the most stringent wind resistance standards in the United States. Every roof installation in {city.name} must withstand 175+ mph wind speeds—equivalent to a strong Category 5 hurricane making direct landfall. Standard roofing techniques acceptable in other states fail inspection in {city.name}.
+                {city.county.includes('Palm Beach') ? (
+                  <>{city.name} is in Palm Beach County, which is not legally inside South Florida's High Velocity Hurricane Zone (HVHZ), the most stringent wind resistance standard in the United States. The codes are very similar, and we voluntarily build every {city.name} roof to HVHZ-level standards, designed to withstand 175+ mph wind speeds—equivalent to a strong Category 5 hurricane making direct landfall.</>
+                ) : (
+                  <>{city.name} is located in South Florida's High Velocity Hurricane Zone (HVHZ), where building codes mandate the most stringent wind resistance standards in the United States. Every roof installation in {city.name} must withstand 175+ mph wind speeds—equivalent to a strong Category 5 hurricane making direct landfall. Standard roofing techniques acceptable in other states fail inspection in {city.name}.</>
+                )}
               </p>
 
               <p className="leading-relaxed">
@@ -261,7 +258,7 @@ export default function CityMoneyPage({ city }: CityMoneyPageProps) {
                   {/* Mid-Page Phone CTA */}
                   <div className="bg-gray-900 rounded-xl p-6 mt-6 not-prose text-center">
                     <p className="text-white font-semibold text-lg mb-1">Ready to talk to a local Boca Raton roofer?</p>
-                    <p className="text-gray-400 text-sm mb-4">Free inspection — no obligation. We answer 24/7.</p>
+                    <p className="text-gray-400 text-sm mb-4">Free inspection — no obligation. A live person answers every call, scheduling guaranteed within 24 hours.</p>
                     <a href="tel:754-227-5605" className="inline-flex items-center gap-3 bg-[#C5A572] text-white px-8 py-4 rounded-lg text-xl font-bold hover:bg-[#B08D5B] transition-colors">
                       <Phone className="w-6 h-6" />
                       (754) 227-5605
@@ -290,12 +287,12 @@ export default function CityMoneyPage({ city }: CityMoneyPageProps) {
                 <div className="bg-gray-50 p-6 rounded-lg">
                   <h4 className="font-bold text-lg text-gray-900 mb-3 flex items-center gap-2">
                     <CheckCircle className="w-5 h-5 text-red-600" />
-                    Emergency Repairs
+                    Leak and Storm-Damage Repairs
                   </h4>
                   <p className="text-gray-700">
-                    24/7 emergency {city.slug === 'boca-raton' ? (
-                      <Link to="/roof-repair/boca-raton" className="text-red-600 hover:text-red-700 underline font-semibold">roof repair</Link>
-                    ) : 'roof repair'} service for {city.name}. Active leaks, storm damage, missing shingles, and emergency tarping with scheduling guaranteed within 24 hours.
+                    {city.slug === 'boca-raton' ? (
+                      <Link to="/roof-repair/boca-raton" className="text-red-600 hover:text-red-700 underline font-semibold">Roof repair</Link>
+                    ) : 'Roof repair'} service for {city.name}. Active leaks, storm damage, and missing shingles, with scheduling guaranteed within 24 hours.
                   </p>
                 </div>
 
@@ -379,7 +376,7 @@ export default function CityMoneyPage({ city }: CityMoneyPageProps) {
               <div className="flex justify-center mb-3">
                 <Clock className="w-12 h-12 text-[#C5A572]" />
               </div>
-              <h3 className="font-bold text-gray-900 mb-2">24/7 Emergency</h3>
+              <h3 className="font-bold text-gray-900 mb-2">Live Person Answers</h3>
               <p className="text-sm text-gray-400">Scheduling Within 24 Hours</p>
             </div>
             <div>

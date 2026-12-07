@@ -101,7 +101,7 @@ export default function FourPointInspectionRoofLakeWorthBeachPage() {
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Why Choose All Phase for a Lake Worth Beach 4-Point Roof Inspection</h2>
-            <p className="text-lg text-zinc-300">All Phase Construction USA provides free roof inspections across Lake Worth Beach and the rest of Palm Beach County. Our dated photo reports satisfy the roof section of most carrier 4-point requirements, and our project managers can walk you through the repair-vs-replace decision honestly. For the broader picture of the Florida insurance and inspection process, see our <Link to="/florida-roof-insurance-claims-guide" className="text-yellow-400 underline">Florida roof insurance claims guide</Link>.</p>
+            <p className="text-lg text-zinc-300">All Phase Construction USA provides free roof inspections across Lake Worth Beach and the rest of Palm Beach County. Our dated photo reports satisfy the roof section of most carrier 4-point requirements, and our project managers can walk you through the repair-vs-replace decision honestly.</p>
           </section>
 
           <section className="mb-16">

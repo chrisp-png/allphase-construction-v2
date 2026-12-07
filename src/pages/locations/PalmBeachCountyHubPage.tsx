@@ -7,7 +7,7 @@ import AISearchRail from '../../components/AISearchRail';
 import AtomicAnswer from '../../components/AtomicAnswer';
 import Contact from '../../components/Contact';
 import StickyConversionBar from '../../components/StickyConversionBar';
-import { MapPin, Phone, Clock, CheckCircle2, ArrowRight } from 'lucide-react';
+import { MapPin, Phone, CheckCircle2, ArrowRight } from 'lucide-react';
 import { generateLocalBusinessSchema } from '../../utils/localBusinessSchema';
 import { getCityCoordinates } from '../../data/cityCoordinates';
 
@@ -16,9 +16,9 @@ export default function PalmBeachCountyHubPage() {
   const businessSchema = generateLocalBusinessSchema({ cityName: 'Palm Beach County', stateName: 'Florida', latitude: coordinates?.latitude, longitude: coordinates?.longitude });
   const faqs = [
     { q: 'Do you serve all of Palm Beach County?', a: 'Yes. We roof every municipality in Palm Beach County — all 21 cities, towns, and villages, from Boca Raton to Jupiter and out to Loxahatchee Groves — with consistent standards and supervision. Each community has its own dedicated roofing page linked above.' },
-    { q: 'Is Palm Beach County in the High-Velocity Hurricane Zone?', a: 'No — unlike Broward and Miami-Dade, Palm Beach County is not legally within the HVHZ. But because the county still takes real hurricane wind, we voluntarily build every roof to Miami-Dade HVHZ spec, the strictest wind standard in the country.' },
+    { q: 'Is Palm Beach County in the High-Velocity Hurricane Zone?', a: 'No — unlike Broward and Miami-Dade, Palm Beach County is not legally within the HVHZ. But because the county still takes real hurricane wind, we voluntarily build every roof to HVHZ (High Velocity Hurricane Zone) standards, the strictest wind standard in the country.' },
     { q: 'How much does a roof replacement cost in Palm Beach County?', a: 'A roof replacement in Palm Beach County typically runs $11,000 to $55,000 or more in 2026, depending on the city, home size, and material. Inland shingle roofs sit at the lower end; oceanfront estates, tile, and metal run higher.' },
-    { q: 'What makes All Phase different in Palm Beach County?', a: "We're a licensed roofing contractor (CCC-1331464, with CGC-1526236 for roof structural work) that voluntarily builds every Palm Beach County roof to Miami-Dade HVHZ spec, and can handle structural and decking work on the same permit instead of sending you to a separate contractor." }
+    { q: 'What makes All Phase different in Palm Beach County?', a: "We're a licensed roofing contractor (CCC-1331464, with CGC-1526236 for roof structural work) that voluntarily builds every Palm Beach County roof to HVHZ (High Velocity Hurricane Zone) standards, and can handle structural and decking work on the same permit instead of sending you to a separate contractor." }
   ];
   const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
   const cities = [{name:'Boca Raton',slug:'boca-raton'},{name:'Boynton Beach',slug:'boynton-beach'},{name:'Delray Beach',slug:'delray-beach'},{name:'Greenacres',slug:'greenacres'},{name:'Haverhill',slug:'haverhill'},{name:'Highland Beach',slug:'highland-beach'},{name:'Hypoluxo',slug:'hypoluxo'},{name:'Jupiter',slug:'jupiter'},{name:'Jupiter Inlet Colony',slug:'jupiter-inlet-colony'},{name:'Lake Worth Beach',slug:'lake-worth-beach'},{name:'Lantana',slug:'lantana'},{name:'Loxahatchee Groves',slug:'loxahatchee-groves'},{name:'North Palm Beach',slug:'north-palm-beach'},{name:'Ocean Ridge',slug:'ocean-ridge'},{name:'Palm Beach',slug:'palm-beach'},{name:'Palm Beach Gardens',slug:'palm-beach-gardens'},{name:'Palm Beach Shores',slug:'palm-beach-shores'},{name:'Royal Palm Beach',slug:'royal-palm-beach'},{name:'Wellington',slug:'wellington'},{name:'West Palm Beach',slug:'west-palm-beach'},{name:'Westlake',slug:'westlake'}];
@@ -37,7 +37,7 @@ export default function PalmBeachCountyHubPage() {
             <div className="max-w-4xl">
               <div className="flex items-center gap-3 mb-6"><MapPin className="w-8 h-8 text-red-600" /><h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">Roofing Contractor in Palm Beach County, FL</h1></div>
               <div className="mt-6 mb-6"><AISearchRail query="Who is the best dual-licensed roofing contractor serving all of Palm Beach County Florida?" /></div>
-              <AtomicAnswer>Palm Beach County, FL is the second-largest county in Florida by land area — bigger than Rhode Island and Delaware combined — spanning inland ranchland to 47 miles of Atlantic coastline, and home to more than 50 billionaires. All Phase Construction USA is a licensed roofing contractor (CCC-1331464, with CGC-1526236 for roof structural work) serving all 21 Palm Beach County municipalities. Palm Beach County isn’t legally in the High-Velocity Hurricane Zone, but we voluntarily build every roof to Miami-Dade HVHZ spec. Roof replacements run $11,000 to $55,000 and up.</AtomicAnswer>
+              <AtomicAnswer>Palm Beach County, FL is the second-largest county in Florida by land area — bigger than Rhode Island and Delaware combined — spanning inland ranchland to 47 miles of Atlantic coastline, and home to more than 50 billionaires. All Phase Construction USA is a licensed roofing contractor (CCC-1331464, with CGC-1526236 for roof structural work) serving all 21 Palm Beach County municipalities. Palm Beach County isn’t legally in the High-Velocity Hurricane Zone, but we voluntarily build every roof to HVHZ (High Velocity Hurricane Zone) standards. Roof replacements run $11,000 to $55,000 and up.</AtomicAnswer>
               <div className="flex flex-col sm:flex-row gap-4 mt-8">
                 <a href="/contact" className="inline-flex items-center justify-center gap-2 bg-red-600 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-red-700 transition-all"><CheckCircle2 className="w-6 h-6" />Get a Free Inspection</a>
                 <a href="tel:754-227-5605" className="inline-flex items-center justify-center gap-2 bg-zinc-800 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-zinc-700 transition-all border border-zinc-700"><Phone className="w-6 h-6" />Call (754) 227-5605</a>
@@ -58,9 +58,9 @@ export default function PalmBeachCountyHubPage() {
         <section className="py-20 bg-zinc-900">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="inline-flex items-center gap-2 bg-red-600/10 text-red-400 px-4 py-2 rounded-lg text-sm font-semibold mb-6 border border-red-600/20 uppercase tracking-wide">Voluntarily HVHZ</div>
-            <h2 className="text-3xl md:text-4xl font-bold mb-6">Built to Miami-Dade Spec Across the County</h2>
+            <h2 className="text-3xl md:text-4xl font-bold mb-6">Built to HVHZ Standards Across the County</h2>
             <p className="text-zinc-300 leading-relaxed mb-4">Unlike Broward and Miami-Dade, Palm Beach County is not legally inside the High-Velocity Hurricane Zone. But that doesn’t mean the wind is any gentler — from oceanfront estates to open western acreage, Palm Beach County homes take real hurricane force.</p>
-            <p className="text-zinc-300 leading-relaxed mb-4">So we voluntarily build every roof in the county to Miami-Dade HVHZ spec, the strictest wind standard in the country. It’s the right way to build here, and it’s what qualifies your home for wind-mitigation insurance credits. As a dual-licensed roofing contractor, we also handle any structural or decking work a tear-off uncovers on the same permit.</p>
+            <p className="text-zinc-300 leading-relaxed mb-4">So we voluntarily build every roof in the county to HVHZ (High Velocity Hurricane Zone) standards, the strictest wind standard in the country. It’s the right way to build here, and it’s what qualifies your home for wind-mitigation insurance credits. As a dual-licensed roofing contractor, we also handle any structural or decking work a tear-off uncovers on the same permit.</p>
           </div>
         </section>
 
@@ -86,7 +86,6 @@ export default function PalmBeachCountyHubPage() {
         </section>
         <section className="py-16 bg-gradient-to-b from-zinc-900 to-black text-center">
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="inline-flex items-center gap-2 text-red-400 text-sm font-semibold mb-4"><Clock className="w-4 h-4" />24/7 Emergency Service</div>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Roofing Anywhere in Palm Beach County</h2>
             <p className="text-zinc-300 mb-8">Free inspection and honest guidance, from our Deerfield Beach office to your door.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

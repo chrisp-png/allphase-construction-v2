@@ -68,21 +68,20 @@ export default function HomePage() {
             <div className="hidden sm:block w-px h-5 bg-red-400/50" />
             <div className="flex items-center gap-2">
               <Clock className="w-5 h-5 text-white/90" />
-              <span className="font-bold">Since 2005</span>
+              <span className="font-bold">Founded 2005</span>
             </div>
           </div>
         </div>
       </section>
 
-      {/* PR-69: 24/7 availability block — matches GBP/GLSA wording exactly
+      {/* PR-69: availability block — matches GBP/GLSA wording exactly
           for NAP+hours consistency (a real local SEO signal Google checks). */}
       <section className="bg-[#0a0a0a] border-b border-gray-800/50 py-6">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-start gap-4 justify-center text-center sm:text-left">
             <Clock className="w-6 h-6 text-red-500 flex-shrink-0 mt-1 hidden sm:block" />
             <div>
-              <p className="text-white font-bold text-lg sm:text-xl">Talk to a real person 24/7.</p>
-              <p className="text-gray-400 text-sm sm:text-base mt-1">A real All Phase team member answers any hour, any day.</p>
+              <p className="text-white font-bold text-lg sm:text-xl">A live person answers every call, scheduling guaranteed within 24 hours.</p>
             </div>
           </div>
         </div>
@@ -99,13 +98,6 @@ export default function HomePage() {
               </div>
               <p className="text-gray-300 text-sm italic mb-3">"Professional from start to finish. Chris and his team replaced our entire tile roof in 3 days. No surprises, no hidden costs."</p>
               <p className="text-gray-400 text-xs font-semibold">— Deerfield Beach Homeowner</p>
-            </div>
-            <div className="bg-gray-900/50 border border-gray-800 rounded-xl p-5">
-              <div className="flex justify-center mb-2">
-                {[...Array(5)].map((_, i) => <Star key={i} className="w-4 h-4 text-yellow-400 fill-yellow-400" />)}
-              </div>
-              <p className="text-gray-300 text-sm italic mb-3">"After the hurricane, they were the only company that gave us a straight answer. Dual-licensed made all the difference for our insurance."</p>
-              <p className="text-gray-400 text-xs font-semibold">— Fort Lauderdale Homeowner</p>
             </div>
             <div className="bg-gray-900/50 border border-gray-800 rounded-xl p-5">
               <div className="flex justify-center mb-2">
@@ -294,7 +286,7 @@ export default function HomePage() {
                 {/* Row 3 */}
                 <div className="p-6 border-b border-gray-700">
                   <p className="text-gray-200 leading-relaxed">
-                    <span className="font-semibold text-white">Elite Manufacturer Certifications</span> (Carlisle, <a href={EXTERNAL_LINKS.GAF_PROFILE} target="_blank" rel="noopener noreferrer" className="text-red-400 hover:text-red-300 underline">GAF Gold</a>, CertainTeed, TAMKO, IB Roof Systems, and more)
+                    <span className="font-semibold text-white">Elite Manufacturer Certifications</span> (Carlisle, <a href={EXTERNAL_LINKS.GAF_PROFILE} target="_blank" rel="noopener noreferrer" className="text-red-400 hover:text-red-300 underline">GAF Certified Contractor</a>, CertainTeed, TAMKO, IB Roof Systems, and more)
                   </p>
                 </div>
                 <div className="p-6 border-b border-gray-700 md:border-l border-l-gray-700 bg-gray-900/30">
@@ -342,7 +334,7 @@ export default function HomePage() {
 
             <div className="space-y-4 text-gray-300 leading-relaxed mb-10">
               <p>
-                From full roof replacements to emergency leak repairs, our team handles every phase of your roofing project—residential and commercial. You can find a list of our roofing services and products, including custom-fabricated accessories that enhance installation, waterproofing, and aesthetics. We pay close attention to details, ensuring precise fitting and tailored solutions for every client.
+                From full roof replacements to leak repairs, our team handles every phase of your roofing project—residential and commercial. You can find a list of our roofing services and products, including custom-fabricated accessories that enhance installation, waterproofing, and aesthetics. We pay close attention to details, ensuring precise fitting and tailored solutions for every client.
               </p>
 
               <p>
@@ -381,7 +373,7 @@ export default function HomePage() {
                   Storm Damage Restoration
                 </h3>
                 <p className="text-gray-300 leading-relaxed mb-3">
-                  After a hurricane or severe weather event, we provide full damage assessments, insurance documentation, and restoration—from tarping to final inspection.
+                  After a hurricane or severe weather event, we provide full damage assessments and restoration—from tarping to final inspection.
                 </p>
                 <p className="text-sm text-gray-400 leading-relaxed italic">
                   It is important to note that failure to pull permits and skipping inspections are common legal issues faced by a roofing contractor. In such cases, contractors can face civil penalties and be required to pay restitution for failing to meet contractual obligations. For example, in the case of a well known roofing company, they faced significant legal consequences for non-compliance with permitting and inspection requirements.
@@ -511,7 +503,7 @@ export default function HomePage() {
                         Post-hurricane and severe weather
                       </td>
                       <td className="px-6 py-4 text-gray-300">
-                        Insurance coordination and full restoration under one contractor
+                        Damage assessment and full restoration under one contractor
                       </td>
                     </tr>
 
@@ -615,20 +607,6 @@ export default function HomePage() {
 
             {/* Testimonial Cards Grid */}
             <div className="grid md:grid-cols-2 gap-6 mb-8">
-              {/* Testimonial 1 */}
-              <div className="bg-gradient-to-br from-gray-900 to-black border border-gray-700 rounded-xl p-6 shadow-lg">
-                <div className="flex gap-1 mb-4">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-5 h-5 fill-yellow-400 text-yellow-400" />
-                  ))}
-                </div>
-                <p className="text-gray-300 text-base leading-relaxed mb-4 italic">
-                  "All Phase Construction replaced our entire roof after Hurricane Irma. From the initial inspection through the final walkthrough, every step was communicated clearly. The crew was professional, the job site was spotless every evening, and they handled our insurance paperwork seamlessly. I would recommend them to anyone in Broward County."
-                </p>
-                <p className="text-white font-semibold">— Robert M.</p>
-                <p className="text-gray-400 text-sm">Deerfield Beach</p>
-              </div>
-
               {/* Testimonial 2 */}
               <div className="bg-gradient-to-br from-gray-900 to-black border border-gray-700 rounded-xl p-6 shadow-lg">
                 <div className="flex gap-1 mb-4">
@@ -775,7 +753,7 @@ export default function HomePage() {
                         <span className="text-red-400 font-medium">No office, no roots, no accountability</span>
                       </td>
                       <td className="p-4 sm:p-5 text-gray-200">
-                        <span className="text-blue-400 font-semibold">Deerfield Beach HQ, 20+ years local, chamber member</span>
+                        <span className="text-blue-400 font-semibold">Deerfield Beach HQ, founded 2005, chamber member</span>
                       </td>
                     </tr>
 
@@ -786,7 +764,7 @@ export default function HomePage() {
                         <span className="text-red-400 font-medium">Pressures you to sign over your claim</span>
                       </td>
                       <td className="p-4 sm:p-5 text-gray-200">
-                        <span className="text-blue-400 font-semibold">Guides you transparently through the process</span>
+                        <span className="text-blue-400 font-semibold">Never asks you to sign over your claim</span>
                       </td>
                     </tr>
 
@@ -855,10 +833,6 @@ export default function HomePage() {
                     <Shield className="w-4 h-4 text-red-500" />
                     <span className="text-white font-semibold">Dual-Licensed</span>
                     <span className="text-gray-300 sm:text-gray-400 text-xs">(CCC/CGC)</span>
-                  </div>
-                  <div className="flex items-center gap-1.5 text-gray-200">
-                    <Clock className="w-4 h-4 text-red-500" />
-                    <span className="text-white font-semibold">Answered 24/7</span>
                   </div>
                 </div>
               </div>

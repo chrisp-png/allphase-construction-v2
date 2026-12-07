@@ -82,7 +82,7 @@ export default function TileRoofReplacementWellingtonPage() {
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Wellington Tile Roof Pricing by Profile</h2>
-            <p className="text-lg text-zinc-300 mb-6">Tile pricing in Wellington varies more by profile and material than by brand. Concrete tile is the most common across the village's primary subdivisions, while clay barrel and Mediterranean profiles are required by deed restriction in several communities west of 441. Pricing below assumes a clean tear-off and full HVHZ scope on a single-story 22-square home.</p>
+            <p className="text-lg text-zinc-300 mb-6">Tile pricing in Wellington varies more by profile and material than by brand. Concrete tile is the most common across the village's primary subdivisions, while clay barrel and Mediterranean profiles are required by deed restriction in several communities west of 441. Pricing below assumes a clean tear-off and full HVHZ-level scope on a single-story 22-square home.</p>
             <div className="overflow-x-auto mb-6">
               <table className="w-full border-collapse bg-zinc-900 rounded-xl shadow-lg border border-zinc-800 overflow-hidden text-zinc-200">
                 <thead>
@@ -137,7 +137,7 @@ export default function TileRoofReplacementWellingtonPage() {
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Why Choose All Phase for a Wellington Tile Roof</h2>
-            <p className="text-lg text-zinc-300">All Phase Construction USA has installed concrete and clay tile across Wellington's largest equestrian and residential communities. Every quote includes the engineered load review, HOA submission, full HVHZ scope, NOA-approved attachment system, and the wind-mitigation report. For the full picture of your tile options, see our <Link to="/tile-roofing" className="text-yellow-400 underline">tile roofing service overview</Link>.</p>
+            <p className="text-lg text-zinc-300">All Phase Construction USA has installed concrete and clay tile across Wellington's largest equestrian and residential communities. Every quote includes the engineered load review, HOA submission, full HVHZ-level scope, NOA-approved attachment system, and the wind-mitigation report. For the full picture of your tile options, see our <Link to="/tile-roofing" className="text-yellow-400 underline">tile roofing service overview</Link>.</p>
           </section>
 
           <section className="mb-16">
@@ -154,7 +154,7 @@ export default function TileRoofReplacementWellingtonPage() {
 
           <section className="bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-2xl p-8 lg:p-12 text-center">
             <h2 className="text-3xl font-bold mb-4">Get Your Free Wellington Tile Roof Quote</h2>
-            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">An All Phase project manager will be on your roof within 48 hours and your fixed quote — including the HOA package and engineered review — will be in your inbox within 24 hours after that.</p>
+            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">A live person answers every call, and we guarantee scheduling within 24 hours. Your fixed quote includes the HOA package and engineered review.</p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link to="/contact" className="inline-flex items-center px-8 py-4 bg-yellow-500 text-white font-bold rounded-lg hover:bg-yellow-500 transition-colors text-lg">Schedule Free Inspection</Link>
               <a href="tel:+17542275605" className="inline-flex items-center px-8 py-4 border-2 border-white text-white font-bold rounded-lg hover:bg-zinc-900/10 transition-colors text-lg">Call (754) 227-5605</a>

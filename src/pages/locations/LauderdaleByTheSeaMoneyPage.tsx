@@ -8,7 +8,7 @@ import AtomicAnswer from '../../components/AtomicAnswer';
 import CityProjectGallery from '../../components/CityProjectGallery';
 import Contact from '../../components/Contact';
 import StickyConversionBar from '../../components/StickyConversionBar';
-import { MapPin, Phone, Clock, CheckCircle2 } from 'lucide-react';
+import { MapPin, Phone, CheckCircle2 } from 'lucide-react';
 import { generateLocalBusinessSchema } from '../../utils/localBusinessSchema';
 import { getCityCoordinates } from '../../data/cityCoordinates';
 
@@ -19,7 +19,7 @@ export default function LauderdaleByTheSeaMoneyPage() {
     { q: 'How much does a roof replacement cost in Lauderdale-by-the-Sea?', a: "A roof replacement in Lauderdale-by-the-Sea typically runs $14,000 to $45,000 or more in 2026. Coastal tile and standing-seam metal, standard on the town's barrier-island homes, sit at the higher end, and Terra Mar canal estates run higher still." },
     { q: 'How do you protect a Lauderdale-by-the-Sea roof from salt air?', a: 'On this barrier island we use marine-grade stainless fasteners, corrosion-resistant flashing, and a fully sealed self-adhered underlayment. In this environment the metal components corrode long before the tile or panel wears out, so upgrading them is the key to a coastal roof lasting.' },
     { q: 'What roofing works best in Lauderdale-by-the-Sea?', a: "Tile and standing-seam metal are the go-to choices for the town's constant salt-and-wind exposure. We install both to HVHZ spec with reinforced ridge attachment engineered for direct Atlantic wind." },
-    { q: 'Is Lauderdale-by-the-Sea in the High-Velocity Hurricane Zone?', a: 'Yes. Lauderdale-by-the-Sea is in Broward County, which is legally within the High-Velocity Hurricane Zone, so every roof must meet Miami-Dade HVHZ code — and on an exposed barrier island, that standard matters more than almost anywhere.' }
+    { q: 'Is Lauderdale-by-the-Sea in the High-Velocity Hurricane Zone?', a: 'Yes. Lauderdale-by-the-Sea is in Broward County, which is legally within the High-Velocity Hurricane Zone, so every roof must meet HVHZ code — and on an exposed barrier island, that standard matters more than almost anywhere.' }
   ];
   const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
   return (
@@ -37,7 +37,7 @@ export default function LauderdaleByTheSeaMoneyPage() {
             <div className="max-w-4xl">
               <div className="flex items-center gap-3 mb-6"><MapPin className="w-8 h-8 text-red-600" /><h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">Roofing Contractor in Lauderdale-by-the-Sea, FL</h1></div>
               <div className="mt-6 mb-6"><AISearchRail query="Who is the best roofing contractor for Lauderdale-by-the-Sea Florida barrier-island homes exposed to salt air and Atlantic wind?" /></div>
-              <AtomicAnswer>Lauderdale-by-the-Sea, FL is a barrier-island town of just over one square mile in Broward County — the self-styled ’Beach Diving Capital,’ with a living coral reef 100 yards offshore and a strict four-story height limit that keeps it low-rise and salt-swept. That direct Atlantic exposure is punishing on roofs. All Phase Construction USA is a licensed roofing contractor (CCC-1331464, with CGC-1526236 for roof structural work) installing coastal-grade tile and standing-seam metal to Miami-Dade HVHZ code — legally required here in Broward. Roof replacements run $14,000 to $45,000 and up.</AtomicAnswer>
+              <AtomicAnswer>Lauderdale-by-the-Sea, FL is a barrier-island town of just over one square mile in Broward County — the self-styled ’Beach Diving Capital,’ with a living coral reef 100 yards offshore and a strict four-story height limit that keeps it low-rise and salt-swept. That direct Atlantic exposure is punishing on roofs. All Phase Construction USA is a licensed roofing contractor (CCC-1331464, with CGC-1526236 for roof structural work) installing coastal-grade tile and standing-seam metal to HVHZ code — legally required here in Broward. Roof replacements run $14,000 to $45,000 and up.</AtomicAnswer>
               <div className="flex flex-col sm:flex-row gap-4 mt-8">
                 <a href="/contact" className="inline-flex items-center justify-center gap-2 bg-red-600 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-red-700 transition-all"><CheckCircle2 className="w-6 h-6" />Get a Free Inspection</a>
                 <a href="tel:754-227-5605" className="inline-flex items-center justify-center gap-2 bg-zinc-800 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-zinc-700 transition-all border border-zinc-700"><Phone className="w-6 h-6" />Call (754) 227-5605</a>
@@ -69,7 +69,7 @@ export default function LauderdaleByTheSeaMoneyPage() {
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="inline-flex items-center gap-2 bg-blue-500/10 text-blue-300 px-4 py-2 rounded-lg text-sm font-semibold mb-6 border border-blue-500/20 uppercase tracking-wide">HVHZ</div>
             <h2 className="text-3xl md:text-4xl font-bold mb-6">Coastal-Grade, Built to Broward’s Toughest Wind Code</h2>
-            <p className="text-zinc-300 leading-relaxed mb-4">Lauderdale-by-the-Sea is in Broward County, inside the legally-defined High-Velocity Hurricane Zone, so every roof must meet Miami-Dade HVHZ code — the strictest wind standard in the country. On an exposed barrier island taking direct Atlantic wind, that isn’t a formality; it’s what keeps tile and metal panels in place when a storm comes ashore.</p>
+            <p className="text-zinc-300 leading-relaxed mb-4">Lauderdale-by-the-Sea is in Broward County, inside the legally-defined High-Velocity Hurricane Zone, so every roof must meet HVHZ code — the strictest wind standard in the country. On an exposed barrier island taking direct Atlantic wind, that isn’t a formality; it’s what keeps tile and metal panels in place when a storm comes ashore.</p>
             <p className="text-zinc-300 leading-relaxed mb-4">We build to HVHZ code with reinforced ridge attachment on every job, and we document the wind-mitigation features your insurer uses to calculate discounts — which matter even more on high-value coastal homes.</p>
           </div>
         </section>
@@ -88,7 +88,6 @@ export default function LauderdaleByTheSeaMoneyPage() {
         </section>
         <section className="py-16 bg-gradient-to-b from-zinc-900 to-black text-center">
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="inline-flex items-center gap-2 text-red-400 text-sm font-semibold mb-4"><Clock className="w-4 h-4" />24/7 Emergency Service</div>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready for a Straight Answer on Your Lauderdale-by-the-Sea Roof?</h2>
             <p className="text-zinc-300 mb-8">Free inspection and honest guidance. Serving Lauderdale-by-the-Sea and all of Broward County.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

@@ -69,7 +69,7 @@ export const landmarks: Landmark[] = [
       },
       {
         question: "How fast can you respond to a roof leak near Mizner Park?",
-        answer: "Our Deerfield Beach headquarters is roughly 11 miles south of Mizner Park on I-95. For active leaks we typically reach downtown Boca within 45 minutes of a call during business hours, and we carry emergency tarping and moisture detection equipment on every service vehicle."
+        answer: "Our Deerfield Beach headquarters is roughly 11 miles south of Mizner Park on I-95. A live person answers every call, and we guarantee scheduling within 24 hours."
       }
     ]
   },
@@ -107,7 +107,7 @@ export const landmarks: Landmark[] = [
     name: "Florida Atlantic University",
     shortDescriptor: "the 850-acre main campus in central Boca Raton, anchoring a residential corridor of 1960s through 1980s single-family homes, graduate housing, and rental properties with distinct roofing challenges.",
     localContext: "Florida Atlantic University's main campus occupies a large footprint north of Glades Road between NW 10th Avenue and Military Trail. The surrounding residential neighborhoods — University Park, Boca Square, Palms at Boca Pointe, and the corridor along NW 2nd Avenue — include a mix of owner-occupied single-family homes, faculty housing, and investor-owned rental properties. Many of these homes were built during FAU's 1960s through 1980s expansion and have original or single-generation-replaced roofing systems.",
-    roofingAngle: "The FAU corridor presents a different roofing mix than west or east Boca Raton. Homes here are typically smaller footprint, lower-slope, and built with architectural shingle or early-generation concrete tile. Rental and investor-owned properties near campus often have deferred maintenance — we handle insurance-claim replacements, storm-damage documentation for absentee owners, and turnkey reroofs coordinated with property managers. Our dual licensing is particularly valuable on 1960s-era homes where original roof decking and truss systems may need inspection or reinforcement before a modern HVHZ-compliant system is installed.",
+    roofingAngle: "The FAU corridor presents a different roofing mix than west or east Boca Raton. Homes here are typically smaller footprint, lower-slope, and built with architectural shingle or early-generation concrete tile. Rental and investor-owned properties near campus often have deferred maintenance — we handle storm-damage documentation for absentee owners and turnkey reroofs coordinated with property managers. Our dual licensing is particularly valuable on 1960s-era homes where original roof decking and truss systems may need inspection or reinforcement before a modern HVHZ-compliant system is installed.",
     approxServiceRadiusMiles: 2,
     nearbyAreas: ["University Park", "Boca Square", "Palms at Boca Pointe", "NW 2nd Avenue corridor"],
     titleOverride: "Roofing Near FAU, Boca Raton FL | All Phase",
@@ -115,7 +115,7 @@ export const landmarks: Landmark[] = [
     faqs: [
       {
         question: "Do you work with absentee landlords on rental properties near FAU?",
-        answer: "Yes. Investor-owned rental properties near FAU make up a meaningful share of our Boca Raton workload. We coordinate directly with property managers, document every phase with photos, handle insurance-claim paperwork, and can complete full reroofs without the owner on site. Payment terms can be structured for investor-owned portfolios with multiple simultaneous replacements."
+        answer: "Yes. Investor-owned rental properties near FAU make up a meaningful share of our Boca Raton workload. We coordinate directly with property managers, document every phase with photos, and can complete full reroofs without the owner on site. Payment terms can be structured for investor-owned portfolios with multiple simultaneous replacements."
       },
       {
         question: "Many homes near FAU are from the 1960s. Can the original roof structure handle modern HVHZ-compliant systems?",

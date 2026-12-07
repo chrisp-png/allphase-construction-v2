@@ -58,9 +58,9 @@ In Florida, anyone performing roofing work over $1,000 must hold either:
 
 ---
 
-## Step 2: Confirm HVHZ Certification for Broward and Palm Beach Counties
+## Step 2: Confirm HVHZ Experience for Broward County
 
-South Florida is unique: **most of Broward and Palm Beach Counties are designated High Velocity Hurricane Zones (HVHZ)**.
+South Florida is unique: **Broward County is designated a High Velocity Hurricane Zone (HVHZ)**. Palm Beach County is not in the HVHZ, but its codes are very similar.
 
 This means roofing installations must meet stricter standards than the rest of Florida — and most of the United States.
 
@@ -73,7 +73,7 @@ HVHZ requirements include:
 - **Strict permitting and inspection** — More rigorous than standard code
 - **Product approvals** — Materials must be FL-approved for HVHZ use
 
-**If your contractor doesn't understand HVHZ requirements, they're not qualified to work in Broward or Palm Beach County.**
+**If your contractor doesn't understand HVHZ requirements, they're not qualified to work in Broward County.**
 
 ### How to Verify HVHZ Experience
 
@@ -342,7 +342,7 @@ When you work with All Phase Construction USA, here's what you get:
 
 ✓ **Permanent local office** — 590 Goolsby Blvd, Deerfield Beach, FL 33442
 
-✓ **20+ years in business** — Established in 2002, not a storm chaser
+✓ **Founded December 2005** — not a storm chaser
 
 ✓ **Manufacturer certifications** — TAMKO Platinum Pro, FRSA member
 
@@ -364,7 +364,7 @@ Before you sign a contract, ask these questions:
 
 1. **"What's your Florida contractor license number?"** — Verify on DBPR.gov
 2. **"Can you provide proof of insurance?"** — Get a Certificate of Insurance
-3. **"Have you completed roofs in HVHZ areas?"** — Critical for Broward/Palm Beach
+3. **"Have you completed roofs in HVHZ areas?"** — Critical for Broward County
 4. **"Will you pull permits?"** — The answer must be yes
 5. **"What's your payment schedule?"** — Should not be 100% upfront
 6. **"Can you provide local references?"** — Call them
@@ -460,7 +460,7 @@ Visit DBPR.gov (Florida Department of Business and Professional Regulation) and 
 
 ### What is HVHZ certification and why does it matter in South Florida?
 
-HVHZ stands for High Velocity Hurricane Zone, a designation that covers most of Broward and Palm Beach Counties. HVHZ requires stricter roofing standards including enhanced fastening methods, impact-resistant materials, and rigorous inspections. Contractors working in HVHZ areas must understand these requirements — if they don't, they're not qualified to work on your roof. Always ask contractors about their HVHZ experience and request references from projects in your county.
+HVHZ stands for High Velocity Hurricane Zone, a designation that covers Broward County. Palm Beach County is not in the HVHZ, but its codes are very similar. HVHZ requires stricter roofing standards including enhanced fastening methods, impact-resistant materials, and rigorous inspections. Contractors working in HVHZ areas must understand these requirements — if they don't, they're not qualified to work on your roof. Always ask contractors about their HVHZ experience and request references from projects in your county.
 
 ### How much should I pay upfront for a new roof in Florida?
 
@@ -499,7 +499,7 @@ Hiring a roofing contractor in South Florida requires more diligence than most h
 
 **Do this homework upfront and you'll avoid the costly mistakes that plague South Florida homeowners every storm season.**
 
-At All Phase Construction USA, we make this easy: we're licensed (CCC-1331464 & CGC-1526236), insured, locally established since 2005, and ready to provide references. We pull permits, employ trained crews, and stand behind our work.
+At All Phase Construction USA, we make this easy: we're licensed (CCC-1331464 & CGC-1526236) and insured, founded in 2005, and ready to provide references. We pull permits, employ trained crews, and stand behind our work.
 
 **Your roof is too important to trust to anyone less.**
 

@@ -13,7 +13,7 @@ export default function RoofReplacementCostFloridaPage() {
     },
     {
       q: 'Why are roofing costs higher in South Florida than other parts of the state?',
-      a: 'South Florida falls within the HVHZ, which requires Miami-Dade NOA-approved materials, engineered installation calculations, enhanced underlayment, and additional inspections. These requirements add $2,000–$5,000 or more to the cost compared to the same roof installed outside the HVHZ. Permit fees also tend to be higher in Broward and Palm Beach counties.'
+      a: 'Broward County falls within the HVHZ (Palm Beach County is not in the HVHZ, but its codes are very similar), which requires Miami-Dade NOA-approved materials, engineered installation calculations, enhanced underlayment, and additional inspections. These requirements add $2,000–$5,000 or more to the cost compared to the same roof installed outside the HVHZ. Permit fees also tend to be higher in Broward and Palm Beach counties.'
     },
     {
       q: 'What factors affect the cost of a roof replacement in Florida?',

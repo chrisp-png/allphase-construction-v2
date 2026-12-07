@@ -29,7 +29,7 @@ export default function FlatRoofTpoVsPvcWestPalmBeachPage() {
   const faqs = [
     { q: 'TPO or PVC for a West Palm Beach flat roof?', a: 'For most West Palm Beach residential flat sections and condo amenity decks, TPO offers the best value at $8 to $11 per square foot installed. PVC at $10 to $14 per square foot is the right call when the roof carries restaurant exhaust, frequent grease or chemical exposure, or has chronic ponding water — PVC handles all three significantly better than TPO. Both systems are HVHZ-approved and both use hot-air welded seams.' },
     { q: 'How long does a TPO or PVC roof last in West Palm Beach?', a: 'A properly installed TPO roof in West Palm Beach lasts 18 to 25 years before the membrane begins to chalk and lose flexibility. PVC typically lasts 25 to 30 years thanks to a more stable plasticizer chemistry. Both systems will reach the upper end of those ranges only if the seams are hot-air welded, the cover board is included, and the drains are kept clear.' },
-    { q: 'Can I install a flat roof over my existing flat roof in West Palm Beach?', a: 'In most cases no. Florida code allows up to two roof system layers, but HVHZ requires the deck to be inspected and re-fastened, and most flat roofs already carry insulation that has absorbed moisture by the end of their service life. A full tear-off down to the deck is almost always the right call for a West Palm Beach flat roof replacement.' },
+    { q: 'Can I install a flat roof over my existing flat roof in West Palm Beach?', a: 'In most cases no. Florida code allows up to two roof system layers, but code requires the deck to be inspected and re-fastened, and most flat roofs already carry insulation that has absorbed moisture by the end of their service life. A full tear-off down to the deck is almost always the right call for a West Palm Beach flat roof replacement.' },
     { q: 'What does a flat roof replacement cost in West Palm Beach in 2026?', a: 'A typical 2,000 square foot residential flat roof in West Palm Beach runs $16,000 to $22,000 in TPO and $20,000 to $28,000 in PVC, including tear-off, insulation, cover board, membrane, and permit. Roofs with multiple skylight curbs, AC stands, and complex parapet flashing push toward the upper end of each range.' },
   ];
   const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
@@ -123,8 +123,8 @@ export default function FlatRoofTpoVsPvcWestPalmBeachPage() {
           </section>
 
           <section className="mb-16">
-            <h2 className="text-3xl font-bold text-white mb-6">HVHZ Code on Single-Ply Roofs</h2>
-            <p className="text-lg text-zinc-300">Palm Beach County is part of the High Velocity Hurricane Zone, and single-ply membrane systems must hold a current Florida Product Approval (NOA) covering the specific deck, insulation, cover board, membrane, and fastener pattern. The NOA dictates fastener spacing (typically 12 inches on center in the field, 6 inches at perimeter and corners), the cover board requirement, and the seam-welding procedure. Adhesive-only seams are not permitted in HVHZ — every TPO and PVC seam must be hot-air welded with a robotic welder or hand welder set to the manufacturer-specified temperature.</p>
+            <h2 className="text-3xl font-bold text-white mb-6">Wind Code on Single-Ply Roofs</h2>
+            <p className="text-lg text-zinc-300">Palm Beach County is not in the High Velocity Hurricane Zone, but its codes are very similar, and single-ply membrane systems must hold a current Florida Product Approval (NOA) covering the specific deck, insulation, cover board, membrane, and fastener pattern. The NOA dictates fastener spacing (typically 12 inches on center in the field, 6 inches at perimeter and corners), the cover board requirement, and the seam-welding procedure. Adhesive-only seams are not permitted in HVHZ — every TPO and PVC seam must be hot-air welded with a robotic welder or hand welder set to the manufacturer-specified temperature.</p>
           </section>
 
           <section className="mb-16">
@@ -134,7 +134,7 @@ export default function FlatRoofTpoVsPvcWestPalmBeachPage() {
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Why Choose All Phase for a West Palm Beach Flat Roof</h2>
-            <p className="text-lg text-zinc-300">All Phase Construction USA installs both TPO and PVC single-ply systems across West Palm Beach, Palm Beach Gardens, Lake Worth Beach, and the rest of Palm Beach County. Every quote includes the full HVHZ scope, the cover board, hot-air welded seams, and the manufacturer warranty registration. For the full picture of your flat roof options, see our <Link to="/flat-roofing" className="text-yellow-400 underline">flat roofing service overview</Link>.</p>
+            <p className="text-lg text-zinc-300">All Phase Construction USA installs both TPO and PVC single-ply systems across West Palm Beach, Palm Beach Gardens, Lake Worth Beach, and the rest of Palm Beach County. Every quote includes the full HVHZ-level scope, the cover board, hot-air welded seams, and the manufacturer warranty registration. For the full picture of your flat roof options, see our <Link to="/flat-roofing" className="text-yellow-400 underline">flat roofing service overview</Link>.</p>
           </section>
 
           <section className="mb-16">
@@ -151,7 +151,7 @@ export default function FlatRoofTpoVsPvcWestPalmBeachPage() {
 
           <section className="bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-2xl p-8 lg:p-12 text-center">
             <h2 className="text-3xl font-bold mb-4">Get Your Free West Palm Beach Flat Roof Quote</h2>
-            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">An All Phase project manager will be on your roof within 48 hours and your fixed TPO or PVC quote will be in your inbox within 24 hours after that.</p>
+            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">A live person answers every call, and we guarantee scheduling within 24 hours.</p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link to="/contact" className="inline-flex items-center px-8 py-4 bg-yellow-500 text-white font-bold rounded-lg hover:bg-yellow-500 transition-colors text-lg">Schedule Free Inspection</Link>
               <a href="tel:+17542275605" className="inline-flex items-center px-8 py-4 border-2 border-white text-white font-bold rounded-lg hover:bg-zinc-900/10 transition-colors text-lg">Call (754) 227-5605</a>

@@ -91,7 +91,7 @@ export default function WindMitigationInspectionPalmBeachGardensPage() {
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Why Choose All Phase for a Palm Beach Gardens Wind Mitigation Inspection</h2>
-            <p className="text-lg text-zinc-300">All Phase Construction USA performs wind mitigation inspections across Palm Beach Gardens, Jupiter, and the rest of north Palm Beach County under our Florida contractor license. Every inspection produces the official OIR-B1-1802 form ready to submit to your carrier. After any roof replacement, the wind mitigation inspection comes free with the job. For the broader picture of the Florida claim and inspection process, see our <Link to="/florida-roof-insurance-claims-guide" className="text-yellow-400 underline">Florida roof insurance claims guide</Link>.</p>
+            <p className="text-lg text-zinc-300">All Phase Construction USA performs wind mitigation inspections across Palm Beach Gardens, Jupiter, and the rest of north Palm Beach County under our Florida contractor license. Every inspection produces the official OIR-B1-1802 form ready to submit to your carrier. After any roof replacement, the wind mitigation inspection comes free with the job.</p>
           </section>
 
           <section className="mb-16">

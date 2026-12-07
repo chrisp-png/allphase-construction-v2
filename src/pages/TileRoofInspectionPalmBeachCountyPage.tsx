@@ -173,7 +173,7 @@ export default function TileRoofInspectionPalmBeachCountyPage() {
                 <div>
                   <h3 className="text-2xl font-bold mb-4 text-white">Tile Adhesion and Fastening Systems</h3>
                   <p className="text-zinc-300 leading-relaxed">
-                    Florida Building Code mandates mechanical fastening for concrete and clay tile in High Velocity Hurricane Zones, which includes the entirety of Palm Beach County's coastal municipalities. However, older installations may rely solely on foam adhesive, and even properly fastened systems incorporate foam as supplemental attachment. Foam adhesives degrade over time through thermal exposure and moisture infiltration, losing bond strength and allowing tile movement under wind load. Mechanical fasteners may corrode in coastal environments, back out from thermal cycling, or pull through deteriorated deck substrate. These concealed failures are not apparent without systematic inspection involving selective tile removal.
+                    Florida Building Code mandates mechanical fastening for concrete and clay tile in High Velocity Hurricane Zones; Palm Beach County is not in the HVHZ, but its codes are very similar. However, older installations may rely solely on foam adhesive, and even properly fastened systems incorporate foam as supplemental attachment. Foam adhesives degrade over time through thermal exposure and moisture infiltration, losing bond strength and allowing tile movement under wind load. Mechanical fasteners may corrode in coastal environments, back out from thermal cycling, or pull through deteriorated deck substrate. These concealed failures are not apparent without systematic inspection involving selective tile removal.
                   </p>
                 </div>
               </div>
@@ -197,7 +197,7 @@ export default function TileRoofInspectionPalmBeachCountyPage() {
                 <div>
                   <h3 className="text-2xl font-bold mb-4 text-white">Coastal Wind Exposure and Uplift</h3>
                   <p className="text-zinc-300 leading-relaxed">
-                    Coastal locations throughout Palm Beach County experience sustained exposure to onshore wind patterns and periodic tropical weather systems. Tile roofs must resist design wind loads exceeding 170 mph in HVHZ zones, with elevated pressures in coastal exposure categories. Attachment methods that perform adequately under normal conditions may fail catastrophically during hurricane-force wind events. Fastener spacing, foam coverage patterns, and batten attachment all affect uplift resistance. Professional inspection evaluates attachment integrity and identifies deficiencies that elevate failure risk during severe weather exposure.
+                    Coastal locations throughout Palm Beach County experience sustained exposure to onshore wind patterns and periodic tropical weather systems. Tile roofs in HVHZ zones must resist design wind loads exceeding 170 mph, and Palm Beach County's codes are very similar, with elevated pressures in coastal exposure categories. Attachment methods that perform adequately under normal conditions may fail catastrophically during hurricane-force wind events. Fastener spacing, foam coverage patterns, and batten attachment all affect uplift resistance. Professional inspection evaluates attachment integrity and identifies deficiencies that elevate failure risk during severe weather exposure.
                   </p>
                 </div>
               </div>
@@ -308,7 +308,7 @@ export default function TileRoofInspectionPalmBeachCountyPage() {
                 <div>
                   <h3 className="text-xl font-bold mb-3 text-white">Florida Building Code and HVHZ Considerations</h3>
                   <p className="text-zinc-300 leading-relaxed">
-                    Documentation of existing installation methods relative to current code requirements and High Velocity Hurricane Zone provisions applicable in coastal Palm Beach County.
+                    Documentation of existing installation methods relative to current code requirements and HVHZ-level provisions (Palm Beach County is not in the HVHZ, but its codes are very similar).
                   </p>
                 </div>
               </div>
@@ -320,7 +320,7 @@ export default function TileRoofInspectionPalmBeachCountyPage() {
                 <div>
                   <h3 className="text-xl font-bold mb-3 text-white">Photographic Documentation</h3>
                   <p className="text-zinc-300 leading-relaxed">
-                    Comprehensive photographic record of findings, deficiencies, and conditions for insurance claims, real estate transactions, or engineering review.
+                    Comprehensive photographic record of findings, deficiencies, and conditions for insurance, real estate transactions, or engineering review.
                   </p>
                 </div>
               </div>
@@ -356,7 +356,7 @@ export default function TileRoofInspectionPalmBeachCountyPage() {
               <div>
                 <h3 className="text-xl font-bold text-white mb-2">Storm or Coastal Wind Exposure</h3>
                 <p className="text-zinc-300 leading-relaxed">
-                  Post-storm evaluation documents wind damage, tile displacement, and attachment failures for insurance claims. Coastal properties should obtain periodic inspections to verify attachment integrity given sustained wind exposure and salt air corrosion effects.
+                  Post-storm evaluation documents wind damage, tile displacement, and attachment failures with photos. Coastal properties should obtain periodic inspections to verify attachment integrity given sustained wind exposure and salt air corrosion effects.
                 </p>
               </div>
             </li>
@@ -491,7 +491,7 @@ export default function TileRoofInspectionPalmBeachCountyPage() {
             </p>
 
             <p>
-              All Phase Construction USA holds both Roofing Contractor (CCC-1331464) and General Contractor (CGC-1526236) licenses. Our tile roof inspections are performed by personnel with direct installation experience in tile roofing systems, familiarity with HVHZ requirements applicable throughout coastal Palm Beach County, and the statutory authorization to provide insurance certification under Florida Statute 627.7011(5). For properties requiring insurance-compliant certification for Citizens Property Insurance or private carriers, our <Link to="/insurance-roof-inspection/" className="text-red-500 hover:text-red-400 underline transition-colors">Insurance Roof Inspection & Certification Services</Link> provide carrier-accepted documentation and remaining useful life attestation.
+              All Phase Construction USA holds both Roofing Contractor (CCC-1331464) and General Contractor (CGC-1526236) licenses. Our tile roof inspections are performed by personnel with direct installation experience in tile roofing systems, familiarity with HVHZ-level requirements (Palm Beach County is not in the HVHZ, but its codes are very similar), and the statutory authorization to provide insurance certification under Florida Statute 627.7011(5). For properties requiring insurance-compliant certification for Citizens Property Insurance or private carriers, our <Link to="/insurance-roof-inspection/" className="text-red-500 hover:text-red-400 underline transition-colors">Insurance Roof Inspection & Certification Services</Link> provide carrier-accepted documentation and remaining useful life attestation.
             </p>
           </div>
         </div>
@@ -604,7 +604,7 @@ export default function TileRoofInspectionPalmBeachCountyPage() {
             </div>
             <div className="flex items-center gap-2">
               <CheckCircle2 className="w-5 h-5 text-red-600" />
-              <span>Coastal HVHZ Expertise</span>
+              <span>Coastal HVHZ-Level Expertise</span>
             </div>
             <div className="flex items-center gap-2">
               <CheckCircle2 className="w-5 h-5 text-red-600" />

@@ -38,8 +38,8 @@ export default function DavieRoofRepairPage() {
       answer: "We prepare documentation packages including photos, roof system details, and material specifications for HOA submittal. Coordination and scheduling support is provided where required."
     },
     {
-      question: "Will a roof repair affect my insurance claim?",
-      answer: "Coverage decisions are made by the insurer. Our documentation can support claim discussions by clearly separating observed damage from wear patterns, though we do not provide insurance advice or guarantees."
+      question: "Do you help with insurance claims?",
+      answer: "We don't handle insurance claims, and coverage decisions are made by your insurer. Our inspection gives you a written report with photos of your roof's condition."
     }
   ];
 
@@ -419,7 +419,7 @@ export default function DavieRoofRepairPage() {
               HOA and Insurance Coordination
             </h2>
             <p className="text-lg text-zinc-300 mb-10 leading-relaxed">
-              Davie includes numerous homeowner associations with specific architectural standards and approval processes for roof repairs. All Phase Construction USA coordinates documentation, scope clarity, and material specifications to support HOA compliance. When repairs involve insurance claims, inspection findings and photo documentation are provided to support the claim review process without offering legal or coverage determinations.
+              Davie includes numerous homeowner associations with specific architectural standards and approval processes for roof repairs. All Phase Construction USA coordinates documentation, scope clarity, and material specifications to support HOA compliance.
             </p>
 
             <div className="grid md:grid-cols-2 gap-8 mb-10">
@@ -452,7 +452,7 @@ export default function DavieRoofRepairPage() {
                     Insurance carriers scrutinize roof condition through inspection protocols identifying deficiencies requiring correction. Properly documented repairs addressing cited deficiencies demonstrate responsive property maintenance.
                   </p>
                   <p>
-                    Repair documentation includes pre-repair condition photography, detailed scope descriptions, material certifications, and post-repair verification suitable for insurance submission. Documentation can support claim discussions by clearly separating observed storm-related damage from wear patterns, though coverage decisions remain with the insurer. Property owners should confirm carrier-specific requirements before proceeding.
+                    Repair documentation includes pre-repair condition photography, detailed scope descriptions, material certifications, and post-repair verification for your records. We don't handle insurance claims; coverage decisions remain with the insurer.
                   </p>
                 </div>
               </div>

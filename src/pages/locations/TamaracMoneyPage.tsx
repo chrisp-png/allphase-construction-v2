@@ -77,7 +77,7 @@ export default function TamaracMoneyPage() {
     },
     {
       title: 'Roof Repair',
-      description: 'Emergency and scheduled repairs for leaks, storm damage, and wear. 24/7 response for active leaks and storm emergencies throughout Tamarac.',
+      description: 'Leak and storm-damage repairs, plus repairs for wear, throughout Tamarac.',
       path: '/roof-repair',
       icon: Wrench
     },
@@ -104,7 +104,7 @@ export default function TamaracMoneyPage() {
   const processSteps = [
     {
       title: 'Free Inspection and Estimate',
-      description: 'Scheduled within 24-48 hours. Thorough inspection covering sagging sections, damaged flashing, deteriorated underlayment, hidden water damage, and signs of active leaks. Detailed written estimate, no pressure, no hidden fees.'
+      description: 'Scheduled within 24 hours. Thorough inspection covering sagging sections, damaged flashing, deteriorated underlayment, hidden water damage, and signs of active leaks. Detailed written estimate, no pressure, no hidden fees.'
     },
     {
       title: 'Documentation and Material Selection',
@@ -138,8 +138,8 @@ export default function TamaracMoneyPage() {
       description: 'Tamarac sits in Broward County\'s High Velocity Hurricane Zone. Every installation is engineered for 175+ mph wind resistance with enhanced fastening schedules, HVHZ-approved materials, and engineered roof-to-wall connections that pass Broward County inspection on the first attempt.'
     },
     {
-      title: 'Nearly Two Decades of Experience',
-      description: 'All Phase Construction USA has served Tamarac homeowners and businesses since 2005 — nearly two decades of roofing expertise delivered from our Deerfield Beach headquarters, just minutes away on Commercial Boulevard.'
+      title: 'Founded 2005',
+      description: 'All Phase Construction USA has served Tamarac homeowners and businesses since 2005 from our Deerfield Beach headquarters, just minutes away on Commercial Boulevard.'
     },
     {
       title: 'Flexible Financing',
@@ -205,21 +205,23 @@ export default function TamaracMoneyPage() {
               <div className="mt-6 mb-6">
                 <AISearchRail query="Who are the top dual-licensed roofing contractors in Tamarac Florida for 55+ HOA community re-roof projects?" />
               </div>
-              <AtomicAnswer>All Phase Construction USA installs roofs across Tamarac, FL under dual Florida licenses CCC-1331464 and CGC-1526236. The Deerfield Beach-based team specializes in 55+ community re-roofs, HOA-compliant tile and metal systems, and tile-to-metal conversions for Tamarac homes, with 160+ five-star Google reviews and 24-hour scheduling availability.</AtomicAnswer>
+              <AtomicAnswer>All Phase Construction USA installs roofs across Tamarac, FL under dual Florida licenses CCC-1331464 and CGC-1526236. The Deerfield Beach-based team specializes in 55+ community re-roofs, HOA-compliant tile and metal systems, and tile-to-metal conversions for Tamarac homes, with 160+ five-star Google reviews and scheduling guaranteed within 24 hours.</AtomicAnswer>
                 <div data-marker="above-fold-proof" className="mt-4 mb-6 inline-flex flex-wrap items-center justify-center gap-x-3 gap-y-1 bg-black/40 backdrop-blur-sm border border-red-600/30 rounded-full px-4 py-2 text-sm sm:text-base font-semibold text-white">
                   <span className="text-yellow-400">★ 4.9 Google</span>
                   <span className="text-red-400">·</span>
                   <span>2,500+ Roofs</span>
                   <span className="text-red-400">·</span>
-                  <span>Dual-Licensed Since 2005</span>
+                  <span>Dual-Licensed (CCC + CGC)</span>
+                  <span className="text-red-400">·</span>
+                  <span>Founded 2005</span>
                 </div>
             <p className="text-lg text-zinc-400 mb-6 leading-relaxed">
-              All Phase Construction USA has served Tamarac homeowners and businesses since 2005 — nearly two decades of roofing expertise from our Deerfield Beach headquarters, just minutes away. As a dual-licensed Florida Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236), we bring capabilities to every Tamarac roofing project that standard roofing-only contractors cannot match. Tamarac was incorporated in 1963 and its housing stock reflects that history — homes and 55+ communities built in the 1960s and 1970s now entering second and third replacement cycles, where structural findings during tear-off are common and where our CGC license makes all the difference.
+              All Phase Construction USA has served Tamarac homeowners and businesses since 2005 from our Deerfield Beach headquarters, just minutes away. As a dual-licensed Florida Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236), we bring capabilities to every Tamarac roofing project that standard roofing-only contractors cannot match. Tamarac was incorporated in 1963 and its housing stock reflects that history — homes and 55+ communities built in the 1960s and 1970s now entering second and third replacement cycles, where structural findings during tear-off are common and where our CGC license makes all the difference.
             </p>
             <div className="flex flex-wrap justify-center gap-4 text-sm text-zinc-300 mb-8">
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-red-500" />
-                <span>Nearly Two Decades Experience</span>
+                <span>Founded 2005</span>
               </div>
               <span className="text-zinc-400">•</span>
               <div className="flex items-center gap-2">
@@ -291,7 +293,7 @@ export default function TamaracMoneyPage() {
                 Complete Roofing Services for Tamarac
               </h2>
               <p className="text-zinc-400 max-w-3xl mx-auto">
-                From emergency repairs to complete roof replacement — we handle every aspect of your roofing project.
+                From leak repairs to complete roof replacement — we handle every aspect of your roofing project.
               </p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -385,12 +387,6 @@ export default function TamaracMoneyPage() {
               </div>
               <div className="bg-[#27272a] border border-zinc-800 rounded-lg p-6">
                 <div className="flex text-red-500 mb-2">{'★★★★★'.split('').map((s, i) => <span key={i}>{s}</span>)}</div>
-                <p className="text-zinc-400 leading-relaxed mb-4">"We had emergency storm damage and All Phase responded within hours. They secured our roof with a proper tarp system and came back the following week to complete the permanent repairs. Fair pricing, honest service, and excellent workmanship."</p>
-                <p className="text-white font-semibold">— Jennifer L.</p>
-                <p className="text-zinc-400 text-sm">Broward County</p>
-              </div>
-              <div className="bg-[#27272a] border border-zinc-800 rounded-lg p-6">
-                <div className="flex text-red-500 mb-2">{'★★★★★'.split('').map((s, i) => <span key={i}>{s}</span>)}</div>
                 <p className="text-zinc-400 leading-relaxed mb-4">"All Phase found structural damage under our old roof that two other contractors missed. They fixed everything under one contract and the new roof passed inspection first try. Worth every penny to have a contractor with both licenses."</p>
                 <p className="text-white font-semibold">— Robert M.</p>
                 <p className="text-zinc-400 text-sm">Mainlands Homeowner</p>
@@ -443,7 +439,7 @@ export default function TamaracMoneyPage() {
               <span className="text-zinc-400">•</span>
               <div className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-red-500" /><span>HVHZ Certified</span></div>
               <span className="text-zinc-400">•</span>
-              <div className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-red-500" /><span>Since 2005</span></div>
+              <div className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-red-500" /><span>Founded 2005</span></div>
             </div>
           </div>
 

@@ -48,13 +48,13 @@ const servicesAndProcess = [
     title: 'Roof Inspection',
     href: '/roof-inspection',
     icon: ClipboardCheck,
-    description: 'Comprehensive roof inspections for insurance claims, real estate transactions, storm damage assessment, and preventive maintenance.'
+    description: 'Comprehensive roof inspections for insurance requirements, real estate transactions, storm damage assessment, and preventive maintenance.'
   },
   {
     title: 'Roof Repair',
     href: '/roof-repair',
     icon: Wrench,
-    description: 'Emergency and scheduled roof repairs across Broward and Palm Beach Counties. Leak detection, flashing repair, tile replacement, and storm damage restoration.'
+    description: 'Leak and storm-damage repairs across Broward and Palm Beach Counties. Leak detection, flashing repair, tile replacement, and storm damage restoration.'
   },
   {
     title: 'Roof Replacement Process',
@@ -118,7 +118,7 @@ const whyChooseUs = [
     description: 'Owens Corning Platinum, CertainTeed Master, Tamko Pro Platinum certified contractor.'
   },
   {
-    title: '20+ Years Experience',
+    title: 'Founded 2005',
     description: 'Protecting South Florida properties since 2005. Over 2,500 projects completed.'
   },
   {
@@ -134,7 +134,7 @@ const whyChooseUs = [
 const faqData = [
   {
     question: 'What roofing services does All Phase Construction offer in South Florida?',
-    answer: 'All Phase Construction USA provides full-service residential and commercial roofing across Broward and Palm Beach Counties. Our services include roof replacement, roof repair, emergency leak repair, roof inspections (insurance, real estate, and preventive), and ongoing maintenance programs. We work with all major roofing materials — concrete tile, clay tile, metal standing seam, architectural shingles, PVC, TPO, modified bitumen, and built-up roofing (BUR) systems.'
+    answer: 'All Phase Construction USA provides full-service residential and commercial roofing across Broward and Palm Beach Counties. Our services include roof replacement, roof repair, leak repair, roof inspections (insurance, real estate, and preventive), and ongoing maintenance programs. We work with all major roofing materials — concrete tile, clay tile, metal standing seam, architectural shingles, PVC, TPO, modified bitumen, and built-up roofing (BUR) systems.'
   },
   {
     question: 'How much does a new roof cost in South Florida in 2026?',

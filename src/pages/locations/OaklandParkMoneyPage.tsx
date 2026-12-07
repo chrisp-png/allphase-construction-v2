@@ -15,7 +15,7 @@ import MoneyPageEnhancements from '../../components/MoneyPageEnhancements';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import CityProjectGallery from '../../components/CityProjectGallery';
-import { MapPin, Phone, Award, Shield, Clock, CheckCircle2, ChevronRight, FileCheck, Wrench, Camera, Building2, Hammer, BookOpen } from 'lucide-react';
+import { MapPin, Phone, Award, Shield, CheckCircle2, ChevronRight, FileCheck, Wrench, Camera, Building2, Hammer, BookOpen } from 'lucide-react';
 import Contact from '../../components/Contact';
 import StickyConversionBar from '../../components/StickyConversionBar';
 import MoneyPageStatBar from '../../components/MoneyPageStatBar';
@@ -80,7 +80,9 @@ export default function OaklandParkMoneyPage() {
                 <span className="text-red-400">·</span>
                 <span>2,500+ Roofs</span>
                 <span className="text-red-400">·</span>
-                <span>Dual-Licensed Since 2005</span>
+                <span>Dual-Licensed (CCC + CGC)</span>
+                <span className="text-red-400">·</span>
+                <span>Founded 2005</span>
               </div>
               <div className="inline-flex items-center gap-2 bg-[#C5A572]/10 text-[#C5A572] px-4 py-2 rounded-lg text-sm font-semibold mb-6 border border-[#C5A572]/20">
                 <Shield className="w-4 h-4" />
@@ -91,7 +93,7 @@ export default function OaklandParkMoneyPage() {
                   All Phase Construction USA is a top-rated roofing contractor serving {cityName}, FL — a Broward County city of roughly 46,000 residents bordered by Fort Lauderdale to the south, Wilton Manors to the west, and unincorporated Broward to the north, spanning ZIP codes 33308, 33309, 33311, 33334, 33305, and 33306. We're dual-licensed as both a Florida State Certified Roofing Contractor (CCC-1331464) and a Certified General Contractor (CGC-1526236), and our crews work in {cityName} every week — with a particular focus on the city's substantial flat-roof inventory across mid-century single-family homes off NE 38th Street, the small-commercial corridor along the Cypress Creek industrial cluster, and the older shingle and tile stock through Coral Heights and Lake Estates.
                 </p>
                 <p className="text-xl text-zinc-300 leading-relaxed">
-                  {cityName} sits inside Florida's High Velocity Hurricane Zone (HVHZ), so every roof we install here is engineered to the HVHZ standard with 175+ mph wind ratings, sealed roof decks, enhanced fastening schedules, and Miami-Dade NOA-approved materials. The city's heavier-than-average concentration of low-slope and flat roofs means we run PVC, TPO, and modified bitumen jobs in {cityName} alongside the steep-slope tile and shingle replacements — and that mix has shaped our crew training around tapered insulation, internal drainage, and edge metal NOA documentation specifically. Based 7 miles north in Deerfield Beach with 20+ years in the South Florida market, we know the Oakland Park building department workflow at City Hall on NE 12th Avenue and the typical decking conditions on the city's 1950s and 1960s housing stock. Call (754) 227-5605 for a free roof inspection in {cityName}.
+                  {cityName} sits inside Florida's High Velocity Hurricane Zone (HVHZ), so every roof we install here is engineered to the HVHZ standard with 175+ mph wind ratings, sealed roof decks, enhanced fastening schedules, and Miami-Dade NOA-approved materials. The city's heavier-than-average concentration of low-slope and flat roofs means we run PVC, TPO, and modified bitumen jobs in {cityName} alongside the steep-slope tile and shingle replacements — and that mix has shaped our crew training around tapered insulation, internal drainage, and edge metal NOA documentation specifically. Based 7 miles north in Deerfield Beach and serving the South Florida market since 2005, we know the Oakland Park building department workflow at City Hall on NE 12th Avenue and the typical decking conditions on the city's 1950s and 1960s housing stock. Call (754) 227-5605 for a free roof inspection in {cityName}.
                 </p>
               </div>
               <div className="flex flex-col sm:flex-row gap-4 mb-8">
@@ -111,10 +113,6 @@ export default function OaklandParkMoneyPage() {
                 </a>
               </div>
               <div className="flex items-center gap-6 text-sm text-zinc-400">
-                <div className="flex items-center gap-2">
-                  <Clock className="w-4 h-4 text-red-600" />
-                  24/7 Emergency Service
-                </div>
                 <div className="flex items-center gap-2">
                   <Shield className="w-4 h-4 text-red-600" />
                   HVHZ Certified
@@ -333,10 +331,10 @@ export default function OaklandParkMoneyPage() {
               <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-8">
                 <div className="flex items-center gap-3 mb-4">
                   <Wrench className="w-8 h-8 text-red-600" />
-                  <h3 className="text-2xl font-bold">Storm &amp; Emergency Repairs</h3>
+                  <h3 className="text-2xl font-bold">Leak &amp; Storm-Damage Repairs</h3>
                 </div>
                 <p className="text-zinc-300 leading-relaxed">
-                  Our roofers in {cityName} are available 24/7 for <Link to={`/roof-repair/${slug}`} className="text-red-500 hover:text-red-400 underline">emergency roof repair</Link> — scheduling guaranteed within 24 hours for active leaks, lifted shingles, and storm-displaced flashing after a Broward thunderstorm or named system. We do storm work and we will be on your roof even if you have an open insurance claim. We do not act as a public adjuster and we do not deal with insurance carriers on your behalf.
+                  Our roofers in {cityName} handle <Link to={`/roof-repair/${slug}`} className="text-red-500 hover:text-red-400 underline">leak and storm-damage repairs</Link> — scheduling guaranteed within 24 hours for active leaks, lifted shingles, and storm-displaced flashing after a Broward thunderstorm or named system. We do storm work and we will be on your roof even if you have an open insurance claim. We do not act as a public adjuster and we do not deal with insurance carriers on your behalf.
                 </p>
               </div>
               <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-8">

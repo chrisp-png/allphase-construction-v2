@@ -62,10 +62,10 @@ export default function LighthousePointRoofRepairPage() {
         },
         {
           "@type": "Question",
-          "name": "Will a roof repair help with an insurance claim?",
+          "name": "Do you help with insurance claims?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We document observed conditions and completed work so you have clear records to share with your insurer. Coverage decisions and claim handling remain between you and your insurance provider."
+            "text": "We don't handle insurance claims. We document observed conditions and completed work for your records; coverage decisions and claim handling remain between you and your insurance provider."
           }
         }
       ]
@@ -99,8 +99,8 @@ export default function LighthousePointRoofRepairPage() {
       answer: "We provide repair descriptions, photos, and material notes that help meet typical HOA review standards. Final material selection may depend on what the association approves and what is compatible with your roof system."
     },
     {
-      question: "Will a roof repair help with an insurance claim?",
-      answer: "We document observed conditions and completed work so you have clear records to share with your insurer. Coverage decisions and claim handling remain between you and your insurance provider."
+      question: "Do you help with insurance claims?",
+      answer: "We don't handle insurance claims. We document observed conditions and completed work for your records; coverage decisions and claim handling remain between you and your insurance provider."
     }
   ];
 
@@ -355,7 +355,7 @@ export default function LighthousePointRoofRepairPage() {
           <div className="bg-zinc-900 p-8 rounded-lg border border-zinc-800">
             <h3 className="text-2xl font-bold mb-4">Insurance Communication</h3>
             <p className="text-zinc-300 leading-relaxed">
-              For insurance communication, we focus on objective condition reporting and documentation of completed work. This supports clear conversations with your carrier while avoiding claims guidance or coverage interpretation. Coverage decisions and claim handling remain between you and your insurance provider.
+              For insurance communication, we focus on objective condition reporting and documentation of completed work. We don't handle insurance claims or provide coverage interpretation. Coverage decisions and claim handling remain between you and your insurance provider.
             </p>
           </div>
         </div>

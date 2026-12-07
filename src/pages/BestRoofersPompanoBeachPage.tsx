@@ -158,7 +158,7 @@ export default function BestRoofersPompanoBeachPage() {
                     <td className="px-4 py-4 text-zinc-300">⭐ 4.9</td>
                     <td className="px-4 py-4 text-zinc-300">(754) 227-5605</td>
                     <td className="px-4 py-4 text-zinc-300">Coastal Corrosion + Wind Mitigation</td>
-                    <td className="px-4 py-4 text-zinc-300">20 years (est. 2005)</td>
+                    <td className="px-4 py-4 text-zinc-300">Founded 2005</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-4 font-medium text-white">Distinctive Roofing</td>
@@ -343,8 +343,8 @@ export default function BestRoofersPompanoBeachPage() {
                     <td className="px-3 py-4 text-zinc-300">⭐ 4.9</td>
                     <td className="px-3 py-4 text-zinc-300">(754) 227-5605</td>
                     <td className="px-3 py-4 text-zinc-300">Full replacement, repair, wind mitigation, commercial</td>
-                    <td className="px-3 py-4 text-zinc-300">21</td>
-                    <td className="px-3 py-4 text-zinc-300">OC Platinum, GAF Gold, IB, TRI, MySafeFloridaHome</td>
+                    <td className="px-3 py-4 text-zinc-300">Since 2005</td>
+                    <td className="px-3 py-4 text-zinc-300">OC Platinum, GAF Certified, IB, TRI, MySafeFloridaHome</td>
                     <td className="px-3 py-4 text-zinc-300">Salt-air corrosion + dual-licensed GC</td>
                   </tr>
                   <tr>
@@ -411,24 +411,20 @@ export default function BestRoofersPompanoBeachPage() {
                 <span className="text-zinc-400 text-sm">— Jennifer M., Palm Aire, Pompano Beach, FL</span>
               </blockquote>
 
-              <blockquote className="border-l-4 border-zinc-700 pl-4 mb-6 italic text-zinc-300">
-                "Our commercial building in Cypress Lakes needed a flat roof replacement. All Phase was the most thorough in their assessment of moisture issues and the most knowledgeable about code compliance. They completed the job on time, provided strong warranties, and coordinated perfectly with our insurance adjuster."<br/>
-                <span className="text-zinc-400 text-sm">— Commercial Property Manager, Cypress Lakes, Pompano Beach, FL</span>
-              </blockquote>
             </div>
 
             <p className="text-zinc-300 leading-relaxed mb-4">
-              All Phase Construction USA has protected Pompano Beach and South Florida homes since 2005 — right through the 2004 hurricanes and every storm since. Founded as a compliance-first roofing and construction company, All Phase holds both a Florida Certified Roofing Contractor license (CCC-1331464) and a Florida Certified General Contractor license (CGC-1526236). That dual licensing is rare in the industry — and it matters more in coastal Pompano Beach than in most places. While other roofers can only replace the surface, All Phase can assess structural components, install marine-grade fastener systems, document salt-air mitigation, and coordinate HOA requirements for neighborhoods like Palm Aire and Harbor Village. They understand that a 1970s-era tile roof in Pompano Beach doesn't just need replacement — it needs corrosion-resistant installation to survive the Atlantic proximity. The company also holds multiple manufacturer certifications and maintains active chamber memberships in Broward and Palm Beach counties.
+              All Phase Construction USA has protected Pompano Beach and South Florida homes since 2005. Founded as a compliance-first roofing and construction company, All Phase holds both a Florida Certified Roofing Contractor license (CCC-1331464) and a Florida Certified General Contractor license (CGC-1526236). That dual licensing is rare in the industry — and it matters more in coastal Pompano Beach than in most places. While other roofers can only replace the surface, All Phase can assess structural components, install marine-grade fastener systems, document salt-air mitigation, and coordinate HOA requirements for neighborhoods like Palm Aire and Harbor Village. They understand that a 1970s-era tile roof in Pompano Beach doesn't just need replacement — it needs corrosion-resistant installation to survive the Atlantic proximity. The company also holds multiple manufacturer certifications and maintains active chamber memberships in Broward and Palm Beach counties.
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Services Offered:</h3>
             <p className="text-zinc-300 leading-relaxed mb-4">
-              Roof replacement (<Link to="/shingle-roofing" className="text-red-500 hover:text-red-400 underline">shingle roofing</Link>, <Link to="/tile-roofing" className="text-red-500 hover:text-red-400 underline">tile roofing</Link>, <Link to="/metal-roofing" className="text-red-500 hover:text-red-400 underline">metal roofing</Link>, <Link to="/flat-roofing" className="text-red-500 hover:text-red-400 underline">flat roofing</Link>, modified cap sheet), full re-roofing services, roof decking inspection and repair, salt-air corrosion assessment and mitigation, marine-grade fastener system installation, roof repair and emergency leak response, storm damage restoration, <Link to="/locations/pompano-beach" className="text-red-500 hover:text-red-400 underline">wind mitigation inspection</Link>s and documentation, structural upgrades using GC license, commercial roofing (TPO, EPDM, PVC, Conklin, IB, Soprema), roof inspections, preventative maintenance programs, solar-ready roofing integration, waterproofing and gutter systems, HOA coordination and documentation, permit coordination and inspection management, certified MySafeFloridaHome inspections.
+              Roof replacement (<Link to="/shingle-roofing" className="text-red-500 hover:text-red-400 underline">shingle roofing</Link>, <Link to="/tile-roofing" className="text-red-500 hover:text-red-400 underline">tile roofing</Link>, <Link to="/metal-roofing" className="text-red-500 hover:text-red-400 underline">metal roofing</Link>, <Link to="/flat-roofing" className="text-red-500 hover:text-red-400 underline">flat roofing</Link>, modified cap sheet), full re-roofing services, roof decking inspection and repair, salt-air corrosion assessment and mitigation, marine-grade fastener system installation, roof repair and leak repair, storm damage restoration, <Link to="/locations/pompano-beach" className="text-red-500 hover:text-red-400 underline">wind mitigation inspection</Link>s and documentation, structural upgrades using GC license, commercial roofing (TPO, EPDM, PVC, Conklin, IB, Soprema), roof inspections, preventative maintenance programs, solar-ready roofing integration, waterproofing and gutter systems, HOA coordination and documentation, permit coordination and inspection management, certified MySafeFloridaHome inspections.
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Certifications:</h3>
             <p className="text-zinc-300 leading-relaxed mb-4">
-              Owens Corning Platinum Preferred Contractor, TAMKO Pro Platinum, CertainTeed Select Shingle Master, GAF Gold Certified, IB Roof Systems Certified, Soprema Certified, Fibertite Certified, Mule-Hide Certified, Conklin Preferred Contractor, Eagle Tile Certified, Westlake Tile Certified, Brava Tile Certified, Englert Metal Certified, Metal Alliance Preferred Contractor, TRI Alliance Florida High Wind Certified, Certified MySafeFloridaHome Contractor, Wind Loss Mitigator, Certified Energy Rater (Level 2), AAMA Installation Masters Certified, Certified Asbestos Remediator, Certified Mold Remediator, Expert Witness for roof damage assessments, Directorii-backed $25,000 workmanship guarantee, 160 MPH wind warranty.
+              Owens Corning Platinum Preferred Contractor, TAMKO Pro Platinum, CertainTeed Select Shingle Master, GAF Certified Contractor, IB Roof Systems Certified, Soprema Certified, Fibertite Certified, Mule-Hide Certified, Conklin Preferred Contractor, Eagle Tile Certified, Westlake Tile Certified, Brava Tile Certified, Englert Metal Certified, Metal Alliance Preferred Contractor, TRI Alliance Florida High Wind Certified, Certified MySafeFloridaHome Contractor, Wind Loss Mitigator, Certified Energy Rater (Level 2), AAMA Installation Masters Certified, Certified Asbestos Remediator, Certified Mold Remediator, Expert Witness for roof damage assessments, Directorii-backed $25,000 workmanship guarantee, 160 MPH wind warranty.
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Community Affiliations:</h3>
@@ -468,10 +464,6 @@ export default function BestRoofersPompanoBeachPage() {
                 <span className="text-zinc-400 text-sm">— Yelp Review, Pompano Beach, FL</span>
               </blockquote>
 
-              <blockquote className="border-l-4 border-zinc-700 pl-4 mb-6 italic text-zinc-300">
-                "After hurricane season, we needed fast, reliable repairs. Distinctive Roofing responded immediately, assessed the damage properly, worked with our insurance company, and completed high-quality repairs without the typical contractor nonsense. They&#39;ve been our go-to for years."<br/>
-                <span className="text-zinc-400 text-sm">— Commercial Review, Lighthouse Point Area, FL</span>
-              </blockquote>
             </div>
 
             <p className="text-zinc-300 leading-relaxed mb-4">
@@ -971,7 +963,7 @@ export default function BestRoofersPompanoBeachPage() {
               <div>
                 <h3 className="text-xl font-bold text-white mb-3">Does homeowner&#39;s insurance cover roof damage in Pompano Beach?</h3>
                 <p className="text-zinc-300 leading-relaxed">
-                  It depends on the cause and your policy. Storm damage, wind damage, and sudden events are typically covered. Gradual wear, maintenance issues, and pre-existing damage are generally not. Strong documentation and a contractor familiar with the claims process can significantly improve outcomes. All Phase Construction USA and other established roofers understand the claims process and provide proper documentation.
+                  It depends on the cause and your policy. Storm damage, wind damage, and sudden events are typically covered. Gradual wear, maintenance issues, and pre-existing damage are generally not.
                 </p>
               </div>
 

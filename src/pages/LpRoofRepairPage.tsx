@@ -21,7 +21,7 @@ export default function LpRoofRepairPage() {
     <>
       <Helmet>
         <title>Roofer Near You | Leak Repair &amp; Free Inspections | All Phase</title>
-        <meta name="description" content="Local roofer for Broward & Palm Beach — roof leak repair and free inspections from a dual-licensed contractor. Real person answers 24/7. (754) 258-6135." />
+        <meta name="description" content="Local roofer for Broward & Palm Beach — roof leak repair and free inspections from a dual-licensed contractor. A live person answers every call, scheduling guaranteed within 24 hours. (754) 258-6135." />
         <meta name="robots" content="noindex, follow" />
         <link rel="canonical" href="https://allphaseconstructionfl.com/lp/roof-repair" />
       </Helmet>
@@ -46,12 +46,12 @@ export default function LpRoofRepairPage() {
             <div>
               <h1 className="text-4xl md:text-5xl font-bold mb-5 leading-tight">Roof Leak? We Repair First &mdash; and Fix It Right.</h1>
               <p className="text-xl text-zinc-300 leading-relaxed mb-5">
-                Water stain on the ceiling? Drip you can hear but can&apos;t find? We trace the actual leak and repair it &mdash; emergency tarping when it can&apos;t wait &mdash; across Broward &amp; Palm Beach County, from a dual-licensed contractor (CCC-1331464 &amp; CGC-1526236) dispatched daily out of Deerfield Beach. A live person answers every call, 24/7 &mdash; scheduling guaranteed within 24 hours.
+                Water stain on the ceiling? Drip you can hear but can&apos;t find? We trace the actual leak and repair it across Broward &amp; Palm Beach County, from a dual-licensed contractor (CCC-1331464 &amp; CGC-1526236) dispatched daily out of Deerfield Beach. A live person answers every call &mdash; scheduling guaranteed within 24 hours.
               </p>
               <div className="inline-flex flex-wrap items-center gap-x-3 gap-y-1 bg-black/40 border border-red-600/30 rounded-full px-4 py-2 text-sm sm:text-base font-semibold mb-6">
                 <span className="text-yellow-400 inline-flex items-center gap-1"><Star className="w-4 h-4 fill-yellow-400" /> 4.9 Google</span>
                 <span className="text-red-400">·</span><span>160+ Reviews</span>
-                <span className="text-red-400">·</span><span>Since 2005</span>
+                <span className="text-red-400">·</span><span>Founded 2005</span>
                 <span className="text-red-400">·</span><span>GAF Certified Contractor</span>
               </div>
               <div className="space-y-3 text-lg text-zinc-300">
@@ -63,7 +63,7 @@ export default function LpRoofRepairPage() {
 
             <div className="bg-zinc-900 border border-zinc-700 rounded-2xl p-6 lg:p-8 shadow-2xl">
               <h2 className="text-2xl font-bold mb-1">Get Your Free Roof Inspection</h2>
-              <p className="text-zinc-400 mb-5">Tell us where the roof is. We&apos;ll call you back fast.</p>
+              <p className="text-zinc-400 mb-5">Tell us where the roof is. We&apos;ll call you back.</p>
               <form
                 method="POST"
                 onSubmit={(e) => interceptLeadSubmit(e, 'lp-roof-repair', '/roof-calculator-thank-you.html', 'https://formspree.io/f/mojakkld')}
@@ -139,7 +139,7 @@ export default function LpRoofRepairPage() {
             <a href="tel:754-258-6135" className="inline-flex items-center justify-center gap-2 bg-red-600 text-white px-10 py-4 rounded-lg text-xl font-bold hover:bg-red-700 transition-all">
               <Phone className="w-6 h-6" /> (754) 258-6135
             </a>
-            <p className="text-zinc-500 mt-3 text-sm">A real person answers 24/7. After-hours calls get a call back within the first hour of the next business day.</p>
+            <p className="text-zinc-500 mt-3 text-sm">A live person answers every call, scheduling guaranteed within 24 hours.</p>
           </div>
         </section>
 

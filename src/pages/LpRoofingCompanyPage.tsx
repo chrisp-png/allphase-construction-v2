@@ -26,7 +26,7 @@ export default function LpRoofingCompanyPage() {
     <>
       <Helmet>
         <title>Top-Rated Roofing Company — Broward &amp; Palm Beach | All Phase</title>
-        <meta name="description" content="Dual-licensed, GAF Certified Contractor in Deerfield Beach — 4.9 stars, 160+ reviews, 2,500+ roofs across Broward & Palm Beach since 2005. Answered 24/7." />
+        <meta name="description" content="Dual-licensed, GAF Certified Contractor in Deerfield Beach — 4.9 stars, 160+ reviews, 2,500+ roofs across Broward & Palm Beach since 2005." />
         <meta name="robots" content="noindex, follow" />
         <link rel="canonical" href="https://allphaseconstructionfl.com/lp/roofing-company" />
       </Helmet>
@@ -61,7 +61,7 @@ export default function LpRoofingCompanyPage() {
               </div>
               <div className="space-y-3 text-lg text-zinc-300">
                 <p className="flex items-start gap-3"><Shield className="w-6 h-6 text-red-500 shrink-0 mt-0.5" /> Dual state licenses — CCC-1331464 (roofing) &amp; CGC-1526236 (general contractor)</p>
-                <p className="flex items-start gap-3"><Clock className="w-6 h-6 text-red-500 shrink-0 mt-0.5" /> A live person answers every call, 24/7 — scheduling guaranteed within 24 hours</p>
+                <p className="flex items-start gap-3"><Clock className="w-6 h-6 text-red-500 shrink-0 mt-0.5" /> A live person answers every call — scheduling guaranteed within 24 hours</p>
                 <p className="flex items-start gap-3"><MapPin className="w-6 h-6 text-red-500 shrink-0 mt-0.5" /> Local headquarters: 590 Goolsby Blvd, Deerfield Beach — not a storm-chaser P.O. box</p>
                 <p className="flex items-start gap-3"><CheckCircle2 className="w-6 h-6 text-red-500 shrink-0 mt-0.5" /> Repairs, replacements, and inspections — tile, metal, shingle &amp; flat</p>
               </div>
@@ -69,7 +69,7 @@ export default function LpRoofingCompanyPage() {
 
             <div className="bg-zinc-900 border border-zinc-700 rounded-xl p-6">
               <p className="text-white font-bold text-xl mb-1">Talk to a Roofer Today</p>
-              <p className="text-zinc-400 text-sm mb-4">30 seconds. A real person answers every call, 24/7 &mdash; your inspection is scheduled within 24 hours.</p>
+              <p className="text-zinc-400 text-sm mb-4">30 seconds. A live person answers every call &mdash; scheduling guaranteed within 24 hours.</p>
               <form
                 onSubmit={(e) => interceptLeadSubmit(e, 'lp-roofing-company', '/roof-calculator-thank-you.html', 'https://formspree.io/f/mvzodbwp')}
                 method="POST"

@@ -320,8 +320,8 @@ export default function AboutPage() {
 
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
           <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-6 text-center">
-            <div className="text-3xl font-bold text-red-600 mb-2">20+</div>
-            <div className="text-gray-400">Years Experience</div>
+            <div className="text-3xl font-bold text-red-600 mb-2">2005</div>
+            <div className="text-gray-400">Founded</div>
           </div>
           <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-6 text-center">
             <div className="text-3xl font-bold text-red-600 mb-2">2,500+</div>
@@ -528,7 +528,7 @@ export default function AboutPage() {
         <div className="mb-16 bg-gradient-to-r from-red-700/10 via-red-600/5 to-red-700/10 border border-red-600/20 rounded-xl p-8 lg:p-10 text-center">
           <h3 className="text-2xl font-bold text-white mb-3">See Our Work in Action</h3>
           <p className="text-gray-400 mb-6 max-w-2xl mx-auto">
-            Browse 2,500+ completed roofing projects across South Florida — from full re-roofs to emergency repairs.
+            Browse 2,500+ completed roofing projects across South Florida — from full re-roofs to repairs.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <Link

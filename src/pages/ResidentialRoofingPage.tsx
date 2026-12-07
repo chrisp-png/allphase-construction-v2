@@ -557,7 +557,7 @@ export default function ResidentialRoofingPage() {
               </div>
               <h3 className="text-lg font-bold mb-3">2,500+ Projects Completed</h3>
               <p className="text-zinc-400 text-sm leading-relaxed">
-                20+ years serving Broward and Palm Beach counties. We've seen it all and solved it all.
+                Serving Broward and Palm Beach counties since 2005. We've seen it all and solved it all.
               </p>
             </div>
 

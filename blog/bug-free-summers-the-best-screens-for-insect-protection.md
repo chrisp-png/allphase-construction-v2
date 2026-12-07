@@ -9,7 +9,7 @@
 
 ## TL;DR
 
-**The best screen mesh for complete insect protection in South Florida is 20x20 fine mesh for no-see-ums and mosquitoes, or 18x14 standard fiberglass mesh for general use with larger insects.** Standard 18x14 mesh blocks mosquitoes and palmetto bugs but allows tiny no-see-ums through. Upgrading to 20x20 fine mesh adds $200-$400 to rescreening costs but blocks 95% of no-see-ums. In Broward and Palm Beach Counties (HVHZ zones), all screen enclosures must be engineered to withstand 180mph winds, requiring aluminum frames with proper anchoring and structural support. Fiberglass mesh is most popular ($500-$1,500 for rescreening), aluminum screen lasts longer in coastal areas ($800-$2,000 for rescreening), and solar screen blocks UV rays plus insects ($1,000-$2,500). Full enclosure replacement costs $5,000-$15,000+ depending on size. Screen maintenance includes monthly rinsing, quarterly deep cleaning, immediate repair of tears, annual frame inspection, and keeping vegetation trimmed away from screens. Properly maintained screens last 10-15 years in South Florida's harsh climate. The investment in quality screening transforms your outdoor space into usable living area year-round without constant swatting and bug spray.
+**The best screen mesh for complete insect protection in South Florida is 20x20 fine mesh for no-see-ums and mosquitoes, or 18x14 standard fiberglass mesh for general use with larger insects.** Standard 18x14 mesh blocks mosquitoes and palmetto bugs but allows tiny no-see-ums through. Upgrading to 20x20 fine mesh adds $200-$400 to rescreening costs but blocks 95% of no-see-ums. In Broward County (HVHZ) — and in Palm Beach County, whose codes are very similar — all screen enclosures must be engineered to withstand 180mph winds, requiring aluminum frames with proper anchoring and structural support. Fiberglass mesh is most popular ($500-$1,500 for rescreening), aluminum screen lasts longer in coastal areas ($800-$2,000 for rescreening), and solar screen blocks UV rays plus insects ($1,000-$2,500). Full enclosure replacement costs $5,000-$15,000+ depending on size. Screen maintenance includes monthly rinsing, quarterly deep cleaning, immediate repair of tears, annual frame inspection, and keeping vegetation trimmed away from screens. Properly maintained screens last 10-15 years in South Florida's harsh climate. The investment in quality screening transforms your outdoor space into usable living area year-round without constant swatting and bug spray.
 
 ---
 
@@ -345,7 +345,7 @@ Let's break down exactly which screening materials work for South Florida's uniq
 
 **Disadvantages:**
 
-✗ **NOT allowed in HVHZ areas** (Broward and Palm Beach Counties)
+✗ **NOT allowed in HVHZ areas** (Broward County)
 
 ✗ Weaker structural integrity
 
@@ -1023,7 +1023,7 @@ Rescreening a typical pool enclosure in Broward County costs $1,000-$2,200 depen
 
 ### Are screen enclosures required to meet hurricane wind standards in Palm Beach County?
 
-Yes, all screen enclosures in Palm Beach County must be engineered to withstand 180mph wind loads as part of the High Velocity Hurricane Zone (HVHZ). This requires stamped engineering plans from a licensed professional engineer, building permits ($300-$800), aluminum framing (vinyl frames don't meet structural requirements), proper anchoring to foundation or home structure, and multiple building department inspections during construction. HVHZ-compliant construction costs 20-40% more than non-HVHZ areas but ensures your enclosure survives hurricanes and maintains insurance coverage. Unpermitted or non-compliant enclosures must be removed, void homeowners insurance, create resale complications, and result in denied insurance claims for hurricane damage. All existing enclosures in Palm Beach County should have permit documentation and engineering plans on file with the building department. If purchasing a home with a screen enclosure, verify permits were obtained and work was completed to code to avoid costly removal and reconstruction.
+Yes, all screen enclosures in Palm Beach County must be engineered for high wind loads — Palm Beach County is not in the High Velocity Hurricane Zone (HVHZ), but its codes are very similar. This requires stamped engineering plans from a licensed professional engineer, building permits ($300-$800), aluminum framing (vinyl frames don't meet structural requirements), proper anchoring to foundation or home structure, and multiple building department inspections during construction. HVHZ-compliant construction costs 20-40% more than non-HVHZ areas but ensures your enclosure survives hurricanes and maintains insurance coverage. Unpermitted or non-compliant enclosures must be removed, void homeowners insurance, create resale complications, and result in denied insurance claims for hurricane damage. All existing enclosures in Palm Beach County should have permit documentation and engineering plans on file with the building department. If purchasing a home with a screen enclosure, verify permits were obtained and work was completed to code to avoid costly removal and reconstruction.
 
 ### How long do screen enclosures last in South Florida's climate?
 

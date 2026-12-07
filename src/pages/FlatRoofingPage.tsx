@@ -90,7 +90,7 @@ export default function FlatRoofingPage() {
     },
     {
       q: "Can you help with insurance claims for flat roof damage?",
-      a: "Absolutely. We document existing conditions, provide detailed damage assessments, and work with adjusters to ensure you receive fair claim settlements. For condos and HOAs, we provide the complete documentation package your insurance company requires."
+      a: "We don't handle insurance claims. Our inspection gives you a written report with photos of your roof's condition, including detailed damage assessments."
     },
     {
       q: "What is the My Safe Florida Condo program?",
@@ -231,7 +231,7 @@ export default function FlatRoofingPage() {
         <div className="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-5 gap-6">
           <div className="flex items-center gap-3">
             <Clock className="w-6 h-6 text-red-500 flex-shrink-0" />
-            <span className="text-sm md:text-base text-zinc-300">20+ Years Experience</span>
+            <span className="text-sm md:text-base text-zinc-300">Founded 2005</span>
           </div>
           <div className="flex items-center gap-3">
             <BadgeCheck className="w-6 h-6 text-red-500 flex-shrink-0" />
@@ -566,10 +566,6 @@ export default function FlatRoofingPage() {
               <div className="flex items-start gap-3">
                 <CheckCircle2 className="w-5 h-5 text-red-500 mt-1 flex-shrink-0" />
                 <span className="text-zinc-300">Pre-scheduled resident notices and minimal disruption</span>
-              </div>
-              <div className="flex items-start gap-3">
-                <CheckCircle2 className="w-5 h-5 text-red-500 mt-1 flex-shrink-0" />
-                <span className="text-zinc-300">Complete insurance claim documentation and support</span>
               </div>
               <div className="flex items-start gap-3">
                 <CheckCircle2 className="w-5 h-5 text-red-500 mt-1 flex-shrink-0" />

@@ -14,7 +14,7 @@ export default function ContactPage() {
     } else {
       const meta = document.createElement('meta');
       meta.name = 'description';
-      meta.content = 'Schedule free roof inspection in Broward or Palm Beach County. 60-minute response during business hours. Trusted contractor. Call (754) 227-5605';
+      meta.content = 'Schedule free roof inspection in Broward or Palm Beach County. Trusted contractor. Call (754) 227-5605';
       document.head.appendChild(meta);
     }
   }, []);

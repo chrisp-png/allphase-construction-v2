@@ -17,7 +17,7 @@ import MoneyPageEnhancements from '../../components/MoneyPageEnhancements';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import CityProjectGallery from '../../components/CityProjectGallery';
-import { MapPin, Phone, Award, Shield, Clock, CheckCircle2, ChevronRight, FileCheck, Wrench, Camera, Building2, Hammer, BookOpen } from 'lucide-react';
+import { MapPin, Phone, Award, Shield, CheckCircle2, ChevronRight, FileCheck, Wrench, Camera, Building2, Hammer, BookOpen } from 'lucide-react';
 import Contact from '../../components/Contact';
 import StickyConversionBar from '../../components/StickyConversionBar';
 import MoneyPageStatBar from '../../components/MoneyPageStatBar';
@@ -82,7 +82,9 @@ export default function LighthousePointMoneyPage() {
                 <span className="text-red-400">·</span>
                 <span>2,500+ Roofs</span>
                 <span className="text-red-400">·</span>
-                <span>Dual-Licensed Since 2005</span>
+                <span>Dual-Licensed (CCC + CGC)</span>
+                <span className="text-red-400">·</span>
+                <span>Founded 2005</span>
               </div>
               <div className="inline-flex items-center gap-2 bg-[#C5A572]/10 text-[#C5A572] px-4 py-2 rounded-lg text-sm font-semibold mb-6 border border-[#C5A572]/20">
                 <Shield className="w-4 h-4" />
@@ -113,10 +115,6 @@ export default function LighthousePointMoneyPage() {
                 </a>
               </div>
               <div className="flex items-center gap-6 text-sm text-zinc-400">
-                <div className="flex items-center gap-2">
-                  <Clock className="w-4 h-4 text-red-600" />
-                  24/7 Emergency Service
-                </div>
                 <div className="flex items-center gap-2">
                   <Shield className="w-4 h-4 text-red-600" />
                   HVHZ Certified
@@ -335,10 +333,10 @@ export default function LighthousePointMoneyPage() {
               <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-8">
                 <div className="flex items-center gap-3 mb-4">
                   <Wrench className="w-8 h-8 text-red-600" />
-                  <h3 className="text-2xl font-bold">Storm &amp; Emergency Repairs</h3>
+                  <h3 className="text-2xl font-bold">Leak &amp; Storm-Damage Repairs</h3>
                 </div>
                 <p className="text-zinc-300 leading-relaxed">
-                  Our roofers in {cityName} are available 24/7 for <Link to={`/roof-repair/${slug}`} className="text-red-500 hover:text-red-400 underline">emergency roof repair</Link> — scheduling guaranteed within 24 hours for active leaks, lifted shingles, and storm-displaced flashing after a Broward thunderstorm or named system. We do storm work and we will be on your roof even if you have an open insurance claim. We do not act as a public adjuster and we do not deal with insurance carriers on your behalf.
+                  Our roofers in {cityName} handle <Link to={`/roof-repair/${slug}`} className="text-red-500 hover:text-red-400 underline">leak and storm-damage repairs</Link> — scheduling guaranteed within 24 hours for active leaks, lifted shingles, and storm-displaced flashing after a Broward thunderstorm or named system. We do storm work and we will be on your roof even if you have an open insurance claim. We do not act as a public adjuster and we do not deal with insurance carriers on your behalf.
                 </p>
               </div>
               <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-8">

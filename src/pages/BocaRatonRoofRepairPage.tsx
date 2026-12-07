@@ -35,8 +35,8 @@ export default function BocaRatonRoofRepairPage() {
       answer: "Many Boca Raton HOAs require review or approval, especially for visible repairs. Coordination is often part of the process."
     },
     {
-      question: "How does roof repair affect insurance claims?",
-      answer: "Insurance considerations vary by policy. Inspection documentation can help support discussions with carriers."
+      question: "Do you help with insurance claims?",
+      answer: "We don't handle insurance claims, and coverage decisions are made by your insurer. Our inspection gives you a written report with photos of your roof's condition."
     }
   ];
 

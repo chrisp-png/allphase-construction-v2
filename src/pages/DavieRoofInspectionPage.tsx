@@ -40,8 +40,8 @@ export default function DavieRoofInspectionPage() {
       answer: "Most thorough assessments take 45 minutes to 90 minutes, varying depending on roof size, complexity, and accessibility. We don\'t rush \u2014 finding minor issues now prevents costly repairs later.",
     },
     {
-      question: 'Can inspection reports help with insurance claims after storms?',
-      answer: 'Definitely. Detailed documentation with photos showing roof damage, damaged shingles, and other storm-related issues streamlines the claims process significantly. Many homeowners have used our reports to successfully file claims and receive coverage for repairs or replacement.',
+      question: 'Do you help with insurance claims after storms?',
+      answer: 'We don\'t handle insurance claims. Our inspection gives you a written report with photos of your roof\'s condition, including any storm-related damage we find.',
     },
   ];
 
@@ -127,8 +127,8 @@ export default function DavieRoofInspectionPage() {
                 body: "A roof inspector provides objective analysis of your roof\'s condition and specifically evaluates your roof\'s integrity. This assessment determines whether targeted roof repairs will restore your roof\'s integrity or if a full replacement is truly necessary.",
               },
               {
-                title: 'Storm Damage Documentation for Insurance Claims',
-                body: 'After high winds, hail, or hurricane season events, a thorough assessment with detailed photos streamlines the claims process and helps you recover maximum reimbursement.',
+                title: 'Storm Damage Documentation',
+                body: 'After high winds, hail, or hurricane season events, a thorough assessment gives you detailed photos and a written record of your roof\'s condition.',
               },
               {
                 title: 'South Florida Climate Expertise',
@@ -207,7 +207,7 @@ export default function DavieRoofInspectionPage() {
               {
                 step: '03',
                 title: 'Detailed Report with Photos Showing Exact Issues',
-                body: 'You receive documentation showing precisely what we found \u2014 nail pops, cracking tiles, sealant degradation, ventilation systems problems, and any areas needing immediate attention. This thorough inspection report becomes valuable for insurance claims, home sales, and warranty purposes.',
+                body: 'You receive documentation showing precisely what we found \u2014 nail pops, cracking tiles, sealant degradation, ventilation systems problems, and any areas needing immediate attention. This thorough inspection report becomes valuable for home sales and warranty purposes.',
               },
               {
                 step: '04',
@@ -286,7 +286,7 @@ export default function DavieRoofInspectionPage() {
               },
               {
                 title: 'Documentation That Works For You',
-                body: 'Our inspection reports support insurance claims after storms, provide leverage in real estate negotiations, and give you proof of your roof\'s condition for any purpose you need.',
+                body: 'Our inspection reports document your roof\'s condition after storms, provide leverage in real estate negotiations, and give you proof of your roof\'s condition for any purpose you need.',
               },
             ].map((item, i) => (
               <div key={i} className="flex gap-4 p-6 bg-zinc-800 rounded-lg">
@@ -347,7 +347,6 @@ export default function DavieRoofInspectionPage() {
           <div className="grid md:grid-cols-2 gap-4">
             {[
               'Clear understanding of whether you need repair or replacement',
-              'Documentation that strengthens insurance claims &mdash; potentially recovering 70&ndash;100% of repair costs',
               'Negotiating power for real estate transactions',
               'Prevention of further damage from undetected problems',
               'Peace of mind about your roof\'s condition',

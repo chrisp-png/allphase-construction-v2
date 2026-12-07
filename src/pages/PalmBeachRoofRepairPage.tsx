@@ -27,7 +27,7 @@ export default function PalmBeachRoofRepairPage() {
     },
     {
       question: "Do roof repairs in Palm Beach County need to meet special code requirements?",
-      answer: "Repairs must align with the Florida Building Code, and certain areas may fall under HVHZ standards depending on location and scope."
+      answer: "Repairs must align with the Florida Building Code. Palm Beach County is not in the High Velocity Hurricane Zone (HVHZ), but the codes are very similar and we voluntarily build to HVHZ-level standards."
     },
     {
       question: "Can cracked or slipped tile roofs usually be repaired?",
@@ -38,8 +38,8 @@ export default function PalmBeachRoofRepairPage() {
       answer: "We provide repair documentation and scope details that owners can submit to their HOA for review and approval."
     },
     {
-      question: "Will roof repairs affect an insurance claim?",
-      answer: "Insurance implications vary by policy and condition findings; our role is to document roof conditions and repair scope without providing insurance advice."
+      question: "Do you help with insurance claims?",
+      answer: "We don't handle insurance claims, and coverage decisions are made by your insurer. Our inspection gives you a written report with photos of your roof's condition."
     }
   ];
 

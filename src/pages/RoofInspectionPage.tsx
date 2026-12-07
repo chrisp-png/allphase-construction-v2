@@ -100,7 +100,7 @@ export default function RoofInspectionPage() {
     {
       icon: <AlertTriangle className="w-8 h-8 text-red-600" />,
       title: "After Severe Weather Events",
-      description: "Post-storm inspections document wind and hail damage for insurance claims and determine if repairs meet the threshold requiring permits or full replacement under the 25% rule."
+      description: "Post-storm inspections document wind and hail damage and determine if repairs meet the threshold requiring permits or full replacement under the 25% rule."
     },
     {
       icon: <ClipboardCheck className="w-8 h-8 text-red-600" />,
@@ -165,7 +165,7 @@ export default function RoofInspectionPage() {
           </p>
 
           <p className="text-lg text-zinc-300 leading-relaxed mb-8 max-w-4xl">
-            Based in Deerfield Beach with 20+ years of experience, we serve Boca Raton, Fort Lauderdale, Coral Springs, Delray Beach, Pompano Beach, Margate, and surrounding communities throughout South Florida. Call (754) 227-5605 to schedule a free roof inspection.
+            Based in Deerfield Beach since 2005, we serve Boca Raton, Fort Lauderdale, Coral Springs, Delray Beach, Pompano Beach, Margate, and surrounding communities throughout South Florida. Call (754) 227-5605 to schedule a free roof inspection.
           </p>
 
           {/* CTA Buttons */}
@@ -222,9 +222,9 @@ export default function RoofInspectionPage() {
             <div className="flex items-start gap-4">
               <Shield className="w-8 h-8 text-red-600 flex-shrink-0 mt-1" />
               <div>
-                <h2 className="text-2xl font-bold mb-3">HVHZ Inspection Requirements for Broward & Palm Beach County</h2>
+                <h2 className="text-2xl font-bold mb-3">HVHZ Inspection Requirements for Broward County</h2>
                 <p className="text-zinc-300 leading-relaxed mb-3">
-                  Broward County and portions of Palm Beach County fall within Florida's High Velocity Hurricane Zone (HVHZ), where roof inspections must verify compliance with enhanced wind-resistance standards. HVHZ provisions require specific fastening patterns, material approvals, and installation methods that differ from standard Florida Building Code requirements. Inspections in these jurisdictions evaluate whether roofs meet HVHZ fastening schedules, tile foam adhesive coverage, metal roof clip spacing, and shingle nailing patterns.
+                  Broward County falls within Florida's High Velocity Hurricane Zone (HVHZ), where roof inspections must verify compliance with enhanced wind-resistance standards. Palm Beach County is not in the HVHZ, but its codes are very similar. HVHZ provisions require specific fastening patterns, material approvals, and installation methods that differ from standard Florida Building Code requirements. Inspections in these jurisdictions evaluate whether roofs meet HVHZ fastening schedules, tile foam adhesive coverage, metal roof clip spacing, and shingle nailing patterns.
                 </p>
                 <p className="text-zinc-300 leading-relaxed">
                   Licensed roofing contractors familiar with HVHZ code provisions can identify non-compliant installations that may affect insurance eligibility, wind mitigation credits, or future repair requirements. Florida Statute 627.7011(5) authorizes licensed contractors, engineers, and architects to certify remaining roof life for insurance renewals—a process requiring detailed knowledge of both material condition and code compliance status.
@@ -1245,7 +1245,7 @@ export default function RoofInspectionPage() {
               {openFaqIndex === 3 && (
                 <div className="px-6 pb-6">
                   <p className="text-zinc-300 leading-relaxed">
-                    Palm Beach County roofing contractors should hold active CCC or CGC licenses, provide diagnostic inspections before proposals, and understand both standard Florida Building Code and HVHZ requirements for properties south of the Martin County line. Verify license status through MyFloridaLicense.com, request references from similar projects in Boca Raton, Boynton Beach, Delray Beach, West Palm Beach, or Wellington, and confirm the contractor can provide insurance certification letters under Florida Statute 627.7011(5) when applicable.
+                    Palm Beach County roofing contractors should hold active CCC or CGC licenses, provide diagnostic inspections before proposals, and understand both standard Florida Building Code and HVHZ-level requirements. Verify license status through MyFloridaLicense.com, request references from similar projects in Boca Raton, Boynton Beach, Delray Beach, West Palm Beach, or Wellington, and confirm the contractor can provide insurance certification letters under Florida Statute 627.7011(5) when applicable.
                   </p>
                 </div>
               )}
@@ -1295,7 +1295,7 @@ export default function RoofInspectionPage() {
           </p>
 
           <p className="text-lg text-zinc-300 leading-relaxed mb-8">
-            Properties in Palm Beach County and Broward County face heightened scrutiny due to High Velocity Hurricane Zone designation, which imposes fastening requirements and material approvals exceeding standard Florida Building Code provisions. Wind mitigation inspections in these jurisdictions must verify HVHZ-specific installation methods, including tile foam adhesive coverage percentages, metal roof clip spacing, and enhanced edge securement. Demonstrating compliance with these elevated standards maximizes available premium discounts and documents risk reduction for underwriters.
+            Properties in Broward County face heightened scrutiny due to High Velocity Hurricane Zone designation (Palm Beach County is not in the HVHZ, but its codes are very similar), which imposes fastening requirements and material approvals exceeding standard Florida Building Code provisions. Wind mitigation inspections in these jurisdictions must verify HVHZ-specific installation methods, including tile foam adhesive coverage percentages, metal roof clip spacing, and enhanced edge securement. Demonstrating compliance with these elevated standards maximizes available premium discounts and documents risk reduction for underwriters.
           </p>
 
           <div className="bg-zinc-950 border border-zinc-800 rounded-lg p-8">
@@ -1372,7 +1372,7 @@ export default function RoofInspectionPage() {
               </h3>
 
               <p className="text-lg text-zinc-300 leading-relaxed mb-6">
-                Roof inspection Palm Beach County encompasses municipalities from Boca Raton through Wellington, Jupiter, and coastal communities along 47 miles of Atlantic shoreline. While portions of southern Palm Beach County fall within the High Velocity Hurricane Zone, northern areas follow standard Florida Building Code wind load provisions—creating variation in installation requirements based on project location. Professional inspections account for these jurisdictional differences when evaluating code compliance, particularly for properties constructed near the HVHZ boundary where installation standards change significantly over short distances.
+                Roof inspection Palm Beach County encompasses municipalities from Boca Raton through Wellington, Jupiter, and coastal communities along 47 miles of Atlantic shoreline. Palm Beach County is not in the High Velocity Hurricane Zone; it follows Florida Building Code wind load provisions that are very similar, with requirements that vary by exposure and project location. Professional inspections account for these jurisdictional differences when evaluating code compliance, particularly for properties constructed near the HVHZ boundary where installation standards change significantly over short distances.
               </p>
 
               <p className="text-lg text-zinc-300 leading-relaxed mb-6">
@@ -1724,12 +1724,7 @@ export default function RoofInspectionPage() {
           {
             title: "Do I Need a Roof Inspection After a Storm?",
             url: "/blog/do-i-need-a-roof-inspection-after-a-storm",
-            excerpt: "Understand when storm damage requires a professional inspection and how to document issues for insurance claims."
-          },
-          {
-            title: "How to File a Roof Insurance Claim After Storm Damage",
-            url: "/blog/how-to-file-a-roof-insurance-claim-after-storm-damage",
-            excerpt: "Step-by-step guidance on filing insurance claims for roof damage, including documentation and inspection requirements."
+            excerpt: "Understand when storm damage requires a professional inspection and how to document issues."
           },
           {
             title: "How to Spot Early Signs of Roof Damage Before It Gets Expensive",

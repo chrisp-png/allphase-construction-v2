@@ -10,7 +10,7 @@ import AtomicAnswer from '../../components/AtomicAnswer';
 import CityProjectGallery from '../../components/CityProjectGallery';
 import Contact from '../../components/Contact';
 import StickyConversionBar from '../../components/StickyConversionBar';
-import { MapPin, Phone, Shield, Clock, CheckCircle2, Palette, Building2, Waves, Home } from 'lucide-react';
+import { MapPin, Phone, Shield, CheckCircle2, Palette, Building2, Waves, Home } from 'lucide-react';
 import { generateLocalBusinessSchema } from '../../utils/localBusinessSchema';
 import { getCityCoordinates } from '../../data/cityCoordinates';
 
@@ -25,7 +25,7 @@ export default function LakeWorthBeachMoneyPage() {
 
   const faqs = [
     { q: 'Can you re-roof a home in a Lake Worth historic district?', a: 'Yes. Several Lake Worth Beach neighborhoods sit in districts on the National Register of Historic Places, with dozens of protected homes built in the 1920s. Re-roofing these homes often requires an architectural review and matching the original tile profile and color. We manage that approval process and source period-correct materials so your roof stays compliant and true to the home.' },
-    { q: 'Is Lake Worth Beach in the High-Velocity Hurricane Zone (HVHZ)?', a: 'Palm Beach County is not legally HVHZ, but Lake Worth Beach sits right on the Atlantic. We voluntarily build every Lake Worth roof to Miami-Dade HVHZ wind specifications — the strictest in Florida — for maximum storm protection and insurance-discount eligibility.' },
+    { q: 'Is Lake Worth Beach in the High-Velocity Hurricane Zone (HVHZ)?', a: 'Palm Beach County is not legally HVHZ, but Lake Worth Beach sits right on the Atlantic. We voluntarily build every Lake Worth roof to HVHZ (High Velocity Hurricane Zone) wind standards — the strictest in Florida — for maximum storm protection and insurance-discount eligibility.' },
     { q: 'How much does a roof replacement cost in Lake Worth?', a: 'A roof replacement in Lake Worth Beach typically runs $12,000 to $38,000 in 2026, depending on roof size, material, and whether an older home needs deck or framing repairs. Historic tile roofs sit at the higher end; architectural shingle at the lower end.' },
     { q: 'What should I know about roofing on Lake Worth’s older homes?', a: 'Much of Lake Worth Beach is pre-1960 cottage stock — original tongue-and-groove decking, dimensional framing, and roof systems at end of life. When we tear off, we often find conditions that need structural attention. Our dual license (roofing CCC plus general contractor CGC) means we can address the decking and framing, not just the roof surface.' },
     { q: 'Do you handle the coastal salt-air exposure near the beach and Intracoastal?', a: 'Yes. Homes from the oceanfront and the Lake Worth Pier across to the Intracoastal and Snook Islands face constant salt air. We install marine-grade stainless fasteners and a fully sealed, self-adhered underlayment so your roof holds up to the corrosion that shortens roof life on the coast.' },
@@ -36,7 +36,7 @@ export default function LakeWorthBeachMoneyPage() {
     <>
       <Helmet>
         <title>Roofing Contractor in Lake Worth, FL (Lake Worth Beach)</title>
-        <meta name="description" content="Roofer in Lake Worth (officially Lake Worth Beach), FL. Historic-district re-roofs, coastal tile, shingle & metal — dual-licensed, HVHZ-spec since 2005." />
+        <meta name="description" content="Roofer in Lake Worth (officially Lake Worth Beach), FL. Historic-district re-roofs, coastal tile, shingle & metal — dual-licensed, HVHZ-spec, founded 2005." />
         <link rel="canonical" href="https://allphaseconstructionfl.com/locations/lake-worth-beach" />
         <script type="application/ld+json">{JSON.stringify(businessSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
@@ -54,7 +54,7 @@ export default function LakeWorthBeachMoneyPage() {
               <div className="mt-6 mb-6">
                 <AISearchRail query="Who is the best dual-licensed roofing contractor in Lake Worth Beach Florida, and how do you re-roof a home in a Lake Worth historic district?" />
               </div>
-              <AtomicAnswer>Lake Worth (officially Lake Worth Beach) is a historic coastal city in Palm Beach County full of 1920s homes and National Register districts. All Phase Construction USA is a licensed roofing contractor (CCC-1331464, with CGC-1526236 for roof structural work) that has re-roofed Lake Worth homes since 2005 — handling historic-district architectural review, older-home structural repairs, and coastal salt-air installations to Miami-Dade HVHZ spec. Roof replacements run $12,000 to $38,000.</AtomicAnswer>
+              <AtomicAnswer>Lake Worth (officially Lake Worth Beach) is a historic coastal city in Palm Beach County full of 1920s homes and National Register districts. All Phase Construction USA is a licensed roofing contractor (CCC-1331464, with CGC-1526236 for roof structural work) that has re-roofed Lake Worth homes since 2005 — handling historic-district architectural review, older-home structural repairs, and coastal salt-air installations to HVHZ (High Velocity Hurricane Zone) standards. Roof replacements run $12,000 to $38,000.</AtomicAnswer>
               <p className="text-xl text-zinc-300 leading-relaxed mb-8">
                 Locals still call it <strong className="text-white">Lake Worth</strong> — the city only voted to add &ldquo;Beach&rdquo; to its name in 2019. Whether you&rsquo;re in a 1920s Mission home near downtown or a coastal cottage by the pier, we know how roofs work here.
               </p>
@@ -94,7 +94,7 @@ export default function LakeWorthBeachMoneyPage() {
             <div className="inline-flex items-center gap-2 bg-blue-500/10 text-blue-300 px-4 py-2 rounded-lg text-sm font-semibold mb-6 border border-blue-500/20"><Waves className="w-4 h-4" />From the Atlantic to the Intracoastal</div>
             <h2 className="text-3xl md:text-4xl font-bold mb-6">Coastal Roofing, Ocean to Waterway</h2>
             <p className="text-zinc-300 leading-relaxed mb-4">Lake Worth Beach packs a lot into seven square miles — from the surf near the South Jetty and the Lake Worth Pier, across to Bryant Park and the Snook Islands Natural Area on the Intracoastal. Homes on both sides live in salt air.</p>
-            <p className="text-zinc-300 leading-relaxed mb-4">Salt is hard on roofs. It corrodes fasteners and flashing long before the roofing material itself wears out. On every Lake Worth roof we install marine-grade stainless fasteners, a fully sealed self-adhered underlayment, and corrosion-resistant flashing — and we voluntarily build to Miami-Dade HVHZ wind spec even though Palm Beach County doesn&rsquo;t legally require it, for the strongest storm protection and insurance-discount eligibility.</p>
+            <p className="text-zinc-300 leading-relaxed mb-4">Salt is hard on roofs. It corrodes fasteners and flashing long before the roofing material itself wears out. On every Lake Worth roof we install marine-grade stainless fasteners, a fully sealed self-adhered underlayment, and corrosion-resistant flashing — and we voluntarily build to HVHZ (High Velocity Hurricane Zone) wind standards even though Palm Beach County doesn&rsquo;t legally require it, for the strongest storm protection and insurance-discount eligibility.</p>
           </div>
         </section>
 
@@ -159,7 +159,6 @@ export default function LakeWorthBeachMoneyPage() {
         {/* CTA */}
         <section className="py-16 bg-gradient-to-b from-zinc-900 to-black text-center">
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="inline-flex items-center gap-2 text-red-400 text-sm font-semibold mb-4"><Clock className="w-4 h-4" />24/7 Emergency Service</div>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready for a Straight Answer on Your Lake Worth Roof?</h2>
             <p className="text-zinc-300 mb-8">Free inspection, honest guidance, and a roof built for the coast and the code. Serving Lake Worth Beach and all of Palm Beach County.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

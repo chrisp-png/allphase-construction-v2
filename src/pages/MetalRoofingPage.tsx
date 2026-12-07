@@ -193,7 +193,7 @@ export default function MetalRoofingPage() {
         <div className="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6">
           <div className="flex items-center gap-3">
             <Clock className="w-6 h-6 text-red-500 flex-shrink-0" />
-            <span className="text-sm md:text-base text-zinc-300">20+ Years Metal Roofing Experience</span>
+            <span className="text-sm md:text-base text-zinc-300">Metal Roofing Since 2005</span>
           </div>
           <div className="flex items-center gap-3">
             <BadgeCheck className="w-6 h-6 text-red-500 flex-shrink-0" />
@@ -1058,7 +1058,7 @@ export default function MetalRoofingPage() {
               <div className="w-12 h-12 bg-red-600/20 rounded-lg flex items-center justify-center mb-4">
                 <Award className="w-6 h-6 text-red-500" />
               </div>
-              <h3 className="text-xl font-bold mb-3">20+ Years, 2,500+ Projects</h3>
+              <h3 className="text-xl font-bold mb-3">Since 2005, 2,500+ Projects</h3>
               <p className="text-zinc-400 text-sm">
                 We've installed metal roofs across South Florida through multiple hurricane seasons. We know what performs.
               </p>
@@ -1194,7 +1194,7 @@ export default function MetalRoofingPage() {
             </Link>
             <Link to="/roof-repair/" className="bg-zinc-800 p-5 rounded-xl hover:bg-zinc-700 transition-colors group">
               <h3 className="font-semibold text-white group-hover:text-red-500 transition-colors mb-1">Roof Repair</h3>
-              <p className="text-sm text-zinc-400">Emergency and scheduled metal roof repairs.</p>
+              <p className="text-sm text-zinc-400">Leak and storm-damage repairs.</p>
             </Link>
           </div>
         </div>

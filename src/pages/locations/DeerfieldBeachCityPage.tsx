@@ -194,7 +194,7 @@ export default function DeerfieldBeachCityPage() {
               </div>
 
               <h1 className="text-4xl md:text-6xl font-bold text-white mb-6">
-                Deerfield Beach Roofing Contractor — Free Inspection in 48 Hours
+                Deerfield Beach Roofing Contractor — Free Roof Inspection
               </h1>
 
               <p className="text-xl text-gray-400 mb-8">
@@ -207,7 +207,7 @@ export default function DeerfieldBeachCityPage() {
                 className="mb-6"
               />
 
-              <AtomicAnswer>All Phase Construction USA is a Deerfield Beach roofing contractor headquartered in the city since 2005, licensed under CCC-1331464 (Certified Roofing) and CGC-1526236 (Certified General Contractor). The team installs tile, metal, shingle, and flat roofing for Deerfield Beach homes, holds 4.9 stars across 160+ Google reviews, and answers calls 24 hours a day.</AtomicAnswer>
+              <AtomicAnswer>All Phase Construction USA is a Deerfield Beach roofing contractor headquartered in the city since 2005. It is licensed under CCC-1331464 (Certified Roofing) and CGC-1526236 (Certified General Contractor). The team installs tile, metal, shingle, and flat roofing for Deerfield Beach homes, and holds 4.9 stars across 160+ Google reviews. A live person answers every call, scheduling guaranteed within 24 hours.</AtomicAnswer>
                             {/* Credential Box */}
               <div className="mt-6 bg-white/5 border border-white/10 rounded-xl p-5 max-w-md">
                 <div className="flex items-center gap-2 mb-3">
@@ -245,13 +245,12 @@ export default function DeerfieldBeachCityPage() {
               {/* CTA Buttons */}
               <div className="flex flex-wrap gap-3 mt-6">
                 <a href="/contact" className="inline-flex items-center gap-2 bg-[#C5A572] text-white px-6 py-3 rounded-lg font-bold hover:bg-[#b8935f] transition-colors">Schedule 21-Point Inspection</a>
-                <a href="/contact" className="inline-flex items-center gap-2 bg-red-600 text-white px-6 py-3 rounded-lg font-bold hover:bg-red-700 transition-colors">Emergency Roof Repair</a>
               </div>
 
               {/* Gold Phone Number */}
               <div className="mt-5">
                 <a href="tel:7542275605" className="text-2xl font-bold text-[#C5A572] hover:text-white transition-colors">(754) 227-5605</a>
-                <p className="text-gray-400 text-sm mt-1">24/7 Emergency Service Available • Free Estimates</p>
+                <p className="text-gray-400 text-sm mt-1">Free Estimates</p>
               </div>
 
               {/* Proof Row */}
@@ -270,14 +269,14 @@ export default function DeerfieldBeachCityPage() {
                 </div>
               </div>
 
-              {/* PR-69: 24/7 availability block — matches GBP + GLSA exactly
+              {/* PR-69: availability block (approved live-person line) — matches GBP + GLSA
                   for hours consistency. After-hours answering service makes the
                   "real team member answers" claim accurate. */}
               <div className="flex items-start gap-3 mb-8 p-4 bg-gray-900/40 border-l-4 border-red-600 rounded">
                 <Clock className="w-6 h-6 text-red-500 flex-shrink-0 mt-0.5" />
                 <div>
-                  <p className="text-white font-bold text-base">Talk to a real person 24/7.</p>
-                  <p className="text-gray-400 text-sm mt-1">A real All Phase team member answers any hour, any day.</p>
+                  <p className="text-white font-bold text-base">A live person answers every call.</p>
+                  <p className="text-gray-400 text-sm mt-1">Scheduling guaranteed within 24 hours.</p>
                 </div>
               </div>
 
@@ -412,7 +411,7 @@ export default function DeerfieldBeachCityPage() {
               </button>
 
               <p className="text-xs text-gray-400 text-center leading-relaxed">
-                We respond within 45 minutes during normal business hours. After hours, we'll call you the next morning to speak with a live roofing specialist.
+                A live person answers every call, and we guarantee scheduling within 24 hours.
               </p>
             </form>
             </div>
@@ -816,7 +815,7 @@ export default function DeerfieldBeachCityPage() {
               Storm Damage and Restoration in Deerfield Beach
             </h2>
             <p className="text-gray-400 text-lg leading-relaxed">
-              Living in Deerfield Beach means your roof is exposed to the threat of severe storms and hurricanes. When storm damage strikes - whether it's missing shingles, leaks, or more extensive problems - it's crucial to act quickly. A certified contractor can assess the extent of the damage, provide a clear quote for repairs, and help you develop a restoration plan tailored to your home's needs. They'll also guide you through the <Link to="/blog/how-to-file-a-roof-insurance-claim-after-storm-damage" className="underline hover:text-white">insurance claims process</Link>, ensuring you have the documentation required for a smooth experience. By choosing a qualified professional, you can be confident that your roof will be restored to its original condition, protecting your home and providing lasting peace of mind. Don't wait for small issues to become major headaches - find a trusted contractor in Deerfield Beach to provide the expertise and support you need after a storm.
+              Living in Deerfield Beach means your roof is exposed to the threat of severe storms and hurricanes. When storm damage strikes - whether it's missing shingles, leaks, or more extensive problems - it's crucial to act quickly. A certified contractor can assess the extent of the damage, provide a clear quote for repairs, and help you develop a restoration plan tailored to your home's needs. By choosing a qualified professional, you can be confident that your roof will be restored to its original condition, protecting your home and providing lasting peace of mind. Don't wait for small issues to become major headaches - find a trusted contractor in Deerfield Beach to provide the expertise and support you need after a storm.
             </p>
           </div>
 
@@ -960,7 +959,7 @@ export default function DeerfieldBeachCityPage() {
                   Years of Experience
                 </h3>
                 <p className="text-gray-400">
-                  Decades of roofing experience in South Florida's coastal climate means we understand wind uplift, salt exposure, and long-term performance.
+                  Roofing in South Florida's coastal climate since 2005 means we understand wind uplift, salt exposure, and long-term performance.
                 </p>
               </div>
 
@@ -981,10 +980,10 @@ export default function DeerfieldBeachCityPage() {
                   <Phone className="w-6 h-6 text-red-600" />
                 </div>
                 <h3 className="text-xl font-bold text-white mb-3">
-                  Always Available
+                  Live Person Answers
                 </h3>
                 <p className="text-gray-400">
-                  Fast response times for roof inspections, storm damage evaluations, and urgent repair needs in Deerfield Beach.
+                  A live person answers every call, scheduling guaranteed within 24 hours, for roof inspections, storm damage evaluations, and repair needs in Deerfield Beach.
                 </p>
               </div>
 
@@ -1002,7 +1001,7 @@ export default function DeerfieldBeachCityPage() {
               All Phase Construction USA is headquartered at 590 Goolsby Blvd, Deerfield Beach, FL 33442. Established in 2005, our office serves as the operational base for roof inspections, roof repair, and roof replacement projects throughout Deerfield Beach, Boca Raton, and surrounding communities in Broward and Palm Beach Counties.
             </p>
             <p className="text-gray-400 text-lg leading-relaxed mb-8 max-w-3xl">
-              Located near the Deerfield Beach and Boca Raton border, our team provides fast response times for homeowners seeking hurricane-compliant roofing systems and wind mitigation documentation.
+              Located near the Deerfield Beach and Boca Raton border, our team serves homeowners seeking hurricane-compliant roofing systems and wind mitigation documentation.
             </p>
 
             {/* Google Maps Embed */}

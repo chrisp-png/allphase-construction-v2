@@ -22,7 +22,7 @@ export const deerfieldBeachTopRooferData: TopRooferPageData = {
     ],
     insurance_considerations: [
       "Wind mitigation credits require documented proof of HVHZ-compliant installation",
-      "Detailed pre-loss condition photos protect homeowners during storm claim processing",
+      "Detailed pre-installation condition photos document the roof's condition",
       "Permit closeout certificates mandatory for carrier underwriting approval"
     ]
   },
@@ -125,7 +125,7 @@ export const deerfieldBeachTopRooferData: TopRooferPageData = {
     buyersGuideParagraphs: [
       'The greatest long-term risk in <a href="/locations/deerfield-beach/" class="text-red-500 hover:text-red-400 underline transition-colors">Deerfield Beach roof replacement</a> isn\'t visible material damage—it\'s hidden fastener corrosion and inadequate wind uplift resistance. Salt air penetrates beneath tiles and shingles, attacking metal components invisible during casual inspection. A contractor who uses standard galvanized fasteners instead of stainless steel or hot-dipped hardware creates a time bomb that manifests during the next hurricane. Always verify fastener specifications in writing.',
       'HVHZ compliance isn\'t negotiable in Deerfield Beach. Your contractor must demonstrate familiarity with enhanced fastening patterns, approved underlayment systems, and Florida Product Approval requirements. Wind mitigation documentation should be standard—not an upsell. If a contractor suggests "you probably don\'t need the enhanced attachment," they don\'t understand coastal requirements. Properties with <a href="/metal-roofing/" class="text-red-500 hover:text-red-400 underline transition-colors">metal roofing systems</a> benefit particularly from corrosion-resistant fasteners and proper thermal expansion detailing.',
-      'Insurance carriers in Deerfield Beach increasingly demand proof of code-compliant installation and wind mitigation features before binding coverage. Your contractor should provide comprehensive photo documentation at every phase—deck condition, underlayment installation, fastener placement, final assembly. These records protect you during storm claims and underwriting reviews. Request permit closeout certificates immediately upon project completion; some carriers won\'t process claims without verified inspection approval. For pre-project assessments, consider our <a href="/roof-inspection/" class="text-red-500 hover:text-red-400 underline transition-colors">professional inspection services</a>.'
+      'Insurance carriers in Deerfield Beach increasingly demand proof of code-compliant installation and wind mitigation features before binding coverage. Your contractor should provide comprehensive photo documentation at every phase—deck condition, underlayment installation, fastener placement, final assembly. These records support underwriting reviews. Request permit closeout certificates immediately upon project completion; some carriers won\'t process claims without verified inspection approval. For pre-project assessments, consider our <a href="/roof-inspection/" class="text-red-500 hover:text-red-400 underline transition-colors">professional inspection services</a>.'
     ],
 
     ctaCustomText: "All Phase Construction USA operates from a local Deerfield Beach office and specializes in HVHZ-compliant installations with forensic documentation standards. Request a coastal roofing evaluation below."

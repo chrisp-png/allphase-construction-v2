@@ -14,7 +14,7 @@ export default function CoralSpringsRoofPermitGuidePage() {
     },
     {
       h: 'How Long Does a Coral Springs Roofing Permit Take?',
-      p: "Most residential roofing permits in Coral Springs are issued in 5 to 10 business days when the submittal is complete. Tile and metal roofs that require engineered uplift calculations sometimes take an additional 3 to 5 days because they route through structural review. The City uses an online ePlan system, and All Phase Construction USA monitors the queue daily so any reviewer comments are answered within 24 hours instead of slipping into the next review cycle."
+      p: "Most residential roofing permits in Coral Springs are issued in 5 to 10 business days when the submittal is complete. Tile and metal roofs that require engineered uplift calculations sometimes take an additional 3 to 5 days because they route through structural review. The City uses an online ePlan system, and All Phase Construction USA monitors the queue daily and responds to reviewer comments."
     },
     {
       h: 'Coral Springs Roofing Permit Fees in 2026',
@@ -34,7 +34,7 @@ export default function CoralSpringsRoofPermitGuidePage() {
     },
     {
       h: 'How All Phase Construction USA Handles the Permit for You',
-      p: "All Phase Construction USA pulls every Coral Springs roofing permit under our state license (CCC-1331464) and Broward County Certificate of Competency. We submit the entire ePlan package the same day your contract is signed, monitor the queue daily, schedule both inspections directly with the city, and email you the final close-out package — permit, inspection sign-offs, NOAs, and warranty certificates — the day the final inspection passes. You never have to call the city or chase down a single document."
+      p: "All Phase Construction USA pulls every Coral Springs roofing permit under our state license (CCC-1331464) and Broward County Certificate of Competency. We submit the entire ePlan package, monitor the queue daily, schedule both inspections directly with the city, and email you the final close-out package — permit, inspection sign-offs, NOAs, and warranty certificates — the day the final inspection passes. You never have to call the city or chase down a single document."
     },
   ];
   const faqs = [

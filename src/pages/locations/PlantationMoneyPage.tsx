@@ -101,7 +101,7 @@ export default function PlantationMoneyPage() {
 
               <div className="inline-flex items-center gap-2 bg-zinc-800 text-zinc-300 px-4 py-2 rounded-lg text-sm font-medium mb-4 border border-zinc-700">
                 <Clock className="w-4 h-4" />
-                WE ANSWER 24/7 / 365 DAYS
+                A live person answers every call, scheduling guaranteed within 24 hours.
               </div>
 
               <div className="flex items-center gap-3 mb-6">
@@ -112,13 +112,15 @@ export default function PlantationMoneyPage() {
               <div className="mt-6 mb-6">
                 <AISearchRail query="Who are the top dual-licensed roofing contractors in Plantation Florida and what should I know about HVHZ-compliant residential re-roofs?" />
               </div>
-              <AtomicAnswer>All Phase Construction USA is a Plantation, FL roofing contractor licensed under CCC-1331464 (Certified Roofing) and CGC-1526236 (Certified General Contractor). Headquartered in nearby Deerfield Beach since 2005, the team installs tile, metal, shingle, and flat roofs to South Florida HVHZ wind code, with 160+ five-star Google reviews and 24-hour scheduling.</AtomicAnswer>
+              <AtomicAnswer>All Phase Construction USA is a Plantation, FL roofing contractor licensed under CCC-1331464 (Certified Roofing) and CGC-1526236 (Certified General Contractor). Headquartered in nearby Deerfield Beach since 2005, the team installs tile, metal, shingle, and flat roofs to South Florida HVHZ wind code, with 160+ five-star Google reviews and scheduling guaranteed within 24 hours.</AtomicAnswer>
                 <div data-marker="above-fold-proof" className="mt-4 mb-6 inline-flex flex-wrap items-center justify-center gap-x-3 gap-y-1 bg-black/40 backdrop-blur-sm border border-red-600/30 rounded-full px-4 py-2 text-sm sm:text-base font-semibold text-white">
                   <span className="text-yellow-400">★ 4.9 Google</span>
                   <span className="text-red-400">·</span>
                   <span>2,500+ Roofs</span>
                   <span className="text-red-400">·</span>
-                  <span>Dual-Licensed Since 2005</span>
+                  <span>Dual-Licensed (CCC + CGC)</span>
+                  <span className="text-red-400">·</span>
+                  <span>Founded 2005</span>
                 </div>
               </div>
 
@@ -234,10 +236,10 @@ export default function PlantationMoneyPage() {
                   <div className="w-10 h-10 bg-red-600/20 rounded-lg flex items-center justify-center">
                     <Zap className="w-5 h-5 text-red-500" />
                   </div>
-                  <h3 className="text-xl font-bold">24/7 Emergency Services</h3>
+                  <h3 className="text-xl font-bold">Leak &amp; Storm-Damage Repairs</h3>
                 </div>
                 <p className="text-zinc-400 leading-relaxed">
-                  Roofing emergencies don't wait for business hours. Our team responds to urgent needs day or night — securing your property with emergency tarping, performing comprehensive assessments, and coordinating permanent <Link to="/roof-repair" className="text-red-500 hover:text-red-400 underline transition-colors">roof repairs</Link>. Free <Link to="/roof-inspection" className="text-red-500 hover:text-red-400 underline transition-colors">roof inspections</Link> within 24 hours.
+                  A live person answers every call, and we guarantee scheduling within 24 hours. Our team performs comprehensive assessments and coordinates permanent <Link to="/roof-repair" className="text-red-500 hover:text-red-400 underline transition-colors">roof repairs</Link>. Free <Link to="/roof-inspection" className="text-red-500 hover:text-red-400 underline transition-colors">roof inspections</Link> available.
                 </p>
               </div>
             </div>
@@ -263,7 +265,7 @@ export default function PlantationMoneyPage() {
                   <div>
                     <h3 className="text-xl font-bold mb-3">Free Comprehensive Roof Inspection</h3>
                     <p className="text-zinc-400 leading-relaxed">
-                      Scheduled within 24–48 hours. We photograph every detail, document potential issues — sagging sections, damaged flashing, deteriorated underlayment, hidden water damage — and provide you with a complete picture of your roof's condition. No charge, no obligation.
+                      Scheduled within 24 hours. We photograph every detail, document potential issues — sagging sections, damaged flashing, deteriorated underlayment, hidden water damage — and provide you with a complete picture of your roof's condition. No charge, no obligation.
                     </p>
                   </div>
                 </div>
@@ -367,7 +369,7 @@ export default function PlantationMoneyPage() {
               Plantation Roofing Services & Options
             </h2>
             <p className="text-zinc-400 text-lg text-center max-w-3xl mx-auto mb-10">
-              Whether you need emergency repairs or a complete <Link to="/roof-replacement-process" className="text-red-500 hover:text-red-400 underline transition-colors">roof replacement</Link>, we deliver dependable roofing solutions tailored to your situation.
+              Whether you need leak repairs or a complete <Link to="/roof-replacement-process" className="text-red-500 hover:text-red-400 underline transition-colors">roof replacement</Link>, we deliver dependable roofing solutions tailored to your situation.
             </p>
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-10">
@@ -384,10 +386,10 @@ export default function PlantationMoneyPage() {
               <div className="bg-[#27272a] border border-zinc-800 rounded-xl p-6">
                 <div className="flex items-center gap-3 mb-4">
                   <Wrench className="w-6 h-6 text-red-500" />
-                  <h3 className="text-lg font-bold">Emergency Roof Repair</h3>
+                  <h3 className="text-lg font-bold">Leak and Storm-Damage Repairs</h3>
                 </div>
                 <p className="text-zinc-400 leading-relaxed text-sm">
-                  24-hour response for roofing emergencies. When storm damage or sudden leaks threaten your Plantation property, our team protects your home fast with emergency tarping and permanent <Link to="/roof-repair" className="text-red-500 hover:text-red-400 underline transition-colors">roof repairs</Link>.
+                  When storm damage or sudden leaks threaten your Plantation property, our team provides permanent <Link to="/roof-repair" className="text-red-500 hover:text-red-400 underline transition-colors">roof repairs</Link>.
                 </p>
               </div>
 
@@ -501,18 +503,6 @@ export default function PlantationMoneyPage() {
                   ))}
                 </div>
                 <p className="text-zinc-300 leading-relaxed mb-4 italic">
-                  "After the hurricane, we had water stains spreading across our ceiling. All Phase Construction USA came out the same day, handled the permits, and our complete roof replacement was done in three days. Outstanding work!"
-                </p>
-                <p className="text-zinc-400 font-semibold">— The Rodriguez Family, Plantation</p>
-              </div>
-
-              <div className="bg-[#27272a] border border-zinc-800 rounded-xl p-6">
-                <div className="flex items-center gap-1 mb-4">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-5 h-5 text-yellow-500 fill-yellow-500" />
-                  ))}
-                </div>
-                <p className="text-zinc-300 leading-relaxed mb-4 italic">
                   "We got quotes from several roofers in the area. All Phase Construction USA's estimate was competitive, but their communication and professionalism put them in a different league. Our new roof looks incredible."
                 </p>
                 <p className="text-zinc-400 font-semibold">— Mark T., Plantation Homeowner</p>
@@ -575,7 +565,7 @@ export default function PlantationMoneyPage() {
                 Get Your Free Plantation Roof Inspection Today
               </h2>
               <p className="text-zinc-400 text-lg mb-8 max-w-2xl mx-auto">
-                Don't wait for water stains or visible damage. Whether you're concerned about an aging roof or need emergency services after a storm, we're here to help. No pressure, no obligation — just honest answers about your roofing needs.
+                Don't wait for water stains or visible damage. Whether you're concerned about an aging roof or need repairs after a storm, we're here to help. No pressure, no obligation — just honest answers about your roofing needs.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center mb-6">
                 <Link
@@ -605,12 +595,7 @@ export default function PlantationMoneyPage() {
                 <span className="text-zinc-400">&bull;</span>
                 <div className="flex items-center gap-2">
                   <CheckCircle2 className="w-4 h-4 text-red-500" />
-                  <span>Since 2005</span>
-                </div>
-                <span className="text-zinc-400">&bull;</span>
-                <div className="flex items-center gap-2">
-                  <CheckCircle2 className="w-4 h-4 text-red-500" />
-                  <span>24/7 Emergency</span>
+                  <span>Founded 2005</span>
                 </div>
               </div>
             </div>

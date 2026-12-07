@@ -9,11 +9,11 @@ export default function GreenacresRoofInspectionPage() {
     document.title = 'Roof Inspection Greenacres FL | All Phase Construction USA';
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute('content', 'Professional roof inspection in Greenacres FL. Maximize insurance discounts and know if you need repair or replacement. Licensed & insured. Free inspection.');
+      metaDescription.setAttribute('content', 'Professional roof inspection in Greenacres FL. Written, photo-documented report so you know if you need repair or replacement. Licensed & insured. Free inspection.');
     } else {
       const meta = document.createElement('meta');
       meta.name = 'description';
-      meta.content = 'Professional roof inspection in Greenacres FL. Maximize insurance discounts and know if you need repair or replacement. Licensed & insured. Free inspection.';
+      meta.content = 'Professional roof inspection in Greenacres FL. Written, photo-documented report so you know if you need repair or replacement. Licensed & insured. Free inspection.';
       document.head.appendChild(meta);
     }
   }, []);
@@ -36,8 +36,8 @@ export default function GreenacresRoofInspectionPage() {
       answer: 'Generally, repairs covering less than 25% of roof area avoid permit requirements and make sense for localized issues. Roofs with widespread granule loss, curling shingles, or multiple existing issues typically warrant replacement for maximum durability and insurance benefits.',
     },
     {
-      question: 'What documentation do I need for insurance claims?',
-      answer: 'Insurers require detailed photos of damage, professional assessment of cause and scope, repair cost estimates from a licensed roofing contractor, and often wind mitigation reports. Our comprehensive inspection provides all necessary documentation.',
+      question: 'Do you help with insurance claims?',
+      answer: 'We don\'t handle insurance claims. Our inspection gives you a written report with photos of your roof\'s condition.',
     },
   ];
 
@@ -77,7 +77,7 @@ export default function GreenacresRoofInspectionPage() {
       <section className="py-16 px-4 bg-gradient-to-b from-zinc-900 to-[#09090b]">
         <div className="max-w-6xl mx-auto">
           <h1 className="text-4xl md:text-5xl font-bold mb-4 text-white">
-            Roof Inspection Greenacres FL — <span className="text-red-500">Maximize Insurance Discounts & Protect Your Home</span>
+            Roof Inspection Greenacres FL — <span className="text-red-500">Document Your Roof's Condition & Protect Your Home</span>
           </h1>
           <p className="text-xl text-zinc-300 mb-8 max-w-3xl">
             Get the facts about your roof's condition before spending thousands on repairs or replacement you may not need.
@@ -123,8 +123,8 @@ export default function GreenacresRoofInspectionPage() {
                 body: "A roof inspector provides objective analysis of your roof\'s condition and specifically evaluates your roof\'s integrity. This assessment determines whether targeted roof repairs will restore your roof\'s integrity or if a full replacement is truly necessary.",
               },
               {
-                title: 'Storm Damage Documentation for Insurance Claims',
-                body: 'After high winds, hail, or hurricane season events, a thorough assessment with detailed photos streamlines the claims process and helps you recover maximum reimbursement.',
+                title: 'Storm Damage Documentation',
+                body: 'After high winds, hail, or hurricane season events, a thorough assessment gives you detailed photos and a written record of your roof\'s condition.',
               },
               {
                 title: 'South Florida Climate Expertise',
@@ -203,7 +203,7 @@ export default function GreenacresRoofInspectionPage() {
               {
                 step: '03',
                 title: 'Detailed Report with Photos Showing Exact Issues',
-                body: 'You receive documentation showing precisely what we found \u2014 nail pops, cracking tiles, sealant degradation, ventilation systems problems, and any areas needing immediate attention. This thorough inspection report becomes valuable for insurance claims, home sales, and warranty purposes.',
+                body: 'You receive documentation showing precisely what we found \u2014 nail pops, cracking tiles, sealant degradation, ventilation systems problems, and any areas needing immediate attention. This thorough inspection report becomes valuable for home sales and warranty purposes.',
               },
               {
                 step: '04',
@@ -274,7 +274,7 @@ export default function GreenacresRoofInspectionPage() {
               },
               {
                 title: 'Hurricane Damage Specialists',
-                body: 'Post-Hurricane Andrew codes require specific wind-resistant standards. We verify whether your roof meets current Broward County HVHZ requirements &mdash; critical information if you\'re planning any roofing project or selling your home.',
+                body: 'Post-Hurricane Andrew codes require specific wind-resistant standards. We verify whether your roof meets current Florida Building Code wind requirements &mdash; critical information if you\'re planning any roofing project or selling your home.',
               },
               {
                 title: 'No-Pressure, Best-Interest Approach',
@@ -343,7 +343,6 @@ export default function GreenacresRoofInspectionPage() {
           <div className="grid md:grid-cols-2 gap-4">
             {[
               'Clear understanding of whether you need repair or replacement',
-              'Documentation that strengthens insurance claims &mdash; potentially recovering 70&ndash;100% of repair costs',
               'Negotiating power for real estate transactions',
               'Prevention of further damage from undetected problems',
               'Peace of mind about your roof\'s condition',

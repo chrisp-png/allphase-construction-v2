@@ -98,7 +98,7 @@ export default function RoofReplacementPage() {
             "name": "What is the best roofing material for South Florida?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The best roofing material for South Florida depends on your budget, architectural style, and priorities. Concrete tile offers 50+ year lifespan and superior hurricane performance. Metal roofing provides excellent wind resistance, 40-50 year durability, and energy efficiency. Architectural shingles are most affordable with 25-30 year warranties. All materials must be HVHZ-rated for Broward and Palm Beach Counties. All Phase Construction USA installs all major roofing systems with manufacturer-backed warranties and proper HVHZ certification."
+              "text": "The best roofing material for South Florida depends on your budget, architectural style, and priorities. Concrete tile offers 50+ year lifespan and superior hurricane performance. Metal roofing provides excellent wind resistance, 40-50 year durability, and energy efficiency. Architectural shingles are most affordable with 25-30 year warranties. All materials must be HVHZ-rated for Broward County, and we use HVHZ-level standards in Palm Beach County voluntarily. All Phase Construction USA installs all major roofing systems with manufacturer-backed warranties and proper HVHZ certification."
             }
           }
         ]
@@ -126,7 +126,7 @@ export default function RoofReplacementPage() {
               </h1>
               <p className="text-xl text-gray-300 mb-8 leading-relaxed">
                 Expert roof replacement services for Broward and Palm Beach County. HVHZ-certified installation,
-                licensed CCC-1331464 & CGC-1526236, and 20+ years protecting South Florida homes.
+                licensed CCC-1331464 & CGC-1526236, and protecting South Florida homes since 2005.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <a
@@ -570,7 +570,7 @@ export default function RoofReplacementPage() {
                     Why Choose All Phase Construction USA for Roof Replacement
                   </h2>
                   <p className="text-gray-700 mb-6 leading-relaxed">
-                    All Phase Construction USA has protected South Florida properties since 2005 with dual-licensed expertise,
+                    Founded in 2005, All Phase Construction USA protects South Florida properties with dual-licensed expertise,
                     manufacturer-certified installation, and owner-operator accountability that large franchise operations cannot match.
                     Here's what sets us apart:
                   </p>
@@ -643,8 +643,8 @@ export default function RoofReplacementPage() {
                       <h3 className="text-xl font-bold text-gray-900 mb-3">Local Deerfield Beach Headquarters</h3>
                       <p className="text-gray-700 text-sm">
                         Based at 590 Goolsby Blvd in Deerfield Beach, we serve all of Broward and Palm Beach Counties with
-                        rapid response times, local building department relationships, and 20+ years of South Florida market
-                        knowledge. We're here before, during, and after your roof replacement.
+                        local building department relationships and South Florida market
+                        knowledge since 2005. We're here before, during, and after your roof replacement.
                       </p>
                     </div>
                   </div>
@@ -710,7 +710,7 @@ export default function RoofReplacementPage() {
                       <div className="flex items-start gap-3">
                         <CheckCircle2 className="w-5 h-5 text-green-600 flex-shrink-0 mt-0.5" />
                         <div>
-                          <div className="font-semibold text-gray-900">20+ Years in Business</div>
+                          <div className="font-semibold text-gray-900">Founded 2005</div>
                           <div className="text-gray-600">Serving South Florida since 2005</div>
                         </div>
                       </div>
@@ -753,7 +753,7 @@ export default function RoofReplacementPage() {
                         → Professional Roof Inspection
                       </a>
                       <a href="/roof-repair" className="block text-red-600 hover:text-red-700 font-medium text-sm">
-                        → Emergency Roof Repair
+                        → Leak &amp; Storm-Damage Repair
                       </a>
                       <a href="/tile-roofing" className="block text-red-600 hover:text-red-700 font-medium text-sm">
                         → Tile Roofing Installation
@@ -838,7 +838,7 @@ export default function RoofReplacementPage() {
                   The best roofing material for South Florida depends on your budget, architectural style, and priorities.
                   Concrete tile offers 50+ year lifespan and superior hurricane performance. Metal roofing provides excellent
                   wind resistance, 40-50 year durability, and energy efficiency. Architectural shingles are most affordable with
-                  25-30 year warranties. All materials must be HVHZ-rated for Broward and Palm Beach Counties. All Phase
+                  25-30 year warranties. All materials must be HVHZ-rated for Broward County, and we use HVHZ-level standards in Palm Beach County voluntarily. All Phase
                   Construction USA installs all major roofing systems with manufacturer-backed warranties and proper HVHZ certification.
                 </p>
               </div>

@@ -107,7 +107,7 @@ export default function StandingSeamMetalRoofJupiterPage() {
           </section>
 
           <section className="mb-16">
-            <h2 className="text-3xl font-bold text-white mb-6">HVHZ Code on the Palm Beach Coast</h2>
+            <h2 className="text-3xl font-bold text-white mb-6">Wind Code on the Palm Beach Coast</h2>
             <p className="text-lg text-zinc-300">Every standing seam system installed in Palm Beach County must hold a current Florida Product Approval (NOA) for the specific deck, clip, panel, and underlayment combination. The NOA dictates clip spacing (usually 12 to 16 inches on center in the field, 8 inches at perimeter and corners on coastal exposures), the minimum panel gauge, and the underlayment type. High-temperature peel-and-stick underlayment is required because the air gap under a metal panel can exceed 180°F in summer, which destroys standard synthetic felt and ordinary peel-and-stick adhesive.</p>
           </section>
 
@@ -125,7 +125,7 @@ export default function StandingSeamMetalRoofJupiterPage() {
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Why Choose All Phase for a Jupiter Standing Seam Roof</h2>
-            <p className="text-lg text-zinc-300">All Phase Construction USA installs aluminum standing seam across Jupiter, Tequesta, Juno Beach, and the entire Palm Beach County coast. Every quote includes the full HVHZ scope, custom-fabricated coastal flashing, mechanical-lock panel option for ocean-facing roofs, and the wind-mitigation report. For the full picture of your metal panel options, see our <Link to="/metal-roofing" className="text-yellow-400 underline">metal roofing service overview</Link>.</p>
+            <p className="text-lg text-zinc-300">All Phase Construction USA installs aluminum standing seam across Jupiter, Tequesta, Juno Beach, and the entire Palm Beach County coast. Every quote includes the full HVHZ-level scope, custom-fabricated coastal flashing, mechanical-lock panel option for ocean-facing roofs, and the wind-mitigation report. For the full picture of your metal panel options, see our <Link to="/metal-roofing" className="text-yellow-400 underline">metal roofing service overview</Link>.</p>
           </section>
 
           <section className="mb-16">
@@ -142,7 +142,7 @@ export default function StandingSeamMetalRoofJupiterPage() {
 
           <section className="bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-2xl p-8 lg:p-12 text-center">
             <h2 className="text-3xl font-bold mb-4">Get Your Free Jupiter Standing Seam Quote</h2>
-            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">An All Phase project manager will be on your roof within 48 hours and your fixed quote will be in your inbox within 24 hours after that.</p>
+            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">A live person answers every call, and we guarantee scheduling within 24 hours.</p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link to="/contact" className="inline-flex items-center px-8 py-4 bg-yellow-500 text-white font-bold rounded-lg hover:bg-yellow-500 transition-colors text-lg">Schedule Free Inspection</Link>
               <a href="tel:+17542275605" className="inline-flex items-center px-8 py-4 border-2 border-white text-white font-bold rounded-lg hover:bg-zinc-900/10 transition-colors text-lg">Call (754) 227-5605</a>

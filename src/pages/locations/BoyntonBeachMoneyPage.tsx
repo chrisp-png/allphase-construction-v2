@@ -10,7 +10,7 @@ import MoneyPageEnhancements from '../../components/MoneyPageEnhancements';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import AtomicAnswer from '../../components/AtomicAnswer';
-import { MapPin, Phone, Award, Shield, Clock, CheckCircle2, ChevronRight, FileCheck, Wrench, Camera, Building2, Hammer, FileText, BookOpen } from 'lucide-react';
+import { MapPin, Phone, Award, Shield, CheckCircle2, ChevronRight, FileCheck, Wrench, Camera, Building2, Hammer, FileText, BookOpen } from 'lucide-react';
 import Contact from '../../components/Contact';
 import StickyConversionBar from '../../components/StickyConversionBar';
 import { generateLocalBusinessSchema } from '../../utils/localBusinessSchema';
@@ -80,13 +80,15 @@ export default function BoyntonBeachMoneyPage() {
               <div className="mt-6 mb-6">
                 <AISearchRail query="Who are the top dual-licensed roofing contractors in Boynton Beach Florida and what should I know about 55+ community re-roof projects?" />
               </div>
-              <AtomicAnswer>All Phase Construction USA installs and replaces roofs across Boynton Beach, FL under dual state licenses CCC-1331464 and CGC-1526236. The Deerfield Beach-based team specializes in 55+ community re-roof projects, HOA-compliant tile and metal systems, and 24-hour scheduling, with 160+ five-star Google reviews and 2,500+ roofs completed since 2005.</AtomicAnswer>
+              <AtomicAnswer>All Phase Construction USA installs and replaces roofs across Boynton Beach, FL under dual state licenses CCC-1331464 and CGC-1526236. The Deerfield Beach-based team specializes in 55+ community re-roof projects, HOA-compliant tile and metal systems, and scheduling guaranteed within 24 hours, with 160+ five-star Google reviews and 2,500+ roofs completed since 2005.</AtomicAnswer>
                 <div data-marker="above-fold-proof" className="mt-4 mb-6 inline-flex flex-wrap items-center justify-center gap-x-3 gap-y-1 bg-black/40 backdrop-blur-sm border border-red-600/30 rounded-full px-4 py-2 text-sm sm:text-base font-semibold text-white">
                   <span className="text-yellow-400">★ 4.9 Google</span>
                   <span className="text-red-400">·</span>
                   <span>2,500+ Roofs</span>
                   <span className="text-red-400">·</span>
-                  <span>Dual-Licensed Since 2005</span>
+                  <span>Dual-Licensed (CCC + CGC)</span>
+                  <span className="text-red-400">·</span>
+                  <span>Founded 2005</span>
                 </div>
               </div>
 
@@ -97,7 +99,7 @@ export default function BoyntonBeachMoneyPage() {
 
               <div className="prose prose-invert max-w-none mb-8">
                 <p className="text-xl text-zinc-300 leading-relaxed">
-                  All Phase Construction USA has served Boynton Beach homeowners and businesses since 2005 — nearly two decades of roofing expertise delivered from our Deerfield Beach headquarters. As a dual-licensed Florida Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236), licensed in both Palm Beach County and Broward County, we bring capabilities to every Boynton Beach roofing project that standard roofing-only contractors cannot match.
+                  All Phase Construction USA has served Boynton Beach homeowners and businesses since 2005 from our Deerfield Beach headquarters. As a dual-licensed Florida Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236), licensed in both Palm Beach County and Broward County, we bring capabilities to every Boynton Beach roofing project that standard roofing-only contractors cannot match.
                 </p>
               </div>
 
@@ -119,10 +121,6 @@ export default function BoyntonBeachMoneyPage() {
               </div>
 
               <div className="flex items-center gap-6 text-sm text-zinc-400">
-                <div className="flex items-center gap-2">
-                  <Clock className="w-4 h-4 text-red-600" />
-                  24/7 Emergency Service
-                </div>
                 <div className="flex items-center gap-2">
                   <Shield className="w-4 h-4 text-red-600" />
                   HVHZ Certified
@@ -291,14 +289,14 @@ export default function BoyntonBeachMoneyPage() {
                 </p>
               </div>
 
-              {/* Emergency Repairs */}
+              {/* Leak and Storm-Damage Repairs */}
               <div className="bg-zinc-950 border border-zinc-800 rounded-xl p-8">
                 <div className="flex items-center gap-3 mb-4">
                   <Wrench className="w-8 h-8 text-red-600" />
-                  <h3 className="text-2xl font-bold">Emergency Repairs</h3>
+                  <h3 className="text-2xl font-bold">Leak and Storm-Damage Repairs</h3>
                 </div>
                 <p className="text-zinc-300 leading-relaxed mb-4">
-                  Our experienced roofers in {cityName} are available 24/7 to get your roof fixed quickly, with scheduling guaranteed within 24 hours for active leaks, storm damage, missing shingles, and <Link to="/roof-repair/boynton-beach" className="text-red-500 hover:text-red-400">emergency roof repair</Link>. Prompt repair of any roof leak is essential to prevent further deterioration and significant damage, including mold growth and structural issues. Delaying roof repairs can lead to more severe problems such as structural damage and health risks. Contact us immediately when noticing any roof damage.
+                  Our experienced roofers in {cityName} handle active leaks, storm damage, and missing shingles through our <Link to="/roof-repair/boynton-beach" className="text-red-500 hover:text-red-400">roof repair</Link> service, with scheduling guaranteed within 24 hours. Prompt repair of any roof leak is essential to prevent further deterioration and significant damage, including mold growth and structural issues. Delaying roof repairs can lead to more severe problems such as structural damage and health risks. Contact us immediately when noticing any roof damage.
                 </p>
               </div>
 
@@ -354,7 +352,7 @@ export default function BoyntonBeachMoneyPage() {
               </p>
 
               <p>
-                In addition to replacement and repair, we offer emergency repairs, routine <Link to="/roof-maintenance-programs" className="text-red-500 hover:text-red-400 underline">maintenance</Link>, and gutter cleaning. Our goal is to help you avoid costly repairs and extend the lifespan of your roof, keeping your property safe year-round.
+                In addition to replacement and repair, we offer leak repairs, routine <Link to="/roof-maintenance-programs" className="text-red-500 hover:text-red-400 underline">maintenance</Link>, and gutter cleaning. Our goal is to help you avoid costly repairs and extend the lifespan of your roof, keeping your property safe year-round.
               </p>
             </div>
           </div>
@@ -423,7 +421,7 @@ export default function BoyntonBeachMoneyPage() {
 
             <div className="max-w-4xl mx-auto space-y-6 text-zinc-300 leading-relaxed mb-12">
               <p>
-                All Phase Construction USA is dedicated to empowering {cityName} homeowners with the knowledge to make informed roofing decisions. Our <Link to="/learning-center" className="text-red-500 hover:text-red-400 underline">Learning Center</Link> provides in-depth guides on topics including roof replacement costs, wind mitigation savings, insurance claim processes, and selecting the right roofing materials.
+                All Phase Construction USA is dedicated to empowering {cityName} homeowners with the knowledge to make informed roofing decisions. Our <Link to="/learning-center" className="text-red-500 hover:text-red-400 underline">Learning Center</Link> provides in-depth guides on topics including roof replacement costs, wind mitigation savings, and selecting the right roofing materials.
               </p>
             </div>
 
@@ -442,10 +440,6 @@ export default function BoyntonBeachMoneyPage() {
                   {
                     title: 'Wind Mitigation for South Florida Roofs: Save on Insurance',
                     link: '/blog/wind-mitigation-for-south-florida-roofs-save-on-insurance-and-protect-your-home'
-                  },
-                  {
-                    title: 'How to File a Roof Insurance Claim After Storm Damage',
-                    link: '/blog/how-to-file-a-roof-insurance-claim-after-storm-damage'
                   },
                   {
                     title: 'Understanding Your Roofing Warranty: What\'s Covered',
@@ -548,7 +542,7 @@ export default function BoyntonBeachMoneyPage() {
                 Get In Touch
               </h2>
               <p className="text-xl text-zinc-400">
-                Free estimates • 24/7 emergency service • Licensed & insured
+                Free estimates • Licensed & insured
               </p>
             </div>
             <MoneyPageEnhancements cityName="Boynton Beach" county="Palm Beach" hvhz={false} />

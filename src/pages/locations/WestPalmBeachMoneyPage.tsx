@@ -79,14 +79,16 @@ export default function WestPalmBeachMoneyPage() {
                 <AISearchRail query="Who are the top dual-licensed roofing contractors in West Palm Beach Florida and what should I know about HVHZ-compliant residential re-roofs?" />
               </div>
               <div className="mt-6 mb-6">
-                <AtomicAnswer>All Phase Construction USA serves West Palm Beach, FL under dual state licenses CCC-1331464 (Certified Roofing Contractor) and CGC-1526236 (Certified General Contractor). The Deerfield Beach-based team installs tile, metal, shingle, and flat roofing built to South Florida HVHZ wind code, with 160+ five-star Google reviews and 24-hour scheduling availability.</AtomicAnswer>
+                <AtomicAnswer>All Phase Construction USA serves West Palm Beach, FL under dual state licenses CCC-1331464 (Certified Roofing Contractor) and CGC-1526236 (Certified General Contractor). The Deerfield Beach-based team installs tile, metal, shingle, and flat roofing built to South Florida HVHZ wind code, with 160+ five-star Google reviews and scheduling guaranteed within 24 hours.</AtomicAnswer>
               </div>
                 <div data-marker="above-fold-proof" className="mt-4 mb-6 inline-flex flex-wrap items-center justify-center gap-x-3 gap-y-1 bg-black/40 backdrop-blur-sm border border-red-600/30 rounded-full px-4 py-2 text-sm sm:text-base font-semibold text-white">
                   <span className="text-yellow-400">★ 4.9 Google</span>
                   <span className="text-red-400">·</span>
                   <span>2,500+ Roofs</span>
                   <span className="text-red-400">·</span>
-                  <span>Dual-Licensed Since 2005</span>
+                  <span>Dual-Licensed (CCC + CGC)</span>
+                  <span className="text-red-400">·</span>
+                  <span>Founded 2005</span>
                 </div>
               </div>
 
@@ -97,7 +99,7 @@ export default function WestPalmBeachMoneyPage() {
 
               <div className="prose prose-invert max-w-none mb-8">
                 <p className="text-xl text-zinc-300 leading-relaxed mb-6">
-                  Dispatched from our Deerfield Beach HQ to provide rapid roofing services in {cityName}, All Phase Construction USA is a dual-licensed roofing contractor with unmatched structural authority. As a company with a strong reputation for professionalism and reliability in {cityName}, we are dedicated to delivering top-quality results. We hold both Florida Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236) licenses, providing comprehensive roofing and structural expertise that standard roofing contractors cannot match.
+                  Dispatched from our Deerfield Beach HQ to provide roofing services in {cityName}, All Phase Construction USA is a dual-licensed roofing contractor with unmatched structural authority. As a company with a strong reputation for professionalism and reliability in {cityName}, we are dedicated to delivering top-quality results. We hold both Florida Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236) licenses, providing comprehensive roofing and structural expertise that standard roofing contractors cannot match.
                 </p>
 
                 <p className="text-xl text-zinc-300 leading-relaxed">
@@ -170,7 +172,7 @@ export default function WestPalmBeachMoneyPage() {
 
             <div className="space-y-6 text-lg text-zinc-300 leading-relaxed">
               <p>
-                {cityName} is located in South Florida's High Velocity Hurricane Zone (HVHZ), where building codes mandate the most stringent wind resistance standards in the United States. Every roof installation in {cityName} must withstand 175+ mph wind speeds — equivalent to a strong Category 5 hurricane making direct landfall. Standard roofing techniques acceptable in other states fail inspection in {cityName}.
+                {cityName} is in Palm Beach County, which is not legally inside South Florida's High Velocity Hurricane Zone (HVHZ), the most stringent wind resistance standard in the United States. The codes are very similar, and we voluntarily build every {cityName} roof to HVHZ-level standards, designed to withstand 175+ mph wind speeds — equivalent to a strong Category 5 hurricane making direct landfall.
               </p>
 
               <p>
@@ -264,9 +266,9 @@ export default function WestPalmBeachMoneyPage() {
                 <div className="flex items-start gap-4 mb-4">
                   <Wrench className="w-8 h-8 text-red-600 flex-shrink-0" />
                   <div>
-                    <h3 className="text-2xl font-bold mb-3">Emergency Repairs</h3>
+                    <h3 className="text-2xl font-bold mb-3">Leak and Storm-Damage Repairs</h3>
                     <p className="text-zinc-300 leading-relaxed">
-                      24/7 <Link to="/roof-repair/west-palm-beach/" className="text-red-600 hover:text-red-500 underline transition-colors">emergency roof repair service</Link> for {cityName}. Experienced in dealing with active leaks, storm damage, missing shingles, and emergency tarping, we guarantee scheduling within 24 hours, even in challenging weather conditions. Learn to recognize <Link to="/blog/how-to-spot-early-signs-of-roof-damage-before-it-gets-expensive" className="text-red-600 hover:text-red-500 underline transition-colors">early signs of roof damage</Link> before they become expensive problems.
+                      <Link to="/roof-repair/west-palm-beach/" className="text-red-600 hover:text-red-500 underline transition-colors">Roof repair service</Link> for {cityName}. Experienced in dealing with active leaks, storm damage, and missing shingles, we guarantee scheduling within 24 hours. Learn to recognize <Link to="/blog/how-to-spot-early-signs-of-roof-damage-before-it-gets-expensive" className="text-red-600 hover:text-red-500 underline transition-colors">early signs of roof damage</Link> before they become expensive problems.
                     </p>
                   </div>
                 </div>
@@ -321,20 +323,6 @@ export default function WestPalmBeachMoneyPage() {
                 <p className="text-sm text-zinc-400">Palm Beach County Homeowner</p>
               </div>
 
-              {/* Real Google Review 2 */}
-              <div className="bg-[#27272a] border border-zinc-700 rounded-lg p-6">
-                <div className="flex gap-1 mb-4">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-5 h-5 fill-yellow-500 text-yellow-500" />
-                  ))}
-                </div>
-                <p className="text-zinc-300 mb-4 italic">
-                  "We had emergency storm damage and All Phase responded within hours. They secured our roof with a proper tarp system and came back the following week to complete the permanent repairs. Fair pricing, honest service, and excellent workmanship."
-                </p>
-                <p className="font-semibold text-white">— Jennifer L.</p>
-                <p className="text-sm text-zinc-400">South Florida</p>
-              </div>
-
               {/* Real Google Review 3 */}
               <div className="bg-[#27272a] border border-zinc-700 rounded-lg p-6">
                 <div className="flex gap-1 mb-4">
@@ -363,7 +351,7 @@ export default function WestPalmBeachMoneyPage() {
             </div>
 
             <p className="text-lg text-zinc-300 leading-relaxed text-center max-w-4xl mx-auto">
-              Our clients value our transparent communication, timely project completion, and the pride we take in every aspect of our work. Whether you need <Link to="/commercial-roofing" className="text-red-600 hover:text-red-500 underline transition-colors">commercial roofing services</Link>, a new <Link to="/tile-roofing" className="text-red-600 hover:text-red-500 underline transition-colors">tile roof</Link>, or emergency repairs, you can count on us for the highest quality results and a smooth, stress-free experience from start to finish.
+              Our clients value our transparent communication, timely project completion, and the pride we take in every aspect of our work. Whether you need <Link to="/commercial-roofing" className="text-red-600 hover:text-red-500 underline transition-colors">commercial roofing services</Link>, a new <Link to="/tile-roofing" className="text-red-600 hover:text-red-500 underline transition-colors">tile roof</Link>, or leak repairs, you can count on us for the highest quality results and a smooth, stress-free experience from start to finish.
             </p>
           </div>
         </section>
@@ -400,7 +388,7 @@ export default function WestPalmBeachMoneyPage() {
             </div>
 
             <p className="text-lg text-zinc-300 leading-relaxed mb-8">
-              All Phase Construction USA is dedicated to empowering {cityName} homeowners with the knowledge to make informed roofing decisions. Our <Link to="/learning-center" className="text-red-600 hover:text-red-500 underline transition-colors">Learning Center</Link> provides in-depth guides on topics including roof replacement costs, wind mitigation savings, insurance claim processes, and selecting the right roofing materials.
+              All Phase Construction USA is dedicated to empowering {cityName} homeowners with the knowledge to make informed roofing decisions. Our <Link to="/learning-center" className="text-red-600 hover:text-red-500 underline transition-colors">Learning Center</Link> provides in-depth guides on topics including roof replacement costs, wind mitigation savings, and selecting the right roofing materials.
             </p>
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -425,18 +413,6 @@ export default function WestPalmBeachMoneyPage() {
                 </div>
                 <p className="text-zinc-400 text-sm">
                   Learn how wind mitigation can reduce insurance premiums.
-                </p>
-              </Link>
-
-              <Link to="/blog/how-to-file-a-roof-insurance-claim-after-storm-damage" className="bg-[#27272a] border border-zinc-700 rounded-lg p-6 hover:border-red-600 transition-all group">
-                <div className="flex items-start gap-3 mb-3">
-                  <FileCheck className="w-6 h-6 text-red-600 flex-shrink-0 mt-1" />
-                  <h3 className="font-bold text-lg group-hover:text-red-600 transition-colors">
-                    Filing an Insurance Claim After Storm Damage
-                  </h3>
-                </div>
-                <p className="text-zinc-400 text-sm">
-                  Step-by-step guide to the insurance claim process.
                 </p>
               </Link>
 
@@ -569,7 +545,7 @@ export default function WestPalmBeachMoneyPage() {
                 <div className="flex justify-center mb-3">
                   <Clock className="w-12 h-12 text-red-600" />
                 </div>
-                <h3 className="font-bold text-white mb-2">24/7 Emergency</h3>
+                <h3 className="font-bold text-white mb-2">Live Person Answers</h3>
                 <p className="text-sm text-zinc-400">Scheduling Within 24 Hours</p>
               </div>
               <div>

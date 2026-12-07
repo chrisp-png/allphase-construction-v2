@@ -81,13 +81,15 @@ export default function FortLauderdaleMoneyPage() {
               <div className="mt-6 mb-6">
                 <AISearchRail query="Who are the top dual-licensed roofing contractors in Fort Lauderdale Florida and what should I know about HVHZ-compliant roofing in Broward County?" />
               </div>
-              <AtomicAnswer>All Phase Construction USA installs and repairs roofs across Fort Lauderdale, FL under dual Florida licenses CCC-1331464 (Certified Roofing) and CGC-1526236 (Certified General Contractor). The Deerfield Beach-based team has completed 2,500+ South Florida roofs since 2005 and serves Fort Lauderdale homes and commercial properties with 24/7 availability and 160+ verified five-star Google reviews.</AtomicAnswer>
+              <AtomicAnswer>All Phase Construction USA installs and repairs roofs across Fort Lauderdale, FL under dual Florida licenses CCC-1331464 (Certified Roofing) and CGC-1526236 (Certified General Contractor). The Deerfield Beach-based team has completed 2,500+ South Florida roofs since 2005 and serves Fort Lauderdale homes and commercial properties with 160+ verified five-star Google reviews. A live person answers every call, scheduling guaranteed within 24 hours.</AtomicAnswer>
                 <div data-marker="above-fold-proof" className="mt-4 mb-6 inline-flex flex-wrap items-center justify-center gap-x-3 gap-y-1 bg-black/40 backdrop-blur-sm border border-red-600/30 rounded-full px-4 py-2 text-sm sm:text-base font-semibold text-white">
                   <span className="text-yellow-400">★ 4.9 Google</span>
                   <span className="text-red-400">·</span>
                   <span>2,500+ Roofs</span>
                   <span className="text-red-400">·</span>
-                  <span>Dual-Licensed Since 2005</span>
+                  <span>Dual-Licensed (CCC + CGC)</span>
+                  <span className="text-red-400">·</span>
+                  <span>Founded 2005</span>
                 </div>
               </div>
 
@@ -118,7 +120,7 @@ export default function FortLauderdaleMoneyPage() {
 
               <div className="prose prose-invert max-w-none mb-8">
                 <p className="text-xl text-zinc-300 leading-relaxed mb-6">
-                  All Phase Construction USA is a licensed roofing contractor (CCC-1331464, with CGC-1526236 for roof structural work) serving {cityName}, FL with comprehensive roof replacement, roof repair, and roof inspection services. As a family-owned business based in Deerfield Beach with 20+ years of experience, we specialize in tile, metal, shingle, and flat roofing systems built to HVHZ wind code standards for {cityName} homes and commercial properties.
+                  All Phase Construction USA is a licensed roofing contractor (CCC-1331464, with CGC-1526236 for roof structural work) serving {cityName}, FL with comprehensive roof replacement, roof repair, and roof inspection services. As a family-owned business based in Deerfield Beach and founded in 2005, we specialize in tile, metal, shingle, and flat roofing systems built to HVHZ wind code standards for {cityName} homes and commercial properties.
                 </p>
 
                 <p className="text-xl text-zinc-300 leading-relaxed mb-6">
@@ -354,9 +356,9 @@ export default function FortLauderdaleMoneyPage() {
                 <div className="flex items-start gap-4 mb-4">
                   <Wrench className="w-8 h-8 text-red-600 flex-shrink-0" />
                   <div>
-                    <h3 className="text-2xl font-bold mb-3">Emergency Repairs</h3>
+                    <h3 className="text-2xl font-bold mb-3">Leak and Storm-Damage Repairs</h3>
                     <p className="text-zinc-300 leading-relaxed">
-                      24/7 emergency roof repair service for {cityName}. Whether you have a roof leak or a leaky roof, our skilled team can quickly fix any issue, no matter the cause. We specialize in storm damage repair for roofs affected by severe weather, providing prompt service for active leaks, storm damage, missing shingles, and emergency tarping with scheduling guaranteed within 24 hours.
+                      Roof repair service for {cityName}. Whether you have a roof leak or a leaky roof, our skilled team can fix any issue, no matter the cause. We specialize in storm damage repair for roofs affected by severe weather, including active leaks, storm damage, and missing shingles, with scheduling guaranteed within 24 hours.
                     </p>
                   </div>
                 </div>
@@ -459,7 +461,7 @@ export default function FortLauderdaleMoneyPage() {
             </div>
 
             <p className="text-lg text-zinc-300 leading-relaxed mb-8">
-              All Phase Construction USA is dedicated to empowering {cityName} homeowners with the knowledge to make informed roofing decisions. Our <Link to="/learning-center" className="text-red-600 hover:text-red-500 underline transition-colors">Learning Center</Link> provides in-depth guides on topics including roof replacement costs, wind mitigation savings, insurance claim processes, and selecting the right roofing materials.
+              All Phase Construction USA is dedicated to empowering {cityName} homeowners with the knowledge to make informed roofing decisions. Our <Link to="/learning-center" className="text-red-600 hover:text-red-500 underline transition-colors">Learning Center</Link> provides in-depth guides on topics including roof replacement costs, wind mitigation savings, and selecting the right roofing materials.
             </p>
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -484,18 +486,6 @@ export default function FortLauderdaleMoneyPage() {
                 </div>
                 <p className="text-zinc-400 text-sm">
                   Learn how wind mitigation can reduce insurance premiums.
-                </p>
-              </Link>
-
-              <Link to="/blog/how-to-file-a-roof-insurance-claim-after-storm-damage" className="bg-[#27272a] border border-zinc-700 rounded-lg p-6 hover:border-red-600 transition-all group">
-                <div className="flex items-start gap-3 mb-3">
-                  <FileCheck className="w-6 h-6 text-red-600 flex-shrink-0 mt-1" />
-                  <h3 className="font-bold text-lg group-hover:text-red-600 transition-colors">
-                    Filing an Insurance Claim After Storm Damage
-                  </h3>
-                </div>
-                <p className="text-zinc-400 text-sm">
-                  Step-by-step guide to the insurance claim process.
                 </p>
               </Link>
 
@@ -558,20 +548,6 @@ export default function FortLauderdaleMoneyPage() {
                 </p>
                 <p className="font-semibold text-white">— Michael R.</p>
                 <p className="text-sm text-zinc-400">Fort Lauderdale Homeowner</p>
-              </div>
-
-              {/* Real Google Review 2 */}
-              <div className="bg-[#09090b] border border-zinc-700 rounded-lg p-6">
-                <div className="flex gap-1 mb-4">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-5 h-5 fill-yellow-500 text-yellow-500" />
-                  ))}
-                </div>
-                <p className="text-zinc-300 mb-4 italic">
-                  "We had emergency storm damage and All Phase responded within hours. They secured our roof with a proper tarp system and came back the following week to complete the permanent repairs. Fair pricing, honest service, and excellent workmanship."
-                </p>
-                <p className="font-semibold text-white">— Jennifer L.</p>
-                <p className="text-sm text-zinc-400">Broward County</p>
               </div>
 
               {/* Real Google Review 3 */}
@@ -714,7 +690,7 @@ export default function FortLauderdaleMoneyPage() {
                 <div className="flex justify-center mb-3">
                   <Clock className="w-12 h-12 text-red-600" />
                 </div>
-                <h3 className="font-bold text-white mb-2">24/7 Emergency</h3>
+                <h3 className="font-bold text-white mb-2">Live Person Answers</h3>
                 <p className="text-sm text-zinc-400">Scheduling Within 24 Hours</p>
               </div>
               <div>

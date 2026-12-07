@@ -158,7 +158,7 @@ export default function BestRoofersSunrisePage() {
                     <td className="px-4 py-4 text-zinc-300">⭐ 4.9</td>
                     <td className="px-4 py-4 text-zinc-300">(754) 227-5605</td>
                     <td className="px-4 py-4 text-zinc-300">Wind Mitigation + Full Roof Systems</td>
-                    <td className="px-4 py-4 text-zinc-300">20 years (est. 2005)</td>
+                    <td className="px-4 py-4 text-zinc-300">Founded 2005</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-4 font-medium text-white">Ricketts Roofing &amp; Construction</td>
@@ -339,8 +339,8 @@ export default function BestRoofersSunrisePage() {
                     <td className="px-3 py-4 text-zinc-300">⭐ 4.9</td>
                     <td className="px-3 py-4 text-zinc-300">(754) 227-5605</td>
                     <td className="px-3 py-4 text-zinc-300">Full replacement, repair, wind mitigation, commercial</td>
-                    <td className="px-3 py-4 text-zinc-300">21</td>
-                    <td className="px-3 py-4 text-zinc-300">OC Platinum, GAF Gold, IB, Soprema, Conklin, TRI, MySafeFloridaHome</td>
+                    <td className="px-3 py-4 text-zinc-300">Since 2005</td>
+                    <td className="px-3 py-4 text-zinc-300">OC Platinum, GAF Certified, IB, Soprema, Conklin, TRI, MySafeFloridaHome</td>
                     <td className="px-3 py-4 text-zinc-300">Only dual-licensed (GC + roofer); extended warranties</td>
                   </tr>
                   <tr>
@@ -414,17 +414,17 @@ export default function BestRoofersSunrisePage() {
             </div>
 
             <p className="text-zinc-300 leading-relaxed mb-4">
-              All Phase Construction USA has protected Sunrise and South Florida homes since 2005. Founded as a compliance-first roofing and construction company, All Phase holds both a Florida Certified Roofing Contractor license (CCC1334109) and a Florida Certified General Contractor license (CGC1531823). That dual licensing is rare in the industry — and it matters more than most homeowners realize. While other roofers can only replace the surface, All Phase can assess and upgrade structural components, install wind mitigation reinforcements, and document everything for insurance discounts. Sunrise homeowners specifically benefit from their understanding of barrel tile roofing common in planned communities and their expertise navigating HOA approval processes. They are also active community members — holding chamber memberships in Broward County and volunteering with Habitat for Humanity. This is not a company that showed up after a storm. They've been building trust in this community for two decades.
+              All Phase Construction USA has protected Sunrise and South Florida homes since 2005. Founded as a compliance-first roofing and construction company, All Phase holds both a Florida Certified Roofing Contractor license (CCC-1331464) and a Florida Certified General Contractor license (CGC-1526236). That dual licensing is rare in the industry — and it matters more than most homeowners realize. While other roofers can only replace the surface, All Phase can assess and upgrade structural components, install wind mitigation reinforcements, and document everything for insurance discounts. Sunrise homeowners specifically benefit from their understanding of barrel tile roofing common in planned communities and their expertise navigating HOA approval processes. They are also active community members — holding chamber memberships in Broward County and volunteering with Habitat for Humanity. This is not a company that showed up after a storm. They've been building trust in this community since 2005.
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Services Offered:</h3>
             <p className="text-zinc-300 leading-relaxed mb-4">
-              Roof replacement (<Link to="/shingle-roofing" className="text-red-500 hover:text-red-400 underline">shingle roofing</Link>, <Link to="/tile-roofing" className="text-red-500 hover:text-red-400 underline">barrel tile roofing</Link>, <Link to="/metal-roofing" className="text-red-500 hover:text-red-400 underline">metal roofing</Link>, <Link to="/flat-roofing" className="text-red-500 hover:text-red-400 underline">flat roofing</Link>), full re-roofing services, roof decking inspection and repair, roof repair and emergency leak response, storm damage restoration, wind mitigation inspections and documentation, structural upgrades using GC license, commercial roofing (TPO, EPDM, PVC, Conklin, IB, Soprema), roof inspections, preventative maintenance programs, solar-ready roofing integration, waterproofing and gutter systems, HOA approval coordination, permit coordination and inspection management, certified MySafeFloridaHome inspections.
+              Roof replacement (<Link to="/shingle-roofing" className="text-red-500 hover:text-red-400 underline">shingle roofing</Link>, <Link to="/tile-roofing" className="text-red-500 hover:text-red-400 underline">barrel tile roofing</Link>, <Link to="/metal-roofing" className="text-red-500 hover:text-red-400 underline">metal roofing</Link>, <Link to="/flat-roofing" className="text-red-500 hover:text-red-400 underline">flat roofing</Link>), full re-roofing services, roof decking inspection and repair, roof repair and leak repair, storm damage restoration, wind mitigation inspections and documentation, structural upgrades using GC license, commercial roofing (TPO, EPDM, PVC, Conklin, IB, Soprema), roof inspections, preventative maintenance programs, solar-ready roofing integration, waterproofing and gutter systems, HOA approval coordination, permit coordination and inspection management, certified MySafeFloridaHome inspections.
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Certifications:</h3>
             <p className="text-zinc-300 leading-relaxed mb-4">
-              Owens Corning Platinum Preferred Contractor, TAMKO Pro Platinum, CertainTeed Select Shingle Master, GAF Gold Certified, IB Roof Systems Certified, Soprema Certified, Fibertite Certified, Mule-Hide Certified, Conklin Preferred Contractor, Eagle Tile Certified, Westlake Tile Certified, Brava Tile Certified, Englert Metal Certified, Metal Alliance Preferred Contractor, Tile Roofing Institute (TRI) Certified, Certified MySafeFloridaHome Contractor, Wind Loss Mitigator, Certified Energy Rater (Level 2), AAMA Installation Masters Certified, Expert Witness for roof damage assessments, Directorii-backed $25,000 workmanship guarantee, 160 MPH wind warranty.
+              Owens Corning Platinum Preferred Contractor, TAMKO Pro Platinum, CertainTeed Select Shingle Master, GAF Certified Contractor, IB Roof Systems Certified, Soprema Certified, Fibertite Certified, Mule-Hide Certified, Conklin Preferred Contractor, Eagle Tile Certified, Westlake Tile Certified, Brava Tile Certified, Englert Metal Certified, Metal Alliance Preferred Contractor, Tile Roofing Institute (TRI) Certified, Certified MySafeFloridaHome Contractor, Wind Loss Mitigator, Certified Energy Rater (Level 2), AAMA Installation Masters Certified, Expert Witness for roof damage assessments, Directorii-backed $25,000 workmanship guarantee, 160 MPH wind warranty.
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Why All Phase Stands Out for Sunrise:</h3>
@@ -506,15 +506,7 @@ export default function BestRoofersSunrisePage() {
             <div className="mb-6">
               <p className="text-xl text-yellow-500 font-semibold mb-4">⭐ 4.7 out of 5 (380+ reviews) | Specialized in Storm Damage</p>
 
-              <blockquote className="border-l-4 border-zinc-700 pl-4 mb-4 italic text-zinc-300">
-                "After the last hurricane, we were overwhelmed. Roofing Recovery came out, assessed the damage professionally, and walked us through the entire insurance claim process. They handled the coordination with our adjuster, and the final result was exceptional. They made a stressful situation manageable."<br/>
-                <span className="text-zinc-400 text-sm">— Sunrise Homeowner, Post-Hurricane Review</span>
-              </blockquote>
 
-              <blockquote className="border-l-4 border-zinc-700 pl-4 mb-4 italic text-zinc-300">
-                "Roofing Recovery specializes in storm damage, and it shows. Their team thoroughly documented everything, communicated with our insurance company on our behalf, and completed the work faster than anyone else quoted. Their expertise in navigating insurance claims saved us thousands."<br/>
-                <span className="text-zinc-400 text-sm">— Google Review, Broward County</span>
-              </blockquote>
 
               <blockquote className="border-l-4 border-zinc-700 pl-4 mb-6 italic text-zinc-300">
                 "We had multiple roofers assess our damage after the storm. Roofing Recovery's assessment was the most detailed and accurate. Their price was competitive, and they completed the full replacement in the timeframe promised. We'd hire them again without hesitation."<br/>
@@ -618,10 +610,6 @@ export default function BestRoofersSunrisePage() {
                 <span className="text-zinc-400 text-sm">— Commercial Property Owner, South Florida</span>
               </blockquote>
 
-              <blockquote className="border-l-4 border-zinc-700 pl-4 mb-6 italic text-zinc-300">
-                "Called Tip Top for an emergency leak repair. They came out quickly, diagnosed the problem correctly, and fixed it right. No surprises, fair price, and the work held up perfectly. Good local roofer with honest people."<br/>
-                <span className="text-zinc-400 text-sm">— Google Review</span>
-              </blockquote>
             </div>
 
             <p className="text-zinc-300 leading-relaxed mb-4">
@@ -693,10 +681,6 @@ export default function BestRoofersSunrisePage() {
                 <CheckCircle className="w-5 h-5 text-red-500 mr-2 mt-1 flex-shrink-0" />
                 <span>Review warranty terms: make sure both manufacturer and workmanship warranties are provided</span>
               </li>
-              <li className="text-zinc-300 flex items-start">
-                <CheckCircle className="w-5 h-5 text-red-500 mr-2 mt-1 flex-shrink-0" />
-                <span>Ask about their process for insurance coordination if you have a storm claim</span>
-              </li>
             </ul>
           </div>
 
@@ -740,11 +724,6 @@ export default function BestRoofersSunrisePage() {
                     <td className="px-4 py-4 text-zinc-300 font-medium">Warranty</td>
                     <td className="px-4 py-4 text-zinc-300">"What manufacturer warranty does this system carry? What is your workmanship warranty?"</td>
                     <td className="px-4 py-4 text-zinc-300">Two separate coverages — both matter</td>
-                  </tr>
-                  <tr>
-                    <td className="px-4 py-4 text-zinc-300 font-medium">Insurance Work</td>
-                    <td className="px-4 py-4 text-zinc-300">"Do you work with insurance adjusters? Can you document storm damage?"</td>
-                    <td className="px-4 py-4 text-zinc-300">Critical if filing a claim</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-4 text-zinc-300 font-medium">Timeline</td>
@@ -970,7 +949,7 @@ export default function BestRoofersSunrisePage() {
               <div>
                 <h3 className="text-xl font-bold text-white mb-3">Does homeowner's insurance cover roof damage in Florida?</h3>
                 <p className="text-zinc-300 leading-relaxed">
-                  It depends on the cause and your policy. Storm damage, wind damage, and sudden events are typically covered. Gradual wear, maintenance issues, and pre-existing damage are generally not. Strong documentation and a contractor familiar with the claims process can significantly improve outcomes.
+                  It depends on the cause and your policy. Storm damage, wind damage, and sudden events are typically covered. Gradual wear, maintenance issues, and pre-existing damage are generally not.
                 </p>
               </div>
 
@@ -995,7 +974,7 @@ export default function BestRoofersSunrisePage() {
 
           <div className="text-left max-w-3xl mx-auto mb-8 text-zinc-100">
             <p className="mb-4 leading-relaxed">
-              Every company on this list has earned their place — verified licenses, strong reviews, and real local presence. The right choice comes down to your specific situation: roof type, storm damage claim status, commercial vs. residential, HOA restrictions, and what level of service and documentation you need.
+              Every company on this list has earned their place — verified licenses, strong reviews, and real local presence. The right choice comes down to your specific situation: roof type, storm damage, commercial vs. residential, HOA restrictions, and what level of service and documentation you need.
             </p>
 
             <p className="mb-4 leading-relaxed">

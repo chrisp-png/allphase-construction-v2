@@ -158,7 +158,7 @@ export default function BestRoofersDaviePage() {
                     <td className="px-4 py-4 text-zinc-300">⭐ 4.9</td>
                     <td className="px-4 py-4 text-zinc-300">(754) 227-5605</td>
                     <td className="px-4 py-4 text-zinc-300">Wind Mitigation Upgrades + Full Roof Systems</td>
-                    <td className="px-4 py-4 text-zinc-300">20 years (est. 2005)</td>
+                    <td className="px-4 py-4 text-zinc-300">Founded 2005</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-4 font-medium text-white">Paletz Roofing & Inspection</td>
@@ -336,8 +336,8 @@ export default function BestRoofersDaviePage() {
                     <td className="px-3 py-4 font-medium text-white">All Phase Construction USA</td>
                     <td className="px-3 py-4 text-zinc-300">⭐ 4.9</td>
                     <td className="px-3 py-4 text-zinc-300">Dual-licensed roofer (CCC + CGC); insurance premium reduction</td>
-                    <td className="px-3 py-4 text-zinc-300">21</td>
-                    <td className="px-3 py-4 text-zinc-300">OC Platinum, GAF Gold, IB, TRI, MySafeFloridaHome</td>
+                    <td className="px-3 py-4 text-zinc-300">Since 2005</td>
+                    <td className="px-3 py-4 text-zinc-300">OC Platinum, GAF Certified, IB, TRI, MySafeFloridaHome</td>
                   </tr>
                   <tr>
                     <td className="px-3 py-4 font-medium text-white">Paletz Roofing & Inspection</td>
@@ -402,17 +402,17 @@ export default function BestRoofersDaviePage() {
             </div>
 
             <p className="text-zinc-300 leading-relaxed mb-4">
-              All Phase Construction USA has protected Davie and South Florida homes since 2005. Founded as a compliance-first roofing and construction company, All Phase holds both a Florida Certified Roofing Contractor license (CCC1334109) and a Florida Certified General Contractor license (CGC1531823). That dual licensing is rare in the industry — and it matters more than most homeowners realize, especially in Davie where older ranch homes and larger roof spans require both roofing expertise and structural assessment capability. While other roofers can only replace the surface, All Phase can assess and upgrade structural components, install wind mitigation reinforcements, and document everything for insurance discounts. They serve Davie from their Pompano Beach headquarters at 1700 E Atlantic Blvd, Suite 5, maintaining active presence in the community through chamber memberships in Broward County and surrounding areas.
+              All Phase Construction USA has protected Davie and South Florida homes since 2005. Founded as a compliance-first roofing and construction company, All Phase holds both a Florida Certified Roofing Contractor license (CCC-1331464) and a Florida Certified General Contractor license (CGC-1526236). That dual licensing is rare in the industry — and it matters more than most homeowners realize, especially in Davie where older ranch homes and larger roof spans require both roofing expertise and structural assessment capability. While other roofers can only replace the surface, All Phase can assess and upgrade structural components, install wind mitigation reinforcements, and document everything for insurance discounts. They serve Davie from their Pompano Beach headquarters at 1700 E Atlantic Blvd, Suite 5, maintaining active presence in the community through chamber memberships in Broward County and surrounding areas.
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Services Offered:</h3>
             <p className="text-zinc-300 leading-relaxed mb-4">
-              Roof replacement (<Link to="/shingle-roofing" className="text-red-500 hover:text-red-400 underline">shingle roofing</Link>, <Link to="/tile-roofing" className="text-red-500 hover:text-red-400 underline">tile roofing</Link>, <Link to="/metal-roofing" className="text-red-500 hover:text-red-400 underline">metal roofing</Link>, <Link to="/flat-roofing" className="text-red-500 hover:text-red-400 underline">flat roofing</Link>, modified cap sheet), full re-roofing services, roof decking inspection and repair, roof repair and emergency leak response, storm damage restoration, <Link to="/locations/davie" className="text-red-500 hover:text-red-400 underline">wind mitigation inspection</Link>s and documentation, structural upgrades using GC license, commercial roofing (TPO, EPDM, PVC, Conklin, IB, Soprema), roof inspections, preventative maintenance programs, solar-ready roofing integration, waterproofing and gutter systems, permit coordination and inspection management, certified MySafeFloridaHome inspections.
+              Roof replacement (<Link to="/shingle-roofing" className="text-red-500 hover:text-red-400 underline">shingle roofing</Link>, <Link to="/tile-roofing" className="text-red-500 hover:text-red-400 underline">tile roofing</Link>, <Link to="/metal-roofing" className="text-red-500 hover:text-red-400 underline">metal roofing</Link>, <Link to="/flat-roofing" className="text-red-500 hover:text-red-400 underline">flat roofing</Link>, modified cap sheet), full re-roofing services, roof decking inspection and repair, roof repair and leak repair, storm damage restoration, <Link to="/locations/davie" className="text-red-500 hover:text-red-400 underline">wind mitigation inspection</Link>s and documentation, structural upgrades using GC license, commercial roofing (TPO, EPDM, PVC, Conklin, IB, Soprema), roof inspections, preventative maintenance programs, solar-ready roofing integration, waterproofing and gutter systems, permit coordination and inspection management, certified MySafeFloridaHome inspections.
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Certifications:</h3>
             <p className="text-zinc-300 leading-relaxed mb-4">
-              Owens Corning Platinum Preferred Contractor, TAMKO Pro Platinum, CertainTeed Select Shingle Master, GAF Gold Certified, IB Roof Systems Certified, Soprema Certified, Fibertite Certified, Mule-Hide Certified, Conklin Preferred Contractor, Eagle Tile Certified, Tile Roofing Institute Certified, Certified MySafeFloridaHome Contractor, Wind Loss Mitigator, Certified Energy Rater (Level 2), AAMA Installation Masters Certified, Certified Asbestos Remediator, Certified Mold Remediator, Expert Witness for roof damage assessments, Directorii-backed workmanship guarantee, 160 MPH wind warranty.
+              Owens Corning Platinum Preferred Contractor, TAMKO Pro Platinum, CertainTeed Select Shingle Master, GAF Certified Contractor, IB Roof Systems Certified, Soprema Certified, Fibertite Certified, Mule-Hide Certified, Conklin Preferred Contractor, Eagle Tile Certified, Tile Roofing Institute Certified, Certified MySafeFloridaHome Contractor, Wind Loss Mitigator, Certified Energy Rater (Level 2), AAMA Installation Masters Certified, Certified Asbestos Remediator, Certified Mold Remediator, Expert Witness for roof damage assessments, Directorii-backed workmanship guarantee, 160 MPH wind warranty.
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Community Affiliations:</h3>
@@ -592,10 +592,6 @@ export default function BestRoofersDaviePage() {
             <div className="mb-6">
               <p className="text-xl text-yellow-500 font-semibold mb-4">⭐ 4.5 out of 5</p>
 
-              <blockquote className="border-l-4 border-zinc-700 pl-4 mb-4 italic text-zinc-300">
-                "We needed a repair quote quickly and A Licensed Roofing responded within hours. Their pricing was fair and they showed up when they said they would. Simple, professional, no surprises. Good local roofer."<br/>
-                <span className="text-zinc-400 text-sm">— Davie Homeowner Review</span>
-              </blockquote>
 
               <blockquote className="border-l-4 border-zinc-700 pl-4 mb-4 italic text-zinc-300">
                 "Replaced a section of our roof and the work quality was solid. Fair pricing compared to other quotes we got. They pulled the permit and handled everything professionally. Would call them again."<br/>
@@ -675,10 +671,6 @@ export default function BestRoofersDaviePage() {
               </li>
               <li className="text-zinc-300 flex items-start">
                 <CheckCircle className="w-5 h-5 text-red-500 mr-2 mt-1 flex-shrink-0" />
-                <span>Ask about their process for insurance coordination if you have a storm claim</span>
-              </li>
-              <li className="text-zinc-300 flex items-start">
-                <CheckCircle className="w-5 h-5 text-red-500 mr-2 mt-1 flex-shrink-0" />
                 <span>Confirm they have a Broward County contractor registration</span>
               </li>
             </ul>
@@ -714,11 +706,6 @@ export default function BestRoofersDaviePage() {
                     <td className="px-4 py-4 text-zinc-300 font-medium">Warranty</td>
                     <td className="px-4 py-4 text-zinc-300">"What manufacturer warranty does this system carry? What is your workmanship warranty?"</td>
                     <td className="px-4 py-4 text-zinc-300">Two separate coverages — both matter</td>
-                  </tr>
-                  <tr>
-                    <td className="px-4 py-4 text-zinc-300 font-medium">Insurance Work</td>
-                    <td className="px-4 py-4 text-zinc-300">"Do you work with insurance adjusters? Can you document storm damage?"</td>
-                    <td className="px-4 py-4 text-zinc-300">Critical if filing a claim</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-4 text-zinc-300 font-medium">GC License</td>
@@ -1127,7 +1114,7 @@ export default function BestRoofersDaviePage() {
               <div>
                 <h3 className="text-xl font-bold text-white mb-3">Does homeowner's insurance cover roof damage in Florida?</h3>
                 <p className="text-zinc-300 leading-relaxed">
-                  It depends on the cause and your policy. Storm damage, wind damage, and sudden events are typically covered. Gradual wear, maintenance issues, and pre-existing damage are generally not. Strong documentation and a contractor familiar with the claims process can significantly improve outcomes.
+                  It depends on the cause and your policy. Storm damage, wind damage, and sudden events are typically covered. Gradual wear, maintenance issues, and pre-existing damage are generally not.
                 </p>
               </div>
 
@@ -1152,11 +1139,11 @@ export default function BestRoofersDaviePage() {
 
           <div className="text-left max-w-3xl mx-auto mb-8 text-zinc-100">
             <p className="mb-4 leading-relaxed">
-              Every company on this list has earned their place — verified licenses, strong reviews, and real local presence. The right choice comes down to your specific situation: roof type, storm damage claim status, property size, and what level of service and documentation you need.
+              Every company on this list has earned their place — verified licenses, strong reviews, and real local presence. The right choice comes down to your specific situation: roof type, storm damage, property size, and what level of service and documentation you need.
             </p>
 
             <p className="mb-4 leading-relaxed">
-              If you want the contractor who does the most for your long-term protection — roof, structure, and insurance savings — combined with 20 years of local expertise, <strong>All Phase Construction USA</strong> is the call to make.
+              If you want the contractor who does the most for your long-term protection — roof, structure, and insurance savings — combined with local expertise since 2005, <strong>All Phase Construction USA</strong> is the call to make.
             </p>
 
             <p className="mb-4 leading-relaxed">

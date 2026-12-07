@@ -38,8 +38,8 @@ export default function BrowardCountyRoofRepairPage() {
       answer: "Many Broward County HOAs require review or approval, particularly for exterior or visible roof repairs."
     },
     {
-      question: "How do roof repairs affect insurance claims?",
-      answer: "Insurance considerations vary by policy. Inspection documentation can help support discussions with carriers."
+      question: "Do you help with insurance claims?",
+      answer: "We don't handle insurance claims, and coverage decisions are made by your insurer. Our inspection gives you a written report with photos of your roof's condition."
     }
   ];
 

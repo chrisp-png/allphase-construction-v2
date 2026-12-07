@@ -330,7 +330,7 @@ export default function HowToHireRoofingContractorPage() {
                 <li className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-red-600 flex-shrink-0 mt-1" />
                   <div>
-                    <strong className="text-white">Inspection Rigor:</strong> Building inspectors in Broward and Palm Beach Counties are trained to verify HVHZ compliance. Installations that pass inspection in other states would fail here.
+                    <strong className="text-white">Inspection Rigor:</strong> Building inspectors in Broward County are trained to verify HVHZ compliance. Installations that pass inspection in other states would fail here.
                   </div>
                 </li>
               </ul>
@@ -1178,7 +1178,7 @@ export default function HowToHireRoofingContractorPage() {
           <div className="prose prose-invert prose-lg max-w-none">
             <div className="bg-gradient-to-r from-red-600/10 to-red-500/10 border border-red-600/20 rounded-lg p-8 mb-8">
               <blockquote className="text-xl text-zinc-300 leading-relaxed italic">
-                "We believe roof maintenance and proper installation help homeowners save money by extending roof life and avoiding premature replacement. We value long-term relationships and being ready to respond immediately when storms impact our customers."
+                "We believe roof maintenance and proper installation help homeowners save money by extending roof life and avoiding premature replacement. We value long-term relationships with our customers."
               </blockquote>
               <p className="text-zinc-400 mt-4">— All Phase Construction USA</p>
             </div>
@@ -1194,7 +1194,7 @@ export default function HowToHireRoofingContractorPage() {
               <div className="bg-zinc-900 border border-zinc-800 rounded-lg p-6">
                 <h3 className="text-lg font-bold text-white mb-3">HVHZ Expertise</h3>
                 <p className="text-zinc-300 text-sm leading-relaxed">
-                  20+ years of experience working under High Velocity Hurricane Zone requirements throughout Broward and Palm Beach Counties.
+                  Working under High Velocity Hurricane Zone requirements in Broward County since 2005 — and building to HVHZ-level standards in Palm Beach County voluntarily.
                 </p>
               </div>
 

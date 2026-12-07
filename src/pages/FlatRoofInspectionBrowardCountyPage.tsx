@@ -264,7 +264,7 @@ export default function FlatRoofInspectionBrowardCountyPage() {
                 Property insurers now require documented roof condition assessments, maintenance records, and remaining service life estimates. Failure to provide professional inspection reports can result in coverage denial, premium increases, or non-renewal of commercial property policies.
               </p>
               <p className="text-red-400 font-semibold text-sm">
-                Licensed contractor inspection provides insurance-defensible documentation that satisfies carrier requirements and supports claims.
+                Licensed contractor inspection provides insurance-defensible documentation that satisfies carrier requirements.
               </p>
             </div>
           </div>
@@ -725,7 +725,7 @@ export default function FlatRoofInspectionBrowardCountyPage() {
                 <h3 className="text-2xl font-bold text-white">Insurance-Ready Reporting</h3>
               </div>
               <p className="text-zinc-300 leading-relaxed text-lg mb-4">
-                When inspection is performed for insurance documentation, policy renewal, or claims support, reports are formatted to meet carrier requirements. This includes contractor license verification, date-stamped photographic evidence, narrative descriptions of damage mechanisms, and professional assessment of remaining service life.
+                When inspection is performed for insurance documentation or policy renewal, reports are formatted to meet carrier requirements. This includes contractor license verification, date-stamped photographic evidence, narrative descriptions of damage mechanisms, and professional assessment of remaining service life.
               </p>
               <p className="text-zinc-300 leading-relaxed text-lg">
                 Insurance-ready reports provide the third-party documentation insurers require without creating obligations or commitments on your part. The report establishes roof condition at a specific point in time—useful for demonstrating maintenance compliance, supporting coverage decisions, or documenting pre-existing conditions.
@@ -853,7 +853,7 @@ export default function FlatRoofInspectionBrowardCountyPage() {
               <Wind className="w-10 h-10 text-red-600 mb-4" />
               <h3 className="text-xl font-bold text-white mb-3">Post-Storm Damage Assessment</h3>
               <p className="text-zinc-300 leading-relaxed">
-                Evaluation of wind damage extent after tropical storm or hurricane. Documentation of conditions for insurance claim purposes. Determination of whether damage threshold triggers permitting requirements.
+                Evaluation of wind damage extent after tropical storm or hurricane. Photo documentation of conditions. Determination of whether damage threshold triggers permitting requirements.
               </p>
             </div>
 
@@ -1089,10 +1089,10 @@ export default function FlatRoofInspectionBrowardCountyPage() {
 
             <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-8">
               <h3 className="text-2xl font-bold text-white mb-4">
-                Can flat roof inspection reports be used for insurance claims or documentation?
+                Can flat roof inspection reports be used for insurance documentation?
               </h3>
               <p className="text-zinc-300 leading-relaxed text-lg">
-                Yes. Inspection reports prepared by licensed contractors provide third-party documentation of roof condition, damage extent, and causation analysis. Reports include contractor license verification, date-stamped photographic evidence, and professional assessment suitable for insurance carriers, underwriters, and claims adjusters. Documentation establishes conditions at a specific point in time—useful for pre-loss baseline records, post-storm damage assessment, policy renewal requirements, or pre-purchase due diligence. Reports meet carrier formatting requirements when specified in advance.
+                Yes. We don't handle insurance claims, but inspection reports prepared by licensed contractors provide third-party documentation of roof condition and damage extent. Reports include contractor license verification, date-stamped photographic evidence, and professional assessment suitable for insurance carriers and underwriters. Documentation establishes conditions at a specific point in time—useful for pre-loss baseline records, post-storm damage assessment, policy renewal requirements, or pre-purchase due diligence. Reports meet carrier formatting requirements when specified in advance.
               </p>
             </div>
 

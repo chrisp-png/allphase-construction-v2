@@ -27,7 +27,7 @@ export default function BrowardCountyRoofReplacementGuidePage() {
     },
     {
       q: 'Will my insurance cover a roof replacement in Broward County?',
-      a: 'Coverage depends on your policy and the cause of damage. Storm damage from hurricanes, wind, or hail is typically covered under homeowners insurance, though deductibles (often 2–5% of your home value for hurricane deductibles) apply. Age-related wear is generally not covered. Many insurers are now requiring roof replacement as a condition of policy renewal for roofs over 15–20 years old. A contractor experienced with insurance claims can help maximize your coverage through proper documentation and supplemental claims.'
+      a: 'Coverage depends on your policy and the cause of damage. Storm damage from hurricanes, wind, or hail is typically covered under homeowners insurance, though deductibles (often 2–5% of your home value for hurricane deductibles) apply. Age-related wear is generally not covered. Many insurers are now requiring roof replacement as a condition of policy renewal for roofs over 15–20 years old.'
     },
     {
       q: 'What happens during a Broward County roof inspection?',
@@ -39,7 +39,7 @@ export default function BrowardCountyRoofReplacementGuidePage() {
     },
     {
       q: 'What does a roof replacement cost in Deerfield Beach in 2026?',
-      a: 'A typical asphalt shingle roof replacement in Deerfield Beach runs $14,000 to $22,000, while concrete tile and standing-seam metal roofs land between $25,000 and $42,000 depending on square footage, deck condition, and HVHZ permit fees. Shingle pricing is higher than non-HVHZ Florida because Broward County requires upgraded peel-and-stick underlayment, NOA-approved fastening patterns, and shingles rated for 170+ mph wind uplift. All Phase delivers a fixed all-inclusive quote within 24 hours of a free roof inspection.',
+      a: 'A typical asphalt shingle roof replacement in Deerfield Beach runs $14,000 to $22,000, while concrete tile and standing-seam metal roofs land between $25,000 and $42,000 depending on square footage, deck condition, and HVHZ permit fees. Shingle pricing is higher than non-HVHZ Florida because Broward County requires upgraded peel-and-stick underlayment, NOA-approved fastening patterns, and shingles rated for 170+ mph wind uplift.',
       linkPath: '/roof-replacement-cost-deerfield-beach',
       linkLabel: 'See the complete Deerfield Beach roof replacement cost breakdown →'
     },
@@ -177,7 +177,7 @@ export default function BrowardCountyRoofReplacementGuidePage() {
               </div>
               <div className="flex items-start">
                 <span className="bg-red-200 text-red-800 rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold mr-3 mt-0.5">4</span>
-                <p className="text-zinc-300">A knowledgeable contractor can document the full extent of damage to ensure your insurance claim accounts for the 25% rule.</p>
+                <p className="text-zinc-300">A professional inspection documents the full extent of damage with photos.</p>
               </div>
             </div>
             <p className="text-sm text-zinc-300 italic">This is one of the most important concepts for Broward County homeowners to understand. Many are surprised when a seemingly minor repair triggers a full roof replacement requirement.</p>
@@ -241,7 +241,7 @@ export default function BrowardCountyRoofReplacementGuidePage() {
               <div className="bg-yellow-500 text-white rounded-full w-10 h-10 flex items-center justify-center text-lg font-bold mr-4 mt-1 flex-shrink-0">1</div>
               <div>
                 <h3 className="text-xl font-bold text-white mb-2">Free Roof Inspection & Assessment</h3>
-                <p className="text-zinc-300">A licensed inspector examines your entire roof system, documenting existing conditions with photos and measurements. If insurance is involved, this documentation becomes the foundation of your claim.</p>
+                <p className="text-zinc-300">A licensed inspector examines your entire roof system, documenting existing conditions with photos and measurements.</p>
               </div>
             </div>
             <div className="flex items-start">
@@ -278,35 +278,6 @@ export default function BrowardCountyRoofReplacementGuidePage() {
                 <h3 className="text-xl font-bold text-white mb-2">Roofing Installation & Final Inspection</h3>
                 <p className="text-zinc-300">The new roofing system is installed according to manufacturer specifications and HVHZ code requirements. After completion, the building department conducts a final inspection to verify full compliance.</p>
               </div>
-            </div>
-          </div>
-        </section>
-        <section className="mb-16">
-          <h2 className="text-3xl font-bold text-white mb-6">Insurance Claims for Broward County Roof Replacement</h2>
-          <div className="bg-zinc-900 border border-yellow-400/30 rounded-2xl p-8">
-            <p className="text-lg text-zinc-300 mb-6">
-              Many Broward County homeowners need a roof replacement because of storm damage or an insurance company requirement. Here is how the insurance process typically works:
-            </p>
-            <div className="grid md:grid-cols-2 gap-6">
-              <div className="bg-zinc-900 p-5 rounded-xl shadow-sm">
-                <h3 className="font-bold text-white mb-2">Document Everything</h3>
-                <p className="text-zinc-300">Before making temporary repairs, photograph all damage from multiple angles. A professional roof inspection report with photos strengthens your claim significantly.</p>
-              </div>
-              <div className="bg-zinc-900 p-5 rounded-xl shadow-sm">
-                <h3 className="font-bold text-white mb-2">File Promptly</h3>
-                <p className="text-zinc-300">Florida law requires timely notice to your insurer. File your claim as soon as damage is discovered. Delays can result in claim denial.</p>
-              </div>
-              <div className="bg-zinc-900 p-5 rounded-xl shadow-sm">
-                <h3 className="font-bold text-white mb-2">Attend the Adjuster Meeting</h3>
-                <p className="text-zinc-300">Have your roofing contractor present during the adjuster's inspection. An experienced contractor can identify damage the adjuster may miss and ensure the 25% rule is properly applied.</p>
-              </div>
-              <div className="bg-zinc-900 p-5 rounded-xl shadow-sm">
-                <h3 className="font-bold text-white mb-2">File Supplements When Needed</h3>
-                <p className="text-zinc-300">Initial insurance estimates often undervalue the work required for HVHZ compliance. Supplemental claims document additional costs for proper underlayment, engineering, NOA-approved products, and code-required upgrades.</p>
-              </div>
-            </div>
-            <div className="mt-6 p-4 bg-zinc-900 rounded-lg">
-              <p className="text-white font-medium">All Phase Construction USA provides full insurance claims assistance — from initial documentation and damage assessment through adjuster meetings and supplemental claims filing. <Link to="/contact" className="text-yellow-400 underline font-bold">Contact us for a free insurance claim consultation</Link>.</p>
             </div>
           </div>
         </section>
@@ -367,7 +338,7 @@ export default function BrowardCountyRoofReplacementGuidePage() {
         <section className="bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-2xl p-8 lg:p-12 text-center">
           <h2 className="text-3xl font-bold mb-4">Get a Free Broward County Roof Inspection</h2>
           <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">
-            All Phase Construction USA has completed over 2,500 roofs across Broward and Palm Beach counties. We handle everything from permits and engineering to insurance claims and final inspection.
+            All Phase Construction USA has completed over 2,500 roofs across Broward and Palm Beach counties. We handle everything from permits and engineering to final inspection.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link to="/contact" className="inline-flex items-center px-8 py-4 bg-yellow-500 text-white font-bold rounded-lg hover:bg-yellow-500 transition-colors text-lg">

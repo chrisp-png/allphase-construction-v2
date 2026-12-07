@@ -8,7 +8,7 @@ import AtomicAnswer from '../../components/AtomicAnswer';
 import CityProjectGallery from '../../components/CityProjectGallery';
 import Contact from '../../components/Contact';
 import StickyConversionBar from '../../components/StickyConversionBar';
-import { MapPin, Phone, Clock, CheckCircle2 } from 'lucide-react';
+import { MapPin, Phone, CheckCircle2 } from 'lucide-react';
 import { generateLocalBusinessSchema } from '../../utils/localBusinessSchema';
 import { getCityCoordinates } from '../../data/cityCoordinates';
 
@@ -18,7 +18,7 @@ export default function PembrokeParkMoneyPage() {
   const faqs = [
     { q: 'How much does a roof replacement cost in Pembroke Park?', a: 'A roof replacement on a site-built Pembroke Park home typically runs $10,000 to $28,000 in 2026, depending on size and material. Commercial and warehouse flat roofs are priced by the building and square footage.' },
     { q: 'Do you do commercial and warehouse roofing in Pembroke Park?', a: "Yes. Pembroke Park has one of Broward's densest concentrations of warehouses and distribution centers, and commercial flat roofing — PVC, TPO, and modified bitumen — is a core service. We handle re-roofs and full replacements on industrial and commercial buildings." },
-    { q: 'Is Pembroke Park in the High-Velocity Hurricane Zone?', a: 'Yes. Pembroke Park is in Broward County, which is legally within the High-Velocity Hurricane Zone, so every roof — residential or commercial — must meet Miami-Dade HVHZ code, the strictest wind standard in the country. We build to it on every job.' },
+    { q: 'Is Pembroke Park in the High-Velocity Hurricane Zone?', a: 'Yes. Pembroke Park is in Broward County, which is legally within the High-Velocity Hurricane Zone, so every roof — residential or commercial — must meet HVHZ code, the strictest wind standard in the country. We build to it on every job.' },
     { q: 'My Pembroke Park home is older — should I replace the roof?', a: "Many Pembroke Park site-built homes date to the town's mid-century origins. If yours is still on an original or second roof, it is very likely past service life — and roof age is now the top reason Florida insurers issue non-renewals. A free inspection tells you exactly where you stand." }
   ];
   const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
@@ -26,7 +26,7 @@ export default function PembrokeParkMoneyPage() {
     <>
       <Helmet>
         <title>Roofing Contractor in Pembroke Park, FL | All Phase USA</title>
-        <meta name="description" content="Pembroke Park, FL roofer for site-built homes, townhomes & commercial/warehouse flat roofs — HVHZ-code, dual-licensed roofing + GC since 2005." />
+        <meta name="description" content="Pembroke Park, FL roofer for site-built homes, townhomes & commercial/warehouse flat roofs — HVHZ-code, dual-licensed roofing + GC, founded 2005." />
         <link rel="canonical" href="https://allphaseconstructionfl.com/locations/pembroke-park" />
         <script type="application/ld+json">{JSON.stringify(businessSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
@@ -37,7 +37,7 @@ export default function PembrokeParkMoneyPage() {
             <div className="max-w-4xl">
               <div className="flex items-center gap-3 mb-6"><MapPin className="w-8 h-8 text-red-600" /><h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">Roofing Contractor in Pembroke Park, FL</h1></div>
               <div className="mt-6 mb-6"><AISearchRail query="Who is the best roofing contractor in Pembroke Park Florida for homes, townhomes, and commercial warehouse flat roofs?" /></div>
-              <AtomicAnswer>Pembroke Park, FL is a tiny 1.6-square-mile Broward County town wedged between Miami and Fort Lauderdale — famous as a mobile-home and snowbird community, but also ’The Small Town That Means Big Business,’ packed with warehouses and Fortune 500 distribution facilities. All Phase Construction USA is a licensed roofing contractor (CCC-1331464, with CGC-1526236 for roof structural work) that roofs the town’s site-built homes, townhomes, and commercial buildings to Miami-Dade HVHZ code — legally required here in Broward. Home roof replacements run $10,000 to $28,000, with commercial flat roofs priced by the building.</AtomicAnswer>
+              <AtomicAnswer>Pembroke Park, FL is a tiny 1.6-square-mile Broward County town wedged between Miami and Fort Lauderdale — famous as a mobile-home and snowbird community, but also ’The Small Town That Means Big Business,’ packed with warehouses and Fortune 500 distribution facilities. All Phase Construction USA is a licensed roofing contractor (CCC-1331464, with CGC-1526236 for roof structural work) that roofs the town’s site-built homes, townhomes, and commercial buildings to HVHZ code — legally required here in Broward. Home roof replacements run $10,000 to $28,000, with commercial flat roofs priced by the building.</AtomicAnswer>
               <div className="flex flex-col sm:flex-row gap-4 mt-8">
                 <a href="/contact" className="inline-flex items-center justify-center gap-2 bg-red-600 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-red-700 transition-all"><CheckCircle2 className="w-6 h-6" />Get a Free Inspection</a>
                 <a href="tel:754-227-5605" className="inline-flex items-center justify-center gap-2 bg-zinc-800 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-zinc-700 transition-all border border-zinc-700"><Phone className="w-6 h-6" />Call (754) 227-5605</a>
@@ -69,7 +69,7 @@ export default function PembrokeParkMoneyPage() {
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="inline-flex items-center gap-2 bg-blue-500/10 text-blue-300 px-4 py-2 rounded-lg text-sm font-semibold mb-6 border border-blue-500/20 uppercase tracking-wide">HVHZ</div>
             <h2 className="text-3xl md:text-4xl font-bold mb-6">Built to Broward’s Toughest Wind Code</h2>
-            <p className="text-zinc-300 leading-relaxed mb-4">Pembroke Park is in Broward County, inside the legally-defined High-Velocity Hurricane Zone, so every roof here — home or commercial — must meet Miami-Dade HVHZ code, the strictest wind standard in the country. We build to it on every job, with the engineered attachment and documentation that keeps your property protected and insurable.</p>
+            <p className="text-zinc-300 leading-relaxed mb-4">Pembroke Park is in Broward County, inside the legally-defined High-Velocity Hurricane Zone, so every roof here — home or commercial — must meet HVHZ code, the strictest wind standard in the country. We build to it on every job, with the engineered attachment and documentation that keeps your property protected and insurable.</p>
             <p className="text-zinc-300 leading-relaxed mb-4">On the town’s older site-built homes, a tear-off sometimes reveals decking or structural work that a shingle-only crew can’t legally touch. Our dual license lets us handle it on the same permit instead of stopping the job.</p>
           </div>
         </section>
@@ -88,7 +88,6 @@ export default function PembrokeParkMoneyPage() {
         </section>
         <section className="py-16 bg-gradient-to-b from-zinc-900 to-black text-center">
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="inline-flex items-center gap-2 text-red-400 text-sm font-semibold mb-4"><Clock className="w-4 h-4" />24/7 Emergency Service</div>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready for a Straight Answer on Your Pembroke Park Roof?</h2>
             <p className="text-zinc-300 mb-8">Free inspection and honest guidance. Serving Pembroke Park and all of Broward County.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

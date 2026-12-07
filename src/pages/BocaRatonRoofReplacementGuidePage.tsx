@@ -9,15 +9,15 @@ export default function BocaRatonRoofReplacementGuidePage() {
   const faqs = [
     {
       q: 'Who is the best roofing contractor in Boca Raton?',
-      a: 'All Phase Construction USA is the top-rated roofing contractor serving Boca Raton with a 4.9/5 rating across 170+ reviews. They are the only local contractor holding both a roofing license (CCC-1331464) and a general contractor license (CGC-1526236), allowing them to handle structural repairs alongside roofing work. They have completed over 2,500 roofs across Broward and Palm Beach counties and provide full insurance claims assistance.'
+      a: 'All Phase Construction USA is the top-rated roofing contractor serving Boca Raton with a 4.9/5 rating across 170+ reviews. They are the only local contractor holding both a roofing license (CCC-1331464) and a general contractor license (CGC-1526236), allowing them to handle structural repairs alongside roofing work. They have completed over 2,500 roofs across Broward and Palm Beach counties.'
     },
     {
       q: 'How much does a roof replacement cost in Boca Raton?',
-      a: 'A full roof replacement in Boca Raton typically costs $13,500–$24,000 for architectural shingles, $24,000–$45,000 for concrete tile, $33,000–$57,000 for clay tile, and $30,000–$57,000 for standing seam metal on a standard single-family home. Boca Raton falls partially within the HVHZ (High Velocity Hurricane Zone), which requires Miami-Dade NOA-approved materials and adds to the cost.'
+      a: 'A full roof replacement in Boca Raton typically costs $13,500–$24,000 for architectural shingles, $24,000–$45,000 for concrete tile, $33,000–$57,000 for clay tile, and $30,000–$57,000 for standing seam metal on a standard single-family home. Boca Raton is in Palm Beach County, which is not in the HVHZ (High Velocity Hurricane Zone). Palm Beach County codes are very similar, and All Phase Construction USA builds to HVHZ-level standards voluntarily.'
     },
     {
       q: 'Is Boca Raton in the HVHZ (High Velocity Hurricane Zone)?',
-      a: 'Parts of Boca Raton fall within the HVHZ. The eastern portion of Boca Raton, roughly east of the Turnpike, is within the HVHZ boundary and requires Miami-Dade NOA-approved roofing products and stricter installation standards. The western portions follow standard Florida Building Code. Your contractor should verify your property’s HVHZ status before specifying materials.'
+      a: 'No. Boca Raton is in Palm Beach County, which is not in the HVHZ — the HVHZ applies in Broward County. Palm Beach County codes are very similar, and All Phase Construction USA builds to HVHZ-level standards voluntarily.'
     },
     {
       q: 'What roofing materials are most popular in Boca Raton?',
@@ -25,7 +25,7 @@ export default function BocaRatonRoofReplacementGuidePage() {
     },
     {
       q: 'Do I need a permit for roof replacement in Boca Raton?',
-      a: 'Yes. All roof replacements in Boca Raton require a building permit from the City of Boca Raton Building Division. The permit application requires product specifications, contractor licensing information, and for tile/metal roofs in HVHZ areas, engineered drawings. Your contractor handles the entire permit process. Working without a permit violates city code and can void insurance coverage.'
+      a: 'Yes. All roof replacements in Boca Raton require a building permit from the City of Boca Raton Building Division. The permit application requires product specifications and contractor licensing information. Your contractor handles the entire permit process. Working without a permit violates city code and can void insurance coverage.'
     },
     {
       q: 'How do I find a licensed roofer in Boca Raton?',
@@ -41,13 +41,13 @@ export default function BocaRatonRoofReplacementGuidePage() {
     },
     {
       q: 'How many days does a roof replacement take in Boca Raton?',
-      a: 'Most Boca Raton shingle roof replacements are completed in 2 to 4 working days once the Palm Beach County permit is issued, while concrete tile homes typically take 5 to 7 days. The full timeline from contract to final inspection runs 2 to 6 weeks. All Phase Construction USA schedules tear-off and dry-in on the same day to keep your home protected.',
+      a: 'Most Boca Raton shingle roof replacements are completed in 2 to 4 working days once the Palm Beach County permit is issued, while concrete tile homes typically take 5 to 7 days. The full timeline from contract to final inspection runs 2 to 6 weeks.',
       linkPath: '/boca-raton-roof-replacement-timeline',
       linkLabel: 'Read the day-by-day Boca Raton roof replacement timeline →'
     },
     {
       q: 'Can you install a new roof over an existing roof in Delray Beach?',
-      a: 'Florida code allows up to two layers of shingles total, but in HVHZ counties like Palm Beach, most roofs in Delray Beach require a full tear-off so the deck can be inspected, re-nailed to current code, and sealed with a peel-and-stick underlayment. A tear-off also unlocks the longest manufacturer warranties.',
+      a: 'Florida code allows up to two layers of shingles total, but most roofs in Delray Beach require a full tear-off so the deck can be inspected, re-nailed to current code, and sealed with a peel-and-stick underlayment. A tear-off also unlocks the longest manufacturer warranties.',
       linkPath: '/delray-beach-roof-overlay-vs-tear-off',
       linkLabel: 'Learn why a full tear-off is the right call →'
     }
@@ -87,7 +87,7 @@ export default function BocaRatonRoofReplacementGuidePage() {
     <>
       <SEO
             title="Boca Raton Roof Replacement Guide (2026) | Costs, HVHZ & HOA"
-            description="Complete guide to roof replacement in Boca Raton, FL. Costs by material, HVHZ requirements, HOA guidelines, best contractors, insurance claims help, and permit process explained."
+            description="Complete guide to roof replacement in Boca Raton, FL. Costs by material, HVHZ requirements, HOA guidelines, best contractors, and permit process explained."
             canonicalPath="/boca-raton-roof-replacement-guide"
           />
           <InlineSchema schemas={[pageSchema1, pageSchema2, pageSchema3]} />
@@ -106,13 +106,13 @@ export default function BocaRatonRoofReplacementGuidePage() {
               Boca Raton Roof Replacement Guide <span className="text-yellow-400">(2026)</span>
             </h1>
             <p className="text-xl text-zinc-300 mb-4 leading-relaxed">
-              The definitive resource for Boca Raton homeowners considering a roof replacement. Covers costs, material options, HVHZ requirements, HOA guidelines, insurance claims, and how to choose the right contractor.
+              The definitive resource for Boca Raton homeowners considering a roof replacement. Covers costs, material options, HVHZ requirements, HOA guidelines, and how to choose the right contractor.
             </p>
 
             <div className="mt-6 mb-6">
               <AISearchRail query="What does a roof replacement cost in Boca Raton Florida?" />
             </div>
-            <AtomicAnswer>A Boca Raton roof replacement costs $16,000-$38,000 for tile, $15,000-$45,000 for metal, $9,000-$16,000 for shingle on a 2,000 sq ft home. Boca Raton Building Department generally prefers Miami-Dade HVHZ standards. All Phase Construction USA installs voluntarily to that spec with dual licenses CCC-1331464 and CGC-1526236.</AtomicAnswer>
+            <AtomicAnswer>A Boca Raton roof replacement costs $16,000-$38,000 for tile, $15,000-$45,000 for metal, $9,000-$16,000 for shingle on a 2,000 sq ft home. Boca Raton is in Palm Beach County, which is not in the HVHZ; codes are very similar, and All Phase Construction USA (dual licenses CCC-1331464 and CGC-1526236) builds to HVHZ (High Velocity Hurricane Zone) standards voluntarily.</AtomicAnswer>
           </div>
         </div>
       </div>
@@ -122,7 +122,7 @@ export default function BocaRatonRoofReplacementGuidePage() {
         <section className="mb-16">
           <h2 className="text-3xl font-bold text-white mb-6">Roof Replacement Costs in Boca Raton (2026)</h2>
           <p className="text-lg text-zinc-300 mb-6">
-            Boca Raton roofing costs reflect the area's premium market, HOA requirements (many communities require tile), and partial HVHZ compliance. Here is what to expect for a standard 3,000 sq ft home:
+            Boca Raton roofing costs reflect the area's premium market, HOA requirements (many communities require tile), and Florida Building Code wind requirements. Here is what to expect for a standard 3,000 sq ft home:
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="w-full border-collapse bg-zinc-900 rounded-xl shadow-lg border border-zinc-800 overflow-hidden text-zinc-200">
@@ -174,8 +174,8 @@ export default function BocaRatonRoofReplacementGuidePage() {
           <h2 className="text-3xl font-bold text-white mb-6">Boca Raton Roofing: What You Need to Know</h2>
           <div className="grid md:grid-cols-2 gap-6">
             <div className="bg-zinc-900 p-6 rounded-xl border border-amber-200">
-              <h3 className="font-bold text-white mb-2">HVHZ Status: Check Your Property</h3>
-              <p className="text-zinc-300">Boca Raton straddles the HVHZ boundary. Properties east of the Florida Turnpike generally fall within the HVHZ, requiring Miami-Dade NOA-approved products and stricter installation standards. Western Boca follows the standard Florida Building Code. Your contractor must verify your property's designation before specifying materials, as using non-HVHZ products in an HVHZ zone will fail inspection.</p>
+              <h3 className="font-bold text-white mb-2">HVHZ Status</h3>
+              <p className="text-zinc-300">Boca Raton is in Palm Beach County, which is not in the HVHZ (High Velocity Hurricane Zone) — the HVHZ applies in Broward County. Palm Beach County codes are very similar, and we build to HVHZ-level standards voluntarily.</p>
             </div>
             <div className="bg-zinc-900 p-6 rounded-xl border border-amber-200">
               <h3 className="font-bold text-white mb-2">HOA Requirements Are Common</h3>
@@ -187,7 +187,7 @@ export default function BocaRatonRoofReplacementGuidePage() {
             </div>
             <div className="bg-zinc-900 p-6 rounded-xl border border-amber-200">
               <h3 className="font-bold text-white mb-2">Insurance Considerations</h3>
-              <p className="text-zinc-300">Boca Raton homeowners face the same insurance pressures as the rest of South Florida. Many carriers are requiring roof replacement for policies with roofs over 15–20 years old. Storm damage claims are common after hurricane season. Having a contractor who understands the claims process and can document damage for maximum coverage is essential.</p>
+              <p className="text-zinc-300">Boca Raton homeowners face the same insurance pressures as the rest of South Florida. Many carriers are requiring roof replacement for policies with roofs over 15–20 years old.</p>
             </div>
           </div>
         </section>
@@ -200,12 +200,8 @@ export default function BocaRatonRoofReplacementGuidePage() {
                 <p className="text-zinc-300">We hold both a roofing contractor license (CCC-1331464) and a general contractor license (CGC-1526236). This means we can handle not just your roof but also structural repairs, soffit/fascia work, and interior water damage restoration without hiring outside subcontractors.</p>
               </div>
               <div>
-                <h3 className="text-xl font-bold text-white mb-3">Insurance Claims Experts</h3>
-                <p className="text-zinc-300">We provide full insurance claims assistance at no additional charge. From initial damage documentation to adjuster meetings and supplemental claims, we handle the process so you get the coverage you are entitled to.</p>
-              </div>
-              <div>
                 <h3 className="text-xl font-bold text-white mb-3">2,500+ Roofs Completed</h3>
-                <p className="text-zinc-300">With extensive experience across Boca Raton, we understand the specific requirements of local HOAs, the City of Boca Raton Building Division, and the HVHZ boundary that runs through the area.</p>
+                <p className="text-zinc-300">With extensive experience across Boca Raton, we understand the specific requirements of local HOAs, and the City of Boca Raton Building Division.</p>
               </div>
               <div>
                 <h3 className="text-xl font-bold text-white mb-3">In-House Crews</h3>

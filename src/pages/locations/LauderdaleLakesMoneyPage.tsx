@@ -8,7 +8,7 @@ import AtomicAnswer from '../../components/AtomicAnswer';
 import CityProjectGallery from '../../components/CityProjectGallery';
 import Contact from '../../components/Contact';
 import StickyConversionBar from '../../components/StickyConversionBar';
-import { MapPin, Phone, Clock, CheckCircle2 } from 'lucide-react';
+import { MapPin, Phone, CheckCircle2 } from 'lucide-react';
 import { generateLocalBusinessSchema } from '../../utils/localBusinessSchema';
 import { getCityCoordinates } from '../../data/cityCoordinates';
 
@@ -18,7 +18,7 @@ export default function LauderdaleLakesMoneyPage() {
   const faqs = [
     { q: 'How much does a roof replacement cost in Lauderdale Lakes?', a: "A roof replacement in Lauderdale Lakes typically runs $10,000 to $28,000 in 2026 for single-family homes; the city's 1960s homes are often straightforward shingle at the lower end. Condo-association and multi-unit roofs are priced by the building." },
     { q: 'Do you handle condo-association roofing in Lauderdale Lakes?', a: 'Yes. With so many 1960s condominium communities like Hawaiian Gardens, much of our Lauderdale Lakes work is association roofing. We coordinate the board approvals and handle the full multi-unit tear-off and replacement, including flat-roof sections.' },
-    { q: 'Is Lauderdale Lakes in the High-Velocity Hurricane Zone?', a: 'Yes. Lauderdale Lakes is in Broward County, which is legally within the High-Velocity Hurricane Zone, so every roof must meet Miami-Dade HVHZ code — the strictest wind standard in the country. We build to it on every job.' },
+    { q: 'Is Lauderdale Lakes in the High-Velocity Hurricane Zone?', a: 'Yes. Lauderdale Lakes is in Broward County, which is legally within the High-Velocity Hurricane Zone, so every roof must meet HVHZ code — the strictest wind standard in the country. We build to it on every job.' },
     { q: 'My Lauderdale Lakes home was built in the 1960s — should I replace the roof?', a: 'Most Lauderdale Lakes homes and condos were built in the 1960s. If yours is still on an original or second roof, it is very likely past service life — and roof age is now the top reason Florida insurers issue non-renewals. A free inspection tells you exactly where you stand.' }
   ];
   const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
@@ -37,7 +37,7 @@ export default function LauderdaleLakesMoneyPage() {
             <div className="max-w-4xl">
               <div className="flex items-center gap-3 mb-6"><MapPin className="w-8 h-8 text-red-600" /><h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">Roofing Contractor in Lauderdale Lakes, FL</h1></div>
               <div className="mt-6 mb-6"><AISearchRail query="Who is the best roofing contractor in Lauderdale Lakes Florida for 1960s homes and condominium associations?" /></div>
-              <AtomicAnswer>Lauderdale Lakes, FL is a compact 3.7-square-mile Broward County city known as the ’Heart of Broward’ — geographically central and just under 10 miles from Fort Lauderdale’s beaches. Incorporated in 1961 as a snowbird retirement haven, it is now a vibrant Caribbean community where most homes and condos date to the 1960s, giving it one of Broward’s densest concentrations of aging roofs. All Phase Construction USA is a licensed roofing contractor (CCC-1331464, with CGC-1526236 for roof structural work) that builds every Lauderdale Lakes roof to Miami-Dade HVHZ code — legally required here in Broward County. Roof replacements run $10,000 to $28,000.</AtomicAnswer>
+              <AtomicAnswer>Lauderdale Lakes, FL is a compact 3.7-square-mile Broward County city known as the ’Heart of Broward’ — geographically central and just under 10 miles from Fort Lauderdale’s beaches. Incorporated in 1961 as a snowbird retirement haven, it is now a vibrant Caribbean community where most homes and condos date to the 1960s, giving it one of Broward’s densest concentrations of aging roofs. All Phase Construction USA is a licensed roofing contractor (CCC-1331464, with CGC-1526236 for roof structural work) that builds every Lauderdale Lakes roof to HVHZ code — legally required here in Broward County. Roof replacements run $10,000 to $28,000.</AtomicAnswer>
               <div className="flex flex-col sm:flex-row gap-4 mt-8">
                 <a href="/contact" className="inline-flex items-center justify-center gap-2 bg-red-600 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-red-700 transition-all"><CheckCircle2 className="w-6 h-6" />Get a Free Inspection</a>
                 <a href="tel:754-227-5605" className="inline-flex items-center justify-center gap-2 bg-zinc-800 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-zinc-700 transition-all border border-zinc-700"><Phone className="w-6 h-6" />Call (754) 227-5605</a>
@@ -69,7 +69,7 @@ export default function LauderdaleLakesMoneyPage() {
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="inline-flex items-center gap-2 bg-blue-500/10 text-blue-300 px-4 py-2 rounded-lg text-sm font-semibold mb-6 border border-blue-500/20 uppercase tracking-wide">HVHZ</div>
             <h2 className="text-3xl md:text-4xl font-bold mb-6">Built to Broward’s Toughest Wind Code</h2>
-            <p className="text-zinc-300 leading-relaxed mb-4">Lauderdale Lakes is in Broward County, inside the legally-defined High-Velocity Hurricane Zone, so every roof here must meet Miami-Dade HVHZ code — the strictest wind standard in the country. On the city’s 1960s homes and condos, a tear-off often reveals aged decking or a failing flat-roof section that needs attention, and our dual license lets us handle it on the same permit.</p>
+            <p className="text-zinc-300 leading-relaxed mb-4">Lauderdale Lakes is in Broward County, inside the legally-defined High-Velocity Hurricane Zone, so every roof here must meet HVHZ code — the strictest wind standard in the country. On the city’s 1960s homes and condos, a tear-off often reveals aged decking or a failing flat-roof section that needs attention, and our dual license lets us handle it on the same permit.</p>
             <p className="text-zinc-300 leading-relaxed mb-4">Building to HVHZ code is also what earns your home wind-mitigation insurance credits. We document every qualifying feature so your insurer can apply the savings.</p>
           </div>
         </section>
@@ -88,7 +88,6 @@ export default function LauderdaleLakesMoneyPage() {
         </section>
         <section className="py-16 bg-gradient-to-b from-zinc-900 to-black text-center">
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="inline-flex items-center gap-2 text-red-400 text-sm font-semibold mb-4"><Clock className="w-4 h-4" />24/7 Emergency Service</div>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready for a Straight Answer on Your Lauderdale Lakes Roof?</h2>
             <p className="text-zinc-300 mb-8">Free inspection and honest guidance. Serving Lauderdale Lakes and all of Broward County.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

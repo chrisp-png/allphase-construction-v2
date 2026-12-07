@@ -49,7 +49,7 @@ export default function WellingtonPage() {
     },
     {
       question: 'Does All Phase Construction USA handle insurance claims for storm damage in Wellington?',
-      answer: 'Yes, we do. We work with homeowners and insurance adjusters across Palm Beach County. Our 21-point inspection documents damage. We provide reports to support your claim.'
+      answer: 'No. We don\'t handle insurance claims. Our 21-point inspection gives you a written report with photos of your roof\'s condition.'
     },
     {
       question: 'How do I know if I need a roof repair or a full roof replacement?',
@@ -148,7 +148,7 @@ export default function WellingtonPage() {
               </p>
 
               <p className="text-lg text-zinc-300 leading-relaxed mb-6">
-                We're here for the long haul. We want you happy on every project. With over 20 years in Wellington, we hold two <a href="https://www.myfloridalicense.com/open-data/" target="_blank" rel="noopener noreferrer" className="text-red-500 hover:text-red-400 underline transition-colors">state-verified licenses</a>. That's a Florida Certified Roofing Contractor license (CCC-1331464) and a CGC license (CGC-1526236). This gives us roofing and structural expertise other contractors can't match.
+                We're here for the long haul. We want you happy on every project. Serving Wellington since 2005, we hold two <a href="https://www.myfloridalicense.com/open-data/" target="_blank" rel="noopener noreferrer" className="text-red-500 hover:text-red-400 underline transition-colors">state-verified licenses</a>. That's a Florida Certified Roofing Contractor license (CCC-1331464) and a CGC license (CGC-1526236). This gives us roofing and structural expertise other contractors can't match.
               </p>
             </div>
 
@@ -241,11 +241,11 @@ export default function WellingtonPage() {
                 </p>
               </div>
 
-              {/* Emergency Repairs */}
+              {/* Leak & Storm-Damage Repairs */}
               <div className="mb-10">
-                <h3 className="text-2xl font-bold text-white mb-4">Emergency Repairs</h3>
+                <h3 className="text-2xl font-bold text-white mb-4">Leak &amp; Storm-Damage Repairs</h3>
                 <p className="text-lg text-zinc-300 leading-relaxed mb-4">
-                  Storm damage won't wait. We offer emergency repairs across Wellington and Palm Beach County. Wind damage near the Preserve or a fallen limb in Binks Forest? We respond fast to protect your home and document damage for insurance.
+                  Storm damage won't wait. We offer leak and storm-damage repairs across Wellington and Palm Beach County. Wind damage near the Preserve or a fallen limb in Binks Forest? A live person answers every call, and we guarantee scheduling within 24 hours.
                 </p>
               </div>
 

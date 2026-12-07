@@ -27,7 +27,7 @@ export default function PalmBeachCountyRoofRepairPage() {
     },
     {
       question: "Are roof repairs in Palm Beach County required to meet current building codes?",
-      answer: "Yes. All repairs must comply with the Florida Building Code applicable to Palm Beach County at the time of work. High Velocity Hurricane Zone (HVHZ) requirements apply where applicable, depending on location and project scope."
+      answer: "Yes. All repairs must comply with the Florida Building Code applicable to Palm Beach County at the time of work. Palm Beach County is not in the High Velocity Hurricane Zone (HVHZ), but the codes are very similar and we voluntarily build to HVHZ-level standards."
     },
     {
       question: "Can tile roofs with cracked or slipped tiles be repaired without full replacement?",
@@ -38,8 +38,8 @@ export default function PalmBeachCountyRoofRepairPage() {
       answer: "Many HOAs in Palm Beach County require architectural review or approval for visible repairs, especially for color, material, or scope changes. Coordination is often part of the repair process."
     },
     {
-      question: "How does roof repair affect insurance claims?",
-      answer: "Insurance coverage varies by policy terms. Inspection documentation can support carrier discussions by clearly separating observed storm-related damage from age-related wear patterns, though we do not provide insurance advice."
+      question: "Do you help with insurance claims?",
+      answer: "We don't handle insurance claims, and coverage decisions are made by your insurer. Our inspection gives you a written report with photos of your roof's condition."
     }
   ];
 
@@ -338,7 +338,7 @@ export default function PalmBeachCountyRoofRepairPage() {
               </p>
 
               <p>
-                For insurance-related inspections, we provide condition documentation that clearly separates observed storm-related damage from wear indications, without making coverage determinations. This documentation can support discussions with carriers and adjusters, though we do not provide insurance or legal advice. Inspection reporting may include photos, moisture mapping, and material condition notes depending on policy requirements and adjuster requests.
+                For insurance-related inspections, we provide condition documentation that clearly separates observed storm-related damage from wear indications, without making coverage determinations. We don't handle insurance claims and do not provide insurance or legal advice. Inspection reporting may include photos, moisture mapping, and material condition notes.
               </p>
 
               <p>

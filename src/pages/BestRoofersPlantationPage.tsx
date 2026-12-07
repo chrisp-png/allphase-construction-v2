@@ -151,7 +151,7 @@ export default function BestRoofersPlantationPage() {
                     <td className="px-4 py-4 text-zinc-300">⭐ 4.9</td>
                     <td className="px-4 py-4 text-zinc-300">(754) 227-5605</td>
                     <td className="px-4 py-4 text-zinc-300">Full Roof Systems + Wind Mitigation</td>
-                    <td className="px-4 py-4 text-zinc-300">20 years (since 2005)</td>
+                    <td className="px-4 py-4 text-zinc-300">Founded 2005</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-4 font-medium text-white">Paul Bange Roofing</td>
@@ -328,8 +328,8 @@ export default function BestRoofersPlantationPage() {
                     <td className="px-3 py-4 text-zinc-300">⭐ 4.9</td>
                     <td className="px-3 py-4 text-zinc-300">(754) 227-5605</td>
                     <td className="px-3 py-4 text-zinc-300">Full replacement, repair, wind mitigation, commercial</td>
-                    <td className="px-3 py-4 text-zinc-300">21</td>
-                    <td className="px-3 py-4 text-zinc-300">OC Platinum, GAF Gold, IB, TRI, MySafeFloridaHome</td>
+                    <td className="px-3 py-4 text-zinc-300">Since 2005</td>
+                    <td className="px-3 py-4 text-zinc-300">OC Platinum, GAF Certified, IB, TRI, MySafeFloridaHome</td>
                     <td className="px-3 py-4 text-zinc-300">Only dual-licensed GC + roofer; lowers insurance premiums</td>
                   </tr>
                   <tr>
@@ -396,29 +396,25 @@ export default function BestRoofersPlantationPage() {
                 <span className="text-zinc-400 text-sm">— Tom W., Plantation, FL</span>
               </blockquote>
 
-              <blockquote className="border-l-4 border-zinc-700 pl-4 mb-6 italic text-zinc-300">
-                "After a bad tree-fall damaged our roof, we called three companies. All Phase was the only one who came out in person, explained what they saw, showed us the NOA documentation they'd use, and didn't try to pressure us into signing anything that day. Professional from start to finish, and they coordinated perfectly with our insurance adjuster."<br/>
-                <span className="text-zinc-400 text-sm">— David R., Plantation, FL</span>
-              </blockquote>
             </div>
 
             <p className="text-zinc-300 leading-relaxed mb-4">
-              All Phase Construction USA has served Plantation and South Florida since 2005 — a 21-year track record specifically in this region. As a dual-licensed Florida Certified Roofing Contractor (CCC1334109) and Florida Certified General Contractor (CGC1531823), they are uniquely positioned to handle the full scope of Plantation roofing projects. While other roofers can only replace the roof surface, All Phase can assess wood deck condition (critical in Plantation's older homes), perform structural upgrades discovered during the project, install comprehensive wind mitigation reinforcements, and document everything for insurance discounts. They are active in Broward County and Plantation-area business communities, demonstrating long-term investment in this market.
+              All Phase Construction USA has served Plantation and South Florida since 2005. As a dual-licensed Florida Certified Roofing Contractor (CCC-1331464) and Florida Certified General Contractor (CGC-1526236), they are uniquely positioned to handle the full scope of Plantation roofing projects. While other roofers can only replace the roof surface, All Phase can assess wood deck condition (critical in Plantation's older homes), perform structural upgrades discovered during the project, install comprehensive wind mitigation reinforcements, and document everything for insurance discounts. They are active in Broward County and Plantation-area business communities, demonstrating long-term investment in this market.
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Services Offered:</h3>
             <p className="text-zinc-300 leading-relaxed mb-4">
-              Roof replacement (<Link to="/shingle-roofing" className="text-red-500 hover:text-red-400 underline">shingle roofing</Link>, <Link to="/tile-roofing" className="text-red-500 hover:text-red-400 underline">tile roofing</Link>, <Link to="/metal-roofing" className="text-red-500 hover:text-red-400 underline">metal roofing</Link>, <Link to="/flat-roofing" className="text-red-500 hover:text-red-400 underline">flat roofing</Link>), roof decking inspection and replacement, roof repair and emergency leak response, tree damage restoration, wood deck reinforcement, storm damage restoration, wind mitigation inspection and documentation, structural upgrades (GC scope), commercial roofing (TPO, EPDM, PVC, Conklin, IB), roof inspections, preventative maintenance programs, HOA architectural approval coordination, permit management, certified MySafeFloridaHome inspections.
+              Roof replacement (<Link to="/shingle-roofing" className="text-red-500 hover:text-red-400 underline">shingle roofing</Link>, <Link to="/tile-roofing" className="text-red-500 hover:text-red-400 underline">tile roofing</Link>, <Link to="/metal-roofing" className="text-red-500 hover:text-red-400 underline">metal roofing</Link>, <Link to="/flat-roofing" className="text-red-500 hover:text-red-400 underline">flat roofing</Link>), roof decking inspection and replacement, roof repair and leak repair, tree damage restoration, wood deck reinforcement, storm damage restoration, wind mitigation inspection and documentation, structural upgrades (GC scope), commercial roofing (TPO, EPDM, PVC, Conklin, IB), roof inspections, preventative maintenance programs, HOA architectural approval coordination, permit management, certified MySafeFloridaHome inspections.
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Licenses & Certifications:</h3>
             <p className="text-zinc-300 leading-relaxed mb-4">
-              CCC1334109 (Florida Certified Roofing Contractor), CGC1531823 (Florida Certified General Contractor), Owens Corning Platinum Preferred Contractor, GAF Gold Star, CertainTeed Select Shingle Master, IB Roof Systems Certified, Soprema Certified, Tile Roofing Institute Certified (TRI), Mule-Hide Certified, Conklin Preferred Contractor, Certified MySafeFloridaHome Contractor, Wind Loss Mitigator, Certified Energy Rater, AAMA Installation Masters Certified, Expert Witness for roof damage assessments, $25,000 workmanship guarantee backed by Directorii.
+              CCC-1331464 (Florida Certified Roofing Contractor), CGC-1526236 (Florida Certified General Contractor), Owens Corning Platinum Preferred Contractor, GAF Certified Contractor, CertainTeed Select Shingle Master, IB Roof Systems Certified, Soprema Certified, Tile Roofing Institute Certified (TRI), Mule-Hide Certified, Conklin Preferred Contractor, Certified MySafeFloridaHome Contractor, Wind Loss Mitigator, Certified Energy Rater, AAMA Installation Masters Certified, Expert Witness for roof damage assessments, $25,000 workmanship guarantee backed by Directorii.
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Why All Phase is the #1 Pick for Plantation:</h3>
             <p className="text-zinc-300 leading-relaxed mb-6">
-              Only dual-licensed contractor on the list — can handle both roof and structural issues in aging Plantation homes. Extensive experience with HOA approval processes and deed restrictions. Manufacturer certifications enable extended warranties. Wind mitigation expertise creates direct insurance premium savings. 21-year local track record with Plantation residents. Can coordinate seamlessly between roofing and structural work, crucial for homes from the 1970s-80s. No subcontracting for structural issues.
+              Only dual-licensed contractor on the list — can handle both roof and structural issues in aging Plantation homes. Extensive experience with HOA approval processes and deed restrictions. Manufacturer certifications enable extended warranties. Wind mitigation expertise creates direct insurance premium savings. Local track record with Plantation residents since 2005. Can coordinate seamlessly between roofing and structural work, crucial for homes from the 1970s-80s. No subcontracting for structural issues.
             </p>
 
             <div className="flex flex-wrap gap-4 items-center text-zinc-300">
@@ -453,10 +449,6 @@ export default function BestRoofersPlantationPage() {
                 <span className="text-zinc-400 text-sm">— Robert & Susan K., Plantation, FL</span>
               </blockquote>
 
-              <blockquote className="border-l-4 border-zinc-700 pl-4 mb-6 italic text-zinc-300">
-                "We had storm damage and called Paul Bange because we remembered seeing their trucks around Plantation for years. They helped us navigate the insurance process, got our claim approved, and did beautiful work. The fact they've been in business this long says everything — they're not going anywhere."<br/>
-                <span className="text-zinc-400 text-sm">— William T., Plantation, FL</span>
-              </blockquote>
             </div>
 
             <p className="text-zinc-300 leading-relaxed mb-4">
@@ -495,20 +487,8 @@ export default function BestRoofersPlantationPage() {
             <div className="mb-6">
               <p className="text-xl text-yellow-500 font-semibold mb-4">⭐ 4.6 out of 5 | Insurance Claim Specialists</p>
 
-              <blockquote className="border-l-4 border-zinc-700 pl-4 mb-4 italic text-zinc-300">
-                "After the tree fell on our roof, we were overwhelmed. Storm Code came out, documented everything professionally, worked with our insurance adjuster, and explained exactly what was covered. They didn't pressure us to rush into anything — just handled the process smoothly. The repair came out excellent."<br/>
-                <span className="text-zinc-400 text-sm">— Nancy P., Plantation, FL</span>
-              </blockquote>
 
-              <blockquote className="border-l-4 border-zinc-700 pl-4 mb-4 italic text-zinc-300">
-                "We chose Storm Code because they specialize in insurance claims. They understood the documentation that insurers need, submitted everything properly, and our claim was approved quickly. Then they did beautiful work at a fair price. Exactly what we needed."<br/>
-                <span className="text-zinc-400 text-sm">— James L., Plantation, FL</span>
-              </blockquote>
 
-              <blockquote className="border-l-4 border-zinc-700 pl-4 mb-6 italic text-zinc-300">
-                "Our roof had storm damage from multiple weather events over the years. Storm Code's adjuster-friendly documentation and attention to detail meant our claim was accepted the first time. They've got the expertise in insurance work that most roofers don't."<br/>
-                <span className="text-zinc-400 text-sm">— Patricia R., Plantation, FL</span>
-              </blockquote>
             </div>
 
             <p className="text-zinc-300 leading-relaxed mb-4">
@@ -643,7 +623,7 @@ export default function BestRoofersPlantationPage() {
             <h2 className="text-3xl font-bold text-white mb-6">How to Compare These Roofing Companies — A Checklist for Plantation</h2>
 
             <p className="text-zinc-300 leading-relaxed mb-4">
-              Every roofer on this list is worth calling. The right one depends on your specific situation: roof type, age of home, HOA requirements, tree damage history, storm damage claims, and what level of structural work might be needed.
+              Every roofer on this list is worth calling. The right one depends on your specific situation: roof type, age of home, HOA requirements, tree damage history, storm damage, and what level of structural work might be needed.
             </p>
 
             <h3 className="text-2xl font-bold text-white mb-4">Plantation-specific decision checklist:</h3>

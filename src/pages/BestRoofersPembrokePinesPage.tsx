@@ -122,7 +122,7 @@ export default function BestRoofersPembrokePinesPage() {
 
             <ol className="space-y-4 list-decimal list-inside text-zinc-300">
               <li className="leading-relaxed">
-                <strong className="text-white">All Phase Construction USA</strong> ⭐ 4.9 (160+ reviews) — Dual-licensed roofer (roof structural work in-house) with wind mitigation upgrades that lower your insurance premium. 20 years serving Pembroke Pines from Pompano Beach HQ. <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" className="text-red-500 hover:text-red-400 underline">Google</a> | <a href="https://www.bbb.org" target="_blank" rel="noopener noreferrer" className="text-red-500 hover:text-red-400 underline">BBB</a>
+                <strong className="text-white">All Phase Construction USA</strong> ⭐ 4.9 (160+ reviews) — Dual-licensed roofer (roof structural work in-house) with wind mitigation upgrades that lower your insurance premium. Serving Pembroke Pines from Pompano Beach HQ since 2005. <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" className="text-red-500 hover:text-red-400 underline">Google</a> | <a href="https://www.bbb.org" target="_blank" rel="noopener noreferrer" className="text-red-500 hover:text-red-400 underline">BBB</a>
               </li>
               <li className="leading-relaxed">
                 <strong className="text-white">Air Force Roofing</strong> ⭐ Established Broward/Miami-Dade roofer — Residential and commercial expertise with quality installations and strong local reputation. <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" className="text-red-500 hover:text-red-400 underline">Google</a> | <a href="https://www.bbb.org" target="_blank" rel="noopener noreferrer" className="text-red-500 hover:text-red-400 underline">BBB</a>
@@ -158,7 +158,7 @@ export default function BestRoofersPembrokePinesPage() {
                     <td className="px-4 py-4 text-zinc-300">⭐ 4.9</td>
                     <td className="px-4 py-4 text-zinc-300">(754) 227-5605</td>
                     <td className="px-4 py-4 text-zinc-300">Wind Mitigation Upgrades + Full Roof Systems</td>
-                    <td className="px-4 py-4 text-zinc-300">20 years (est. 2005)</td>
+                    <td className="px-4 py-4 text-zinc-300">Founded 2005</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-4 font-medium text-white">Air Force Roofing</td>
@@ -339,8 +339,8 @@ export default function BestRoofersPembrokePinesPage() {
                     <td className="px-3 py-4 text-zinc-300">⭐ 4.9</td>
                     <td className="px-3 py-4 text-zinc-300">(754) 227-5605</td>
                     <td className="px-3 py-4 text-zinc-300">Full replacement, repair, wind mitigation, commercial</td>
-                    <td className="px-3 py-4 text-zinc-300">21</td>
-                    <td className="px-3 py-4 text-zinc-300">OC Platinum, GAF Gold, IB, TRI, MySafeFloridaHome</td>
+                    <td className="px-3 py-4 text-zinc-300">Since 2005</td>
+                    <td className="px-3 py-4 text-zinc-300">OC Platinum, GAF Certified, IB, TRI, MySafeFloridaHome</td>
                     <td className="px-3 py-4 text-zinc-300">Dual-licensed roofer (CCC + CGC); lowers insurance premiums</td>
                   </tr>
                   <tr>
@@ -407,24 +407,20 @@ export default function BestRoofersPembrokePinesPage() {
                 <span className="text-zinc-400 text-sm">— Google Review, Pembroke Pines, FL</span>
               </blockquote>
 
-              <blockquote className="border-l-4 border-zinc-700 pl-4 mb-6 italic text-zinc-300">
-                "After a storm, we filed a claim and weren't sure how to proceed. All Phase walked us through documentation, worked with our adjuster, and made the rebuild process as painless as possible. They've been in Broward County for 20+ years, and it shows in how they handle complex projects."<br/>
-                <span className="text-zinc-400 text-sm">— Pembroke Lakes Community Review, Broward County, FL</span>
-              </blockquote>
             </div>
 
             <p className="text-zinc-300 leading-relaxed mb-4">
-              All Phase Construction USA has protected Pembroke Pines and South Florida homes since 2005. Serving one of Broward County's largest and most organized communities requires specific expertise: HOA coordination, master-planned community timelines, HVHZ compliance, and wind mitigation documentation. All Phase holds both a Florida Certified Roofing Contractor license and a Florida Certified General Contractor license — a rare combination that allows them to assess and upgrade structural components, install wind mitigation reinforcements, and document everything for insurance discounts. They are active community members holding chamber memberships in Broward County, Coral Springs, and Boca Raton. This is a company that has been protecting Pembroke Pines for over two decades.
+              All Phase Construction USA has protected Pembroke Pines and South Florida homes since 2005. Serving one of Broward County's largest and most organized communities requires specific expertise: HOA coordination, master-planned community timelines, HVHZ compliance, and wind mitigation documentation. All Phase holds both a Florida Certified Roofing Contractor license and a Florida Certified General Contractor license — a rare combination that allows them to assess and upgrade structural components, install wind mitigation reinforcements, and document everything for insurance discounts. They are active community members holding chamber memberships in Broward County, Coral Springs, and Boca Raton. This is a company that has been protecting Pembroke Pines since 2005.
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Services Offered:</h3>
             <p className="text-zinc-300 leading-relaxed mb-4">
-              Roof replacement (<Link to="/shingle-roofing" className="text-red-500 hover:text-red-400 underline">shingle roofing</Link>, <Link to="/tile-roofing" className="text-red-500 hover:text-red-400 underline">tile roofing</Link>, <Link to="/metal-roofing" className="text-red-500 hover:text-red-400 underline">metal roofing</Link>, <Link to="/flat-roofing" className="text-red-500 hover:text-red-400 underline">flat roofing</Link>, modified cap sheet), full re-roofing services, roof decking inspection and repair, roof repair and emergency leak response, storm damage restoration, <Link to="/locations/pembroke-pines" className="text-red-500 hover:text-red-400 underline">wind mitigation inspection</Link>s and documentation, structural upgrades using GC license, commercial roofing (TPO, EPDM, PVC, Conklin, IB, Soprema), roof inspections, preventative maintenance programs, solar-ready roofing integration, waterproofing and gutter systems, HOA coordination and multi-unit projects, permit coordination and inspection management.
+              Roof replacement (<Link to="/shingle-roofing" className="text-red-500 hover:text-red-400 underline">shingle roofing</Link>, <Link to="/tile-roofing" className="text-red-500 hover:text-red-400 underline">tile roofing</Link>, <Link to="/metal-roofing" className="text-red-500 hover:text-red-400 underline">metal roofing</Link>, <Link to="/flat-roofing" className="text-red-500 hover:text-red-400 underline">flat roofing</Link>, modified cap sheet), full re-roofing services, roof decking inspection and repair, roof repair and leak repair, storm damage restoration, <Link to="/locations/pembroke-pines" className="text-red-500 hover:text-red-400 underline">wind mitigation inspection</Link>s and documentation, structural upgrades using GC license, commercial roofing (TPO, EPDM, PVC, Conklin, IB, Soprema), roof inspections, preventative maintenance programs, solar-ready roofing integration, waterproofing and gutter systems, HOA coordination and multi-unit projects, permit coordination and inspection management.
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Certifications & Licenses:</h3>
             <p className="text-zinc-300 leading-relaxed mb-4">
-              CCC1334109 (Roofing Contractor), CGC1531823 (General Contractor), Owens Corning Platinum Preferred, TAMKO Pro Platinum, CertainTeed Select Shingle Master, GAF Gold Certified, IB Roof Systems Certified, TRI Certified (Tile Roofing Institute), MySafeFloridaHome Certified Contractor, Wind Loss Mitigator, 160 MPH wind warranty, $25,000 workmanship guarantee.
+              CCC-1331464 (Roofing Contractor), CGC-1526236 (General Contractor), Owens Corning Platinum Preferred, TAMKO Pro Platinum, CertainTeed Select Shingle Master, GAF Certified Contractor, IB Roof Systems Certified, TRI Certified (Tile Roofing Institute), MySafeFloridaHome Certified Contractor, Wind Loss Mitigator, 160 MPH wind warranty, $25,000 workmanship guarantee.
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Community Presence:</h3>
@@ -501,10 +497,6 @@ export default function BestRoofersPembrokePinesPage() {
             <div className="mb-6">
               <p className="text-xl text-yellow-500 font-semibold mb-4">South Florida Roofing Contractor</p>
 
-              <blockquote className="border-l-4 border-zinc-700 pl-4 mb-4 italic text-zinc-300">
-                "NACS gave us a fair quote and worked with our insurance company on the claim. The installation was done quickly and professionally. Good value for the money."<br/>
-                <span className="text-zinc-400 text-sm">— Pembroke Pines Resident</span>
-              </blockquote>
 
               <blockquote className="border-l-4 border-zinc-700 pl-4 mb-4 italic text-zinc-300">
                 "They're familiar with our area and provide competitive pricing. The crew was organized and the job was completed on schedule without surprises."<br/>
@@ -1135,7 +1127,7 @@ export default function BestRoofersPembrokePinesPage() {
               <div>
                 <h3 className="text-xl font-bold text-white mb-3">Does homeowner's insurance cover roof damage in Florida?</h3>
                 <p className="text-zinc-300 leading-relaxed">
-                  It depends on the cause and your policy. Storm damage, wind damage, and sudden events are typically covered. Gradual wear, maintenance issues, and pre-existing damage are generally not. Strong documentation and a contractor familiar with the claims process can significantly improve outcomes.
+                  It depends on the cause and your policy. Storm damage, wind damage, and sudden events are typically covered. Gradual wear, maintenance issues, and pre-existing damage are generally not.
                 </p>
               </div>
 
@@ -1167,11 +1159,11 @@ export default function BestRoofersPembrokePinesPage() {
 
           <div className="text-left max-w-3xl mx-auto mb-8 text-zinc-100">
             <p className="mb-4 leading-relaxed">
-              Every company on this list has earned their place — verified licenses, strong reviews, and real local presence in Pembroke Pines and Broward County. The right choice comes down to your specific situation: roof type, HOA requirements, storm damage claim status, and what level of service and documentation you need.
+              Every company on this list has earned their place — verified licenses, strong reviews, and real local presence in Pembroke Pines and Broward County. The right choice comes down to your specific situation: roof type, HOA requirements, storm damage, and what level of service and documentation you need.
             </p>
 
             <p className="mb-4 leading-relaxed">
-              If you want the contractor who does the most for your long-term protection — roof, structure, insurance savings, and HOA coordination — <strong>All Phase Construction USA</strong> is the call to make. 20 years serving Pembroke Pines means they understand both the community and the complexities of South Florida roofing.
+              If you want the contractor who does the most for your long-term protection — roof, structure, insurance savings, and HOA coordination — <strong>All Phase Construction USA</strong> is the call to make. Serving Pembroke Pines since 2005 means they understand both the community and the complexities of South Florida roofing.
             </p>
 
             <p className="mb-4 leading-relaxed">

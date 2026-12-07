@@ -228,7 +228,7 @@ export default function OurLocationPage() {
               Our Deerfield Beach location was chosen strategically. Positioned right on the border between North Broward and South Palm Beach counties, we can reach most of our service areas within 30 minutes.
             </p>
             <p>
-              This central location means faster response times for emergency repairs, more flexibility in scheduling, and lower overhead costs that we pass on to our customers. Whether you need a roof inspection in Boca Raton or a complete replacement in Fort Lauderdale, our crews can be there quickly.
+              This central location means more flexibility in scheduling and lower overhead costs that we pass on to our customers. Whether you need a roof inspection in Boca Raton or a complete replacement in Fort Lauderdale, our crews can be there quickly.
             </p>
             <p>
               Our proximity to I-95, the Sawgrass Expressway, and the Florida Turnpike makes it easy to reach both coastal and inland communities efficiently. This logistical advantage helps us serve more customers better while maintaining competitive pricing.

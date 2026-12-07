@@ -1,5 +1,6 @@
 import SEO from '../components/SEO';
 import InlineSchema from '../components/InlineSchema';
+import NoIndexMeta from '../components/NoIndexMeta';
 import { Link } from 'react-router-dom';
 
 export default function FloridaRoofInsuranceClaimsGuidePage() {
@@ -74,6 +75,7 @@ export default function FloridaRoofInsuranceClaimsGuidePage() {
             description="Complete guide to filing roof insurance claims in Florida. Hurricane deductibles, the claims process, supplemental claims, insurance company letters, and how to maximize your payout."
             canonicalPath="/florida-roof-insurance-claims-guide"
           />
+          <NoIndexMeta />
           <InlineSchema schemas={[pageSchema1, pageSchema2, pageSchema3]} />
 
       <div className="bg-gradient-to-br from-zinc-900 via-black to-zinc-900 text-white">

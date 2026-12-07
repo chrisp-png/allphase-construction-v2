@@ -347,7 +347,7 @@ export default function FlatRoofInspectionPalmBeachCountyPage() {
                 <h3 className="text-xl font-bold text-white">Wind Uplift Exposure</h3>
               </div>
               <p className="text-zinc-300 leading-relaxed mb-4">
-                HVHZ designation requires specific fastening densities in perimeter and corner zones. Non-compliant attachment patterns create blow-off risk during tropical storm events—and may void insurance coverage when wind damage occurs.
+                HVHZ-level standards call for specific fastening densities in perimeter and corner zones. Non-compliant attachment patterns create blow-off risk during tropical storm events—and may void insurance coverage when wind damage occurs.
               </p>
               <p className="text-red-400 font-semibold text-sm">
                 Inspection verifies code-compliant fastener spacing and identifies under-attached areas requiring corrective action.
@@ -389,7 +389,7 @@ export default function FlatRoofInspectionPalmBeachCountyPage() {
                 Property insurers now require documented roof condition assessments, maintenance records, and remaining service life estimates. Failure to provide professional inspection reports can result in coverage denial, premium increases, or non-renewal of commercial property policies.
               </p>
               <p className="text-red-400 font-semibold text-sm">
-                Licensed contractor inspection provides insurance-defensible documentation that satisfies carrier requirements and supports claims.
+                Licensed contractor inspection provides insurance-defensible documentation that satisfies carrier requirements.
               </p>
             </div>
           </div>
@@ -664,7 +664,7 @@ export default function FlatRoofInspectionPalmBeachCountyPage() {
               </a>
             </div>
             <p className="mt-8 text-sm text-zinc-400 max-w-2xl mx-auto">
-              Licensed Roofing Contractor CCC-1331464 | CGC-1526236 for roof structural work | Palm Beach County HVHZ-compliant inspection protocols
+              Licensed Roofing Contractor CCC-1331464 | CGC-1526236 for roof structural work | HVHZ-level inspection protocols
             </p>
           </div>
         </div>
@@ -1046,10 +1046,10 @@ export default function FlatRoofInspectionPalmBeachCountyPage() {
                 <h3 className="text-2xl font-bold text-white">Frequent Storm & Wind Events</h3>
               </div>
               <p className="text-zinc-300 leading-relaxed text-lg mb-4">
-                Palm Beach County sits within Florida's High Velocity Hurricane Zone (HVHZ), subjecting flat roofing systems to wind uplift pressures significantly higher than standard building code requirements. Hurricane season brings repeated wind events that stress membrane attachments, test seam integrity, and displace inadequately secured edge metal.
+                Palm Beach County is not in Florida's High Velocity Hurricane Zone (HVHZ), but its codes are very similar, and flat roofing systems here face wind uplift pressures significantly higher than in most of the country. Hurricane season brings repeated wind events that stress membrane attachments, test seam integrity, and displace inadequately secured edge metal.
               </p>
               <p className="text-zinc-300 leading-relaxed text-lg">
-                Post-storm inspection documents wind damage extent for insurance claims and identifies conditions that increase vulnerability to future events. Pre-season inspection verifies attachment adequacy before exposure occurs.
+                Post-storm inspection documents wind damage extent and identifies conditions that increase vulnerability to future events. Pre-season inspection verifies attachment adequacy before exposure occurs.
               </p>
             </div>
 
@@ -1139,10 +1139,10 @@ export default function FlatRoofInspectionPalmBeachCountyPage() {
                 <h3 className="text-2xl font-bold text-white">Insurance-Ready Reports When Required</h3>
               </div>
               <p className="text-zinc-300 leading-relaxed text-lg mb-4">
-                When inspection is performed for insurance underwriting, claim documentation, or due diligence purposes, reports are structured to meet carrier and transaction requirements. Documentation includes contractor license information, installation date verification (when determinable), and condition assessment formatted for insurance review.
+                When inspection is performed for insurance underwriting or due diligence purposes, reports are structured to meet carrier and transaction requirements. Documentation includes contractor license information, installation date verification (when determinable), and condition assessment formatted for insurance review.
               </p>
               <p className="text-zinc-300 leading-relaxed text-lg">
-                Reports prepared by licensed roofing contractors carry weight with insurance carriers, engineering firms, and commercial transaction parties. Third-party documentation from qualified contractors is accepted as credible evidence of roof condition—supporting coverage decisions, claim processing, and property valuations.
+                Reports prepared by licensed roofing contractors carry weight with insurance carriers, engineering firms, and commercial transaction parties. Third-party documentation from qualified contractors is accepted as credible evidence of roof condition—supporting coverage decisions and property valuations.
               </p>
             </div>
           </div>
@@ -1288,10 +1288,10 @@ export default function FlatRoofInspectionPalmBeachCountyPage() {
             <div className="bg-zinc-950 border border-zinc-800 rounded-xl p-8 hover:border-red-600/30 transition-all">
               <h3 className="text-xl md:text-2xl font-bold text-white mb-4 flex items-start gap-3">
                 <ChevronRight className="w-6 h-6 text-red-600 flex-shrink-0 mt-1" />
-                Can inspections support insurance claims?
+                Do you help with insurance claims?
               </h3>
               <p className="text-zinc-300 leading-relaxed text-lg pl-9">
-                Yes. Inspection reports prepared by licensed roofing contractors provide third-party documentation of roof conditions, failure mechanisms, and probable causation. Documentation includes photographic evidence, material identification, installation date assessment (when determinable), and technical analysis of observed conditions. These reports support insurance claims by establishing factual conditions rather than policyholder assertions. However, inspection findings document what exists—not whether insurance coverage applies to identified conditions. Coverage determinations remain with insurance carriers based on policy language, loss causation, and maintenance history. Inspection reports provide objective evidence for carrier review.
+                No. We don't handle insurance claims. Our inspection gives you a written report with photos of your roof's condition. Inspection reports prepared by licensed roofing contractors provide third-party documentation of roof conditions and failure mechanisms. Documentation includes photographic evidence, material identification, installation date assessment (when determinable), and technical analysis of observed conditions. Inspection findings document what exists—not whether insurance coverage applies to identified conditions. Coverage determinations remain with insurance carriers based on policy language, loss causation, and maintenance history. Inspection reports provide objective evidence for carrier review.
               </p>
             </div>
 
@@ -1415,7 +1415,7 @@ export default function FlatRoofInspectionPalmBeachCountyPage() {
             </div>
             <div className="flex items-center gap-2">
               <CheckCircle2 className="w-5 h-5 text-red-600" />
-              <span>HVHZ-Compliant Analysis</span>
+              <span>HVHZ-Level Analysis</span>
             </div>
             <div className="flex items-center gap-2">
               <CheckCircle2 className="w-5 h-5 text-red-600" />

@@ -23,7 +23,7 @@ export default function CommunityPage() {
             </h1>
             <p className="text-lg text-gray-300 leading-relaxed mb-4">
               All Phase Construction USA has been headquartered in Deerfield Beach since 2005 — we started
-              the year Hurricane Wilma reminded South Florida what a roof is really for. Two decades later,
+              the year Hurricane Wilma reminded South Florida what a roof is really for. Since then,
               the people who work here still live here. Our kids play in these leagues. Our neighbors are the
               ones calling at 2 a.m. with a leak.
             </p>
