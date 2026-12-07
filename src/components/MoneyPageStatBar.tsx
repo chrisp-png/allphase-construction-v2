@@ -17,8 +17,8 @@ export default function MoneyPageStatBar() {
           </div>
           <div className="flex flex-col items-center gap-2">
             <Clock className="w-6 h-6 text-[#C5A572]" />
-            <div className="text-2xl font-bold text-white">20+ Years</div>
-            <div className="text-xs text-zinc-400 uppercase tracking-widest">South Florida Experience</div>
+            <div className="text-2xl font-bold text-white">Founded 2005</div>
+            <div className="text-xs text-zinc-400 uppercase tracking-widest">South Florida Roofer</div>
           </div>
           <div className="flex flex-col items-center gap-2">
             <Star className="w-6 h-6 text-[#C5A572]" />

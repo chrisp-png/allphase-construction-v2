@@ -102,7 +102,7 @@ export default function ChecklistDownloadForm({ roofType, roofSize, roofSqft }: 
           </h3>
           <p className="text-gray-300 text-base mb-4 leading-relaxed">
             The 15-point contractor checklist, roof-type buying guides, insurance savings strategies,
-            and everything you need to make the right decision. Written by a dual-licensed contractor with 20+ years in South Florida.
+            and everything you need to make the right decision. Written by a dual-licensed South Florida contractor, founded in 2005.
           </p>
 
           <div className="grid grid-cols-2 gap-x-4 gap-y-2 mb-5">

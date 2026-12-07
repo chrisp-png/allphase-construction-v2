@@ -92,9 +92,9 @@ export default function Contact() {
             </div>
 
             <div className="bg-red-600/10 border-2 border-red-600 rounded-lg p-6">
-              <h4 className="font-bold text-xl mb-2">24/7 Emergency Service</h4>
+              <h4 className="font-bold text-xl mb-2">A Live Person Answers Every Call</h4>
               <p className="text-gray-300">
-                We're available around the clock for emergency construction needs and urgent repairs.
+                Scheduling guaranteed within 24 hours.
               </p>
             </div>
           </div>

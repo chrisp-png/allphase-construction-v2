@@ -43,7 +43,7 @@ export default function Hero() {
           </div>
           <div className="mt-12 flex items-center justify-center gap-2 text-amber-500">
             <Phone className="w-5 h-5" />
-            <span className="text-lg font-semibold">24/7 Emergency Service Available</span>
+            <span className="text-lg font-semibold">A live person answers every call, scheduling guaranteed within 24 hours.</span>
           </div>
         </div>
       </div>

@@ -83,7 +83,7 @@ export default function Footer() {
                 <svg className="w-5 h-5 text-red-600" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
                 </svg>
-                <span className="font-medium text-white">20+ Years in Business</span>
+                <span className="font-medium text-white">Founded 2005</span>
               </div>
             </div>
           </div>
@@ -119,12 +119,11 @@ export default function Footer() {
                 </a>
               </p>
             </div>
-            {/* PR-69: 24/7 availability block — matches GBP + GLSA wording
-                exactly for hours consistency across all listings. Site-wide
-                placement (footer appears on every page). */}
+            {/* PR-282: availability block — the only approved availability
+                promise (no 24/7 / emergency wording). Site-wide. */}
             <div className="mb-6 p-3 bg-red-950/30 border-l-2 border-red-600 rounded-r">
-              <p className="text-white font-bold text-sm">Talk to a real person 24/7.</p>
-              <p className="text-gray-400 text-xs mt-1">A real All Phase team member answers any hour, any day.</p>
+              <p className="text-white font-bold text-sm">A live person answers every call.</p>
+              <p className="text-gray-400 text-xs mt-1">Scheduling guaranteed within 24 hours.</p>
             </div>
             <div>
               <h3 className="text-white font-semibold text-sm mb-2">Get Directions</h3>

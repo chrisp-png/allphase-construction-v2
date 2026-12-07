@@ -233,7 +233,7 @@ export const SEO_TITLES: Record<string, SEOMetadata> = {
   },
   '/': {
     title: 'Roofing Contractor | Broward & Palm Beach | All Phase USA',
-    description: 'Free roof inspection in 48 hours. Dual-licensed South Florida roofer since 2005. 2,500+ roofs, A+ BBB, HVHZ-certified.',
+    description: 'Free roof inspection. Dual-licensed (CCC + CGC) South Florida roofer, founded 2005. 2,500+ roofs, A+ BBB, HVHZ-certified.',
     canonical: 'https://allphaseconstructionfl.com/'
   },
   '/contact': {
@@ -242,8 +242,8 @@ export const SEO_TITLES: Record<string, SEOMetadata> = {
     canonical: 'https://allphaseconstructionfl.com/contact'
   },
   '/hurricane-help': {
-    title: 'Roof Emergency & Hurricane Help South Florida | All Phase',
-    description: 'South Florida roof emergency response + hurricane-season preparation. Scheduling within 24 hours from Deerfield Beach HQ. HVHZ-spec.',
+    title: 'Roof Storm & Hurricane Help South Florida | All Phase',
+    description: 'South Florida storm-damage roof help + hurricane-season preparation. Scheduling guaranteed within 24 hours from Deerfield Beach HQ.',
     canonical: 'https://allphaseconstructionfl.com/hurricane-help'
   },
   '/about-us': {
@@ -272,7 +272,7 @@ export const SEO_TITLES: Record<string, SEOMetadata> = {
   },
   '/blog': {
     title: 'Roofing Blog | Expert Tips from All Phase Construction USA',
-    description: 'Roofing tips, cost guides, and hurricane prep for South Florida homeowners. Written by a dual-licensed contractor with 20+ years experience.',
+    description: 'Roofing tips, cost guides, and hurricane prep for South Florida homeowners. Written by a dual-licensed contractor, founded 2005.',
     canonical: 'https://allphaseconstructionfl.com/blog'
   },
   '/blog/wind-mitigation-for-south-florida-roofs-save-on-insurance-and-protect-your-home': {
@@ -351,8 +351,8 @@ export const SEO_TITLES: Record<string, SEOMetadata> = {
     canonical: 'https://allphaseconstructionfl.com/community'
   },
     '/roof-repair': {
-    title: 'Emergency Roof Repair South Florida | 24/7 Line',
-        description: 'Reach a live person 24/7 for emergency roof repair in Broward & Palm Beach County. Leaks booked any hour, technician out fast.',
+    title: 'Roof Repair South Florida | Broward & Palm Beach',
+        description: 'Roof repair in Broward & Palm Beach County. A live person answers every call, scheduling guaranteed within 24 hours.',
     canonical: 'https://allphaseconstructionfl.com/roof-repair'
   },
     '/hoa-condo-roof-financing': {
@@ -434,12 +434,12 @@ export const SEO_TITLES: Record<string, SEOMetadata> = {
   },
     '/roof-repair/deerfield-beach': {
     title: 'Deerfield Beach Roof Repair | All Phase USA',
-    description: 'Emergency roof repair in Deerfield Beach. HVHZ-compliant, inspection-first diagnostics, insurance coordination. Licensed contractor.',
+    description: 'Roof repair in Deerfield Beach. HVHZ-compliant, inspection-first diagnostics. Licensed contractor.',
     canonical: 'https://allphaseconstructionfl.com/roof-repair/deerfield-beach'
   },
     '/roof-repair/pompano-beach': {
     title: 'Pompano Beach Roof Repair | All Phase USA',
-    description: 'Emergency roof repair in Pompano Beach. HVHZ-compliant, inspection-first diagnostics, insurance coordination. Licensed contractor.',
+    description: 'Roof repair in Pompano Beach. HVHZ-compliant, inspection-first diagnostics. Licensed contractor.',
     canonical: 'https://allphaseconstructionfl.com/roof-repair/pompano-beach'
   },
   '/roof-repair/west-palm-beach': {
@@ -514,7 +514,7 @@ export const SEO_TITLES: Record<string, SEOMetadata> = {
   },
   '/broward-county-roof-replacement-guide': {
     title: 'Broward County Roof Replacement Guide (2026)',
-    description: 'Complete Broward County roof replacement guide for 2026. HVHZ requirements, 25% rule, costs by material, insurance claims help.',
+    description: 'Complete Broward County roof replacement guide for 2026. HVHZ requirements, 25% rule, costs by material.',
     canonical: 'https://allphaseconstructionfl.com/broward-county-roof-replacement-guide'
   },
   '/roof-replacement-cost-florida': {
@@ -598,8 +598,8 @@ export const SEO_TITLES: Record<string, SEOMetadata> = {
     canonical: 'https://allphaseconstructionfl.com/wind-damage-insurance-claim-boynton-beach'
   },
   '/emergency-roof-tarp-lighthouse-point': {
-    title: 'Emergency Roof Tarp in Lighthouse Point (24-Hour Service)',
-    description: 'Emergency roof tarp service in Lighthouse Point, FL — five minutes from our Deerfield Beach HQ.',
+    title: 'Roof Tarp Service in Lighthouse Point | All Phase USA',
+    description: 'Temporary roof tarp service in Lighthouse Point, FL — five minutes from our Deerfield Beach HQ.',
     canonical: 'https://allphaseconstructionfl.com/emergency-roof-tarp-lighthouse-point'
   },
   '/tree-damage-roof-repair-parkland': {
@@ -634,7 +634,7 @@ export const SEO_TITLES: Record<string, SEOMetadata> = {
   },
   '/roof-leak-detection-weston': {
     title: 'Roof Leak Detection in Weston, FL (2026 Guide)',
-    description: 'How to find the source of a roof leak in a Weston home, the 8 most common Florida leak sources, and when to repair vs file an insurance claim.',
+    description: 'How to find the source of a roof leak in a Weston home, the 8 most common Florida leak sources, and when to repair.',
     canonical: 'https://allphaseconstructionfl.com/roof-leak-detection-weston'
   },
   '/pre-listing-roof-certification-coconut-creek': {
@@ -1082,8 +1082,8 @@ export function generateSEOMetadata(path: string): SEOMetadata {
     // "Same-Day" was the original PR-64 draft but overpromised the
     // workflow: actual repair is scheduled after the inspection visit.
     const title = `Roof Repair ${cityName} FL | Free Inspection`;
-    const description = `Fast, licensed roof repair in ${cityName}. ${getComplianceLabel(slug)} dual-licensed contractor. Free inspection.`;
-    const ogDescription = `Emergency roof repair in ${cityName}, FL. Leaks, storm damage & flashing failures. Dual-licensed CCC/CGC.`;
+    const description = `Licensed roof repair in ${cityName}. ${getComplianceLabel(slug)} dual-licensed contractor. Free inspection.`;
+    const ogDescription = `Roof repair in ${cityName}, FL. Leaks, storm damage & flashing failures. Dual-licensed CCC/CGC.`;
     return {
       title,
       description,
@@ -1098,7 +1098,7 @@ export function generateSEOMetadata(path: string): SEOMetadata {
   // Without this the dynamic handler below stomps the prerendered title at runtime.
   if (normalizedPath === '/roof-inspection/deerfield-beach') {
     const title = 'Free Deerfield Beach Roof Inspection — 21-Point Report';
-    const description = 'Free roof inspection in Deerfield Beach, FL, scheduled within 24 hours. 21-point report with photos. Licensed roofer since 2005.';
+    const description = 'Free roof inspection in Deerfield Beach, FL, scheduled within 24 hours. 21-point report with photos. Licensed roofer, founded 2005.';
     return {
       title,
       description,

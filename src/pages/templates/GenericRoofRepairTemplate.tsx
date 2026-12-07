@@ -47,8 +47,8 @@ export default function GenericRoofRepairTemplate() {
       answer: `Many ${cityName} HOAs require approval, especially for visible work. We can help with the HOA process.`
     },
     {
-      question: "How does roof repair affect insurance claims?",
-      answer: "Insurance considerations vary by policy. Inspection documentation can help support discussions with carriers."
+      question: "Do you help with insurance claims?",
+      answer: "No. We don't handle insurance claims. We give you photos and a written description of the repair work we did."
     }
   ];
 
@@ -256,7 +256,7 @@ export default function GenericRoofRepairTemplate() {
                   { step: '2', title: 'Written Scope & Estimate', desc: 'You receive a detailed proposal explaining exactly what needs to be done, what materials we\'ll use, and what it will cost. No vague estimates or hidden charges.' },
                   { step: '3', title: 'Permitting (When Required)', desc: 'For repairs that exceed Florida Building Code thresholds, we pull all necessary permits and coordinate inspections. We handle the paperwork so you don\'t have to.' },
                   { step: '4', title: 'Professional Repair', desc: 'Our crews use code-compliant materials and installation methods. We don\'t cut corners on fasteners, sealants, or underlayment — even on small repairs.' },
-                  { step: '5', title: 'Documentation & Photos', desc: 'We photograph before, during, and after every repair. This documentation supports insurance claims, future wind mitigation inspections, and resale disclosures.' },
+                  { step: '5', title: 'Documentation & Photos', desc: 'We photograph before, during, and after every repair. This documentation supports future wind mitigation inspections and resale disclosures.' },
                   { step: '6', title: 'Final Inspection & Warranty', desc: 'After completion, we walk you through the work and provide warranty documentation. For qualifying repairs, we can issue a 5-year certification letter for insurance purposes.' },
                 ].map((item) => (
                   <div key={item.step} className="bg-black border border-zinc-800 rounded-xl p-6">
@@ -284,7 +284,7 @@ export default function GenericRoofRepairTemplate() {
                   {cityName} sits in one of the most storm-active regions in the United States. Hurricane-force winds, driving rain, and hail can damage even well-maintained roofs. After a storm, the priority is getting your home protected quickly while ensuring the repair meets Florida Building Code standards.
                 </p>
                 <p>
-                  We respond to storm damage calls promptly with emergency tarping when needed to prevent further water intrusion. Once conditions allow, we perform a full inspection and provide documentation you can submit to your insurance carrier. We don't inflate damage reports or push unnecessary replacements — we tell you exactly what happened and what it takes to fix it properly.
+                  After storm damage, we can install a temporary tarp when needed to prevent further water intrusion. Once conditions allow, we perform a full inspection and give you a written report with photos. We don't inflate damage reports or push unnecessary replacements — we tell you exactly what happened and what it takes to fix it properly.
                 </p>
                 <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-6 mt-6">
                   <h3 className="text-xl font-bold mb-4 text-white">After a Storm: What to Do</h3>

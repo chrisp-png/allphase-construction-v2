@@ -42,8 +42,8 @@ export default function GenericRoofInspectionTemplate() {
       answer: "Yes. You get a written report with photos. It shows what we found and what work you need."
     },
     {
-      question: "Can a roof inspection help with insurance claims?",
-      answer: `Yes. We document storm damage with photos and notes for your insurance claim. Our licensed contractors can also confirm how many years your roof should last for ${county} insurance.`
+      question: "What does the inspection report include?",
+      answer: `A written report with photos and notes on your roof's condition, including any storm damage we find. Our licensed contractors can also confirm how many years your roof should last for ${county} insurance. We don't handle insurance claims.`
     }
   ];
 
@@ -266,7 +266,7 @@ export default function GenericRoofInspectionTemplate() {
                     <div>
                       <h3 className="text-xl font-bold mb-2">Storm Damage Assessment</h3>
                       <p className="text-zinc-300">
-                        After a storm, we document wind and hail damage for your insurance claim. We also check if the repairs need a permit.
+                        After a storm, we document any wind and hail damage with photos in your written report. We also check if the repairs need a permit.
                       </p>
                     </div>
                   </div>

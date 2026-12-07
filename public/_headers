@@ -69,3 +69,8 @@
   X-Robots-Tag: noindex
 /lake-worth-beach-roof-insurance-claim
   X-Robots-Tag: noindex
+# PR-282: claims guide + Boynton wind-claim page — noindex pending counsel review (Chris, Dec 7 2026)
+/florida-roof-insurance-claims-guide
+  X-Robots-Tag: noindex
+/wind-damage-insurance-claim-boynton-beach
+  X-Robots-Tag: noindex

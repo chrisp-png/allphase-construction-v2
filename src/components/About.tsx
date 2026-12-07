@@ -3,7 +3,7 @@ import { Award, Users, Clock, Shield } from 'lucide-react';
 const stats = [
   { icon: Award, value: '25+', label: 'Years Experience' },
   { icon: Users, value: '500+', label: 'Projects Completed' },
-  { icon: Clock, value: '24/7', label: 'Support Available' },
+  { icon: Clock, value: '24 hr', label: 'Scheduling Guaranteed' },
   { icon: Shield, value: '100%', label: 'Licensed & Insured' },
 ];
 

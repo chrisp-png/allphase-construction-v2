@@ -82,11 +82,11 @@ export const locations: Location[] = [
     county: "Palm Beach",
     hvhz: false,
     titleOverride: "Roof Replacement Boca Raton, FL | All Phase USA",
-    descriptionOverride: "Boca Raton roof replacement. Dual-licensed, voluntarily built to Miami-Dade HVHZ spec. Insurance savings built in. Free inspection.",
+    descriptionOverride: "Boca Raton roof replacement. Dual-licensed, voluntarily built to HVHZ (High Velocity Hurricane Zone) standards. Insurance savings built in. Free inspection.",
     neighborhoods: ["Broken Sound","Royal Palm Yacht & Country Club","Old Floresta","Boca West","Boca Pointe","Woodfield Country Club","The Oaks at Boca Raton","Mizner Park","Boca Square","Boca Bath & Tennis","Camino Gardens","Sun Valley"],
     zips: ["33427","33428","33429","33431","33432","33433","33434","33486","33487","33488","33496","33497","33498"],
     landmarks: ["Mizner Park","Florida Atlantic University","Town Center at Boca Raton","Boca Raton Resort & Club","Spanish River Park","Red Reef Park","Boca Raton Inlet"],
-    localHook: "Boca Raton Building Department generally prefers Miami-Dade HVHZ standards. We voluntarily install every Boca replacement to that spec."
+    localHook: "Boca Raton is in Palm Beach County, outside the HVHZ. We voluntarily install every Boca replacement to HVHZ (High Velocity Hurricane Zone) standards."
   },
   {
     slug: "fort-lauderdale",
@@ -134,11 +134,11 @@ export const locations: Location[] = [
     county: "Palm Beach",
     hvhz: false,
     titleOverride: "Roof Replacement Delray Beach, FL | All Phase USA",
-    descriptionOverride: "Delray Beach roof replacement. Dual-licensed, voluntarily built to Miami-Dade HVHZ spec for maximum insurance savings. Free inspection.",
+    descriptionOverride: "Delray Beach roof replacement. Dual-licensed, voluntarily built to HVHZ (High Velocity Hurricane Zone) standards for maximum insurance savings. Free inspection.",
     neighborhoods: ["Atlantic Avenue corridor","Pineapple Grove","Tropic Isle","Seagate","Lake Ida","Delray Shores","Hammock Reserve","Mizner Country Club","Hidden Lake","Bexley Park"],
     zips: ["33444","33445","33446","33447","33448","33483","33484"],
     landmarks: ["Atlantic Avenue","Delray Beach Pavilion","Morikami Museum","Old School Square","Wakodahatchee Wetlands"],
-    localHook: "Palm Beach County jurisdiction; we voluntarily install every Delray replacement to Miami-Dade HVHZ spec for insurance savings."
+    localHook: "Palm Beach County jurisdiction; we voluntarily install every Delray replacement to HVHZ (High Velocity Hurricane Zone) standards for insurance savings."
   },
   {
     slug: "parkland",
@@ -164,7 +164,7 @@ export const locations: Location[] = [
     neighborhoods: ["Palm Beach Polo & Country Club","Wellington Aero Club","Olympia","Versailles","Black Diamond","Binks Forest","Wycliffe","Sugar Pond Manor","Saddle Trail Park","Equestrian Club Estates"],
     zips: ["33414","33449","33470"],
     landmarks: ["Wellington International (Winter Equestrian Festival)","International Polo Club Palm Beach","Wellington Green Mall","Wellington Environmental Preserve"],
-    localHook: "Equestrian-community specialist. Voluntarily build every Wellington replacement to Miami-Dade HVHZ spec."
+    localHook: "Equestrian-community specialist. Voluntarily build every Wellington replacement to HVHZ (High Velocity Hurricane Zone) standards."
   },
 
   // ─── Wave B ───
@@ -253,11 +253,11 @@ export const locations: Location[] = [
     county: "Palm Beach",
     hvhz: false,
     titleOverride: "Roof Replacement West Palm Beach, FL | All Phase USA",
-    descriptionOverride: "West Palm Beach roof replacement. Voluntarily built to Miami-Dade HVHZ spec. Tile, metal, shingle & flat. Free inspection.",
+    descriptionOverride: "West Palm Beach roof replacement. Voluntarily built to HVHZ (High Velocity Hurricane Zone) standards. Tile, metal, shingle & flat. Free inspection.",
     neighborhoods: ["El Cid","SoSo (South of Southern)","Flamingo Park","Northwood","Grandview Heights","Ibis Golf & Country Club","Andros Isle","Bear Lakes","Breakers West","Lake Clarke Shores border"],
     zips: ["33401","33403","33404","33405","33406","33407","33409","33411","33412","33413","33415","33417"],
     landmarks: ["CityPlace / Rosemary Square","Clematis Street","Norton Museum of Art","Palm Beach International Airport","Kravis Center"],
-    localHook: "Palm Beach County jurisdiction; we voluntarily install every WPB replacement to Miami-Dade HVHZ spec."
+    localHook: "Palm Beach County jurisdiction; we voluntarily install every WPB replacement to HVHZ (High Velocity Hurricane Zone) standards."
   },
   {
     slug: "boynton-beach",

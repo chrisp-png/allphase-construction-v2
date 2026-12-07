@@ -97,7 +97,7 @@ export default function TrustBadges() {
           </a>
 
           <div className="bg-neutral-900 px-6 py-4 rounded-xl border border-neutral-800 hover:border-red-600 transition-all duration-300 group">
-            <span className="text-white font-bold text-lg">25+ Years Experience</span>
+            <span className="text-white font-bold text-lg">Founded 2005</span>
           </div>
 
           <a

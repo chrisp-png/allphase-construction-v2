@@ -26,7 +26,7 @@ export default function LocationFactsBlock({ location, className = '' }: Locatio
   const jurisdiction = hvhz
     ? 'HVHZ jurisdiction (FBC Chapter 16/44, OIR-B1-1802)'
     : county === 'Palm Beach'
-      ? 'Palm Beach County jurisdiction; voluntarily built to Miami-Dade HVHZ spec'
+      ? 'Palm Beach County jurisdiction; voluntarily built to HVHZ (High Velocity Hurricane Zone) standards'
       : 'Wind-borne debris region';
 
   return (

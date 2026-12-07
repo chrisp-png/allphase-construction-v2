@@ -42,14 +42,14 @@ const ENRICHMENT: Record<string, Omit<CityEnrichment, 'slug'>> = {
     neighborhoods: ['Boca West', 'The Oaks at Boca Raton', 'Royal Palm Yacht & Country Club', 'Mizner Park', 'Boca Pointe', 'Camino Gardens'],
     zips: ['33427', '33428', '33429', '33431', '33432', '33433', '33434', '33486', '33487', '33488', '33496', '33497', '33498'],
     landmarks: ['Mizner Park', 'Florida Atlantic University', 'Spanish River Park', 'Boca Raton Resort & Club'],
-    localHook: 'Boca Raton Building Department generally prefers Miami-Dade HVHZ standards even though the city is non-HVHZ. We voluntarily install every Boca roof to that spec for maximum wind protection.',
+    localHook: 'Boca Raton is in Palm Beach County, outside the HVHZ, where codes are very similar. We voluntarily install every Boca roof to HVHZ (High Velocity Hurricane Zone) standards for maximum wind protection.',
   },
   'boynton-beach': {
     city: 'Boynton Beach', county: 'Palm Beach', hvhz: false,
     neighborhoods: ['Hunters Run', 'Quail Ridge', 'Indian Spring', 'Aberdeen', 'Valencia Reserve', '55+ communities west of Jog Road'],
     zips: ['33426', '33435', '33436', '33437', '33472', '33473', '33474'],
     landmarks: ['Boynton Beach Inlet', 'Boynton Beach Marina', 'Bethesda Hospital East'],
-    localHook: 'Boynton Beach has a heavy 55+ community concentration west of Jog Road. We work the HOA architectural-review process and re-roof these communities to Miami-Dade HVHZ spec for insurance and wind protection.',
+    localHook: 'Boynton Beach has a heavy 55+ community concentration west of Jog Road. We work the HOA architectural-review process and re-roof these communities to HVHZ (High Velocity Hurricane Zone) standards for insurance and wind protection.',
   },
   'coral-springs': {
     city: 'Coral Springs', county: 'Broward', hvhz: true,
@@ -70,7 +70,7 @@ const ENRICHMENT: Record<string, Omit<CityEnrichment, 'slug'>> = {
     neighborhoods: ['Mizner Country Club', 'Polo Trace', 'The Hamlet', 'Bocaire', 'Banyan Tree Estates', 'Tropic Isles'],
     zips: ['33444', '33445', '33446', '33483', '33484'],
     landmarks: ['Atlantic Avenue', 'Delray Beach Marina', 'Old School Square', 'Morikami Museum'],
-    localHook: 'Delray Beach housing stock ranges from waterfront Tropic Isles to inland country club communities west of Military Trail. We install voluntarily to Miami-Dade HVHZ spec for insurance discount eligibility.',
+    localHook: 'Delray Beach housing stock ranges from waterfront Tropic Isles to inland country club communities west of Military Trail. We install voluntarily to HVHZ (High Velocity Hurricane Zone) standards for insurance discount eligibility.',
   },
   'fort-lauderdale': {
     city: 'Fort Lauderdale', county: 'Broward', hvhz: true,
@@ -140,14 +140,14 @@ const ENRICHMENT: Record<string, Omit<CityEnrichment, 'slug'>> = {
     neighborhoods: ['Palm Beach Polo', 'Wellington Trace', 'Mayacoo Lakes', 'Olympia', 'The Landings', 'Equestrian Club'],
     zips: ['33414', '33449'],
     landmarks: ['International Polo Club', 'Wellington Equestrian Preserve', 'Mall at Wellington Green'],
-    localHook: 'Wellington equestrian estates and country club communities require concrete tile, clay tile, and standing-seam metal installations engineered for direct exposure and HOA architectural review. We voluntarily install to Miami-Dade HVHZ spec.',
+    localHook: 'Wellington equestrian estates and country club communities require concrete tile, clay tile, and standing-seam metal installations engineered for direct exposure and HOA architectural review. We voluntarily install to HVHZ (High Velocity Hurricane Zone) standards.',
   },
   'jupiter': {
     city: 'Jupiter', county: 'Palm Beach', hvhz: false,
     neighborhoods: ['Admirals Cove', 'Jonathan’s Landing', 'Jupiter Inlet Colony', 'Tequesta border', 'Abacoa', 'Maplewood'],
     zips: ['33458', '33468', '33469', '33477', '33478'],
     landmarks: ['Jupiter Lighthouse', 'Jupiter Beach', 'Roger Dean Stadium'],
-    localHook: 'Jupiter waterfront homes on the Intracoastal and the Loxahatchee River face direct Atlantic wind exposure. Our Jupiter tile and metal installs go in to Miami-Dade HVHZ spec with reinforced ridge attachment for maximum coastal longevity.',
+    localHook: 'Jupiter waterfront homes on the Intracoastal and the Loxahatchee River face direct Atlantic wind exposure. Our Jupiter tile and metal installs go in to HVHZ (High Velocity Hurricane Zone) standards with reinforced ridge attachment for maximum coastal longevity.',
   },
   'palm-beach-gardens': {
     city: 'Palm Beach Gardens', county: 'Palm Beach', hvhz: false,
@@ -189,7 +189,7 @@ const ENRICHMENT: Record<string, Omit<CityEnrichment, 'slug'>> = {
     neighborhoods: ['River Bridge', 'Pinewood Manor', 'Maplewood', 'Eagle Pointe', 'Sherwood Forest'],
     zips: ['33413', '33415', '33463', '33467'],
     landmarks: ['Greenacres City Hall', 'John Prince Park', 'Lake Worth Drainage District E-3 canal'],
-    localHook: 'Greenacres has substantial 1980s and 1990s single-family inventory now hitting original-roof end-of-life. We voluntarily install to Miami-Dade HVHZ spec across Greenacres for insurance-discount eligibility.',
+    localHook: 'Greenacres has substantial 1980s and 1990s single-family inventory now hitting original-roof end-of-life. We voluntarily install to HVHZ (High Velocity Hurricane Zone) standards across Greenacres for insurance-discount eligibility.',
   },
   'gulf-stream': {
     city: 'Gulf Stream', county: 'Palm Beach', hvhz: false,
@@ -203,7 +203,7 @@ const ENRICHMENT: Record<string, Omit<CityEnrichment, 'slug'>> = {
     neighborhoods: ['Lakeshore Manor', 'Haverhill Village'],
     zips: ['33417'],
     landmarks: ['Haverhill Road corridor', 'Belvedere Road'],
-    localHook: 'Haverhill is a small inland Palm Beach municipality with established 1970s and 1980s single-family stock. We re-roof these neighborhoods voluntarily to Miami-Dade HVHZ spec for full insurance-discount eligibility.',
+    localHook: 'Haverhill is a small inland Palm Beach municipality with established 1970s and 1980s single-family stock. We re-roof these neighborhoods voluntarily to HVHZ (High Velocity Hurricane Zone) standards for full insurance-discount eligibility.',
   },
   'highland-beach': {
     city: 'Highland Beach', county: 'Palm Beach', hvhz: false,
@@ -252,7 +252,7 @@ const ENRICHMENT: Record<string, Omit<CityEnrichment, 'slug'>> = {
     neighborhoods: ['Hypoluxo Island border', 'East Lantana', 'Lantana Beach'],
     zips: ['33462', '33465'],
     landmarks: ['Lantana Beach', 'Hypoluxo Road corridor', 'Lantana Marina'],
-    localHook: 'Lantana has a mix of waterfront homes east of Federal Highway and inland family neighborhoods west of I-95. We voluntarily install to Miami-Dade HVHZ spec across Lantana for insurance-discount eligibility.',
+    localHook: 'Lantana has a mix of waterfront homes east of Federal Highway and inland family neighborhoods west of I-95. We voluntarily install to HVHZ (High Velocity Hurricane Zone) standards across Lantana for insurance-discount eligibility.',
   },
   'lauderdale-by-the-sea': {
     city: 'Lauderdale-By-The-Sea', county: 'Broward', hvhz: true,
@@ -336,7 +336,7 @@ const ENRICHMENT: Record<string, Omit<CityEnrichment, 'slug'>> = {
     neighborhoods: ['Royal Palm Estates', 'La Mancha', 'Crestwood', 'The Acreage border'],
     zips: ['33411', '33421'],
     landmarks: ['Commons Park', 'Royal Palm Beach Community High School', 'Southern Boulevard'],
-    localHook: 'Royal Palm Beach has substantial 1990s and 2000s tract construction now reaching original-roof end-of-life. We re-roof at scale across Royal Palm communities and voluntarily install to Miami-Dade HVHZ spec for insurance benefits.',
+    localHook: 'Royal Palm Beach has substantial 1990s and 2000s tract construction now reaching original-roof end-of-life. We re-roof at scale across Royal Palm communities and voluntarily install to HVHZ (High Velocity Hurricane Zone) standards for insurance benefits.',
   },
   'sea-ranch-lakes': {
     city: 'Sea Ranch Lakes', county: 'Broward', hvhz: true,

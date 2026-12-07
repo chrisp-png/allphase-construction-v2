@@ -35,7 +35,7 @@ export default function CityRepairLeadForm({ city, citySlug }: { city: string; c
           <div className="space-y-2 text-zinc-300">
             <p className="flex items-start gap-2"><CheckCircle2 className="w-5 h-5 text-red-500 shrink-0 mt-0.5" /> Licensed &amp; insured — CCC-1331464 &amp; CGC-1526236</p>
             <p className="flex items-start gap-2"><CheckCircle2 className="w-5 h-5 text-red-500 shrink-0 mt-0.5" /> 4.9 stars across 160+ Google reviews</p>
-            <p className="flex items-start gap-2"><CheckCircle2 className="w-5 h-5 text-red-500 shrink-0 mt-0.5" /> A real person answers 24/7</p>
+            <p className="flex items-start gap-2"><CheckCircle2 className="w-5 h-5 text-red-500 shrink-0 mt-0.5" /> A live person answers every call, scheduling guaranteed within 24 hours.</p>
           </div>
           <a href="tel:+17542275605" className="mt-5 inline-flex items-center gap-2 bg-red-600 text-white px-6 py-3 rounded-lg font-bold hover:bg-red-700 transition-all">
             <Phone className="w-5 h-5" /> (754) 227-5605

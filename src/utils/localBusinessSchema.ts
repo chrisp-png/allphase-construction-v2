@@ -104,7 +104,7 @@ export function generateLocalBusinessSchema(props: LocalBusinessSchemaProps) {
           itemOffered: {
             '@type': 'Service',
             name: 'Roof Repair',
-            description: `Emergency and scheduled roof repair in ${cityName}`,
+            description: `Leak and storm-damage roof repair in ${cityName}`,
             areaServed: cityName
           }
         },
@@ -185,9 +185,7 @@ export function generateLocalBusinessSchema(props: LocalBusinessSchemaProps) {
       'Roof Leak Detection',
       'High Velocity Hurricane Zone (HVHZ) Compliance',
       'Florida Building Code',
-      'Roofing Insurance Claims',
-      'Roof Maintenance',
-      'Emergency Roofing Services'
+      'Roof Maintenance'
     ],
 
     // Additional type signals for AI entity recognition
@@ -265,8 +263,8 @@ export function generateRoofRepairServiceSchema(cityName: string) {
           '@type': 'Offer',
           itemOffered: {
             '@type': 'Service',
-            name: 'Emergency Roof Repair',
-            description: `24/7 emergency roof repair services in ${cityName}`
+            name: 'Leak and Storm-Damage Repair',
+            description: `Leak and storm-damage roof repair in ${cityName}`
           }
         },
         {
