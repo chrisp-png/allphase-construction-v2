@@ -6,6 +6,7 @@ import { generateVideoObjectSchema } from '../utils/videoObjectSchema';
 import { Helmet } from 'react-helmet-async';
 import { Star, ChevronLeft, ChevronRight, Phone, CheckCircle } from 'lucide-react';
 import PreferredSourceButton from '../components/PreferredSourceButton';
+import { useCtaPhone } from '../utils/ctaPhone';
 
 const reviews = [
   {
@@ -61,6 +62,7 @@ const reviews = [
 ];
 
 export default function ReviewsPage() {
+  const cta = useCtaPhone(); // PR-285: ad destination -> trackable paid number
   const [currentIndex, setCurrentIndex] = useState(0);
   const [itemsPerView, setItemsPerView] = useState(1);
   const [isPaused, setIsPaused] = useState(false);
@@ -275,11 +277,11 @@ export default function ReviewsPage() {
               Schedule Free Inspection
             </Link>
             <a
-              href="tel:+17542275605"
+              href={cta.href}
               className="flex items-center gap-2 px-8 py-4 bg-zinc-700 text-white rounded-lg font-semibold hover:bg-zinc-600 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-zinc-600"
             >
               <Phone className="w-5 h-5" />
-              Call (754) 227-5605
+              Call {cta.display}
             </a>
           </div>
           <div className="flex flex-wrap items-center justify-center gap-6 text-gray-400 pt-8 border-t border-zinc-700">

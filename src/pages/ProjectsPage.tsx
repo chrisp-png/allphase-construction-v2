@@ -5,6 +5,7 @@ import { Link } from 'react-router-dom';
 import { supabase } from '../lib/supabase';
 import Lightbox from '../components/Lightbox';
 import { GALLERY_PHOTOS } from '../data/galleryPhotos';
+import { useCtaPhone } from '../utils/ctaPhone';
 
 interface Project {
   id: string;
@@ -38,6 +39,7 @@ const STATIC_PROJECTS: Project[] = GALLERY_PHOTOS.map((g) => ({
 }));
 
 export default function ProjectsPage() {
+  const cta = useCtaPhone(); // PR-285: ad destination -> trackable paid number
   const [projects, setProjects] = useState<Project[]>([]);
   const [filteredProjects, setFilteredProjects] = useState<Project[]>([]);
   const [loading, setLoading] = useState(true);
@@ -180,7 +182,7 @@ export default function ProjectsPage() {
               </div>
               <div className="bg-zinc-900 rounded-lg p-4 text-center">
                 <Phone className="w-6 h-6 text-red-500 mx-auto mb-2" />
-                <p className="text-white text-sm font-semibold">(754) 227-5605</p>
+                <p className="text-white text-sm font-semibold">{cta.display}</p>
               </div>
             </div>
 
@@ -323,7 +325,7 @@ export default function ProjectsPage() {
                     Ready to Start Your Project?
                   </h2>
                   <p className="text-xl text-white mb-8">
-                    Call <a href="tel:+17542275605" className="font-bold hover:underline">(754) 227-5605</a> for a Free Estimate
+                    Call <a href={cta.href} className="font-bold hover:underline">{cta.display}</a> for a Free Estimate
                   </p>
                   <a
                     href="/contact/"

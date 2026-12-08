@@ -5,8 +5,10 @@ import { Phone, CheckCircle2, Clock, DollarSign, Shield, FileText, Users, Award 
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import Contact from '../components/Contact';
+import { useCtaPhone } from '../utils/ctaPhone';
 
 export default function RoofReplacementPage() {
+  const cta = useCtaPhone(); // PR-285: ad destination -> trackable paid number
   const schema = {
     "@context": "https://schema.org",
     "@graph": [
@@ -130,11 +132,11 @@ export default function RoofReplacementPage() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <a
-                  href="tel:7542275605"
+                  href={cta.href}
                   className="inline-flex items-center justify-center gap-2 bg-red-600 hover:bg-red-700 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-colors"
                 >
                   <Phone className="w-5 h-5" />
-                  (754) 227-5605
+                  {cta.display}
                 </a>
                 <a
                   href="/contact"
@@ -689,11 +691,11 @@ export default function RoofReplacementPage() {
                       Professional inspection, detailed written estimate, material recommendations, and HVHZ compliance review.
                     </p>
                     <a
-                      href="tel:7542275605"
+                      href={cta.href}
                       className="block w-full bg-white text-red-600 text-center py-4 px-6 rounded-lg font-bold text-lg mb-4 hover:bg-gray-100 transition-colors"
                     >
                       <Phone className="w-5 h-5 inline mr-2" />
-                      (754) 227-5605
+                      {cta.display}
                     </a>
                     <a
                       href="/contact"
@@ -920,11 +922,11 @@ export default function RoofReplacementPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
-                href="tel:7542275605"
+                href={cta.href}
                 className="inline-flex items-center justify-center gap-2 bg-red-600 hover:bg-red-700 text-white px-8 py-4 rounded-lg font-bold text-lg transition-colors"
               >
                 <Phone className="w-5 h-5" />
-                Call (754) 227-5605
+                Call {cta.display}
               </a>
               <a
                 href="/contact"

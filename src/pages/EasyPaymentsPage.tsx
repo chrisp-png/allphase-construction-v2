@@ -1,8 +1,10 @@
 import { useEffect, useState } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { DollarSign, Calculator, TrendingUp, ExternalLink, Lightbulb, Award } from 'lucide-react';
+import { useCtaPhone } from '../utils/ctaPhone';
 
 export default function EasyPaymentsPage() {
+  const cta = useCtaPhone(); // PR-285: ad destination -> trackable paid number
   useEffect(() => {
     document.title = "Easy Payments & Financing Options | All Phase USA";
 
@@ -543,10 +545,10 @@ export default function EasyPaymentsPage() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
-                href="tel:+17542275605"
+                href={cta.href}
                 className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-red-600 text-white rounded-lg font-semibold hover:bg-red-700 transition-all duration-300 shadow-lg hover:shadow-xl"
               >
-                <span>Call (754) 227-5605</span>
+                <span>Call {cta.display}</span>
               </a>
               <a
                 href="/contact/"

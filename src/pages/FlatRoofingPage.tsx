@@ -35,8 +35,10 @@ import RelatedBlogResources from '../components/RelatedBlogResources';
 import RoofCostResourcesSection from '../components/RoofCostResourcesSection';
 import { generateBreadcrumbSchema } from '../utils/enhancedSchema';
 import { generateLocalBusinessSchema, generateServiceSchema } from '../utils/seoSchemas';
+import { useCtaPhone } from '../utils/ctaPhone';
 
 export default function FlatRoofingPage() {
+  const cta = useCtaPhone(); // PR-285: ad destination -> trackable paid number
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
@@ -158,11 +160,11 @@ export default function FlatRoofingPage() {
               Schedule Free Roof Assessment
             </Link>
             <a
-              href="tel:+17542275605"
+              href={cta.href}
               className="inline-flex items-center justify-center gap-2 bg-zinc-800 hover:bg-zinc-700 text-white px-8 py-4 rounded-lg font-semibold transition-colors text-lg"
             >
               <Phone className="w-5 h-5" />
-              (754) 227-5605
+              {cta.display}
             </a>
           </div>
         </div>
@@ -771,11 +773,11 @@ export default function FlatRoofingPage() {
               Schedule Free Roof Assessment
             </Link>
             <a
-              href="tel:+17542275605"
+              href={cta.href}
               className="inline-flex items-center justify-center gap-2 bg-zinc-800 hover:bg-zinc-700 text-white px-8 py-4 rounded-lg font-semibold transition-colors text-lg"
             >
               <Phone className="w-5 h-5" />
-              (754) 227-5605
+              {cta.display}
             </a>
           </div>
 

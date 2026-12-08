@@ -1,3 +1,4 @@
+import { useCtaPhone } from '../utils/ctaPhone';
 interface MoneyPageEnhancementsProps {
   cityName: string;
   county?: string;
@@ -53,6 +54,7 @@ export default function MoneyPageEnhancements({
   hvhz = false,
   neighborhoods
 }: MoneyPageEnhancementsProps) {
+  const cta = useCtaPhone(); // PR-285: paid number on ad destinations
   const faqs = buildFaqs(cityName, county, hvhz, neighborhoods);
   const slug = cityName.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 
@@ -157,8 +159,8 @@ export default function MoneyPageEnhancements({
           </button>
           <p className="text-center text-[10px] text-gray-400">
             Or call{' '}
-            <a href="tel:+17542275605" className="text-red-600 font-semibold">
-              (754) 227-5605
+            <a href={cta.href} className="text-red-600 font-semibold">
+              {cta.display}
             </a>
           </p>
         </form>

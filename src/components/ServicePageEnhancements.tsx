@@ -1,5 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import { interceptLeadSubmit } from '../utils/leadConversion';
+import { useCtaPhone } from '../utils/ctaPhone';
 
 interface ServicePageEnhancementsProps {
   serviceName: string;
@@ -44,6 +45,7 @@ export default function ServicePageEnhancements({
   serviceSlug,
   faqs: faqsOverride
 }: ServicePageEnhancementsProps) {
+  const cta = useCtaPhone(); // PR-285: paid number on ad destinations
   const faqs = faqsOverride && faqsOverride.length ? faqsOverride : defaultFaqs(serviceName);
 
 
@@ -139,8 +141,8 @@ export default function ServicePageEnhancements({
           </button>
           <p className="text-center text-[10px] text-gray-500">
             Or call{' '}
-            <a href="tel:+17542275605" className="text-red-600 font-semibold">
-              (754) 227-5605
+            <a href={cta.href} className="text-red-600 font-semibold">
+              {cta.display}
             </a>
           </p>
         </form>
