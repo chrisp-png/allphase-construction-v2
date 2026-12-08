@@ -38,7 +38,6 @@ const CalculatorPage = lazy(() => import('./pages/CalculatorPage'));
 const FreeRoofEstimatePage = lazy(() => import('./pages/FreeRoofEstimatePage'));
 const LpRoofRepairPage = lazy(() => import('./pages/LpRoofRepairPage'));
 const LpRoofCalculatorPage = lazy(() => import('./pages/LpRoofCalculatorPage'));
-const LpChatgptRoofPricingPage = lazy(() => import('./pages/LpChatgptRoofPricingPage'));
 const LpChatgptRoofReplacementPage = lazy(() => import('./pages/LpChatgptRoofReplacementPage'));
 const LpRoofReplacementPage = lazy(() => import('./pages/LpRoofReplacementPage'));
 const LpRoofingCompanyPage = lazy(() => import('./pages/LpRoofingCompanyPage'));
@@ -265,7 +264,6 @@ function AppContent() {
             <Route path="/free-roof-estimate" element={<FreeRoofEstimatePage />} />
             <Route path="/lp/roof-repair" element={<LpRoofRepairPage />} />
             <Route path="/lp/roof-cost-calculator" element={<LpRoofCalculatorPage />} />
-            <Route path="/lp/chatgpt-roof-pricing" element={<LpChatgptRoofPricingPage />} />
             <Route path="/lp/chatgpt-roof-replacement" element={<LpChatgptRoofReplacementPage />} />
             <Route path="/lp/roof-replacement" element={<LpRoofReplacementPage />} />
             <Route path="/lp/roofing-company" element={<LpRoofingCompanyPage />} />

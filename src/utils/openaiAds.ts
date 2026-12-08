@@ -93,7 +93,7 @@ export function trackOpenAiLead(eventId: string): boolean {
 // report a custom event so the "Roof Replacement LP Form" conversion keeps
 // meaning the LP form only.
 // PR-285: the custom event name now identifies the exact form, e.g.
-// "lead_lp-chatgpt-roof-pricing", "lead_contact-page", "lead_hero-roof-inspection",
+// "lead_lp-chatgpt-roof-replacement", "lead_contact-page", "lead_hero-roof-inspection",
 // "lead_roof-repair-boca-raton" — so Ads Manager shows where each lead came
 // from (the pixel also records the page URL). Names follow OpenAI's rules:
 // 1–64 chars, letters/numbers/underscores/dashes, start and end alphanumeric.
@@ -109,7 +109,7 @@ export function trackOpenAiLead(eventId: string): boolean {
 /** Fallback name if a form id can't be turned into a valid event name. */
 export const OPENAI_OTHER_FORM_EVENT = 'other_website_form';
 
-/** Exact, per-form custom event name, e.g. "lead_lp-chatgpt-roof-pricing". */
+/** Exact, per-form custom event name, e.g. "lead_lp-chatgpt-roof-replacement". */
 export function openAiEventNameForForm(formId: string): string {
   const slug = String(formId || '')
     .toLowerCase()

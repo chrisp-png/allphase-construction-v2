@@ -9,6 +9,11 @@ http://www.allphaseconstructionfl.com/* https://allphaseconstructionfl.com/:spla
 
 # Sitemap consolidation - redirect legacy sitemap_index.xml to sitemap.xml
 /sitemap_index.xml    /sitemap.xml    301!
+
+# PR-287: ChatGPT pricing LP retired (Chris, Dec 8 2026) — ChatGPT ads focus on
+# roof replacement. Query strings (utm/oppref) are kept by Netlify.
+/lp/chatgpt-roof-pricing    /lp/chatgpt-roof-replacement    301!
+/lp/chatgpt-roof-pricing/   /lp/chatgpt-roof-replacement    301!
 # ======================================================================
 # SUBDOMAIN REDIRECTS
 # Legacy subdomains -> main site canonical URLs.
