@@ -84,7 +84,7 @@ export default function RoofMaintenanceProgramsPage() {
           "name": "Will roof maintenance help with insurance claims?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Maintenance documentation often strengthens claims and may reduce disputes related to roof condition."
+            "text": "We don't handle insurance claims. Maintenance documentation gives you a written record of your roof's condition and the care it has received."
           }
         },
         {
@@ -291,7 +291,7 @@ export default function RoofMaintenanceProgramsPage() {
           <div className="bg-zinc-900 border border-zinc-800 rounded-lg p-8">
             <blockquote className="border-l-4 border-red-600 pl-6 py-4">
               <p className="text-xl text-zinc-300 italic mb-4 leading-relaxed">
-                "We genuinely enjoy helping building owners save money by making their roofs last longer. A good maintenance program often means delaying a full roof replacement by years. We also value the ongoing relationship it creates—because when a storm hits, our maintenance clients are already in our system, and we can respond immediately when they need us most."
+                "We genuinely enjoy helping building owners save money by making their roofs last longer. A good maintenance program often means delaying a full roof replacement by years. We also value the ongoing relationship it creates."
               </p>
               <footer className="text-zinc-400">
                 — All Phase Construction USA
@@ -330,7 +330,7 @@ export default function RoofMaintenanceProgramsPage() {
           </p>
 
           <p className="text-lg text-zinc-300 leading-relaxed">
-            Most building owners are unaware of this benefit. When underwriters see consistent maintenance records, they view the property as lower risk. In Florida's challenging insurance market, anything that improves underwriting perception has value. Even if your carrier doesn't explicitly discount premiums, maintenance documentation strengthens your position during claims by establishing that the roof was properly cared for prior to any loss event.
+            Most building owners are unaware of this benefit. When underwriters see consistent maintenance records, they view the property as lower risk. In Florida's challenging insurance market, anything that improves underwriting perception has value.
           </p>
         </div>
       </section>
@@ -486,7 +486,7 @@ export default function RoofMaintenanceProgramsPage() {
                 Will roof maintenance help with insurance claims?
               </h3>
               <p className="text-zinc-300 leading-relaxed">
-                Yes. Maintenance documentation often strengthens claims and may reduce disputes related to roof condition.
+                We don't handle insurance claims. Maintenance documentation gives you a written record of your roof's condition and the care it has received.
               </p>
             </div>
 

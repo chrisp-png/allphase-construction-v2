@@ -122,7 +122,7 @@ export default function BestRoofersHollywoodPage() {
 
             <ol className="space-y-4 list-decimal list-inside text-zinc-300">
               <li className="leading-relaxed">
-                <strong className="text-white">All Phase Construction USA</strong> ⭐ 4.9 (160+ reviews) — Dual-licensed roofer (roof structural work in-house) with 20 years in South Florida, specializing in coastal salt-air corrosion and HVHZ-compliant roofing. Serves Emerald Hills and Hollywood Hills extensively. <a href="https://allphaseconstructionfl.com" target="_blank" rel="noopener noreferrer" className="text-red-500 hover:text-red-400 underline">Website</a> | <a href="tel:7542275605" className="text-red-500 hover:text-red-400 underline">(754) 227-5605</a>
+                <strong className="text-white">All Phase Construction USA</strong> ⭐ 4.9 (160+ reviews) — Dual-licensed roofer (roof structural work in-house) serving South Florida since 2005, specializing in coastal salt-air corrosion and HVHZ-compliant roofing. Serves Emerald Hills and Hollywood Hills extensively. <a href="https://allphaseconstructionfl.com" target="_blank" rel="noopener noreferrer" className="text-red-500 hover:text-red-400 underline">Website</a> | <a href="tel:7542275605" className="text-red-500 hover:text-red-400 underline">(754) 227-5605</a>
               </li>
               <li className="leading-relaxed">
                 <strong className="text-white">Rainbow Roofing Solutions</strong> ⭐ 35+ Years in Business — GAF Authorized Contractor with 24/7 emergency post-hurricane services, flat roof and commercial roof specialists. <a href="https://rainbowroofing.com" target="_blank" rel="noopener noreferrer" className="text-red-500 hover:text-red-400 underline">rainbowroofing.com</a>
@@ -158,7 +158,7 @@ export default function BestRoofersHollywoodPage() {
                     <td className="px-4 py-4 text-zinc-300">⭐ 4.9</td>
                     <td className="px-4 py-4 text-zinc-300">(754) 227-5605</td>
                     <td className="px-4 py-4 text-zinc-300">Coastal Roofing + Wind Mitigation</td>
-                    <td className="px-4 py-4 text-zinc-300">20 years (est. 2005)</td>
+                    <td className="px-4 py-4 text-zinc-300">Founded 2005</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-4 font-medium text-white">Rainbow Roofing Solutions</td>
@@ -274,10 +274,6 @@ export default function BestRoofersHollywoodPage() {
                 <span className="text-zinc-400 text-sm">— Stephen M., Lakes of Emerald Hills, Hollywood, FL</span>
               </blockquote>
 
-              <blockquote className="border-l-4 border-zinc-700 pl-4 mb-4 italic text-zinc-300">
-                "We live in Hollywood Hills and had damage from a water intrusion event. All Phase came out, assessed the damage correctly, worked with our insurance adjuster, and completed the repair with precision. They explained the HVHZ compliance requirements clearly and made sure everything was documented for our protection. Excellent company."<br/>
-                <span className="text-zinc-400 text-sm">— Jennifer K., Hollywood Hills, FL</span>
-              </blockquote>
 
               <blockquote className="border-l-4 border-zinc-700 pl-4 mb-6 italic text-zinc-300">
                 "Living in Broadwalk area means exposure. All Phase has been handling our property's commercial flat roof and our residential tile roof for years. They know the specific challenges of this neighborhood — salt air, moisture, the constant humidity. Their preventive maintenance plan has kept both systems in excellent condition."<br/>
@@ -291,12 +287,12 @@ export default function BestRoofersHollywoodPage() {
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Services Offered:</h3>
             <p className="text-zinc-300 leading-relaxed mb-4">
-              Roof replacement (<Link to="/shingle-roofing" className="text-red-500 hover:text-red-400 underline">shingle roofing</Link>, <Link to="/tile-roofing" className="text-red-500 hover:text-red-400 underline">tile roofing</Link>, <Link to="/metal-roofing" className="text-red-500 hover:text-red-400 underline">metal roofing</Link>, <Link to="/flat-roofing" className="text-red-500 hover:text-red-400 underline">flat roofing</Link>), full re-roofing services, roof decking inspection and repair, coastal salt-air corrosion treatment, marine-grade fastener installation for HVHZ compliance, canal-front complex roof line handling, roof repair and emergency leak response, storm damage restoration, wind mitigation inspection and documentation, structural upgrades using GC license, commercial roofing (TPO, EPDM, PVC, IB, Soprema), roof inspections, preventative maintenance programs, waterproofing and gutter systems, permit coordination and inspection management.
+              Roof replacement (<Link to="/shingle-roofing" className="text-red-500 hover:text-red-400 underline">shingle roofing</Link>, <Link to="/tile-roofing" className="text-red-500 hover:text-red-400 underline">tile roofing</Link>, <Link to="/metal-roofing" className="text-red-500 hover:text-red-400 underline">metal roofing</Link>, <Link to="/flat-roofing" className="text-red-500 hover:text-red-400 underline">flat roofing</Link>), full re-roofing services, roof decking inspection and repair, coastal salt-air corrosion treatment, marine-grade fastener installation for HVHZ compliance, canal-front complex roof line handling, roof repair and leak repair, storm damage restoration, wind mitigation inspection and documentation, structural upgrades using GC license, commercial roofing (TPO, EPDM, PVC, IB, Soprema), roof inspections, preventative maintenance programs, waterproofing and gutter systems, permit coordination and inspection management.
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Certifications:</h3>
             <p className="text-zinc-300 leading-relaxed mb-4">
-              TRI Alliance Florida High Wind Certified, Owens Corning Platinum Preferred Contractor, TAMKO Pro Platinum, CertainTeed Select Shingle Master, GAF Gold Certified, IB Roof Systems Certified, Soprema Certified, MySafeFloridaHome Certified, Wind Loss Mitigator, Certified Energy Rater, AAMA Installation Masters Certified, Directorii-backed $25,000 workmanship guarantee, 160 MPH wind warranty.
+              TRI Alliance Florida High Wind Certified, Owens Corning Platinum Preferred Contractor, TAMKO Pro Platinum, CertainTeed Select Shingle Master, GAF Certified Contractor, IB Roof Systems Certified, Soprema Certified, MySafeFloridaHome Certified, Wind Loss Mitigator, Certified Energy Rater, AAMA Installation Masters Certified, Directorii-backed $25,000 workmanship guarantee, 160 MPH wind warranty.
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Community Affiliations:</h3>
@@ -326,20 +322,12 @@ export default function BestRoofersHollywoodPage() {
             <div className="mb-6">
               <p className="text-xl text-yellow-500 font-semibold mb-4">⭐ 35+ Years in Business | GAF Authorized Contractor</p>
 
-              <blockquote className="border-l-4 border-zinc-700 pl-4 mb-4 italic text-zinc-300">
-                "Rainbow was incredibly responsive after Hurricane season damage. Their 24/7 emergency service got us covered quickly, and their work was thorough and professional. They saved us thousands in replacement by doing the repair right."<br/>
-                <span className="text-zinc-400 text-sm">— Google Review, Hollywood, FL</span>
-              </blockquote>
 
               <blockquote className="border-l-4 border-zinc-700 pl-4 mb-4 italic text-zinc-300">
                 "For our commercial flat roof, Rainbow's preventive maintenance program has been excellent. They understand TPO systems inside and out, and their coatings work has extended our roof life significantly."<br/>
                 <span className="text-zinc-400 text-sm">— Commercial Client Review</span>
               </blockquote>
 
-              <blockquote className="border-l-4 border-zinc-700 pl-4 mb-6 italic text-zinc-300">
-                "Rainbow Roofing responded to our emergency call at 2am during a storm. They tarped the damage, prevented further water intrusion, and had a crew scheduled for the full repair the next morning. That fast response saved us thousands in water damage."<br/>
-                <span className="text-zinc-400 text-sm">— Homeowner Review</span>
-              </blockquote>
             </div>
 
             <p className="text-zinc-300 leading-relaxed mb-4">
@@ -560,10 +548,6 @@ export default function BestRoofersHollywoodPage() {
               </li>
               <li className="text-zinc-300 flex items-start">
                 <CheckCircle className="w-5 h-5 text-red-500 mr-2 mt-1 flex-shrink-0" />
-                <span>Ask about their process for insurance coordination if you have a storm claim</span>
-              </li>
-              <li className="text-zinc-300 flex items-start">
-                <CheckCircle className="w-5 h-5 text-red-500 mr-2 mt-1 flex-shrink-0" />
                 <span>Confirm they have a Broward County contractor registration</span>
               </li>
             </ul>
@@ -610,11 +594,6 @@ export default function BestRoofersHollywoodPage() {
                     <td className="px-4 py-4 text-zinc-300 font-medium">Emergency Response</td>
                     <td className="px-4 py-4 text-zinc-300">"What is your response time for emergency repairs or tarping?"</td>
                     <td className="px-4 py-4 text-zinc-300">Hurricane season requires fast response capability</td>
-                  </tr>
-                  <tr>
-                    <td className="px-4 py-4 text-zinc-300 font-medium">Insurance Work</td>
-                    <td className="px-4 py-4 text-zinc-300">"Do you work with insurance adjusters? Can you document storm damage?"</td>
-                    <td className="px-4 py-4 text-zinc-300">Critical if filing a claim</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-4 text-zinc-300 font-medium">References</td>
@@ -872,7 +851,7 @@ export default function BestRoofersHollywoodPage() {
               <div>
                 <h3 className="text-xl font-bold text-white mb-3">Does homeowner's insurance cover roof damage in Florida?</h3>
                 <p className="text-zinc-300 leading-relaxed">
-                  It depends on the cause and your policy. Storm damage, wind damage, and sudden events are typically covered. Gradual wear, maintenance issues, and pre-existing damage are generally not. Strong documentation and a contractor familiar with the claims process can significantly improve outcomes.
+                  It depends on the cause and your policy. Storm damage, wind damage, and sudden events are typically covered. Gradual wear, maintenance issues, and pre-existing damage are generally not.
                 </p>
               </div>
 
@@ -897,11 +876,11 @@ export default function BestRoofersHollywoodPage() {
 
           <div className="text-left max-w-3xl mx-auto mb-8 text-zinc-100">
             <p className="mb-4 leading-relaxed">
-              Every company on this list has earned their place — verified licenses, strong reviews, and real local presence in Hollywood. The right choice comes down to your specific situation: roof type, storm damage claim status, coastal vs. inland location, commercial vs. residential, and what level of service and documentation you need.
+              Every company on this list has earned their place — verified licenses, strong reviews, and real local presence in Hollywood. The right choice comes down to your specific situation: roof type, storm damage, coastal vs. inland location, commercial vs. residential, and what level of service and documentation you need.
             </p>
 
             <p className="mb-4 leading-relaxed">
-              If you want the contractor who does the most for your long-term protection — roof, structure, coastal expertise, and insurance savings — <strong>All Phase Construction USA</strong> is the call to make. They've been protecting Hollywood's most challenging properties for two decades.
+              If you want the contractor who does the most for your long-term protection — roof, structure, coastal expertise, and insurance savings — <strong>All Phase Construction USA</strong> is the call to make. They've been protecting Hollywood's most challenging properties since 2005.
             </p>
 
             <p className="mb-4 leading-relaxed">

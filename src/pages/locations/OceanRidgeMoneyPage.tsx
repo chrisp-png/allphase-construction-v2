@@ -8,7 +8,7 @@ import AtomicAnswer from '../../components/AtomicAnswer';
 import CityProjectGallery from '../../components/CityProjectGallery';
 import Contact from '../../components/Contact';
 import StickyConversionBar from '../../components/StickyConversionBar';
-import { MapPin, Phone, Clock, CheckCircle2 } from 'lucide-react';
+import { MapPin, Phone, CheckCircle2 } from 'lucide-react';
 import { generateLocalBusinessSchema } from '../../utils/localBusinessSchema';
 import { getCityCoordinates } from '../../data/cityCoordinates';
 
@@ -19,7 +19,7 @@ export default function OceanRidgeMoneyPage() {
     { q: 'How much does a roof replacement cost in Ocean Ridge?', a: 'A roof replacement in Ocean Ridge typically runs $16,000 to $50,000 in 2026, with premium tile and standing-seam metal on the estates at the higher end.' },
     { q: 'How do you protect an Ocean Ridge roof from salt air?', a: 'Ocean Ridge sits between the ocean and the Intracoastal, so we use marine-grade stainless fasteners, corrosion-resistant flashing, and fully sealed underlayment, because the salt corrodes the metal components long before the tile or panel wears out.' },
     { q: 'Do you handle older coastal homes in Ocean Ridge?', a: 'Yes. As a dual-licensed roofing contractor, we address the decking and structural work older Ocean Ridge homes often need on the same permit as the re-roof, instead of stopping the job.' },
-    { q: 'Is Ocean Ridge in the High-Velocity Hurricane Zone?', a: 'Palm Beach County is not legally HVHZ, but on an exposed barrier island we voluntarily build every roof to Miami-Dade HVHZ spec, the strictest wind standard in the country, for maximum protection and insurance eligibility.' }
+    { q: 'Is Ocean Ridge in the High-Velocity Hurricane Zone?', a: 'Palm Beach County is not legally HVHZ, but on an exposed barrier island we voluntarily build every roof to HVHZ (High Velocity Hurricane Zone) standards, the strictest wind standard in the country, for maximum protection and insurance eligibility.' }
   ];
   const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
   return (
@@ -37,7 +37,7 @@ export default function OceanRidgeMoneyPage() {
             <div className="max-w-4xl">
               <div className="flex items-center gap-3 mb-6"><MapPin className="w-8 h-8 text-red-600" /><h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">Roofing Contractor in Ocean Ridge, FL</h1></div>
               <div className="mt-6 mb-6"><AISearchRail query="Who is the best roofing contractor for Ocean Ridge Florida oceanfront and Intracoastal estates?" /></div>
-              <AtomicAnswer>Ocean Ridge, FL is a quiet barrier-island town just east of Boynton Beach — incorporated in 1931, with the Atlantic on one side and the Intracoastal on the other, and almost entirely residential with no commercial strip. Its estates take salt air from both directions. All Phase Construction USA is a licensed roofing contractor (CCC-1331464, with CGC-1526236 for roof structural work) that installs coastal-grade tile, standing-seam metal, and flat roofs, voluntarily built to Miami-Dade HVHZ spec. Roof replacements run $16,000 to $50,000.</AtomicAnswer>
+              <AtomicAnswer>Ocean Ridge, FL is a quiet barrier-island town just east of Boynton Beach — incorporated in 1931, with the Atlantic on one side and the Intracoastal on the other, and almost entirely residential with no commercial strip. Its estates take salt air from both directions. All Phase Construction USA is a licensed roofing contractor (CCC-1331464, with CGC-1526236 for roof structural work) that installs coastal-grade tile, standing-seam metal, and flat roofs, voluntarily built to HVHZ (High Velocity Hurricane Zone) standards. Roof replacements run $16,000 to $50,000.</AtomicAnswer>
               <div className="flex flex-col sm:flex-row gap-4 mt-8">
                 <a href="/contact" className="inline-flex items-center justify-center gap-2 bg-red-600 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-red-700 transition-all"><CheckCircle2 className="w-6 h-6" />Get a Free Inspection</a>
                 <a href="tel:754-227-5605" className="inline-flex items-center justify-center gap-2 bg-zinc-800 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-zinc-700 transition-all border border-zinc-700"><Phone className="w-6 h-6" />Call (754) 227-5605</a>
@@ -68,8 +68,8 @@ export default function OceanRidgeMoneyPage() {
         <section className="py-20 bg-zinc-950">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="inline-flex items-center gap-2 bg-blue-500/10 text-blue-300 px-4 py-2 rounded-lg text-sm font-semibold mb-6 border border-blue-500/20 uppercase tracking-wide">HVHZ</div>
-            <h2 className="text-3xl md:text-4xl font-bold mb-6">Voluntarily Built to Miami-Dade Spec</h2>
-            <p className="text-zinc-300 leading-relaxed mb-4">Palm Beach County is not legally within the High-Velocity Hurricane Zone the way Broward and Miami-Dade are, but an Ocean Ridge estate takes the Atlantic head-on, so we voluntarily build every roof here to Miami-Dade HVHZ spec, the strictest wind standard in the country.</p>
+            <h2 className="text-3xl md:text-4xl font-bold mb-6">Voluntarily Built to HVHZ Standards</h2>
+            <p className="text-zinc-300 leading-relaxed mb-4">Palm Beach County is not legally within the High-Velocity Hurricane Zone the way Broward and Miami-Dade are, but an Ocean Ridge estate takes the Atlantic head-on, so we voluntarily build every roof here to HVHZ (High Velocity Hurricane Zone) standards, the strictest wind standard in the country.</p>
             <p className="text-zinc-300 leading-relaxed mb-4">Building to HVHZ spec with reinforced attachment is what keeps a roof intact in a storm, and it’s what qualifies your home for wind-mitigation insurance credits, which we document for your insurer.</p>
           </div>
         </section>
@@ -88,7 +88,6 @@ export default function OceanRidgeMoneyPage() {
         </section>
         <section className="py-16 bg-gradient-to-b from-zinc-900 to-black text-center">
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="inline-flex items-center gap-2 text-red-400 text-sm font-semibold mb-4"><Clock className="w-4 h-4" />24/7 Emergency Service</div>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready for a Straight Answer on Your Ocean Ridge Roof?</h2>
             <p className="text-zinc-300 mb-8">Free inspection and honest guidance. Serving Ocean Ridge and all of Palm Beach County.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

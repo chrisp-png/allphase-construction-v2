@@ -29,7 +29,7 @@ export default function PlantationRoofInspectionPage() {
     },
     {
       question: 'Will the inspection report help with my insurance company?',
-      answer: 'Absolutely. Detailed reports with photos support maintenance claims and can help demonstrate proper upkeep if coverage questions arise.',
+      answer: 'We don\'t handle insurance claims. Our inspection gives you a written report with photos of your roof\'s condition for your records.',
     },
     {
       question: 'Do you walk the roof or use drones?',
@@ -149,7 +149,6 @@ export default function PlantationRoofInspectionPage() {
                 {[
                   ['Average repair cost', '$350\u2013$1,200 for minor fixes', '$3,000\u2013$8,000+ including interior damage'],
                   ['Interior damage likelihood', 'Low \u2014 caught before water intrusion', 'High \u2014 damage to ceilings, walls, insulation'],
-                  ['Insurance claim denial risk', 'Low \u2014 documented maintenance history', 'Higher \u2014 lack of maintenance can void claims'],
                   ['Impact on premiums', 'Stable or reduced with mitigation docs', 'Potential increases after claim filing'],
                   ['Roof lifespan', 'Extended through early intervention', 'Shortened by unaddressed deterioration'],
                   ['Homeowner stress', 'Low \u2014 planned maintenance, no emergencies', 'High \u2014 emergency repairs, displaced schedules'],
@@ -359,7 +358,7 @@ export default function PlantationRoofInspectionPage() {
               { title: 'Prioritized Recommendations', body: 'Which issues need immediate attention versus which can wait &mdash; so you can budget accordingly.' },
               { title: 'Annotated Photos', body: 'Images showing exact locations of concern (e.g., rear left slope above patio, front valley near garage).' },
               { title: 'Review Session', body: 'All Phase walks through findings, answers questions, and outlines next steps &mdash; whether simple maintenance, a small repair, or planning for replacement.' },
-              { title: 'Saved Documentation', body: 'Reports can be referenced later when comparing bids, planning budgets, or filing insurance claims.' },
+              { title: 'Saved Documentation', body: 'Reports can be referenced later when comparing bids or planning budgets.' },
             ].map((item, i) => (
               <div key={i} className="p-6 bg-zinc-800 rounded-lg border border-zinc-700">
                 <h3 className="font-semibold text-white mb-2">{item.title}</h3>

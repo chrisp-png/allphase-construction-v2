@@ -351,7 +351,7 @@ export default function TileRoofInspectionBrowardCountyPage() {
               <div>
                 <h3 className="text-xl font-bold text-white mb-2">Storm Exposure</h3>
                 <p className="text-zinc-300 leading-relaxed">
-                  Post-storm evaluation documents wind damage, tile displacement, and attachment failures for insurance claims and determines whether repairs meet code thresholds requiring permits or full replacement.
+                  Post-storm evaluation documents wind damage, tile displacement, and attachment failures and determines whether repairs meet code thresholds requiring permits or full replacement.
                 </p>
               </div>
             </li>

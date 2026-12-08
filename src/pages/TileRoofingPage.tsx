@@ -167,7 +167,7 @@ export default function TileRoofingPage() {
         <div className="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6">
           <div className="flex items-center gap-3">
             <Clock className="w-6 h-6 text-red-500 flex-shrink-0" />
-            <span className="text-sm md:text-base text-zinc-300">20+ Years Tile Roof Experience</span>
+            <span className="text-sm md:text-base text-zinc-300">Tile Roofing Since 2005</span>
           </div>
           <div className="flex items-center gap-3">
             <BadgeCheck className="w-6 h-6 text-red-500 flex-shrink-0" />
@@ -361,7 +361,7 @@ export default function TileRoofingPage() {
 
             <p className="text-zinc-300">
               When your roof is finished, you'll have a complete record proving it was installed to spec.
-              If you ever need to file an insurance claim or sell your home, you'll have documentation most
+              If you ever sell your home, you'll have documentation most
               homeowners don't.
             </p>
           </div>
@@ -1023,9 +1023,9 @@ export default function TileRoofingPage() {
               <div className="w-12 h-12 bg-red-600/20 rounded-lg flex items-center justify-center mb-4">
                 <Award className="w-6 h-6 text-red-500" />
               </div>
-              <h3 className="text-xl font-bold mb-3">20+ Years, 2,500+ Projects</h3>
+              <h3 className="text-xl font-bold mb-3">Since 2005, 2,500+ Projects</h3>
               <p className="text-zinc-400 text-sm">
-                We've installed, repaired, and replaced tile roofs across South Florida for two decades. We've seen every problem and solved it.
+                We've installed, repaired, and replaced tile roofs across South Florida since 2005. We've seen every problem and solved it.
               </p>
             </div>
           </div>

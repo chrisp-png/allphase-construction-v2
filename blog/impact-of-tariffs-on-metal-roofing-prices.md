@@ -814,7 +814,7 @@ Average hurricane roof claim: $25,000-40,000
 
 - Agricultural buildings, barns, sheds
 - Some commercial/industrial low-slope applications
-- Non-HVHZ coastal areas (outside Broward/Palm Beach)
+- Non-HVHZ coastal areas (outside Broward County)
 - Budget-conscious projects in areas with lower wind requirements
 
 **For South Florida HVHZ residential roofing: Standing seam is the only practical choice for metal roofing.**

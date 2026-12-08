@@ -9,7 +9,7 @@
 
 ## TL;DR
 
-**A typical residential roof replacement in South Florida takes 1-3 days for shingle roofs, 3-5 days for tile, and 5-7 days for metal roofs.** The process includes: permit acquisition by your contractor (1-2 weeks before work), day 1 tear-off and deck inspection, day 2 underlayment and material installation, day 3 cleanup and final details, followed by building department inspections. In HVHZ areas (all of Broward and Palm Beach Counties), inspectors verify enhanced fastening patterns, proper underlayment installation, and wind mitigation specifications. Expect significant noise during tear-off (sounds like constant hammering), debris protection tarps around your home, dumpster placement in driveway, and daily cleanup. Weather delays are common during Florida's rainy season (May-October) and can add 1-3 days to timeline. Before work begins, move outdoor furniture, secure pets indoors, park vehicles away from house, notify neighbors, and confirm insurance claim approval if applicable. Professional contractors handle all permits, inspections, and coordination — you should never be surprised by the process.
+**A typical residential roof replacement in South Florida takes 1-3 days for shingle roofs, 3-5 days for tile, and 5-7 days for metal roofs.** The process includes: permit acquisition by your contractor (1-2 weeks before work), day 1 tear-off and deck inspection, day 2 underlayment and material installation, day 3 cleanup and final details, followed by building department inspections. In HVHZ areas (all of Broward County; Palm Beach County's codes are very similar), inspectors verify enhanced fastening patterns, proper underlayment installation, and wind mitigation specifications. Expect significant noise during tear-off (sounds like constant hammering), debris protection tarps around your home, dumpster placement in driveway, and daily cleanup. Weather delays are common during Florida's rainy season (May-October) and can add 1-3 days to timeline. Before work begins, move outdoor furniture, secure pets indoors, park vehicles away from house, notify neighbors, and confirm insurance claim approval if applicable. Professional contractors handle all permits, inspections, and coordination — you should never be surprised by the process.
 
 ---
 
@@ -41,7 +41,7 @@ Your contractor should handle:
 - **Permit fees** — Typically $300-$800 depending on home size
 - **Engineering review** — Some jurisdictions require stamped engineering for HVHZ
 - **HOA approval** — If applicable, submitted simultaneously
-- **Insurance coordination** — If claim-related, approval before work begins
+- **Insurance approval** — If claim-related, the homeowner confirms approval with their insurer before work begins
 
 **Red flag: Contractors who suggest skipping permits to "save money" are putting your insurance, resale value, and safety at risk.**
 
@@ -120,7 +120,7 @@ Once permit is approved:
 
 **Critical HVHZ requirement:** Deck must be solid, properly fastened, and meet current code. Inspectors check fastener spacing and deck thickness.
 
-**What happens if rain comes:** Contractors tarp the exposed deck immediately. Modern synthetic underlayments are often partially installed same-day to provide weather protection.
+**What happens if rain comes:** Contractors tarp the exposed deck immediately. Modern synthetic underlayments are often partially installed during tear-off to provide weather protection.
 
 ### End of Day 1
 
@@ -461,7 +461,7 @@ Once permit is approved:
 
 - Contractors monitor forecasts closely
 - Work may be paused 3-5 days before storm
-- Roof secured with emergency tarps if incomplete
+- Roof secured with temporary tarps if incomplete
 - Timeline extended by weather delay
 
 **If hurricane approaches mid-project:**
@@ -895,7 +895,7 @@ Roof replacement is extremely loud, especially during tear-off on Day 1, which s
 
 ### What happens if it rains during my roof replacement?
 
-Rain delays are common during Florida's rainy season (May-October) when afternoon thunderstorms typically occur between 1:00-5:00 PM. When rain begins, professional contractors immediately stop work and tarp all exposed areas to protect your home. Work resumes once the roof surface dries, which may take 1-3 hours after rain stops. Rain delays typically add 1-2 days to overall project timeline. Contractors may work extended hours after rain passes to stay on schedule. During hurricane season (June-November), contractors monitor forecasts closely and may pause work 3-5 days before a storm, securing the roof with emergency tarps if incomplete. Your contract should specify that you're not charged extra for weather delays. To minimize rain risk, schedule roof replacements during Florida's dry season (November-April) when weather is more predictable and timelines are more reliable.
+Rain delays are common during Florida's rainy season (May-October) when afternoon thunderstorms typically occur between 1:00-5:00 PM. When rain begins, professional contractors immediately stop work and tarp all exposed areas to protect your home. Work resumes once the roof surface dries, which may take 1-3 hours after rain stops. Rain delays typically add 1-2 days to overall project timeline. Contractors may work extended hours after rain passes to stay on schedule. During hurricane season (June-November), contractors monitor forecasts closely and may pause work 3-5 days before a storm, securing the roof with temporary tarps if incomplete. Your contract should specify that you're not charged extra for weather delays. To minimize rain risk, schedule roof replacements during Florida's dry season (November-April) when weather is more predictable and timelines are more reliable.
 
 ### What questions should I ask my roofing contractor before work begins?
 

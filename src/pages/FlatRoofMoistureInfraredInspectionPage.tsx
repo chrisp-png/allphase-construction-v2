@@ -604,8 +604,8 @@ export default function FlatRoofMoistureInfraredInspectionPage() {
                   <h3 className="text-2xl font-bold text-white mb-3">Documentation for Insurance & Engineering</h3>
                   <p className="text-zinc-300 leading-relaxed text-lg mb-4">
                     Infrared inspection reports include thermal images, moisture maps overlaid on roof
-                    plans, and quantified estimates of affected area. This documentation supports insurance
-                    claims by establishing the extent of damage through technical means rather than
+                    plans, and quantified estimates of affected area. This documentation establishes the extent of damage
+                    through technical means rather than
                     subjective assessment.
                   </p>
                   <p className="text-zinc-300 leading-relaxed text-lg">
@@ -706,7 +706,7 @@ export default function FlatRoofMoistureInfraredInspectionPage() {
                   </p>
                   <p className="text-zinc-300 text-lg leading-relaxed mb-4">
                     Color-coded zones distinguish between wet, questionable, and dry areas. This mapping
-                    allows property owners, contractors, and insurance adjusters to understand problem
+                    allows property owners and contractors to understand problem
                     extent at a glance without interpreting raw thermal data. The map serves as the
                     foundation for scope-of-work development and cost estimation.
                   </p>
@@ -809,7 +809,7 @@ export default function FlatRoofMoistureInfraredInspectionPage() {
                 </li>
                 <li className="flex gap-2">
                   <span className="text-red-600 mt-1">•</span>
-                  <span>Insurance claims documentation substantiating damage extent</span>
+                  <span>Documentation substantiating damage extent</span>
                 </li>
                 <li className="flex gap-2">
                   <span className="text-red-600 mt-1">•</span>
@@ -841,8 +841,8 @@ export default function FlatRoofMoistureInfraredInspectionPage() {
             <div className="space-y-4 text-lg text-zinc-200 leading-relaxed">
               <p>
                 Thermal imaging patterns indicate probable moisture presence based on temperature differentials.
-                For definitive confirmation—particularly when findings will drive expensive remediation decisions
-                or insurance claims—physical verification through capacitance moisture meter readings or strategic
+                For definitive confirmation—particularly when findings will drive expensive remediation decisions—physical
+                verification through capacitance moisture meter readings or strategic
                 core sampling may be warranted.
               </p>
 
@@ -1003,7 +1003,7 @@ export default function FlatRoofMoistureInfraredInspectionPage() {
                 </li>
                 <li className="flex gap-2">
                   <span className="text-green-600 mt-1">•</span>
-                  <span>Insurance documentation requirements for moisture-related claims</span>
+                  <span>Insurance documentation requirements</span>
                 </li>
                 <li className="flex gap-2">
                   <span className="text-green-600 mt-1">•</span>
@@ -1367,7 +1367,7 @@ export default function FlatRoofMoistureInfraredInspectionPage() {
                   <h4 className="text-xl font-bold text-white mb-2">Documentation for Stakeholders</h4>
                   <p>
                     Infrared reports with thermal images, moisture maps, and quantified data provide defensible
-                    documentation for insurance claims, property transactions, condominium association decisions,
+                    documentation for property transactions, condominium association decisions,
                     and internal capital planning. The diagnostic information supports informed decision-making
                     backed by technical evidence.
                   </p>
@@ -1746,8 +1746,8 @@ export default function FlatRoofMoistureInfraredInspectionPage() {
                 <p className="text-zinc-200 text-lg leading-relaxed">
                   Whether you need infrared moisture detection, traditional visual inspection, or comprehensive
                   diagnostic evaluation—All Phase Construction USA provides professional roof assessment services
-                  backed by decades of South Florida roofing experience. Our inspection reports deliver the
-                  technical documentation necessary for informed repair decisions, insurance claims, and capital
+                  backed by South Florida roofing experience since 2005. Our inspection reports deliver the
+                  technical documentation necessary for informed repair decisions and capital
                   planning.
                 </p>
               </div>

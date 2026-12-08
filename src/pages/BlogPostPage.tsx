@@ -297,14 +297,14 @@ export default function BlogPostPage() {
     },
     'our-roofing-company-is-proud-to-be-a-family-owned-business': {
       title: 'Our Roofing Company Is Proud to Be a Family-Owned Business',
-      excerpt: 'All Phase Construction USA is a family-owned roofing company in Deerfield Beach, FL with over 20 years of experience serving South Florida homeowners.',
+      excerpt: 'All Phase Construction USA is a family-owned roofing company in Deerfield Beach, FL serving South Florida homeowners since 2005.',
       author: 'All Phase Construction USA Team',
       published_date: '2026-03-29',
       categories: ['Roofing Education'],
       tags: ['Family Business', 'About Us', 'Deerfield Beach', 'South Florida', 'Licensed Contractor'],
       featured_image: '/blog-images/our-roofing-company-is-proud-to-be-a-family-owned-business.jpg',
       meta_title: 'Family-Owned Roofing Company in Deerfield Beach | All Phase Construction USA',
-      meta_description: 'All Phase Construction USA is a family-owned roofing company in Deerfield Beach, FL. Dual-licensed CGC & CCC contractor with 20+ years serving Broward & Palm Beach Counties.',
+      meta_description: 'All Phase Construction USA is a family-owned roofing company in Deerfield Beach, FL. Dual-licensed CGC & CCC contractor serving Broward & Palm Beach Counties since 2005.',
       faqs: [],
     },
     'how-to-hire-a-roofer-in-south-florida': {

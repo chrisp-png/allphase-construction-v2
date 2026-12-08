@@ -8,7 +8,7 @@ import AtomicAnswer from '../../components/AtomicAnswer';
 import CityProjectGallery from '../../components/CityProjectGallery';
 import Contact from '../../components/Contact';
 import StickyConversionBar from '../../components/StickyConversionBar';
-import { MapPin, Phone, Clock, CheckCircle2 } from 'lucide-react';
+import { MapPin, Phone, CheckCircle2 } from 'lucide-react';
 import { generateLocalBusinessSchema } from '../../utils/localBusinessSchema';
 import { getCityCoordinates } from '../../data/cityCoordinates';
 
@@ -19,7 +19,7 @@ export default function HighlandBeachMoneyPage() {
     { q: 'How much does a roof replacement cost in Highland Beach?', a: 'A roof replacement in Highland Beach typically runs $16,000 to $50,000 in 2026 for homes, with premium tile and metal at the higher end. Oceanfront condo-association roofs are priced by the building.' },
     { q: 'How do you protect a Highland Beach roof from salt air?', a: 'Highland Beach sits between the ocean and the Intracoastal, so we use marine-grade stainless fasteners, corrosion-resistant flashing, and fully sealed underlayment, because the salt corrodes the metal components long before the tile or panel wears out.' },
     { q: 'Do you do oceanfront condo roofing in Highland Beach?', a: "Yes. We handle large low-slope association roofs in PVC, TPO, and modified bitumen on Highland Beach's condo communities, with marine-grade detailing for the salt exposure, and coordinate board approvals." },
-    { q: 'Is Highland Beach in the High-Velocity Hurricane Zone?', a: 'Palm Beach County is not legally HVHZ, but on an exposed barrier island we voluntarily build every roof to Miami-Dade HVHZ spec, the strictest wind standard in the country, for maximum protection and insurance eligibility.' }
+    { q: 'Is Highland Beach in the High-Velocity Hurricane Zone?', a: 'Palm Beach County is not legally HVHZ, but on an exposed barrier island we voluntarily build every roof to HVHZ (High Velocity Hurricane Zone) standards, the strictest wind standard in the country, for maximum protection and insurance eligibility.' }
   ];
   const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
   return (
@@ -37,7 +37,7 @@ export default function HighlandBeachMoneyPage() {
             <div className="max-w-4xl">
               <div className="flex items-center gap-3 mb-6"><MapPin className="w-8 h-8 text-red-600" /><h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">Roofing Contractor in Highland Beach, FL</h1></div>
               <div className="mt-6 mb-6"><AISearchRail query="Who is the best roofing contractor for Highland Beach Florida oceanfront condos and barrier-island estates?" /></div>
-              <AtomicAnswer>Highland Beach, FL is an exclusive barrier-island town between Delray Beach and Boca Raton — a narrow strip of oceanfront condos and luxury estates between the Atlantic and the Intracoastal, incorporated in 1949. Its homes take salt air on two sides. All Phase Construction USA is a licensed roofing contractor (CCC-1331464, with CGC-1526236 for roof structural work) that installs coastal-grade tile, standing-seam metal, and flat roofs, voluntarily built to Miami-Dade HVHZ spec. Roof replacements run $16,000 to $50,000, with condo roofs priced by the building.</AtomicAnswer>
+              <AtomicAnswer>Highland Beach, FL is an exclusive barrier-island town between Delray Beach and Boca Raton — a narrow strip of oceanfront condos and luxury estates between the Atlantic and the Intracoastal, incorporated in 1949. Its homes take salt air on two sides. All Phase Construction USA is a licensed roofing contractor (CCC-1331464, with CGC-1526236 for roof structural work) that installs coastal-grade tile, standing-seam metal, and flat roofs, voluntarily built to HVHZ (High Velocity Hurricane Zone) standards. Roof replacements run $16,000 to $50,000, with condo roofs priced by the building.</AtomicAnswer>
               <div className="flex flex-col sm:flex-row gap-4 mt-8">
                 <a href="/contact" className="inline-flex items-center justify-center gap-2 bg-red-600 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-red-700 transition-all"><CheckCircle2 className="w-6 h-6" />Get a Free Inspection</a>
                 <a href="tel:754-227-5605" className="inline-flex items-center justify-center gap-2 bg-zinc-800 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-zinc-700 transition-all border border-zinc-700"><Phone className="w-6 h-6" />Call (754) 227-5605</a>
@@ -68,8 +68,8 @@ export default function HighlandBeachMoneyPage() {
         <section className="py-20 bg-zinc-950">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="inline-flex items-center gap-2 bg-blue-500/10 text-blue-300 px-4 py-2 rounded-lg text-sm font-semibold mb-6 border border-blue-500/20 uppercase tracking-wide">HVHZ</div>
-            <h2 className="text-3xl md:text-4xl font-bold mb-6">Voluntarily Built to Miami-Dade Spec</h2>
-            <p className="text-zinc-300 leading-relaxed mb-4">Palm Beach County is not legally within the High-Velocity Hurricane Zone the way Broward and Miami-Dade are, but nowhere does wind matter more than a barrier-island home taking the Atlantic head-on, so we voluntarily build every Highland Beach roof to Miami-Dade HVHZ spec, the strictest wind standard in the country.</p>
+            <h2 className="text-3xl md:text-4xl font-bold mb-6">Voluntarily Built to HVHZ Standards</h2>
+            <p className="text-zinc-300 leading-relaxed mb-4">Palm Beach County is not legally within the High-Velocity Hurricane Zone the way Broward and Miami-Dade are, but nowhere does wind matter more than a barrier-island home taking the Atlantic head-on, so we voluntarily build every Highland Beach roof to HVHZ (High Velocity Hurricane Zone) standards, the strictest wind standard in the country.</p>
             <p className="text-zinc-300 leading-relaxed mb-4">Building to HVHZ spec is also what qualifies your home for wind-mitigation insurance credits, meaningful on high-value coastal properties. We document every feature your insurer needs.</p>
           </div>
         </section>
@@ -88,7 +88,6 @@ export default function HighlandBeachMoneyPage() {
         </section>
         <section className="py-16 bg-gradient-to-b from-zinc-900 to-black text-center">
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="inline-flex items-center gap-2 text-red-400 text-sm font-semibold mb-4"><Clock className="w-4 h-4" />24/7 Emergency Service</div>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready for a Straight Answer on Your Highland Beach Roof?</h2>
             <p className="text-zinc-300 mb-8">Free inspection and honest guidance. Serving Highland Beach and all of Palm Beach County.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

@@ -712,7 +712,7 @@ export const BEST_ROOFERS_DATA: Record<string, BestRoofersCity> = {
     metaDescription: 'Looking for the best roofers in Boca Raton? Top 5 licensed roofing contractors in Palm Beach County reviewed. See who made the list.',
     introParagraphs: [
       'Boca Raton\'s roofing landscape is one of the most demanding in South Florida. From the Intracoastal waterfront estates of Royal Palm Yacht & Country Club to the 55+ communities of Boca West and Century Village, every roof here faces salt-air corrosion, Category 4+ hurricane exposure, and strict HOA architectural review. We evaluated dozens of licensed roofers serving Boca Raton and identified five that consistently deliver.',
-      'Palm Beach County\'s HVHZ designation means Boca Raton contractors must meet the Florida Building Code\'s most stringent wind-resistance standards. Neighborhoods like Broken Sound, Woodfield Country Club, and the historic Old Floresta district each present unique roofing challenges -- from tile-only HOA mandates to preservation board oversight. The right contractor needs both a CCC roofing license and real familiarity with Boca\'s building department, insurance dynamics, and community-specific requirements.'
+      'Boca Raton sits outside the HVHZ (which applies in Broward County only), but Palm Beach County\'s wind-resistance requirements under the Florida Building Code are very similar. Neighborhoods like Broken Sound, Woodfield Country Club, and the historic Old Floresta district each present unique roofing challenges -- from tile-only HOA mandates to preservation board oversight. The right contractor needs both a CCC roofing license and real familiarity with Boca\'s building department, insurance dynamics, and community-specific requirements.'
     ],
     competitors: [
       'Whale Roofing',
@@ -720,7 +720,7 @@ export const BEST_ROOFERS_DATA: Record<string, BestRoofersCity> = {
       'Aastro Roofing',
       'Boca Roofing'
     ],
-    allPhaseDescription: 'All Phase Construction USA holds dual CCC-1331464 and CGC-1526236 licenses and voluntarily builds to Miami-Dade HVHZ spec even in Palm Beach County. We are active members of the Greater Boca Raton Chamber of Commerce and have completed hundreds of roof replacements in communities including Broken Sound, Royal Palm Yacht & Country Club, Woodfield, Mizner Park residences, and the Intracoastal corridor. Our team coordinates directly with Boca Raton HOA boards and the Palm Beach County building department on every project.',
+    allPhaseDescription: 'All Phase Construction USA holds dual CCC-1331464 and CGC-1526236 licenses and voluntarily builds to HVHZ (High Velocity Hurricane Zone) standards even in Palm Beach County. We are active members of the Greater Boca Raton Chamber of Commerce and have completed hundreds of roof replacements in communities including Broken Sound, Royal Palm Yacht & Country Club, Woodfield, Mizner Park residences, and the Intracoastal corridor. Our team coordinates directly with Boca Raton HOA boards and the Palm Beach County building department on every project.',
     faqs: [
       {
         question: 'How much does roof replacement cost in Boca Raton?',
@@ -728,11 +728,11 @@ export const BEST_ROOFERS_DATA: Record<string, BestRoofersCity> = {
       },
       {
         question: 'What roofing materials work best in Boca Raton?',
-        answer: 'Concrete and clay tile dominate Boca Raton due to HOA requirements and hurricane performance. Metal roofing is growing in popularity for its 40-50 year lifespan and wind ratings exceeding 180 mph. Shingle roofs are common in communities without tile mandates. All materials must meet HVHZ wind-uplift standards for Palm Beach County.'
+        answer: 'Concrete and clay tile dominate Boca Raton due to HOA requirements and hurricane performance. Metal roofing is growing in popularity for its 40-50 year lifespan and wind ratings exceeding 180 mph. Shingle roofs are common in communities without tile mandates. All materials must meet Florida Building Code wind-uplift requirements for Palm Beach County.'
       },
       {
         question: 'What should I look for when hiring a roofer in Boca Raton?',
-        answer: 'Verify your roofer holds a valid Florida CCC license and understands HVHZ requirements for Palm Beach County. All Phase Construction USA carries CCC-1331464 and CGC-1526236 dual licenses. Always confirm active liability insurance, workers comp coverage, and ask for references from your specific neighborhood or HOA community.'
+        answer: 'Verify your roofer holds a valid Florida CCC license and understands Florida Building Code wind requirements for Palm Beach County. All Phase Construction USA carries CCC-1331464 and CGC-1526236 dual licenses. Always confirm active liability insurance, workers comp coverage, and ask for references from your specific neighborhood or HOA community.'
       },
       {
         question: 'Do Boca Raton HOAs have specific roofing requirements?',
@@ -751,6 +751,6 @@ export const BEST_ROOFERS_DATA: Record<string, BestRoofersCity> = {
       { label: 'Boca Raton Roof Repair', href: '/roof-repair/boca-raton' }
     ],
     localExpertiseTitle: 'Why Boca Raton Roofing Demands Specialized Local Knowledge',
-    localExpertiseParagraph: 'Boca Raton sits at the intersection of coastal hurricane exposure and some of South Florida\'s most discerning HOA communities. The combination of salt-air corrosion from the Atlantic, strict architectural review boards, and Palm Beach County\'s HVHZ building code requirements means every roofing project here requires a contractor who understands both the technical demands and the community-specific approval processes.'
+    localExpertiseParagraph: 'Boca Raton sits at the intersection of coastal hurricane exposure and some of South Florida\'s most discerning HOA communities. The combination of salt-air corrosion from the Atlantic, strict architectural review boards, and Palm Beach County\'s wind-resistance building code requirements means every roofing project here requires a contractor who understands both the technical demands and the community-specific approval processes.'
   }
 };

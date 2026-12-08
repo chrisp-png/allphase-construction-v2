@@ -17,8 +17,8 @@ export default function PompanoBeachRoofInspectionPage() {
   const faqs = [
     { q: 'How often should I have my Pompano Beach roof inspected?', a: 'Annually, plus after any major storm or hurricane. South Florida sun, salt air, and tropical weather shorten roof lifespans by 15 to 25 percent compared to the national average, so a yearly inspection catches issues before they become emergency repairs.' },
     { q: 'When should I replace my roof in Pompano Beach?', a: 'Plan a replacement when shingles are curling or missing, when granules are filling the gutters, when daylight shows through the attic deck, or when the roof is past 18 years for shingles or 35+ years for tile.' },
-    { q: 'How much does a roof inspection cost in Pompano Beach?', a: 'A roof inspection from All Phase Construction USA is free, with no obligation. We provide drone photos, deck condition notes, and a written assessment of repair vs replacement options within 24 hours.' },
-    { q: 'Will my insurance pay for a new roof in Pompano Beach?', a: 'If a licensed contractor documents storm or wind damage and the roof is less than 25 years old, most carriers will issue an actual cash value payment up front and a recoverable depreciation payment after the work is complete.' },
+    { q: 'How much does a roof inspection cost in Pompano Beach?', a: 'A roof inspection from All Phase Construction USA is free, with no obligation. We provide drone photos, deck condition notes, and a written assessment of repair vs replacement options.' },
+    { q: 'Will my insurance pay for a new roof in Pompano Beach?', a: 'We don\'t handle insurance claims, and coverage decisions are made by your insurer. Our inspection gives you a written report with photos of your roof\'s condition.' },
   ];
   const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
   const breadcrumbSchema = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -73,7 +73,7 @@ export default function PompanoBeachRoofInspectionPage() {
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">What to Do If You See Any of These Signs</h2>
-            <p className="text-lg text-zinc-300">Schedule a free roof inspection. All Phase Construction USA will be on your roof within 48 hours, take drone photos, document the condition of every slope, and email you a written assessment within 24 hours. If a repair will buy you reliable years, we will tell you. If replacement is the right call, the same report becomes your insurance documentation. For more on costs and timing, see our <Link to="/broward-county-roof-replacement-guide" className="text-yellow-400 underline">Broward County roof replacement guide</Link>.</p>
+            <p className="text-lg text-zinc-300">Schedule a free roof inspection. A live person answers every call, and we guarantee scheduling within 24 hours. All Phase Construction USA will take drone photos, document the condition of every slope, and email you a written assessment. If a repair will buy you reliable years, we will tell you. If replacement is the right call, the same report documents why. For more on costs and timing, see our <Link to="/broward-county-roof-replacement-guide" className="text-yellow-400 underline">Broward County roof replacement guide</Link>.</p>
           </section>
 
           <section className="mb-16">
@@ -90,7 +90,7 @@ export default function PompanoBeachRoofInspectionPage() {
 
           <section className="bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-2xl p-8 lg:p-12 text-center">
             <h2 className="text-3xl font-bold mb-4">Free Pompano Beach Roof Inspection</h2>
-            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">Drone photos, written assessment, and a fixed quote within 24 hours — no obligation.</p>
+            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">Drone photos, written assessment, and a fixed quote — no obligation.</p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link to="/contact" className="inline-flex items-center px-8 py-4 bg-yellow-500 text-white font-bold rounded-lg hover:bg-yellow-500 transition-colors text-lg">Schedule Free Inspection</Link>
               <a href="tel:+17542275605" className="inline-flex items-center px-8 py-4 border-2 border-white text-white font-bold rounded-lg hover:bg-zinc-900/10 transition-colors text-lg">Call (754) 227-5605</a>

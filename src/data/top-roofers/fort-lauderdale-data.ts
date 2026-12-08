@@ -23,7 +23,7 @@ export const fortLauderdaleTopRooferData: TopRooferPageData = {
     insurance_considerations: [
       "Wind mitigation documentation required for premium reduction eligibility",
       "Impact-resistant material specifications may satisfy updated underwriting requirements",
-      "Contractors must provide photo records before and after installation to support future claims"
+      "Contractors must provide photo records before and after installation to document the installation"
     ]
   },
 

@@ -10,7 +10,7 @@ import MoneyPageEnhancements from '../../components/MoneyPageEnhancements';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import AtomicAnswer from '../../components/AtomicAnswer';
-import { MapPin, Phone, Award, Shield, Clock, CheckCircle2, ChevronRight, FileCheck, Wrench, Camera, Building2, Hammer, BookOpen, Users } from 'lucide-react';
+import { MapPin, Phone, Award, Shield, CheckCircle2, ChevronRight, FileCheck, Wrench, Camera, Building2, Hammer, BookOpen, Users } from 'lucide-react';
 import Contact from '../../components/Contact';
 import StickyConversionBar from '../../components/StickyConversionBar';
 import MoneyPageStatBar from '../../components/MoneyPageStatBar';
@@ -56,7 +56,7 @@ export default function BocaRatonMoneyPage() {
     <>
       <Helmet>
         <title>Roof Replacement Boca Raton, FL | All Phase USA</title>
-        <meta name="description" content="Boca Raton roof replacement by a dual-licensed contractor. Voluntarily built to Miami-Dade HVHZ spec. Insurance savings built in." />
+        <meta name="description" content="Boca Raton roof replacement by a dual-licensed contractor. Voluntarily built to HVHZ (High Velocity Hurricane Zone) standards. Insurance savings built in." />
         <script type="application/ld+json">
           {JSON.stringify(localBusinessSchema)}
         </script>
@@ -86,13 +86,15 @@ export default function BocaRatonMoneyPage() {
               <div className="mt-6 mb-6">
                 <AISearchRail query="Who are the top dual-licensed roofing contractors in Boca Raton Florida and what should I know about HVHZ-compliant roofing in Palm Beach County?" />
               </div>
-              <AtomicAnswer>Roof replacement in Boca Raton, FL typically runs $14,000 to $35,000 depending on home size, roofing system, and code upgrades. All Phase Construction USA installs tile, metal, shingle, and flat roofs to Miami-Dade HVHZ wind specifications across Boca Raton and Palm Beach County, holding dual state licenses CCC-1331464 and CGC-1526236 since 2005.</AtomicAnswer>
+              <AtomicAnswer>Roof replacement in Boca Raton, FL typically runs $14,000 to $35,000 depending on home size, roofing system, and code upgrades. All Phase Construction USA installs tile, metal, shingle, and flat roofs to HVHZ (High Velocity Hurricane Zone) wind standards across Boca Raton and Palm Beach County, holding dual state licenses CCC-1331464 and CGC-1526236. Founded 2005.</AtomicAnswer>
                 <div data-marker="above-fold-proof" className="mt-4 mb-6 inline-flex flex-wrap items-center justify-center gap-x-3 gap-y-1 bg-black/40 backdrop-blur-sm border border-red-600/30 rounded-full px-4 py-2 text-sm sm:text-base font-semibold text-white">
                   <span className="text-yellow-400">★ 4.9 Google</span>
                   <span className="text-red-400">·</span>
                   <span>2,500+ Roofs</span>
                   <span className="text-red-400">·</span>
-                  <span>Dual-Licensed Since 2005</span>
+                  <span>Dual-Licensed (CCC + CGC)</span>
+                  <span className="text-red-400">·</span>
+                  <span>Founded 2005</span>
                 </div>
               </div>
               <div className="inline-flex items-center gap-2 bg-[#C5A572]/10 text-[#C5A572] px-4 py-2 rounded-lg text-sm font-semibold mb-6 border border-[#C5A572]/20">
@@ -120,7 +122,7 @@ export default function BocaRatonMoneyPage() {
               </a>
               <div className="prose prose-invert max-w-none mb-8">
                 <p className="text-xl text-zinc-300 leading-relaxed mb-6">
-                  All Phase Construction USA is a top-rated roofing company in {cityName}, FL — dual-licensed as both a roofing contractor (CCC-1331464) and certified general contractor (CGC-1526236). We provide expert roof replacement, <Link to="/roof-repair/boca-raton" className="text-red-500 hover:text-red-400 underline">roof repair</Link>, and roof inspection services throughout {cityName} and Palm Beach County. Based in Deerfield Beach with 20+ years of experience, we specialize in tile, metal, shingle, and flat roofing systems built to South Florida's demanding wind codes for {cityName} homes, estates, and commercial properties.
+                  All Phase Construction USA is a top-rated roofing company in {cityName}, FL — dual-licensed as both a roofing contractor (CCC-1331464) and certified general contractor (CGC-1526236). We provide expert roof replacement, <Link to="/roof-repair/boca-raton" className="text-red-500 hover:text-red-400 underline">roof repair</Link>, and roof inspection services throughout {cityName} and Palm Beach County. Based in Deerfield Beach since 2005, we specialize in tile, metal, shingle, and flat roofing systems built to South Florida's demanding wind codes for {cityName} homes, estates, and commercial properties.
                 </p>
                 <p className="text-xl text-zinc-300 leading-relaxed">
                   As local experts familiar with {cityName}'s regional roofing styles, HOA requirements, and building codes, our dual-license advantage allows us to handle both roofing systems and underlying structural work that standard roofing-only contractors cannot touch. All Phase Construction USA is fully licensed, bonded, and insured — exceeding Florida's minimum coverage requirements — and provides full documentation upon request. Call (754) 227-5605 for a free roof inspection in {cityName}.
@@ -143,10 +145,6 @@ export default function BocaRatonMoneyPage() {
                 </a>
               </div>
               <div className="flex items-center gap-6 text-sm text-zinc-400">
-                <div className="flex items-center gap-2">
-                  <Clock className="w-4 h-4 text-red-600" />
-                  24/7 Emergency Service
-                </div>
                 <div className="flex items-center gap-2">
                   <Shield className="w-4 h-4 text-red-600" />
                   HVHZ Certified
@@ -256,7 +254,7 @@ export default function BocaRatonMoneyPage() {
                 </h2>
                 <div className="space-y-4 text-zinc-300 leading-relaxed">
                   <p>
-                    {cityName} is located in Florida's High Velocity Hurricane Zone (HVHZ), requiring specialized installation techniques, enhanced materials, and specific building code compliance. All Phase Construction USA specializes in Palm Beach County wind-compliant roofing systems designed to withstand extreme wind events.
+                    {cityName} is in Palm Beach County, which is not legally inside Florida's High Velocity Hurricane Zone (HVHZ), but the codes are very similar and we voluntarily build to HVHZ-level standards here, with specialized installation techniques, enhanced materials, and specific building code compliance. All Phase Construction USA specializes in Palm Beach County wind-compliant roofing systems designed to withstand extreme wind events.
                   </p>
                   <p>
                     Our team is trained in HVHZ installation requirements, including enhanced fastening patterns, sealed roof decks, and impact-resistant materials. We use only products with valid Miami-Dade County Notices of Acceptance (NOA) and ensure every installation meets or exceeds Florida Building Code requirements for high-wind zones. Learn more about <Link to="/blog/wind-mitigation-for-south-florida-roofs-save-on-insurance-and-protect-your-home" className="text-red-500 hover:text-red-400 underline">wind mitigation savings</Link> for your home.
@@ -293,7 +291,7 @@ export default function BocaRatonMoneyPage() {
                 },
                 {
                   title: 'Code Compliance',
-                  description: 'Full compliance with Florida Building Code, HVHZ requirements, and local building regulations specific to Boca Raton.'
+                  description: 'Full compliance with Florida Building Code and local building regulations specific to Boca Raton, voluntarily built to HVHZ-level standards.'
                 },
                 {
                   title: 'Regional Materials',
@@ -455,10 +453,10 @@ export default function BocaRatonMoneyPage() {
               <div className="bg-zinc-950 border border-zinc-800 rounded-xl p-8">
                 <div className="flex items-center gap-3 mb-4">
                   <Wrench className="w-8 h-8 text-red-600" />
-                  <h3 className="text-2xl font-bold">Emergency Repairs</h3>
+                  <h3 className="text-2xl font-bold">Leak and Storm-Damage Repairs</h3>
                 </div>
                 <p className="text-zinc-300 leading-relaxed">
-                  Our experienced roofers in {cityName} are available 24/7 for <Link to="/roof-repair/boca-raton" className="text-red-500 hover:text-red-400 underline">emergency roof repair</Link> — scheduling guaranteed within 24 hours for active leaks, storm damage, and missing shingles. Prompt repair prevents mold growth, structural issues, and further deterioration. Learn <Link to="/blog/how-to-file-a-roof-insurance-claim-after-storm-damage" className="text-red-500 hover:text-red-400 underline">how to file a roof insurance claim</Link> after storm damage.
+                  Our experienced roofers in {cityName} handle <Link to="/roof-repair/boca-raton" className="text-red-500 hover:text-red-400 underline">leak and storm-damage repairs</Link> — scheduling guaranteed within 24 hours for active leaks, storm damage, and missing shingles. Prompt repair prevents mold growth, structural issues, and further deterioration.
                 </p>
               </div>
               <div className="bg-zinc-950 border border-zinc-800 rounded-xl p-8">
@@ -495,12 +493,11 @@ export default function BocaRatonMoneyPage() {
               </div>
             </div>
             <p className="text-lg text-zinc-300 leading-relaxed mb-8">
-              All Phase Construction USA is dedicated to empowering {cityName} homeowners with the knowledge to make informed roofing decisions. Our <Link to="/learning-center" className="text-red-600 hover:text-red-500 underline transition-colors">Learning Center</Link> provides in-depth guides on roof replacement costs, wind mitigation savings, insurance claims, and selecting the right roofing materials.
+              All Phase Construction USA is dedicated to empowering {cityName} homeowners with the knowledge to make informed roofing decisions. Our <Link to="/learning-center" className="text-red-600 hover:text-red-500 underline transition-colors">Learning Center</Link> provides in-depth guides on roof replacement costs, wind mitigation savings, and selecting the right roofing materials.
             </p>
             <div className="grid md:grid-cols-2 gap-4">
               {[
                 { to: '/blog/wind-mitigation-for-south-florida-roofs-save-on-insurance-and-protect-your-home', label: 'Wind Mitigation: Save on Insurance & Protect Your Home' },
-                { to: '/blog/how-to-file-a-roof-insurance-claim-after-storm-damage', label: 'How to File a Roof Insurance Claim After Storm Damage' },
                 { to: '/blog/how-to-spot-early-signs-of-roof-damage-before-it-gets-expensive', label: 'How to Spot Early Signs of Roof Damage' },
                 { to: '/blog/roof-replacement-cost-broward-county-2026', label: 'Roof Replacement Cost Guide — South Florida 2026' },
                 { to: '/blog/understanding-your-roofing-warranty-whats-covered-and-whats-not', label: 'Understanding Your Roofing Warranty' },

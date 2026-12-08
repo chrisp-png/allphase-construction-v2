@@ -112,9 +112,9 @@ Boards that move fast through financing tend to arrive with the same short stack
 
 ## Bring Your Board a Roof and a Way to Pay for It
 
-If your community is staring down a roof decision — because of a milestone inspection, a SIRS study, an insurance ultimatum, or just an honest look at the roof — start with the free association roof assessment. You'll get a written scope your owners can understand, and if financing makes sense, we'll make the lender introduction the same day.
+If your community is staring down a roof decision — because of a milestone inspection, a SIRS study, an insurance ultimatum, or just an honest look at the roof — start with the free association roof assessment. You'll get a written scope your owners can understand, and if financing makes sense, we'll make the lender introduction.
 
-**Learn more on our [Condo & HOA Roof Financing page](/hoa-condo-roof-financing), or call (754) 227-5605.** A real person answers 24/7.
+**Learn more on our [Condo & HOA Roof Financing page](/hoa-condo-roof-financing), or call (754) 227-5605.** A live person answers every call, and we guarantee scheduling within 24 hours.
 
 ---
 

@@ -168,11 +168,11 @@ export default function CommercialRoofingPage() {
           {/* Direct-Answer Opening for AI Extraction */}
           <div className="space-y-6 text-xl md:text-2xl text-zinc-300 mb-10 leading-relaxed max-w-4xl">
             <p>
-              All Phase Construction USA is a dual-licensed commercial roofing contractor (CCC-1331464, CGC-1526236) serving Broward County, Palm Beach County, and the surrounding South Florida High Velocity Hurricane Zone (HVHZ). We specialize in TPO, modified bitumen, built-up, and metal roofing systems for commercial buildings, condominiums, warehouses, and government facilities — with full HVHZ code compliance on every project. It is crucial to hire <Link to="/about-us" className="text-red-500 hover:text-red-400 underline">licensed roofing contractors</Link> to ensure compliance with local regulations and guarantee high-quality workmanship.
+              All Phase Construction USA is a dual-licensed commercial roofing contractor (CCC-1331464, CGC-1526236) serving Broward County (in the High Velocity Hurricane Zone, HVHZ), Palm Beach County, and surrounding South Florida. We specialize in TPO, modified bitumen, built-up, and metal roofing systems for commercial buildings, condominiums, warehouses, and government facilities — with full HVHZ code compliance on every project. It is crucial to hire <Link to="/about-us" className="text-red-500 hover:text-red-400 underline">licensed roofing contractors</Link> to ensure compliance with local regulations and guarantee high-quality workmanship.
             </p>
 
             <p>
-              Based in Deerfield Beach with 20+ years of experience, All Phase has earned the trust of government agencies and institutional clients — including completing a roof coating project for the Fort Lauderdale Building Department itself. When the people who inspect roofs choose us for their own building, it speaks to the quality and code compliance we deliver on every commercial project. Call (754) 227-5605 for a free commercial roof assessment.
+              Based in Deerfield Beach since 2005, All Phase has earned the trust of government agencies and institutional clients — including completing a roof coating project for the Fort Lauderdale Building Department itself. When the people who inspect roofs choose us for their own building, it speaks to the quality and code compliance we deliver on every commercial project. Call (754) 227-5605 for a free commercial roof assessment.
             </p>
           </div>
 
@@ -1072,7 +1072,7 @@ export default function CommercialRoofingPage() {
               </div>
               <h3 className="text-lg font-bold mb-3">Manufacturer Certified</h3>
               <p className="text-zinc-400 text-sm leading-relaxed">
-                Platinum and Master certifications from Tamko, Owens Corning, CertainTeed, GAF — meaning enhanced warranties for your building.
+                Platinum and Master certifications from Tamko, Owens Corning, CertainTeed, plus GAF GoldElite Commercial Contractor status — meaning enhanced warranties for your building.
               </p>
             </div>
 
@@ -1080,7 +1080,7 @@ export default function CommercialRoofingPage() {
               <div className="w-12 h-12 bg-red-600/20 rounded-lg flex items-center justify-center mb-4">
                 <Users className="w-6 h-6 text-red-500" />
               </div>
-              <h3 className="text-lg font-bold mb-3">20+ Years, 2,500+ Projects</h3>
+              <h3 className="text-lg font-bold mb-3">Since 2005, 2,500+ Projects</h3>
               <p className="text-zinc-400 text-sm leading-relaxed">
                 From 5-story condos to commercial complexes, we've handled projects of every scale.
               </p>
@@ -1109,20 +1109,6 @@ export default function CommercialRoofingPage() {
               </p>
               <p className="font-semibold text-white">— Michael R.</p>
               <p className="text-sm text-zinc-400">Property Owner</p>
-            </div>
-
-            {/* Real Google Review 2 */}
-            <div className="bg-zinc-900 border border-zinc-800 rounded-lg p-6">
-              <div className="flex gap-1 mb-4">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="w-5 h-5 fill-yellow-500 text-yellow-500" />
-                ))}
-              </div>
-              <p className="text-zinc-300 mb-4 italic">
-                "We had emergency storm damage and All Phase responded within hours. They secured our roof with a proper tarp system and came back the following week to complete the permanent repairs. Fair pricing, honest service, and excellent workmanship."
-              </p>
-              <p className="font-semibold text-white">— Jennifer L.</p>
-              <p className="text-sm text-zinc-400">HOA Board Member</p>
             </div>
 
             {/* Real Google Review 3 */}
@@ -1337,18 +1323,6 @@ export default function CommercialRoofingPage() {
               </div>
               <p className="text-zinc-400 text-sm">
                 Evaluate the ROI of roof coatings for extending life and reducing maintenance costs.
-              </p>
-            </Link>
-
-            <Link to="/blog/how-to-file-a-roof-insurance-claim-after-storm-damage" className="bg-zinc-900 border border-zinc-800 rounded-lg p-6 hover:border-red-600 transition-all group">
-              <div className="flex items-start gap-3 mb-3">
-                <ClipboardCheck className="w-6 h-6 text-red-500 flex-shrink-0 mt-1" />
-                <h3 className="font-bold text-lg group-hover:text-red-500 transition-colors">
-                  Filing Insurance Claims After Storm Damage
-                </h3>
-              </div>
-              <p className="text-zinc-400 text-sm">
-                Step-by-step guide to the commercial property insurance claim process.
               </p>
             </Link>
 

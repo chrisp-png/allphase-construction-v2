@@ -8,7 +8,7 @@ import AtomicAnswer from '../../components/AtomicAnswer';
 import CityProjectGallery from '../../components/CityProjectGallery';
 import Contact from '../../components/Contact';
 import StickyConversionBar from '../../components/StickyConversionBar';
-import { MapPin, Phone, Clock, CheckCircle2 } from 'lucide-react';
+import { MapPin, Phone, CheckCircle2 } from 'lucide-react';
 import { generateLocalBusinessSchema } from '../../utils/localBusinessSchema';
 import { getCityCoordinates } from '../../data/cityCoordinates';
 
@@ -19,7 +19,7 @@ export default function PembrokePinesMoneyPage() {
     { q: 'How much does a roof replacement cost in Pembroke Pines?', a: 'A roof replacement in Pembroke Pines typically runs $11,000 to $35,000 in 2026. East-side homes in shingle sit at the lower end; west-side gated-community tile homes run higher.' },
     { q: 'My Pembroke Pines home was built in the 1990s — is it time to replace the roof?', a: "A large share of Pembroke Pines was built in the 1990s boom after Hurricane Andrew. Those roofs are now around 30 years old and at or past replacement age. If yours is original, it's very likely due — and roof age is now the top reason Florida insurers issue non-renewals." },
     { q: 'Do you handle HOA approval in Pembroke Pines gated communities?', a: 'Yes. For guard-gated communities like Pembroke Falls, SilverLakes, and Chapel Trail, we manage the full architectural-review process — matching the required roof profile and color and submitting the documentation your HOA needs to approve the project.' },
-    { q: 'Is Pembroke Pines in the High-Velocity Hurricane Zone?', a: 'Yes. Pembroke Pines is in Broward County, legally within the High-Velocity Hurricane Zone — the standard created after Hurricane Andrew — so every roof must meet Miami-Dade HVHZ code, the strictest wind standard in the country. We build to it on every job.' }
+    { q: 'Is Pembroke Pines in the High-Velocity Hurricane Zone?', a: 'Yes. Pembroke Pines is in Broward County, legally within the High-Velocity Hurricane Zone — the standard created after Hurricane Andrew — so every roof must meet HVHZ code, the strictest wind standard in the country. We build to it on every job.' }
   ];
   const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
   return (
@@ -37,7 +37,7 @@ export default function PembrokePinesMoneyPage() {
             <div className="max-w-4xl">
               <div className="flex items-center gap-3 mb-6"><MapPin className="w-8 h-8 text-red-600" /><h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">Roofing Contractor in Pembroke Pines, FL</h1></div>
               <div className="mt-6 mb-6"><AISearchRail query="Who is the best roofing contractor in Pembroke Pines Florida for gated communities and aging 1990s homes?" /></div>
-              <AtomicAnswer>Pembroke Pines, FL is one of Broward County’s largest cities — 170,000-plus residents on land that was cow pasture and dairy farms until it was famously incorporated in a driveway in 1960. Much of it was built in a 1990s boom fueled by Hurricane Andrew, which means a huge wave of roofs now reaching end of life. All Phase Construction USA is a licensed roofing contractor (CCC-1331464, with CGC-1526236 for roof structural work) that installs tile, shingle, and metal to Miami-Dade HVHZ code — legally required here in Broward. Roof replacements run $11,000 to $35,000.</AtomicAnswer>
+              <AtomicAnswer>Pembroke Pines, FL is one of Broward County’s largest cities — 170,000-plus residents on land that was cow pasture and dairy farms until it was famously incorporated in a driveway in 1960. Much of it was built in a 1990s boom fueled by Hurricane Andrew, which means a huge wave of roofs now reaching end of life. All Phase Construction USA is a licensed roofing contractor (CCC-1331464, with CGC-1526236 for roof structural work) that installs tile, shingle, and metal to HVHZ code — legally required here in Broward. Roof replacements run $11,000 to $35,000.</AtomicAnswer>
               <div className="flex flex-col sm:flex-row gap-4 mt-8">
                 <a href="/contact" className="inline-flex items-center justify-center gap-2 bg-red-600 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-red-700 transition-all"><CheckCircle2 className="w-6 h-6" />Get a Free Inspection</a>
                 <a href="tel:754-227-5605" className="inline-flex items-center justify-center gap-2 bg-zinc-800 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-zinc-700 transition-all border border-zinc-700"><Phone className="w-6 h-6" />Call (754) 227-5605</a>
@@ -69,7 +69,7 @@ export default function PembrokePinesMoneyPage() {
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="inline-flex items-center gap-2 bg-blue-500/10 text-blue-300 px-4 py-2 rounded-lg text-sm font-semibold mb-6 border border-blue-500/20 uppercase tracking-wide">HVHZ</div>
             <h2 className="text-3xl md:text-4xl font-bold mb-6">Built to the Code Hurricane Andrew Created</h2>
-            <p className="text-zinc-300 leading-relaxed mb-4">Here’s the full-circle part: Hurricane Andrew didn’t just build Pembroke Pines — it also created the building code we roof to. After Andrew, Florida adopted the High-Velocity Hurricane Zone standard, and Broward County is legally inside it, so every roof here must meet Miami-Dade HVHZ code, the strictest wind standard in the country.</p>
+            <p className="text-zinc-300 leading-relaxed mb-4">Here’s the full-circle part: Hurricane Andrew didn’t just build Pembroke Pines — it also created the building code we roof to. After Andrew, Florida adopted the High-Velocity Hurricane Zone standard, and Broward County is legally inside it, so every roof here must meet HVHZ code, the strictest wind standard in the country.</p>
             <p className="text-zinc-300 leading-relaxed mb-4">We build to it on every job, with reinforced attachment and a code-current secondary water barrier — and meeting HVHZ code is also what earns your home wind-mitigation insurance credits, which we document for your insurer.</p>
           </div>
         </section>
@@ -88,7 +88,6 @@ export default function PembrokePinesMoneyPage() {
         </section>
         <section className="py-16 bg-gradient-to-b from-zinc-900 to-black text-center">
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="inline-flex items-center gap-2 text-red-400 text-sm font-semibold mb-4"><Clock className="w-4 h-4" />24/7 Emergency Service</div>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready for a Straight Answer on Your Pembroke Pines Roof?</h2>
             <p className="text-zinc-300 mb-8">Free inspection and honest guidance. Serving Pembroke Pines and all of Broward County.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

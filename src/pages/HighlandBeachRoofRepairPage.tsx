@@ -62,10 +62,10 @@ export default function HighlandBeachRoofRepairPage() {
         },
         {
           "@type": "Question",
-          "name": "Will roof repairs help with insurance renewal or claims?",
+          "name": "Will roof repairs help with insurance renewal?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Roof repairs can address active deficiencies and provide documentation of observed conditions and completed work, which may be helpful during insurance reviews. Insurers make the final decisions on renewals and claims, and outcomes can vary by policy and carrier. A diagnostic inspection helps ensure the repair scope is defensible and well documented."
+            "text": "Roof repairs can address active deficiencies and provide documentation of observed conditions and completed work, which may be helpful during insurance renewal reviews. We don't handle insurance claims; insurers make the final decisions, and outcomes can vary by policy and carrier."
           }
         }
       ]
@@ -99,8 +99,8 @@ export default function HighlandBeachRoofRepairPage() {
       answer: "Yes. Many Highland Beach properties have HOA or condo requirements for materials, profiles, and documentation. A repair plan can be documented with photos and scope notes to support approvals, and scheduling can be coordinated around association processes when required."
     },
     {
-      question: "Will roof repairs help with insurance renewal or claims?",
-      answer: "Roof repairs can address active deficiencies and provide documentation of observed conditions and completed work, which may be helpful during insurance reviews. Insurers make the final decisions on renewals and claims, and outcomes can vary by policy and carrier. A diagnostic inspection helps ensure the repair scope is defensible and well documented."
+      question: "Will roof repairs help with insurance renewal?",
+      answer: "Roof repairs can address active deficiencies and provide documentation of observed conditions and completed work, which may be helpful during insurance renewal reviews. We don't handle insurance claims; insurers make the final decisions, and outcomes can vary by policy and carrier."
     }
   ];
 
@@ -418,7 +418,7 @@ export default function HighlandBeachRoofRepairPage() {
           <div className="bg-zinc-900 p-8 rounded-lg border border-zinc-800">
             <h3 className="text-2xl font-bold mb-4">Insurance Documentation</h3>
             <p className="text-zinc-300 leading-relaxed mb-4">
-              We document observed roof conditions and completed repairs, which can be helpful during insurance claims or renewal reviews. We do not interpret insurance policies or guarantee coverage outcomes—insurers make final decisions based on policy terms and their own assessment criteria.
+              We document observed roof conditions and completed repairs, which can be helpful during insurance renewal reviews. We don't handle insurance claims. We do not interpret insurance policies or guarantee coverage outcomes—insurers make final decisions based on policy terms and their own assessment criteria.
             </p>
             <p className="text-zinc-300 leading-relaxed">
               Condition-based evaluations can matter for renewals. A documented repair that addresses active deficiencies may support a roof's eligibility for coverage, though outcomes vary by carrier and individual circumstances.

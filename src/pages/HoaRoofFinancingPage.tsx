@@ -44,7 +44,8 @@ export default function HoaRoofFinancingPage() {
             <div className="inline-flex flex-wrap items-center gap-x-3 gap-y-1 bg-black/40 border border-red-600/30 rounded-full px-4 py-2 text-sm sm:text-base font-semibold mb-8">
               <span className="text-yellow-400">★ 4.9 Google</span><span className="text-red-400">·</span>
               <span>160+ Reviews</span><span className="text-red-400">·</span>
-              <span>Dual-Licensed Since 2005</span>
+              <span>Dual-Licensed (CCC + CGC)</span><span className="text-red-400">·</span>
+              <span>Founded 2005</span>
             </div>
             <div className="flex flex-col sm:flex-row gap-4">
               <a href="tel:754-227-5605" className="inline-flex items-center justify-center gap-2 bg-red-600 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-red-700 transition-all">
@@ -182,7 +183,7 @@ export default function HoaRoofFinancingPage() {
                   <button type="submit" className="w-full bg-red-600 text-white py-4 rounded-lg text-lg font-bold hover:bg-red-700 transition-all">
                     Request My Free Assessment — We&apos;ll Call You Back Next Business Day
                   </button>
-                  <p className="text-xs text-zinc-500 text-center mt-3">No spam, no obligation, and nothing shared with your owners. Prefer to talk now? <a href="tel:754-227-5605" className="text-red-400 underline">(754) 227-5605</a> — a real person answers 24/7.</p>
+                  <p className="text-xs text-zinc-500 text-center mt-3">No spam, no obligation, and nothing shared with your owners. Prefer to talk now? <a href="tel:754-227-5605" className="text-red-400 underline">(754) 227-5605</a> — a live person answers every call, scheduling guaranteed within 24 hours.</p>
                 </div>
               </form>
             </div>

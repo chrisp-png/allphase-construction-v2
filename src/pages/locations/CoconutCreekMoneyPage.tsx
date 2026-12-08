@@ -77,7 +77,9 @@ export default function CoconutCreekMoneyPage() {
                   <span className="text-red-400">·</span>
                   <span>2,500+ Roofs</span>
                   <span className="text-red-400">·</span>
-                  <span>Dual-Licensed Since 2005</span>
+                  <span>Dual-Licensed (CCC + CGC)</span>
+                  <span className="text-red-400">·</span>
+                  <span>Founded 2005</span>
                 </div>
               </div>
 
@@ -190,7 +192,7 @@ export default function CoconutCreekMoneyPage() {
 
             <div className="space-y-6 text-lg text-zinc-300 leading-relaxed">
               <p>
-                Operating from our Deerfield Beach headquarters just 8 miles from {cityName}, we serve the community with intimate knowledge of {county} building codes, permit requirements, and inspection procedures. Our proximity means faster response times, quicker permit pulls, and inspection and emergency-repair scheduling within 24 hours — an advantage that out-of-area contractors simply cannot match.
+                Operating from our Deerfield Beach headquarters just 8 miles from {cityName}, we serve the community with intimate knowledge of {county} building codes, permit requirements, and inspection procedures. Our proximity means quicker permit pulls. A live person answers every call, scheduling guaranteed within 24 hours.
               </p>
 
               <p>
@@ -252,9 +254,9 @@ export default function CoconutCreekMoneyPage() {
                 <div className="flex items-start gap-4 mb-4">
                   <Wrench className="w-8 h-8 text-red-600 flex-shrink-0" />
                   <div>
-                    <h3 className="text-2xl font-bold mb-3">Emergency Repairs</h3>
+                    <h3 className="text-2xl font-bold mb-3">Leak and Storm-Damage Repairs</h3>
                     <p className="text-zinc-300 leading-relaxed">
-                      24/7 emergency <Link to="/roof-repair/coconut-creek" className="text-red-600 hover:text-red-500 underline transition-colors">roof repair</Link> service for {cityName}, responding quickly to any roof leak emergencies. Active leaks, storm damage, missing shingles, and emergency tarping with scheduling guaranteed within 24 hours. Our proximity to {cityName} — just 8 miles from our Deerfield Beach HQ — means faster emergency response than competitors across the county. Learn to recognize <Link to="/blog/how-to-spot-early-signs-of-roof-damage-before-it-gets-expensive" className="text-red-600 hover:text-red-500 underline transition-colors">early signs of roof damage</Link>.
+                      <Link to="/roof-repair/coconut-creek" className="text-red-600 hover:text-red-500 underline transition-colors">Roof repair</Link> service for {cityName}. Active leaks, storm damage, and missing shingles, with scheduling guaranteed within 24 hours. {cityName} is just 8 miles from our Deerfield Beach HQ. Learn to recognize <Link to="/blog/how-to-spot-early-signs-of-roof-damage-before-it-gets-expensive" className="text-red-600 hover:text-red-500 underline transition-colors">early signs of roof damage</Link>.
                     </p>
                   </div>
                 </div>
@@ -338,7 +340,7 @@ export default function CoconutCreekMoneyPage() {
             </div>
 
             <p className="text-lg text-zinc-300 leading-relaxed mb-8">
-              All Phase Construction USA is dedicated to empowering {cityName} homeowners with the knowledge to make informed roofing decisions. Our <Link to="/learning-center" className="text-red-600 hover:text-red-500 underline transition-colors">Learning Center</Link> provides in-depth guides on topics including roof replacement costs, wind mitigation savings, insurance claim processes, and selecting the right roofing materials.
+              All Phase Construction USA is dedicated to empowering {cityName} homeowners with the knowledge to make informed roofing decisions. Our <Link to="/learning-center" className="text-red-600 hover:text-red-500 underline transition-colors">Learning Center</Link> provides in-depth guides on topics including roof replacement costs, wind mitigation savings, and selecting the right roofing materials.
             </p>
 
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -363,18 +365,6 @@ export default function CoconutCreekMoneyPage() {
                 </div>
                 <p className="text-zinc-400 text-sm">
                   Learn how wind mitigation can reduce insurance premiums.
-                </p>
-              </Link>
-
-              <Link to="/blog/how-to-file-a-roof-insurance-claim-after-storm-damage" className="bg-[#27272a] border border-zinc-700 rounded-lg p-6 hover:border-red-600 transition-all group">
-                <div className="flex items-start gap-3 mb-3">
-                  <FileCheck className="w-6 h-6 text-red-600 flex-shrink-0 mt-1" />
-                  <h3 className="font-bold text-lg group-hover:text-red-600 transition-colors">
-                    Filing an Insurance Claim After Storm Damage
-                  </h3>
-                </div>
-                <p className="text-zinc-400 text-sm">
-                  Step-by-step guide to the insurance claim process.
                 </p>
               </Link>
 
@@ -437,20 +427,6 @@ export default function CoconutCreekMoneyPage() {
                 </p>
                 <p className="font-semibold text-white">— Michael R.</p>
                 <p className="text-sm text-zinc-400">Broward County Homeowner</p>
-              </div>
-
-              {/* Real Google Review 2 */}
-              <div className="bg-[#09090b] border border-zinc-700 rounded-lg p-6">
-                <div className="flex gap-1 mb-4">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-5 h-5 fill-yellow-500 text-yellow-500" />
-                  ))}
-                </div>
-                <p className="text-zinc-300 mb-4 italic">
-                  "We had emergency storm damage and All Phase responded within hours. They secured our roof with a proper tarp system and came back the following week to complete the permanent repairs. Fair pricing, honest service, and excellent workmanship."
-                </p>
-                <p className="font-semibold text-white">— Jennifer L.</p>
-                <p className="text-sm text-zinc-400">Broward County</p>
               </div>
 
               {/* Real Google Review 3 */}
@@ -568,7 +544,7 @@ export default function CoconutCreekMoneyPage() {
                 <div className="flex justify-center mb-3">
                   <Clock className="w-12 h-12 text-red-600" />
                 </div>
-                <h3 className="font-bold text-white mb-2">24/7 Emergency</h3>
+                <h3 className="font-bold text-white mb-2">Live Person Answers</h3>
                 <p className="text-sm text-zinc-400">Scheduling Within 24 Hours</p>
               </div>
               <div>

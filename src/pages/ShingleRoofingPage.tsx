@@ -149,7 +149,7 @@ export default function ShingleRoofingPage() {
         <div className="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6">
           <div className="flex items-center gap-3">
             <Clock className="w-6 h-6 text-red-500 flex-shrink-0" />
-            <span className="text-sm md:text-base text-zinc-300">20+ Years Shingle Roofing Experience</span>
+            <span className="text-sm md:text-base text-zinc-300">Shingle Roofing Since 2005</span>
           </div>
           <div className="flex items-center gap-3">
             <BadgeCheck className="w-6 h-6 text-red-500 flex-shrink-0" />
@@ -525,7 +525,7 @@ export default function ShingleRoofingPage() {
 
           <div className="space-y-6 text-lg text-zinc-300 mb-12 max-w-4xl">
             <p>
-              We've installed thousands of shingle roofs over 20+ years. We've seen how different products perform through Florida's hurricanes, heat, and humidity. And we've watched the industry evolve.
+              We've installed thousands of shingle roofs since 2005. We've seen how different products perform through Florida's hurricanes, heat, and humidity. And we've watched the industry evolve.
             </p>
 
             <p>
@@ -906,19 +906,10 @@ export default function ShingleRoofingPage() {
               </div>
               <h3 className="text-xl font-bold mb-3">Storm Damage Inspection</h3>
               <p className="text-zinc-400 text-sm">
-                Free inspections after major storms to assess damage and help with insurance claims. We document everything for your claim.
+                Free inspections after major storms to assess damage, with a written report and photos of your roof's condition.
               </p>
             </div>
 
-            <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-6 hover:border-red-900/50 transition-all">
-              <div className="w-12 h-12 bg-red-600/20 rounded-lg flex items-center justify-center mb-4">
-                <DollarSign className="w-6 h-6 text-red-500" />
-              </div>
-              <h3 className="text-xl font-bold mb-3">Insurance Claim Assistance</h3>
-              <p className="text-zinc-400 text-sm">
-                We work with your insurance company to ensure proper coverage for storm damage repairs. Our documentation standards help maximize claim approvals.
-              </p>
-            </div>
           </div>
         </div>
       </section>
@@ -1039,7 +1030,7 @@ export default function ShingleRoofingPage() {
               <div className="w-12 h-12 bg-red-600/20 rounded-lg flex items-center justify-center mb-4">
                 <CheckCircle2 className="w-6 h-6 text-red-500" />
               </div>
-              <h3 className="text-xl font-bold mb-3">20+ Years, 2,500+ Projects</h3>
+              <h3 className="text-xl font-bold mb-3">Since 2005, 2,500+ Projects</h3>
               <p className="text-zinc-400 text-sm">
                 We've installed shingle roofs across South Florida through multiple hurricane seasons. We know what lasts.
               </p>
@@ -1171,7 +1162,7 @@ export default function ShingleRoofingPage() {
             </Link>
             <Link to="/roof-repair/" className="bg-zinc-800 p-5 rounded-xl hover:bg-zinc-700 transition-colors group">
               <h3 className="font-semibold text-white group-hover:text-red-500 transition-colors mb-1">Roof Repair</h3>
-              <p className="text-sm text-zinc-400">Emergency and scheduled shingle repairs.</p>
+              <p className="text-sm text-zinc-400">Leak and storm-damage repairs.</p>
             </Link>
             <Link to="/residential-roofing/" className="bg-zinc-800 p-5 rounded-xl hover:bg-zinc-700 transition-colors group">
               <h3 className="font-semibold text-white group-hover:text-red-500 transition-colors mb-1">Residential Roofing</h3>

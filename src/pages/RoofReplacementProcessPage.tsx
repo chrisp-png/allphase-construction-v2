@@ -82,7 +82,7 @@ export default function RoofReplacementProcessPage() {
     },
     {
       question: 'Will my insurance cover roof replacement in South Florida?',
-      answer: 'Insurance coverage depends on the cause of damage and your policy terms. Storm damage (wind, hail) with documented loss is typically covered minus your deductible. However, age-related wear and maintenance issues are not covered. We document all damage during inspection and can coordinate with your adjuster. Insurance companies in Florida require proper permits and code-compliant installation—unpermitted work voids coverage. If your claim is approved, we work directly with adjusters and supplement requests to ensure all necessary work is included. <Link to="/blog/how-to-file-a-roof-insurance-claim-after-storm-damage" className="text-zinc-500 hover:text-red-500 underline transition-colors">Learn more about filing insurance claims</Link>.'
+      answer: 'Insurance coverage depends on the cause of damage and your policy terms. Storm damage (wind, hail) with documented loss is typically covered minus your deductible. However, age-related wear and maintenance issues are not covered. We don\'t handle insurance claims; our inspection gives you a written report with photos of your roof\'s condition. Insurance companies in Florida require proper permits and code-compliant installation—unpermitted work voids coverage.'
     },
     {
       question: 'Do I need to be home during the roof replacement?',
@@ -142,7 +142,7 @@ export default function RoofReplacementProcessPage() {
     },
     {
       question: 'What happens if it rains during my roof replacement?',
-      answer: 'We take extensive precautions to protect your home during active construction. Before tear-off begins, we analyze weather forecasts and only proceed with favorable conditions. If unexpected rain approaches, our crews immediately deploy tarping systems covering exposed areas within minutes. Modern synthetic underlayment (installed immediately after tear-off) provides excellent water resistance—far superior to old felt paper. We strategically section roofs so only small areas are exposed at once. Most critical: we never leave your home unprotected overnight regardless of weather forecast. In the unlikely event water enters during construction, we have insurance coverage and immediately address any interior damage. Our project managers monitor radar actively during installation and make real-time decisions to protect your property. This level of weather planning and rapid response is why we\'ve never had a significant weather-related water intrusion claim.'
+      answer: 'We take extensive precautions to protect your home during active construction. Before tear-off begins, we analyze weather forecasts and only proceed with favorable conditions. If unexpected rain approaches, our crews immediately deploy tarping systems covering exposed areas within minutes. Modern synthetic underlayment (installed immediately after tear-off) provides excellent water resistance—far superior to old felt paper. We strategically section roofs so only small areas are exposed at once. Most critical: we never leave your home unprotected overnight regardless of weather forecast. In the unlikely event water enters during construction, we have insurance coverage and immediately address any interior damage. Our project managers monitor radar actively during installation and make real-time decisions to protect your property. This level of weather planning is why we\'ve never had a significant weather-related water intrusion claim.'
     }
   ];
 
@@ -168,7 +168,7 @@ export default function RoofReplacementProcessPage() {
         "@type": "HowToStep",
         "position": 3,
         "name": "Material Selection & Ordering",
-        "text": "Choose from premium manufacturer-certified materials. We order HVHZ-approved products that meet Miami-Dade and Broward County building codes and schedule delivery."
+        "text": "Choose from premium manufacturer-certified materials. We order HVHZ-approved products that meet Broward County building codes and schedule delivery."
       },
       {
         "@type": "HowToStep",
@@ -493,7 +493,7 @@ export default function RoofReplacementProcessPage() {
                   <div>
                     <h4 className="font-bold text-white mb-3">Why This Step Matters</h4>
                     <p className="text-zinc-300 leading-relaxed">
-                      A thorough inspection prevents surprises during installation and ensures accurate material estimates. We identify structural issues before tear-off, when repairs are most cost-effective. This step also provides documentation for insurance claims and establishes a baseline for warranty coverage.
+                      A thorough inspection prevents surprises during installation and ensures accurate material estimates. We identify structural issues before tear-off, when repairs are most cost-effective. This step also establishes a baseline for warranty coverage.
                     </p>
                   </div>
                 </div>
@@ -502,7 +502,7 @@ export default function RoofReplacementProcessPage() {
               <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-10">
                 <h3 className="text-2xl font-bold mb-6 text-red-500">How All Phase Does It Differently</h3>
                 <p className="text-zinc-400 mb-6 leading-relaxed">
-                  Most contractors walk your roof for 15 minutes and email an estimate. We conduct comprehensive inspections with thermal imaging, moisture meters, and detailed photography—providing documentation you can use for insurance claims or future reference.
+                  Most contractors walk your roof for 15 minutes and email an estimate. We conduct comprehensive inspections with thermal imaging, moisture meters, and detailed photography—providing documentation for future reference.
                 </p>
                 <ul className="space-y-4 text-zinc-400">
                   <li className="flex items-start gap-3">
@@ -689,7 +689,7 @@ export default function RoofReplacementProcessPage() {
                   <div className="bg-zinc-950 border border-zinc-700 rounded-lg p-6">
                     <h4 className="font-bold text-white mb-3">Financing Options</h4>
                     <p className="text-sm text-zinc-400 leading-relaxed">
-                      We discuss payment structures, financing availability, and insurance claim coordination if applicable.{' '}
+                      We discuss payment structures and financing availability.{' '}
                       <Link to="/easy-payments" className="text-zinc-500 hover:text-red-500 underline transition-colors">
                         Learn about financing options
                       </Link>
@@ -1789,7 +1789,7 @@ export default function RoofReplacementProcessPage() {
               </div>
               <h3 className="text-2xl font-bold mb-6">HVHZ (High Velocity Hurricane Zone) Requirements</h3>
               <p className="text-zinc-400 mb-6 leading-relaxed">
-                Broward and portions of Palm Beach County fall within the HVHZ, requiring enhanced construction standards designed for 170+ mph wind speeds.
+                Broward County falls within the HVHZ, requiring enhanced construction standards designed for 170+ mph wind speeds. Palm Beach County is not in the HVHZ, but its codes are very similar, and we build to HVHZ-level standards voluntarily.
               </p>
               <ul className="space-y-4 text-zinc-400">
                 <li className="flex items-start gap-3">
@@ -1888,10 +1888,6 @@ export default function RoofReplacementProcessPage() {
                   <CheckCircle2 className="w-5 h-5 text-red-500 mt-0.5 flex-shrink-0" />
                   <span className="leading-relaxed"><strong className="text-white">Permitted Work Required:</strong> Unpermitted roof work voids insurance coverage and can result in policy cancellation.</span>
                 </li>
-                <li className="flex items-start gap-3">
-                  <CheckCircle2 className="w-5 h-5 text-red-500 mt-0.5 flex-shrink-0" />
-                  <span className="leading-relaxed"><strong className="text-white"><Link to="/blog/how-to-file-a-roof-insurance-claim-after-storm-damage" className="text-white hover:text-red-500 transition-colors">Claims Documentation</Link>:</strong> Proper installation with photos and permits protects your ability to file future storm damage claims.</span>
-                </li>
               </ul>
             </div>
           </div>
@@ -1931,13 +1927,6 @@ export default function RoofReplacementProcessPage() {
                   <div>
                     <p className="text-white font-semibold mb-1">Homeowners planning to stay long-term</p>
                     <p className="text-zinc-400 text-sm">You want a roof that lasts 25-50 years with proper warranties and documentation.</p>
-                  </div>
-                </li>
-                <li className="flex items-start gap-3">
-                  <CheckCircle2 className="w-5 h-5 text-red-500 mt-1 flex-shrink-0" />
-                  <div>
-                    <p className="text-white font-semibold mb-1">Insurance claim projects</p>
-                    <p className="text-zinc-400 text-sm">You need thorough documentation, permits, and compliance for insurance approval.</p>
                   </div>
                 </li>
                 <li className="flex items-start gap-3">
@@ -2304,18 +2293,6 @@ export default function RoofReplacementProcessPage() {
               </h3>
               <p className="text-zinc-400 text-sm leading-relaxed">
                 How HVHZ-compliant roofs reduce your insurance premiums 20-60%.
-              </p>
-            </Link>
-
-            <Link
-              to="/blog/how-to-file-a-roof-insurance-claim-after-storm-damage"
-              className="bg-zinc-900 border border-zinc-800 rounded-xl p-8 hover:border-red-900/50 transition-all group"
-            >
-              <h3 className="text-xl font-bold mb-4 group-hover:text-red-500 transition-colors">
-                Filing an Insurance Claim After Storm Damage
-              </h3>
-              <p className="text-zinc-400 text-sm leading-relaxed">
-                Step-by-step guide to documenting damage and navigating the claims process.
               </p>
             </Link>
 

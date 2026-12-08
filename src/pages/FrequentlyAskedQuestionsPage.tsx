@@ -47,7 +47,7 @@ const faqData: FAQItem[] = [
     question: 'Will my homeowners insurance pay for my new roof?',
     answer: (
       <>
-        Insurance coverage typically covers sudden storm damage or wind damage but excludes age-related wear and deterioration. In South Florida, carriers have become increasingly strict about roof age—many policies push for replacement once shingle roofs reach 15–20 years and clay tile roofs approach 25–30 years. If your roof sustains storm damage, document everything with photos immediately and request a <Link to="/roof-inspection/" className="text-red-600 hover:text-red-500">professional roof inspection</Link> to support your claim.
+        Insurance coverage typically covers sudden storm damage or wind damage but excludes age-related wear and deterioration. In South Florida, carriers have become increasingly strict about roof age—many policies push for replacement once shingle roofs reach 15–20 years and clay tile roofs approach 25–30 years. If your roof sustains storm damage, document everything with photos immediately and contact your insurance company. A <Link to="/roof-inspection/" className="text-red-600 hover:text-red-500">professional roof inspection</Link> gives you a written report with photos of your roof's condition.
       </>
     )
   },
@@ -177,7 +177,7 @@ const faqData: FAQItem[] = [
     question: 'How often should I have my roof inspected?',
     answer: (
       <>
-        Schedule a <Link to="/roof-inspection/" className="text-red-600 hover:text-red-500">professional roof inspection</Link> at least once annually—late spring or early summer before hurricane season is ideal timing. Additionally, request an inspection after any named storm or significant wind event that affects your area. Photo-documented inspections provide valuable records for future insurance claims and establish baseline conditions for tracking deterioration over time.
+        Schedule a <Link to="/roof-inspection/" className="text-red-600 hover:text-red-500">professional roof inspection</Link> at least once annually—late spring or early summer before hurricane season is ideal timing. Additionally, request an inspection after any named storm or significant wind event that affects your area. Photo-documented inspections provide valuable records and establish baseline conditions for tracking deterioration over time.
       </>
     )
   },
@@ -385,16 +385,16 @@ const faqData: FAQItem[] = [
 
   // Roof Leak & Emergency
   {
-    category: 'Roof Leaks & Emergency Repair',
+    category: 'Roof Leaks & Storm-Damage Repair',
     question: 'My roof is leaking during a storm—what should I do right now?',
     answer: (
       <>
-        First, protect your belongings by moving valuables and placing containers under active drips. Do not attempt to climb onto a wet roof during a storm. Document the leak location and any visible water damage with photos and video for insurance purposes. Once the storm passes, call a <Link to="/roof-repair/" className="text-red-600 hover:text-red-500">licensed roofing contractor</Link> for emergency tarping and assessment. Most reputable roofers offer emergency response within 24–48 hours of major storm events. Your homeowners insurance typically covers emergency mitigation costs like temporary tarping.
+        First, protect your belongings by moving valuables and placing containers under active drips. Do not attempt to climb onto a wet roof during a storm. Document the leak location and any visible water damage with photos and video for insurance purposes. Once the storm passes, call a <Link to="/roof-repair/" className="text-red-600 hover:text-red-500">licensed roofing contractor</Link> for temporary tarping and assessment. Your homeowners insurance typically covers emergency mitigation costs like temporary tarping.
       </>
     )
   },
   {
-    category: 'Roof Leaks & Emergency Repair',
+    category: 'Roof Leaks & Storm-Damage Repair',
     question: 'Can a roof leak be repaired without replacing the whole roof?',
     answer: (
       <>
@@ -469,7 +469,7 @@ export default function FrequentlyAskedQuestionsPage() {
     'Do I need a roof repair or a full replacement?': 'The decision depends on the age of your roof, the number of active leaks, visible signs of lifted shingles or tiles, and whether you have needed repeated repairs. In the HVHZ, older roofs may not meet current uplift code requirements even if not actively leaking.',
     'How long does a roof replacement take in South Florida?': 'For a typical 2,000–2,500 sq ft home, installation takes 1–3 working days. The full process from contract to final inspection typically spans 2–4 weeks due to permits and engineering.',
     'How much does a new roof cost in the HVHZ?': 'For a 1,800–2,200 sq ft home: $15,000–$25,000 for asphalt shingles, $25,000–$45,000 for tile, $30,000–$50,000+ for standing seam metal. Costs include permits, engineering, and HVHZ-compliant installation.',
-    'Will my homeowners insurance pay for my new roof?': 'Insurance typically covers sudden storm or wind damage but excludes age-related wear. Document damage with photos immediately and get a professional inspection to support your claim.',
+    'Will my homeowners insurance pay for my new roof?': 'Insurance typically covers sudden storm or wind damage but excludes age-related wear. Document damage with photos immediately and contact your insurance company; a professional inspection gives you a written report of your roof\'s condition.',
     'Are there special hurricane requirements for roofs here?': 'Yes. HVHZ requires roofing systems designed for 170+ mph winds. All materials need Miami-Dade Product Approval, with enhanced fastener patterns, secondary water barriers, and engineered roof-to-wall connections.',
     'How long should my roof last in South Florida\'s climate?': 'Asphalt shingles last 15–22 years (vs. 30 elsewhere), concrete tile 30–50 years, clay tile 75+ years, and metal roofs 40–60+ years. UV, salt air, and hurricane stress accelerate aging.',
     'What are the most common roofing materials in South Florida?': 'Architectural asphalt shingles, concrete and clay tiles, standing seam metal roofs, and flat roof systems (TPO, modified bitumen) are the most common in South Florida.',
@@ -481,7 +481,7 @@ export default function FrequentlyAskedQuestionsPage() {
     'What does "High Velocity Hurricane Zone" mean?': 'The HVHZ designates Miami-Dade and Broward counties for extreme hurricane exposure, requiring wind speeds of 170–200 mph design capacity and mandatory high-velocity wind tunnel testing for all products.',
     'Do I really need a permit for my roof?': 'Yes, for full replacements and most structural repairs. Permits ensure independent verification that your installation meets local building codes for hurricane performance.',
     'Why is engineering sometimes required for a roof?': 'HVHZ projects often need a Florida-licensed engineer to calculate uplift forces and specify fastening schedules, especially for tile and metal roofs where wind pressures can exceed 150–180 psf.',
-    'How often should I have my roof inspected?': 'At least once annually before hurricane season, plus after any named storm or significant wind event. Photo-documented inspections support future insurance claims.',
+    'How often should I have my roof inspected?': 'At least once annually before hurricane season, plus after any named storm or significant wind event. Photo-documented inspections give you a record of your roof\'s condition.',
     'What are common signs of roof damage in South Florida?': 'Watch for lifted or curled shingles, cracked tiles, loose ridge caps, deteriorated flashing, water stains on ceilings, daylight in the attic, clogged valleys, and algae or mold growth.',
     'How can I prepare my roof for hurricane season?': 'Trim overhanging branches, clear gutters and drains, inspect hurricane straps in the attic, and schedule needed repairs by late June before the August–October peak season.',
     'What factors influence roof pricing in South Florida?': 'Roof size and complexity, pitch, stories, material choice, tear-off complexity, deck condition, permit fees, engineering requirements, and hurricane upgrades all affect cost.',
@@ -500,7 +500,7 @@ export default function FrequentlyAskedQuestionsPage() {
     'How long do flat roofs last in South Florida?': 'With proper maintenance, flat roof systems last 15–25+ years. The biggest enemies are ponding water, UV degradation, and debris blocking drains.',
     'What is a wind mitigation inspection and why do I need one?': 'A wind mitigation inspection (OIR-B1-1802 form) documents hurricane-resistant features of your roof. Florida law requires insurers to offer discounts for qualifying features, typically saving $500–$2,000+ per year.',
     'How much can I save on insurance with a new roof?': 'Homeowners commonly save $800–$2,500 annually with HVHZ-compliant roofs. Savings come from documented features including FBC-equivalent covering, sealed deck, hurricane straps, and hip geometry.',
-    'My roof is leaking during a storm—what should I do right now?': 'Protect belongings, place containers under drips, do not climb on a wet roof. Document with photos. Call a licensed roofer for emergency tarping after the storm passes. Insurance covers emergency mitigation.',
+    'My roof is leaking during a storm—what should I do right now?': 'Protect belongings, place containers under drips, do not climb on a wet roof. Document with photos. Call a licensed roofer for temporary tarping after the storm passes. Insurance covers emergency mitigation.',
     'Can a roof leak be repaired without replacing the whole roof?': 'Yes, if the roof is young and damage is localized. Repairable issues include failed flashing, cracked tiles, small shingle areas, and pipe boot seals. Multiple leak points may indicate replacement is needed.',
     'Does my HOA need to approve my roof replacement?': 'Most South Florida HOAs require architectural review board approval covering material type, color, and profile. Allow 2–6 weeks for HOA approval. Note that HOA approval does not replace building permits.',
     'What areas do you serve?': 'We serve all of Broward County and Palm Beach County including Fort Lauderdale, Pompano Beach, Hollywood, Coral Springs, Deerfield Beach, Boca Raton, West Palm Beach, and surrounding communities.',
@@ -562,13 +562,13 @@ export default function FrequentlyAskedQuestionsPage() {
               Roofing Frequently Asked Questions
             </h1>
             <div className="mt-6 mb-6">
-              <AtomicAnswer>All Phase Construction USA is a dual-licensed Florida roofing contractor (CCC-1331464, CGC-1526236) based in Deerfield Beach and serving Broward and Palm Beach County. The team handles tile, metal, shingle, flat, and commercial roofing, has completed 2,500+ projects since 2005, holds 160+ five-star Google reviews, and answers calls 24 hours a day.</AtomicAnswer>
+              <AtomicAnswer>All Phase Construction USA is a dual-licensed Florida roofing contractor (CCC-1331464, CGC-1526236) based in Deerfield Beach and serving Broward and Palm Beach County. The team handles tile, metal, shingle, flat, and commercial roofing, has completed 2,500+ projects since 2005, holds 160+ five-star Google reviews. A live person answers every call, scheduling guaranteed within 24 hours.</AtomicAnswer>
             </div>
             <p className="text-xl text-gray-400 max-w-3xl mx-auto mb-4">
               HVHZ – South Florida Guide
             </p>
             <p className="text-gray-300 max-w-4xl mx-auto leading-relaxed">
-              If you own a home or building in Miami-Dade, Broward, or Palm Beach County, your roof faces challenges that most of the country never has to consider. This practical FAQ page addresses the roofing questions that matter most to property owners living in Florida's High Velocity Hurricane Zone—a designation that fundamentally changes how roofs must be designed, installed, and maintained.
+              If you own a home or building in Broward or Palm Beach County, your roof faces challenges that most of the country never has to consider. This practical FAQ page addresses the roofing questions that matter most to property owners living in Florida's High Velocity Hurricane Zone—a designation that fundamentally changes how roofs must be designed, installed, and maintained.
             </p>
           </div>
 

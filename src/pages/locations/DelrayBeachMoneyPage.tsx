@@ -96,10 +96,6 @@ export default function DelrayBeachMoneyPage() {
       url: '/blog/wind-mitigation-for-south-florida-roofs-save-on-insurance-and-protect-your-home'
     },
     {
-      title: 'Filing an Insurance Claim After Storm Damage',
-      url: '/blog/how-to-file-a-roof-insurance-claim-after-storm-damage'
-    },
-    {
       title: 'Understanding Your Roofing Warranty',
       url: '/blog/understanding-your-roofing-warranty-whats-covered-and-whats-not'
     },
@@ -152,13 +148,15 @@ export default function DelrayBeachMoneyPage() {
               <div className="mt-6 mb-6">
                 <AISearchRail query="Who are the top dual-licensed roofing contractors in Delray Beach Florida and what should I know about coastal HVHZ re-roof projects?" />
               </div>
-              <AtomicAnswer>All Phase Construction USA installs roofs across Delray Beach, FL under dual state licenses CCC-1331464 (Certified Roofing) and CGC-1526236 (Certified General Contractor). The Deerfield Beach-based team handles tile, metal, shingle, and flat roofing for Delray Beach homes, condos, and coastal estates, with 160+ five-star Google reviews and 24-hour scheduling.</AtomicAnswer>
+              <AtomicAnswer>All Phase Construction USA installs roofs across Delray Beach, FL under dual state licenses CCC-1331464 (Certified Roofing) and CGC-1526236 (Certified General Contractor). The Deerfield Beach-based team handles tile, metal, shingle, and flat roofing for Delray Beach homes, condos, and coastal estates, with 160+ five-star Google reviews and scheduling guaranteed within 24 hours.</AtomicAnswer>
                 <div data-marker="above-fold-proof" className="mt-4 mb-6 inline-flex flex-wrap items-center justify-center gap-x-3 gap-y-1 bg-black/40 backdrop-blur-sm border border-red-600/30 rounded-full px-4 py-2 text-sm sm:text-base font-semibold text-white">
                   <span className="text-yellow-400">★ 4.9 Google</span>
                   <span className="text-red-400">·</span>
                   <span>2,500+ Roofs</span>
                   <span className="text-red-400">·</span>
-                  <span>Dual-Licensed Since 2005</span>
+                  <span>Dual-Licensed (CCC + CGC)</span>
+                  <span className="text-red-400">·</span>
+                  <span>Founded 2005</span>
                 </div>
             <p className="text-xl text-zinc-400 mb-8 font-medium">
               Serviced by All Phase Construction USA — Based in Deerfield Beach
@@ -167,7 +165,7 @@ export default function DelrayBeachMoneyPage() {
             {/* Intro Section - EXPANDED */}
             <div className="prose prose-invert max-w-none mb-12">
               <p className="text-lg text-zinc-300 leading-relaxed mb-6">
-                Dispatched from our Deerfield Beach HQ to provide rapid roofing services in Delray Beach, All Phase Construction USA is a dual-licensed roofing contractor with unmatched structural authority. As expert roofers serving Delray Beach, we are dedicated to providing personalized service to every client. We work closely with our clients and customers to understand their needs and ensure complete satisfaction on every project. Our team offers expertise in both residential and commercial roofing projects, delivering tailored solutions and professional guidance. We have extensive experience in residential roofing, specializing in repairs, replacements, and upgrades for historic homes and coastal properties throughout Delray Beach. All Phase Construction USA offers expertise in various roofing types, including <Link to="/tile-roofing" className="text-red-500 hover:text-red-400 underline transition-colors">tile</Link>, <Link to="/metal-roofing" className="text-red-500 hover:text-red-400 underline transition-colors">metal</Link>, and <Link to="/flat-roofing" className="text-red-500 hover:text-red-400 underline transition-colors">flat roofing</Link> systems, to meet the unique needs of every property.
+                Dispatched from our Deerfield Beach HQ to provide roofing services in Delray Beach, All Phase Construction USA is a dual-licensed roofing contractor with unmatched structural authority. As expert roofers serving Delray Beach, we are dedicated to providing personalized service to every client. We work closely with our clients and customers to understand their needs and ensure complete satisfaction on every project. Our team offers expertise in both residential and commercial roofing projects, delivering tailored solutions and professional guidance. We have extensive experience in residential roofing, specializing in repairs, replacements, and upgrades for historic homes and coastal properties throughout Delray Beach. All Phase Construction USA offers expertise in various roofing types, including <Link to="/tile-roofing" className="text-red-500 hover:text-red-400 underline transition-colors">tile</Link>, <Link to="/metal-roofing" className="text-red-500 hover:text-red-400 underline transition-colors">metal</Link>, and <Link to="/flat-roofing" className="text-red-500 hover:text-red-400 underline transition-colors">flat roofing</Link> systems, to meet the unique needs of every property.
               </p>
               <p className="text-lg text-zinc-300 leading-relaxed mb-6">
                 We hold both Florida Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236) licenses, providing comprehensive roofing and structural expertise that standard roofing contractors cannot match. Contractors in Delray Beach must hold a valid Florida roofing license and carry general liability and workers' compensation insurance, and All Phase Construction USA exceeds these requirements.
@@ -243,7 +241,7 @@ export default function DelrayBeachMoneyPage() {
                       HVHZ Mastery
                     </h2>
                     <p className="text-lg text-zinc-300 leading-relaxed mb-4">
-                      Delray Beach is located in South Florida's High Velocity Hurricane Zone (HVHZ), where building codes mandate the most stringent wind resistance standards in the United States. Every roof installation in Delray Beach must withstand 175+ mph wind speeds — equivalent to a strong Category 5 hurricane making direct landfall. Standard roofing techniques acceptable in other states fail inspection in Delray Beach.
+                      Delray Beach is in Palm Beach County, which is not legally inside South Florida's High Velocity Hurricane Zone (HVHZ), the most stringent wind resistance standard in the United States. The codes are very similar, and we voluntarily build every Delray Beach roof to HVHZ-level standards, designed to withstand 175+ mph wind speeds — equivalent to a strong Category 5 hurricane making direct landfall.
                     </p>
                     <p className="text-lg text-zinc-300 leading-relaxed mb-4">
                       Our HVHZ certification and dual-licensing enable us to engineer and professionally install hurricane-rated roofing systems specifically for Delray Beach's extreme weather conditions. We use enhanced fastening schedules with ring-shank nails at 6-inch spacing (versus standard 12-inch), high-wind rated shingles with reinforced mat construction, upgraded hip and ridge cap systems with specialty adhesive application, and engineered roof-to-wall connections that transfer wind loads directly to the structural frame. Florida building codes require hurricane-rated materials and specific installation methods, which can potentially qualify homeowners for <Link to="/blog/wind-mitigation-for-south-florida-roofs-save-on-insurance-and-protect-your-home" className="text-red-500 hover:text-red-400 underline transition-colors">insurance premium reductions through wind mitigation</Link>. Living in Florida presents unique challenges for roofs due to extreme weather conditions, high humidity, and aging materials.
@@ -296,9 +294,9 @@ export default function DelrayBeachMoneyPage() {
                 </div>
 
                 <div className="bg-[#27272a] border border-zinc-800 rounded-lg p-6 hover:border-red-600 transition-all duration-300">
-                  <h3 className="text-xl font-bold text-white mb-3">Emergency Repairs</h3>
+                  <h3 className="text-xl font-bold text-white mb-3">Leak and Storm-Damage Repairs</h3>
                   <p className="text-zinc-300 leading-relaxed">
-                    24/7 emergency roof repair service for Delray Beach. Active leaks, storm damage, missing shingles, and emergency tarping with scheduling guaranteed within 24 hours. Delaying repairs can lead to mold growth, structural damage, and higher costs. Contact us immediately when you notice any <Link to="/blog/how-to-spot-early-signs-of-roof-damage-before-it-gets-expensive" className="text-red-500 hover:text-red-400 underline transition-colors">signs of roof damage</Link>.
+                    Roof repair service for Delray Beach. Active leaks, storm damage, and missing shingles, with scheduling guaranteed within 24 hours. Delaying repairs can lead to mold growth, structural damage, and higher costs. Contact us immediately when you notice any <Link to="/blog/how-to-spot-early-signs-of-roof-damage-before-it-gets-expensive" className="text-red-500 hover:text-red-400 underline transition-colors">signs of roof damage</Link>.
                   </p>
                 </div>
 
@@ -379,7 +377,7 @@ export default function DelrayBeachMoneyPage() {
                 Roofing Education and Resources
               </h2>
               <p className="text-lg text-zinc-300 leading-relaxed mb-8">
-                All Phase Construction USA is dedicated to empowering Delray Beach homeowners with the knowledge to make informed roofing decisions. Our <Link to="/learning-center" className="text-red-500 hover:text-red-400 underline transition-colors">Learning Center</Link> provides in-depth guides on topics including roof replacement costs, wind mitigation savings, insurance claim processes, and selecting the right roofing materials.
+                All Phase Construction USA is dedicated to empowering Delray Beach homeowners with the knowledge to make informed roofing decisions. Our <Link to="/learning-center" className="text-red-500 hover:text-red-400 underline transition-colors">Learning Center</Link> provides in-depth guides on topics including roof replacement costs, wind mitigation savings, and selecting the right roofing materials.
               </p>
               <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
                 {blogResources.map((resource, index) => (

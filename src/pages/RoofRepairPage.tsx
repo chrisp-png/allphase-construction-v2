@@ -43,7 +43,7 @@ export default function RoofRepairPage() {
     window.scrollTo(0, 0);
 
     const pageUrl = 'https://allphaseconstructionfl.com/roof-repair';
-      const pageDescription = 'Expert roof repair in South Florida — hurricane roof damage repair, leak diagnosis, emergency tarping, flashing failures & wind uplift. Dual-licensed. (754) 227-5605.';
+      const pageDescription = 'Expert roof repair in South Florida — hurricane roof damage repair, leak diagnosis, flashing failures & wind uplift. Dual-licensed. (754) 227-5605.';
 
     // Local Business Schema with AggregateRating
     const localBusinessSchema = generateLocalBusinessSchema(pageUrl);
@@ -100,7 +100,7 @@ export default function RoofRepairPage() {
     },
     {
       q: "Do you help with insurance claims for storm damage?",
-      a: "We provide complete documentation for every storm damage repair — pre-repair photos showing the damage, progress photos during the work, and final photos after completion. This gives you a thorough record to submit to your insurance company. The documentation is yours to use however you need."
+      a: "We don't handle insurance claims. Our inspection gives you a written report with photos of your roof's condition, and we photograph every storm damage repair before, during, and after the work. The documentation is yours to keep."
     },
     {
       q: "Will you give me an honest opinion if I need a new roof instead of repair?",
@@ -269,7 +269,7 @@ export default function RoofRepairPage() {
               All Phase Construction USA is a dual-licensed roofing contractor (CCC-1331464, CGC-1526236) providing expert roof repair in South Florida for storm damage, active leaks, wind uplift, and aging roofing systems across Broward and Palm Beach Counties. We don't just patch — we restore your entire roof system to its original intent.
             </p>
             <p className="text-lg text-zinc-300 mb-10 leading-relaxed">
-              From hurricane roof damage repair and emergency tarping to flashing failures and tile cracks, our team diagnoses the root cause and delivers permanent solutions — extending your roof's life, protecting your home, and keeping your insurance coverage intact. Call (754) 227-5605 for a free inspection.
+              From hurricane roof damage repair to flashing failures and tile cracks, our team diagnoses the root cause and delivers permanent solutions — extending your roof's life, protecting your home, and keeping your insurance coverage intact. Call (754) 227-5605 for a free inspection.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
@@ -341,7 +341,7 @@ export default function RoofRepairPage() {
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
             <div className="flex items-center gap-3">
               <Award className="w-8 h-8 text-red-600 flex-shrink-0" />
-              <span className="text-sm md:text-base text-zinc-300 font-medium">20+ Years Experience</span>
+              <span className="text-sm md:text-base text-zinc-300 font-medium">Founded 2005</span>
             </div>
             <div className="flex items-center gap-3">
               <BadgeCheck className="w-8 h-8 text-red-600 flex-shrink-0" />
@@ -723,12 +723,12 @@ export default function RoofRepairPage() {
             </div>
 
             <h2 className="text-4xl md:text-5xl font-bold mb-8">
-              Storm Damage? We Document Everything — So You're Covered
+              Storm Damage? We Document Everything
             </h2>
 
             <div className="space-y-6 text-lg text-zinc-300 leading-relaxed mb-10">
               <p>
-                After a hurricane or major storm, documentation is everything. When the adjuster arrives or your insurance company asks questions, you need proof — not just your word.
+                After a hurricane or major storm, documentation is everything. You need a clear record of your roof's condition — not just your word.
               </p>
               <p>
                 We document every job thoroughly, from start to finish. You'll have a complete record of your roof's condition before repairs, during the work, and after completion.
@@ -762,7 +762,7 @@ export default function RoofRepairPage() {
             </div>
 
             <p className="text-lg text-zinc-300 leading-relaxed mb-8">
-              This documentation is yours to keep and share with your insurance company however you see fit. When you have clear evidence of the damage and the quality of repairs, you're in a stronger position.
+              This documentation is yours to keep for your records.
             </p>
 
             <div className="pt-4">
@@ -859,10 +859,6 @@ export default function RoofRepairPage() {
                 <li className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" />
                   <span>Deck damage or structural issues</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <CheckCircle2 className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" />
-                  <span>Insurance claim covers full replacement</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-blue-600 flex-shrink-0 mt-0.5" />
@@ -1042,9 +1038,9 @@ export default function RoofRepairPage() {
             excerpt: "Parkland tree damage repair — structural assessment of decking and trusses before patching surface materials, with single-contract dual-license scope."
           },
           {
-            title: "Emergency Roof Tarp in Lighthouse Point",
+            title: "Roof Tarp in Lighthouse Point",
             url: "/emergency-roof-tarp-lighthouse-point",
-            excerpt: "24-hour emergency tarp response in Lighthouse Point for storm damage, active leaks, and post-hurricane scenarios."
+            excerpt: "Roof tarping in Lighthouse Point for storm damage, active leaks, and post-hurricane scenarios."
           },
           {
             title: "Storm Damage Repair or Replace in Davie",
@@ -1065,7 +1061,7 @@ export default function RoofRepairPage() {
           {
             title: "What to Do When Your Roof Leaks",
             url: "/blog/what-to-do-when-your-roof-leaks",
-            excerpt: "Immediate steps to take when you discover a roof leak, plus guidance on emergency repairs and long-term solutions."
+            excerpt: "Immediate steps to take when you discover a roof leak, plus guidance on temporary repairs and long-term solutions."
           },
           {
             title: "The Cost of Waiting: Why Delaying Roof Replacement Hurts Your Wallet",

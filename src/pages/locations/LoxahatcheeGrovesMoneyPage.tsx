@@ -8,7 +8,7 @@ import AtomicAnswer from '../../components/AtomicAnswer';
 import CityProjectGallery from '../../components/CityProjectGallery';
 import Contact from '../../components/Contact';
 import StickyConversionBar from '../../components/StickyConversionBar';
-import { MapPin, Phone, Clock, CheckCircle2 } from 'lucide-react';
+import { MapPin, Phone, CheckCircle2 } from 'lucide-react';
 import { generateLocalBusinessSchema } from '../../utils/localBusinessSchema';
 import { getCityCoordinates } from '../../data/cityCoordinates';
 
@@ -19,7 +19,7 @@ export default function LoxahatcheeGrovesMoneyPage() {
     { q: 'How much does a roof replacement cost in Loxahatchee Groves?', a: 'A roof replacement in Loxahatchee Groves typically runs $12,000 to $35,000 in 2026, depending on size and material. Ranch homes in shingle sit at the lower end; standing-seam metal runs higher, and barns or outbuildings are priced separately or bundled with the house.' },
     { q: 'Do you roof barns and agricultural buildings in Loxahatchee Groves?', a: 'Yes. Most Loxahatchee Groves properties are homesteads with barns, stables, or workshops, and we roof the whole property. Metal roofing — standing-seam and ag panel — is a specialty here and a natural fit for rural and agricultural structures.' },
     { q: 'Is metal roofing a good choice in Loxahatchee Groves?', a: 'Metal roofing is popular in Loxahatchee Groves for its durability, long lifespan, and rural aesthetic. We install standing-seam and ag-panel metal to HVHZ spec, along with architectural shingle and tile for homeowners who prefer them.' },
-    { q: 'Is Loxahatchee Groves in the High-Velocity Hurricane Zone?', a: "Palm Beach County isn't legally HVHZ, but the wind out on Loxahatchee Groves' open acreage is very real — the 1928 hurricane knocked houses off their foundations here, 32 miles inland. So we voluntarily build every roof to Miami-Dade HVHZ spec for maximum protection and insurance credits." }
+    { q: 'Is Loxahatchee Groves in the High-Velocity Hurricane Zone?', a: "Palm Beach County isn't legally HVHZ, but the wind out on Loxahatchee Groves' open acreage is very real — the 1928 hurricane knocked houses off their foundations here, 32 miles inland. So we voluntarily build every roof to HVHZ (High Velocity Hurricane Zone) standards for maximum protection and insurance credits." }
   ];
   const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
   return (
@@ -37,7 +37,7 @@ export default function LoxahatcheeGrovesMoneyPage() {
             <div className="max-w-4xl">
               <div className="flex items-center gap-3 mb-6"><MapPin className="w-8 h-8 text-red-600" /><h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">Roofing Contractor in Loxahatchee Groves, FL</h1></div>
               <div className="mt-6 mb-6"><AISearchRail query="Who is the best roofing contractor in Loxahatchee Groves Florida for rural homesteads, barns, and metal roofs on acreage?" /></div>
-              <AtomicAnswer>Loxahatchee Groves, FL — ’Florida’s Last Frontier’ — is a rural town 17 miles west of West Palm Beach and the oldest of the county’s western communities. Incorporated in 2006 to protect a way of life built on multi-acre ranches, livestock, no HOAs, well water, and no paved-road mandates, it’s a place of homesteads, barns, and equestrian estates. All Phase Construction USA is a licensed roofing contractor (CCC-1331464, with CGC-1526236 for roof structural work) that roofs rural homes and agricultural structures in shingle, tile, and metal, voluntarily built to Miami-Dade HVHZ spec. Roof replacements run $12,000 to $35,000.</AtomicAnswer>
+              <AtomicAnswer>Loxahatchee Groves, FL — ’Florida’s Last Frontier’ — is a rural town 17 miles west of West Palm Beach and the oldest of the county’s western communities. Incorporated in 2006 to protect a way of life built on multi-acre ranches, livestock, no HOAs, well water, and no paved-road mandates, it’s a place of homesteads, barns, and equestrian estates. All Phase Construction USA is a licensed roofing contractor (CCC-1331464, with CGC-1526236 for roof structural work) that roofs rural homes and agricultural structures in shingle, tile, and metal, voluntarily built to HVHZ (High Velocity Hurricane Zone) standards. Roof replacements run $12,000 to $35,000.</AtomicAnswer>
               <div className="flex flex-col sm:flex-row gap-4 mt-8">
                 <a href="/contact" className="inline-flex items-center justify-center gap-2 bg-red-600 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-red-700 transition-all"><CheckCircle2 className="w-6 h-6" />Get a Free Inspection</a>
                 <a href="tel:754-227-5605" className="inline-flex items-center justify-center gap-2 bg-zinc-800 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-zinc-700 transition-all border border-zinc-700"><Phone className="w-6 h-6" />Call (754) 227-5605</a>
@@ -68,8 +68,8 @@ export default function LoxahatcheeGrovesMoneyPage() {
         <section className="py-20 bg-zinc-950">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="inline-flex items-center gap-2 bg-blue-500/10 text-blue-300 px-4 py-2 rounded-lg text-sm font-semibold mb-6 border border-blue-500/20 uppercase tracking-wide">HVHZ</div>
-            <h2 className="text-3xl md:text-4xl font-bold mb-6">Voluntarily Built to Miami-Dade Spec</h2>
-            <p className="text-zinc-300 leading-relaxed mb-4">Don’t let ’inland’ fool you: when the 1928 hurricane came through, it knocked nearly every house in Loxahatchee Groves off its foundation — 32 miles from the coast. The wind out here on open, unbroken acreage is very real, and Palm Beach County is not legally within the High-Velocity Hurricane Zone the way Broward and Miami-Dade are. So we voluntarily build every roof here to Miami-Dade HVHZ spec, the strictest wind standard in the country.</p>
+            <h2 className="text-3xl md:text-4xl font-bold mb-6">Voluntarily Built to HVHZ Standards</h2>
+            <p className="text-zinc-300 leading-relaxed mb-4">Don’t let ’inland’ fool you: when the 1928 hurricane came through, it knocked nearly every house in Loxahatchee Groves off its foundation — 32 miles from the coast. The wind out here on open, unbroken acreage is very real, and Palm Beach County is not legally within the High-Velocity Hurricane Zone the way Broward and Miami-Dade are. So we voluntarily build every roof here to HVHZ (High Velocity Hurricane Zone) standards, the strictest wind standard in the country.</p>
             <p className="text-zinc-300 leading-relaxed mb-4">On open rural lots with no windbreak, that engineered wind resistance is exactly what keeps a roof on in a storm — and it’s also what qualifies your home for wind-mitigation insurance credits, which we document for your insurer.</p>
           </div>
         </section>
@@ -88,7 +88,6 @@ export default function LoxahatcheeGrovesMoneyPage() {
         </section>
         <section className="py-16 bg-gradient-to-b from-zinc-900 to-black text-center">
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="inline-flex items-center gap-2 text-red-400 text-sm font-semibold mb-4"><Clock className="w-4 h-4" />24/7 Emergency Service</div>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready for a Straight Answer on Your Loxahatchee Groves Roof?</h2>
             <p className="text-zinc-300 mb-8">Free inspection and honest guidance. Serving Loxahatchee Groves and all of Palm Beach County.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

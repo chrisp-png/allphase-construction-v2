@@ -9,7 +9,7 @@
 
 ## TL;DR
 
-**Roofs in South Florida last 20-40% shorter than the manufacturer's advertised lifespan** due to extreme UV exposure, hurricane stress, salt air corrosion, and constant humidity. Asphalt shingles last 15-20 years (vs 25-30 elsewhere), tile roofs 25-50 years (vs 50+ elsewhere), metal roofs 40-70 years (vs 50-70+ elsewhere), and flat/TPO roofs 15-25 years. The combination of 180mph HVHZ wind requirements, relentless sun, torrential rain, and salt air accelerates aging dramatically. Signs you need replacement include missing shingles, interior leaks, visible sagging, age over 15 years for shingles or 25 years for tile, granule loss in gutters, black algae or mold growth, and rising energy bills. Most insurance companies require roof inspections and won't renew policies on roofs over 15-20 years old. Regular inspections every 1-2 years catch problems early and extend roof life. Waiting too long to replace an aging roof can result in denied insurance claims, policy non-renewal, and expensive secondary damage to your home's interior.
+**Roofs in South Florida last 20-40% shorter than the manufacturer's advertised lifespan** due to extreme UV exposure, hurricane stress, salt air corrosion, and constant humidity. Asphalt shingles last 15-20 years (vs 25-30 elsewhere), tile roofs 25-50 years (vs 50+ elsewhere), metal roofs 40-70 years (vs 50-70+ elsewhere), and flat roofing (PVC and TPO) 15-25 years. The combination of 180mph HVHZ wind requirements, relentless sun, torrential rain, and salt air accelerates aging dramatically. Signs you need replacement include missing shingles, interior leaks, visible sagging, age over 15 years for shingles or 25 years for tile, granule loss in gutters, black algae or mold growth, and rising energy bills. Most insurance companies require roof inspections and won't renew policies on roofs over 15-20 years old. Regular inspections every 1-2 years catch problems early and extend roof life. Waiting too long to replace an aging roof can result in denied insurance claims, policy non-renewal, and expensive secondary damage to your home's interior.
 
 ---
 
@@ -354,7 +354,7 @@ They often argue:
 
 ## HVHZ Requirements When Replacing Your Roof
 
-**When you replace a roof in Broward or Palm Beach Counties, you must meet current HVHZ codes.**
+**When you replace a roof in Broward County, you must meet current HVHZ codes. Palm Beach County is not in the HVHZ, but its codes are very similar.**
 
 This means your new roof must:
 
@@ -404,7 +404,7 @@ This means your new roof must:
 
 **After every named storm:**
 
-- Documents storm damage for insurance claims
+- Documents storm damage with photos
 - Identifies hidden damage
 - Must be done within 1-2 years for coverage
 
@@ -707,10 +707,9 @@ Why not:
 
 1. **Free inspection** — Honest assessment of condition
 2. **Detailed estimate** — Materials, labor, permits, timeline
-3. **Insurance assistance** — Help with claims if storm-related
-4. **Professional installation** — Licensed crews, daily supervision
-5. **Final inspection** — Guaranteed to pass building department
-6. **Warranty support** — Labor and material warranties
+3. **Professional installation** — Licensed crews, daily supervision
+4. **Final inspection** — Guaranteed to pass building department
+5. **Warranty support** — Labor and material warranties
 
 **We don't do high-pressure sales.** If your roof has 5 years of life left, we'll tell you.
 
@@ -745,11 +744,11 @@ Key signs your Florida roof needs replacement include: age approaching maximum l
 
 ### Will insurance cover roof replacement in South Florida?
 
-Insurance will cover roof replacement in South Florida if damage is caused by a covered peril (hurricane, tornado, hail, fire) and the roof is within acceptable age limits. However, coverage is increasingly difficult for older roofs: most carriers won't renew policies on shingle roofs over 15 years old or tile roofs over 20-25 years old. If your roof is damaged in a storm but is at or near maximum lifespan, insurance companies often argue the damage is "age-related deterioration" rather than storm damage, resulting in denied or partial claims. To maximize insurance coverage, document your roof's condition with regular inspections, report storm damage within 1-2 years, and replace aging roofs proactively before they become uninsurable. For roofs under 10 years old with clear storm damage, insurance typically covers replacement minus your deductible.
+Insurance will cover roof replacement in South Florida if damage is caused by a covered peril (hurricane, tornado, hail, fire) and the roof is within acceptable age limits. However, coverage is increasingly difficult for older roofs: most carriers won't renew policies on shingle roofs over 15 years old or tile roofs over 20-25 years old. If your roof is damaged in a storm but is at or near maximum lifespan, insurance companies often argue the damage is "age-related deterioration" rather than storm damage, resulting in denied or partial claims. To protect your coverage, document your roof's condition with regular inspections, report storm damage within 1-2 years, and replace aging roofs proactively before they become uninsurable. For roofs under 10 years old with clear storm damage, insurance typically covers replacement minus your deductible.
 
 ### How much does it cost to replace a roof in Palm Beach County?
 
-Roof replacement costs in Palm Beach County range from $8,000-$35,000+ depending on material and home size. For a typical 2,000 square foot home: asphalt shingles cost $8,000-$15,000 (15-20 year lifespan), concrete tile costs $15,000-$25,000 (25-50 year lifespan), clay tile costs $20,000-$30,000+ (40-50 year lifespan), standing seam metal costs $18,000-$35,000 (40-70 year lifespan), and flat roof TPO/PVC costs $10,000-$20,000 (15-25 year lifespan). Palm Beach County is High Velocity Hurricane Zone (HVHZ), which adds 15-25% to costs due to enhanced fastening requirements, synthetic underlayment, engineering fees ($500-$1,500), and stricter permitting. Coastal properties within 5 miles of the ocean face additional requirements. Use our [Roof Cost Calculator](/roof-cost-calculator) for a personalized estimate based on your specific home and material preferences.
+Roof replacement costs in Palm Beach County range from $8,000-$35,000+ depending on material and home size. For a typical 2,000 square foot home: asphalt shingles cost $8,000-$15,000 (15-20 year lifespan), concrete tile costs $15,000-$25,000 (25-50 year lifespan), clay tile costs $20,000-$30,000+ (40-50 year lifespan), standing seam metal costs $18,000-$35,000 (40-70 year lifespan), and flat roof PVC/TPO costs $10,000-$20,000 (15-25 year lifespan). Broward County is in the High Velocity Hurricane Zone (HVHZ) and Palm Beach County's codes are very similar, which adds 15-25% to costs due to enhanced fastening requirements, synthetic underlayment, engineering fees ($500-$1,500), and stricter permitting. Coastal properties within 5 miles of the ocean face additional requirements. Use our [Roof Cost Calculator](/roof-cost-calculator) for a personalized estimate based on your specific home and material preferences.
 
 ---
 

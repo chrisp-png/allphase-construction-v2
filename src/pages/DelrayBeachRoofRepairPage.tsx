@@ -31,15 +31,15 @@ export default function DelrayBeachRoofRepairPage() {
       answer: "Many HOAs in Delray Beach's coastal communities and planned neighborhoods require architectural review or approval for visible repairs. We routinely prepare submittal-ready documentation with scope notes, photos, and material specifications to support the review process."
     },
     {
-      question: "Will getting a roof repair affect insurance coverage or a claim?",
-      answer: "Insurance coverage varies by policy terms. Inspection documentation can support carrier discussions by clearly separating observed storm-related damage from age-related wear patterns, though we do not provide insurance or legal advice."
+      question: "Do you help with insurance claims?",
+      answer: "We don't handle insurance claims, and coverage decisions are made by your insurer. Our inspection gives you a written report with photos of your roof's condition."
     },
     {
       question: "How much does roof repair cost in Delray Beach?",
       answer: "Typical repair costs range from $750 to $1,500 for asphalt shingles, $750 to $2,000 for tile roofing, and $750 to $2,500 for metal roofing. More extensive repairs involving underlayment replacement or structural deck work can exceed these ranges. Use our roof cost calculator for a preliminary estimate, and financing options are available for larger projects."
     },
     {
-      question: "How quickly can you respond to emergency roof repairs in Delray Beach?",
+      question: "How quickly can you schedule a roof repair in Delray Beach?",
       answer: "A live person answers every call, and we guarantee scheduling within 24 hours, dispatching from our Deerfield Beach headquarters. For active leaks or storm damage, call (754) 227-5605 immediately."
     },
     {
@@ -52,7 +52,7 @@ export default function DelrayBeachRoofRepairPage() {
     },
     {
       question: "What should I do if I find a roof leak during a storm?",
-      answer: "Place containers under active drips, move valuables away from affected areas, and call us at (754) 227-5605 for emergency tarping service. Do not attempt to access your roof during active weather. Document damage with photos for your insurance claim."
+      answer: "Place containers under active drips, move valuables away from affected areas, and call us at (754) 227-5605. Do not attempt to access your roof during active weather. Document damage with photos."
     },
     {
       question: "Can roof repairs help lower my insurance premiums?",
@@ -81,10 +81,6 @@ export default function DelrayBeachRoofRepairPage() {
     {
       title: 'Spotting Early Signs of Roof Damage',
       url: '/blog/how-to-spot-early-signs-of-roof-damage-before-it-gets-expensive'
-    },
-    {
-      title: 'Filing a Roof Insurance Claim',
-      url: '/blog/how-to-file-a-roof-insurance-claim-after-storm-damage'
     },
     {
       title: 'Understanding Your Roofing Warranty',
@@ -149,7 +145,7 @@ export default function DelrayBeachRoofRepairPage() {
                   All Phase Construction USA provides inspection-first roof repair services designed to identify root causes of leaks, tile displacement, or material failures before recommending corrective work. Every project begins with a diagnostic <Link to="/roof-inspection" className="text-red-600 hover:text-red-500 underline transition-colors">roof inspection</Link> to assess conditions under the Florida Building Code and determine whether targeted repair is appropriate for the observed issues and site exposure. Roof inspections are essential for property maintenance and are often required for insurance purposes, helping to ensure the roof's integrity and compliance with local standards.
                 </p>
                 <p>
-                  Homeowners insurance may cover some or all of the costs associated with roof repairs, depending on the nature of the damage. A thorough roof inspection can help in the <Link to="/blog/how-to-file-a-roof-insurance-claim-after-storm-damage" className="text-red-600 hover:text-red-500 underline transition-colors">insurance claims process</Link> by providing detailed documentation of damage. Regular roof inspections help maintain the integrity of the roof and prolong its lifespan.
+                  Homeowners insurance may cover some or all of the costs associated with roof repairs, depending on the nature of the damage. A thorough roof inspection provides detailed documentation of your roof's condition. Regular roof inspections help maintain the integrity of the roof and prolong its lifespan.
                 </p>
               </div>
 
@@ -343,7 +339,7 @@ export default function DelrayBeachRoofRepairPage() {
             </div>
 
             <p className="mt-8 text-zinc-300 leading-relaxed">
-              We maintain constant communication with our clients throughout the diagnostic and repair process, ensuring you are informed and comfortable at every stage. Our team takes detailed pictures of any damage and the overall condition of your roof, providing visual documentation for your records and to assist with insurance claims. Timely and professional roof repairs are essential for maintaining the safety and structural integrity of your home. Delaying repairs can lead to increased costs, further damage, and risks such as pest infestations or mold growth. Learn more about <Link to="/blog/how-to-spot-early-signs-of-roof-damage-before-it-gets-expensive" className="text-red-600 hover:text-red-500 underline transition-colors">how to spot early signs of roof damage</Link> before problems become expensive.
+              We maintain constant communication with our clients throughout the diagnostic and repair process, ensuring you are informed and comfortable at every stage. Our team takes detailed pictures of any damage and the overall condition of your roof, providing visual documentation for your records. Timely and professional roof repairs are essential for maintaining the safety and structural integrity of your home. Delaying repairs can lead to increased costs, further damage, and risks such as pest infestations or mold growth. Learn more about <Link to="/blog/how-to-spot-early-signs-of-roof-damage-before-it-gets-expensive" className="text-red-600 hover:text-red-500 underline transition-colors">how to spot early signs of roof damage</Link> before problems become expensive.
             </p>
 
             <p className="mt-6 text-zinc-400 italic">
@@ -438,12 +434,6 @@ export default function DelrayBeachRoofRepairPage() {
                     <span className="font-semibold">Roof accessibility:</span> Multi-story homes, steep pitches, and tile roofs requiring specialized equipment increase labor costs.
                   </div>
                 </li>
-                <li className="flex items-start gap-3">
-                  <CheckCircle2 className="w-5 h-5 text-red-600 flex-shrink-0 mt-1" />
-                  <div>
-                    <span className="font-semibold">Emergency vs. scheduled:</span> After-hours and storm-response repairs may carry premium pricing due to urgency and demand.
-                  </div>
-                </li>
               </ul>
             </div>
 
@@ -453,25 +443,19 @@ export default function DelrayBeachRoofRepairPage() {
           </div>
         </section>
 
-        {/* NEW: Emergency Roof Repair */}
+        {/* NEW: Leak and Storm-Damage Repairs */}
         <section className="py-20 bg-zinc-900">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl md:text-4xl font-bold mb-6">
-              Emergency Roof Repair in Delray Beach
+              Leak and Storm-Damage Repairs in Delray Beach
             </h2>
 
             <p className="text-lg text-zinc-300 mb-8 leading-relaxed">
-              When storm damage, active leaks, or sudden material failure compromises your roof, immediate response is critical. All Phase Construction USA provides 24/7 emergency roof repair service for Delray Beach properties, including:
+              When storm damage, active leaks, or sudden material failure compromises your roof, All Phase Construction USA provides leak and storm-damage repairs for Delray Beach properties, including:
             </p>
 
             <div className="bg-zinc-800 border border-zinc-700 rounded-lg p-8 mb-8">
               <ul className="space-y-4 text-zinc-300">
-                <li className="flex items-start gap-3">
-                  <AlertTriangle className="w-5 h-5 text-red-600 flex-shrink-0 mt-1" />
-                  <div>
-                    <span className="font-semibold">Emergency tarping</span> to prevent further water intrusion during active weather events
-                  </div>
-                </li>
                 <li className="flex items-start gap-3">
                   <AlertTriangle className="w-5 h-5 text-red-600 flex-shrink-0 mt-1" />
                   <div>
@@ -481,7 +465,7 @@ export default function DelrayBeachRoofRepairPage() {
                 <li className="flex items-start gap-3">
                   <AlertTriangle className="w-5 h-5 text-red-600 flex-shrink-0 mt-1" />
                   <div>
-                    <span className="font-semibold">Storm damage assessment</span> with photo documentation for insurance claims
+                    <span className="font-semibold">Storm damage assessment</span> with photo documentation of your roof's condition
                   </div>
                 </li>
                 <li className="flex items-start gap-3">
@@ -494,7 +478,7 @@ export default function DelrayBeachRoofRepairPage() {
             </div>
 
             <p className="text-lg text-zinc-300 leading-relaxed">
-              Delaying emergency repairs risks mold growth, electrical hazards, ceiling collapse, and exponentially higher restoration costs. If your roof is actively leaking or has sustained storm damage, call us immediately at <a href="tel:+17542275605" className="text-red-600 hover:text-red-500 font-semibold transition-colors">(754) 227-5605</a>.
+              Delaying repairs risks mold growth, electrical hazards, ceiling collapse, and exponentially higher restoration costs. If your roof is actively leaking or has sustained storm damage, call us immediately at <a href="tel:+17542275605" className="text-red-600 hover:text-red-500 font-semibold transition-colors">(754) 227-5605</a>.
             </p>
           </div>
         </section>
@@ -597,7 +581,7 @@ export default function DelrayBeachRoofRepairPage() {
               </p>
 
               <p>
-                For insurance-related inspections, we provide condition documentation that clearly separates observed storm-related impacts from wear indications, without making coverage determinations. This documentation can support discussions with carriers and adjusters, though we do not provide insurance or legal advice. Inspection reporting may include photos, moisture mapping, and material condition notes depending on policy requirements and adjuster requests. Learn more about the <Link to="/blog/how-to-file-a-roof-insurance-claim-after-storm-damage" className="text-red-600 hover:text-red-500 underline transition-colors">insurance claims process</Link>.
+                For insurance-related inspections, we provide condition documentation that clearly separates observed storm-related impacts from wear indications, without making coverage determinations. We don't handle insurance claims and do not provide insurance or legal advice. Inspection reporting may include photos, moisture mapping, and material condition notes.
               </p>
 
               <p>

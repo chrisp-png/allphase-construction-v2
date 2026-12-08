@@ -17,7 +17,7 @@ export default function StormDamageRepairOrReplaceDaviePage() {
   ];
   const faqs = [
     { q: 'Should I repair or replace my Davie roof after a storm?', a: 'If less than 25% of the roof is damaged, the deck is sound, and the roof is under 12 years old, a code-compliant repair is almost always the right call. If more than 25% is damaged, if the deck shows water intrusion, or if the existing roof is over 18 years old, full replacement is usually the right path — and Florida law-and-ordinance coverage typically pays for the upgrade.' },
-    { q: 'Will my Davie insurance pay for a full roof replacement after a partial storm loss?', a: 'In many cases yes, especially if the damaged shingles cannot be matched to the rest of the roof or if Florida statute Section 626.9744 (the matching statute) applies. The matching statute requires carriers to pay for matching adjacent surfaces when a partial repair would leave a visible mismatch — which is almost always the case on a 10-year-old roof. All Phase walks every Davie storm claim through the matching statute.' },
+    { q: 'Will my Davie insurance pay for a full roof replacement after a partial storm loss?', a: 'In many cases yes, especially if the damaged shingles cannot be matched to the rest of the roof or if Florida statute Section 626.9744 (the matching statute) applies. The matching statute requires carriers to pay for matching adjacent surfaces when a partial repair would leave a visible mismatch — which is almost always the case on a 10-year-old roof.' },
     { q: 'How long does a Davie storm damage repair take?', a: 'Most spot repairs are completed in 1 day once materials are on site. Full replacements run 2 to 4 days for shingle and 5 to 7 days for tile. The bottleneck is usually the insurance approval, not the work itself — typical claim-to-completion runs 3 to 8 weeks.' },
     { q: 'What is the Florida matching statute and how does it help my Davie claim?', a: 'Florida statute 626.9744 requires homeowners insurance carriers to repair or replace adjacent surfaces "with material of like kind and quality" when a covered loss damages part of a continuous surface. On a roof claim, that often means the carrier must pay to replace an entire slope — or even the entire roof — when the damaged shingles cannot be matched to the existing surface. It is one of the strongest pro-homeowner provisions in Florida insurance law.' },
   ];
@@ -67,7 +67,7 @@ export default function StormDamageRepairOrReplaceDaviePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Quick Answer</h2>
-            <p className="text-lg text-zinc-300">A code-compliant repair is the right call for a Davie storm claim if less than 25% of the roof is damaged, the deck is sound, the roof is under 12 years old, and the existing shingles can be matched. Replacement is the right call if any one of those conditions fails — especially the matching condition. Florida statute 626.9744 (the matching statute) and Florida law-and-ordinance coverage often combine to require the carrier to pay for a full replacement even when only one slope was damaged. Most homeowners do not know to ask for either provision.</p>
+            <p className="text-lg text-zinc-300">A code-compliant repair is the right call for a Davie storm claim if less than 25% of the roof is damaged, the deck is sound, the roof is under 12 years old, and the existing shingles can be matched. Replacement is the right call if any one of those conditions fails — especially the matching condition. Florida statute 626.9744 (the matching statute) and Florida law-and-ordinance coverage often combine to require the carrier to pay for a full replacement even when only one slope was damaged.</p>
           </section>
 
           <section className="mb-16">
@@ -96,7 +96,7 @@ export default function StormDamageRepairOrReplaceDaviePage() {
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">The Florida Matching Statute (626.9744)</h2>
-            <p className="text-lg text-zinc-300">Florida statute 626.9744 requires homeowners insurance carriers to repair or replace adjacent surfaces "with material of like kind and quality" when a covered loss damages part of a continuous surface. On a roof claim, that often means the carrier must pay to replace an entire slope — and frequently the entire roof — when the damaged shingles cannot be matched to the existing surface. Most 10-year-old asphalt shingles cannot be perfectly matched because the manufacturer has either discontinued the color, weathered the surrounding shingles to a different shade, or both. A licensed contractor who knows how to invoke the matching statute can convert a partial repair scope into a full replacement on most Davie claims.</p>
+            <p className="text-lg text-zinc-300">Florida statute 626.9744 requires homeowners insurance carriers to repair or replace adjacent surfaces "with material of like kind and quality" when a covered loss damages part of a continuous surface. On a roof claim, that often means the carrier must pay to replace an entire slope — and frequently the entire roof — when the damaged shingles cannot be matched to the existing surface. Most 10-year-old asphalt shingles cannot be perfectly matched because the manufacturer has either discontinued the color, weathered the surrounding shingles to a different shade, or both.</p>
           </section>
 
           <section className="mb-16">
@@ -115,8 +115,8 @@ export default function StormDamageRepairOrReplaceDaviePage() {
           </section>
 
           <section className="mb-16">
-            <h2 className="text-3xl font-bold text-white mb-6">Why Choose All Phase for a Davie Storm Claim</h2>
-            <p className="text-lg text-zinc-300">All Phase Construction USA has handled hundreds of storm damage claims across Davie, Cooper City, and the rest of central Broward County. Every inspection includes a free written scope, a date-stamped photo report, and a matching statute analysis if the damage is partial. For the broader picture of the Florida claim process, see our <Link to="/florida-roof-insurance-claims-guide" className="text-yellow-400 underline">Florida roof insurance claims guide</Link>.</p>
+            <h2 className="text-3xl font-bold text-white mb-6">Why Choose All Phase After a Davie Storm</h2>
+            <p className="text-lg text-zinc-300">All Phase Construction USA serves Davie, Cooper City, and the rest of central Broward County. Every inspection includes a free written scope and a date-stamped photo report. We don't handle insurance claims.</p>
           </section>
 
           <section className="mb-16">
@@ -133,7 +133,7 @@ export default function StormDamageRepairOrReplaceDaviePage() {
 
           <section className="bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-2xl p-8 lg:p-12 text-center">
             <h2 className="text-3xl font-bold mb-4">Free Davie Storm Damage Inspection</h2>
-            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">An All Phase project manager will inspect your roof, run the matching statute analysis, and tell you honestly whether you should repair or replace.</p>
+            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">An All Phase project manager will inspect your roof and tell you honestly whether you should repair or replace.</p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link to="/contact" className="inline-flex items-center px-8 py-4 bg-yellow-500 text-white font-bold rounded-lg hover:bg-yellow-500 transition-colors text-lg">Schedule Free Inspection</Link>
               <a href="tel:+17542275605" className="inline-flex items-center px-8 py-4 border-2 border-white text-white font-bold rounded-lg hover:bg-zinc-900/10 transition-colors text-lg">Call (754) 227-5605</a>
@@ -147,8 +147,8 @@ export default function StormDamageRepairOrReplaceDaviePage() {
         sectionIntro="Roof damage in Broward County takes many forms. These related repair guides cover the other common scenarios our crews handle."
         blogPosts={[
           { title: "Roof Leak Detection in Weston", url: "/roof-leak-detection-weston", excerpt: "How we trace the true source of a Weston roof leak — rarely directly above the stain inside — before water reaches the structure." },
-          { title: "Tree Damage Roof Repair in Parkland", url: "/tree-damage-roof-repair-parkland", excerpt: "After a tree or limb hits your Parkland roof, here is the emergency-to-permanent repair path and how to document it for insurance." },
-          { title: "Emergency Roof Tarp in Lighthouse Point", url: "/emergency-roof-tarp-lighthouse-point", excerpt: "Fast, code-correct emergency tarping in Lighthouse Point that stops interior damage and holds until permanent repairs are made." },
+          { title: "Tree Damage Roof Repair in Parkland", url: "/tree-damage-roof-repair-parkland", excerpt: "After a tree or limb hits your Parkland roof, here is the temporary-to-permanent repair path and what to document." },
+          { title: "Roof Tarp in Lighthouse Point", url: "/emergency-roof-tarp-lighthouse-point", excerpt: "Code-correct roof tarping in Lighthouse Point that stops interior damage and holds until permanent repairs are made." },
         ]}
       />
     </>

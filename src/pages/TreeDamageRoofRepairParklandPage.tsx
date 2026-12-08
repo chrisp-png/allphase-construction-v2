@@ -19,7 +19,7 @@ export default function TreeDamageRoofRepairParklandPage() {
   const faqs = [
     {
       q: 'What should I do first after a tree limb damages my Parkland roof?',
-      a: 'Document the damage with date-stamped photos from the ground and from inside the attic before you move anything. Get an emergency tarp on any active leak within the first 24 hours. Call a licensed roofing contractor for a full inspection — do not climb the roof yourself, and do not let a tree service cut up the limb on top of the roof because that often causes more damage than the original strike. All Phase dispatches free tree-damage inspections within 24 hours across all of Parkland.'
+      a: 'Document the damage with date-stamped photos from the ground and from inside the attic before you move anything. Get a temporary tarp on any active leak. Call a licensed roofing contractor for a full inspection — do not climb the roof yourself, and do not let a tree service cut up the limb on top of the roof because that often causes more damage than the original strike. All Phase provides free tree-damage inspections across Parkland. A live person answers every call, and we guarantee scheduling within 24 hours.'
     },
     {
       q: 'Will my Parkland homeowners insurance cover tree damage to my roof?',
@@ -27,11 +27,11 @@ export default function TreeDamageRoofRepairParklandPage() {
     },
     {
       q: 'How much does tree damage roof repair cost in Parkland?',
-      a: 'Light scrape damage from a glancing branch runs $800 to $2,500. A direct-strike limb with deck penetration but no structural damage runs $3,500 to $8,500. A heavy strike with truss or rafter damage almost always exceeds $12,000 and typically triggers a partial or full replacement under Florida law-and-ordinance coverage. All Phase provides a free written scope after every tree-damage inspection so the homeowner and the adjuster are working from the same numbers.'
+      a: 'Light scrape damage from a glancing branch runs $800 to $2,500. A direct-strike limb with deck penetration but no structural damage runs $3,500 to $8,500. A heavy strike with truss or rafter damage almost always exceeds $12,000 and typically triggers a partial or full replacement under Florida law-and-ordinance coverage. All Phase provides a free written scope after every tree-damage inspection.'
     },
     {
       q: 'Why is Parkland especially prone to tree damage on roofs?',
-      a: 'Parkland has some of the heaviest mature tree canopy of any city in Broward County. Neighborhoods like Heron Bay, Parkland Golf & Country Club, Cypress Cay, and the older sections off Riverside Drive all have full-grown oaks, banyans, and palms within falling distance of most homes. During tropical systems and even unnamed summer thunderstorms, limb strikes are one of the most common claims we see in the city.'
+      a: 'Parkland has some of the heaviest mature tree canopy of any city in Broward County. Neighborhoods like Heron Bay, Parkland Golf & Country Club, Cypress Cay, and the older sections off Riverside Drive all have full-grown oaks, banyans, and palms within falling distance of most homes. During tropical systems and even unnamed summer thunderstorms, limb strikes are one of the most common sources of roof damage we see in the city.'
     }
   ];
 
@@ -41,13 +41,13 @@ export default function TreeDamageRoofRepairParklandPage() {
     { '@type': 'ListItem', position: 2, name: 'Learning Center', item: 'https://allphaseconstructionfl.com/learning-center' },
     { '@type': 'ListItem', position: 3, name: 'Tree Damage Roof Repair in Parkland', item: 'https://allphaseconstructionfl.com/tree-damage-roof-repair-parkland' },
   ]};
-  const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: 'Tree Damage Roof Repair in Parkland, FL (2026)', description: 'How to handle tree-limb roof damage in Parkland, FL — the 7 damage patterns, insurance coverage, the repair-vs-replace decision, and the 24-hour documentation window.', author: { '@type': 'Organization', name: 'All Phase Construction USA', url: 'https://allphaseconstructionfl.com' }, publisher: { '@type': 'Organization', name: 'All Phase Construction USA', url: 'https://allphaseconstructionfl.com' }, datePublished: '2026-04-08', dateModified: '2026-04-08' };
+  const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: 'Tree Damage Roof Repair in Parkland, FL (2026)', description: 'How to handle tree-limb roof damage in Parkland, FL — the 7 damage patterns, insurance coverage, the repair-vs-replace decision, and what to document first.', author: { '@type': 'Organization', name: 'All Phase Construction USA', url: 'https://allphaseconstructionfl.com' }, publisher: { '@type': 'Organization', name: 'All Phase Construction USA', url: 'https://allphaseconstructionfl.com' }, datePublished: '2026-04-08', dateModified: '2026-04-08' };
 
   return (
     <>
       <SEO
         title="Tree Damage Roof Repair in Parkland, FL (2026)"
-        description="How to handle tree-limb roof damage in Parkland, FL — the 7 damage patterns, repair vs. replace, and the 24-hour documentation window that matters."
+        description="How to handle tree-limb roof damage in Parkland, FL — the 7 damage patterns, repair vs. replace, and what to document first."
         canonicalPath="/tree-damage-roof-repair-parkland"
       />
       <InlineSchema schemas={[faqSchema, breadcrumbSchema, articleSchema]} />
@@ -66,7 +66,7 @@ export default function TreeDamageRoofRepairParklandPage() {
               Tree Damage Roof Repair in <span className="text-yellow-400">Parkland</span>
             </h1>
             <p className="text-xl text-zinc-300 mb-4 leading-relaxed">
-              Parkland has some of the heaviest mature tree canopy in Broward County — which is exactly why limb-strike roof damage is one of the most common claims we handle in the city. Here is what to do in the first 24 hours, how insurance coverage actually works, and when repair becomes replacement.
+              Parkland has some of the heaviest mature tree canopy in Broward County — which is exactly why limb-strike roof damage is one of the most common problems we see in the city. Here is what to do first, how insurance coverage generally works, and when repair becomes replacement.
             </p>
 
             <div className="mt-6 mb-6">
@@ -81,7 +81,7 @@ export default function TreeDamageRoofRepairParklandPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Quick Answer</h2>
-            <p className="text-lg text-zinc-300">If a tree limb has damaged your Parkland roof, document the scene with date-stamped photos before anything is moved, get an emergency tarp on any active leak within 24 hours, and call a licensed roofing contractor for a full inspection. Do not climb the roof yourself, and do not let the tree service cut the limb up on the roof — that often causes more damage than the original strike. Florida homeowners insurance typically covers tree damage including removal of the portion on the roof. All Phase Construction USA provides free tree-damage inspections across Parkland within 24 hours.</p>
+            <p className="text-lg text-zinc-300">If a tree limb has damaged your Parkland roof, document the scene with date-stamped photos before anything is moved, get a temporary tarp on any active leak, and call a licensed roofing contractor for a full inspection. Do not climb the roof yourself, and do not let the tree service cut the limb up on the roof — that often causes more damage than the original strike. Florida homeowners insurance typically covers tree damage including removal of the portion on the roof. All Phase Construction USA provides free tree-damage inspections across Parkland. A live person answers every call, and we guarantee scheduling within 24 hours.</p>
           </section>
 
           <section className="mb-16">
@@ -93,12 +93,7 @@ export default function TreeDamageRoofRepairParklandPage() {
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Why Parkland's Tree Canopy Is the Root of the Problem</h2>
-            <p className="text-lg text-zinc-300">Parkland intentionally preserved heavy tree cover when the city was built out, and neighborhoods like Heron Bay, Parkland Golf & Country Club, Cypress Cay, and the older homes off Riverside Drive all have full-grown oaks, banyans, ficus, and mature palms within falling distance of the roof line. During tropical systems and even unnamed summer thunderstorms, limb strikes are one of the most common roof claims we see in the city. The mature canopy is one of Parkland's best features — and also the single biggest source of unexpected roof damage.</p>
-          </section>
-
-          <section className="mb-16">
-            <h2 className="text-3xl font-bold text-white mb-6">The First 24 Hours Matter Most</h2>
-            <p className="text-lg text-zinc-300">Florida insurance carriers scrutinize the gap between the tree-strike event and the first documented inspection. A clean photo timeline with dates inside the first 24 to 48 hours is the single strongest piece of evidence in a tree-damage claim. It locks in the chain of causation, prevents the carrier from arguing pre-existing damage, and gives the adjuster everything they need to write the estimate on the first visit. Parkland homeowners who wait two or three weeks to call a contractor commonly see their claims reduced or denied for "lack of causal evidence" — even when the limb is still sitting on the roof.</p>
+            <p className="text-lg text-zinc-300">Parkland intentionally preserved heavy tree cover when the city was built out, and neighborhoods like Heron Bay, Parkland Golf & Country Club, Cypress Cay, and the older homes off Riverside Drive all have full-grown oaks, banyans, ficus, and mature palms within falling distance of the roof line. During tropical systems and even unnamed summer thunderstorms, limb strikes are one of the most common sources of roof damage we see in the city. The mature canopy is one of Parkland's best features — and also the single biggest source of unexpected roof damage.</p>
           </section>
 
           <section className="mb-16">
@@ -107,13 +102,8 @@ export default function TreeDamageRoofRepairParklandPage() {
           </section>
 
           <section className="mb-16">
-            <h2 className="text-3xl font-bold text-white mb-6">Working With Your Insurance Adjuster</h2>
-            <p className="text-lg text-zinc-300">When the carrier sends an adjuster to your Parkland home after a tree strike, having a licensed roofing contractor on site changes the math significantly. The contractor walks the damage with the adjuster, points out every affected component, and answers technical questions about HVHZ scope, deck condition, and code-required upgrades. Florida law-and-ordinance coverage typically pays for bringing the repaired section up to current code — peel-and-stick underlayment, NOA-approved fasteners, and re-nail patterns. Most homeowners do not know to ask for that coverage, and the carrier will not volunteer it.</p>
-          </section>
-
-          <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Why Choose All Phase After a Parkland Tree Strike</h2>
-            <p className="text-lg text-zinc-300">All Phase Construction USA is dual-licensed in Florida (CCC-1331464 and CGC-1526236), which means we can handle both the roofing scope and any associated structural truss or deck repair under a single permit and a single point of contact. Our post-strike inspections are free, our photo reports are insurance-grade, and our project managers attend every adjuster meeting at no cost to the homeowner. For the broader picture of how we handle Florida roof claims, see our <Link to="/florida-roof-insurance-claims-guide" className="text-yellow-400 underline">Florida roof insurance claims guide</Link>.</p>
+            <p className="text-lg text-zinc-300">All Phase Construction USA is dual-licensed in Florida (CCC-1331464 and CGC-1526236), which means we can handle both the roofing scope and any associated structural truss or deck repair under a single permit and a single point of contact. Our post-strike inspections are free and include a date-stamped photo report; we don't handle insurance claims.</p>
           </section>
 
           <section className="mb-16">
@@ -130,7 +120,7 @@ export default function TreeDamageRoofRepairParklandPage() {
 
           <section className="bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-2xl p-8 lg:p-12 text-center">
             <h2 className="text-3xl font-bold mb-4">Free Parkland Tree Damage Inspection</h2>
-            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">An All Phase project manager will be on your roof within 24 hours with a date-stamped photo report ready for your adjuster.</p>
+            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">A live person answers every call, and we guarantee scheduling within 24 hours. You'll get a date-stamped photo report of your roof's condition.</p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link to="/contact" className="inline-flex items-center px-8 py-4 bg-yellow-500 text-white font-bold rounded-lg hover:bg-yellow-500 transition-colors text-lg">Schedule Free Inspection</Link>
               <a href="tel:+17542275605" className="inline-flex items-center px-8 py-4 border-2 border-white text-white font-bold rounded-lg hover:bg-zinc-900/10 transition-colors text-lg">Call (754) 227-5605</a>
@@ -144,7 +134,7 @@ export default function TreeDamageRoofRepairParklandPage() {
         sectionIntro="Roof damage in Broward County takes many forms. These related repair guides cover the other common scenarios our crews handle."
         blogPosts={[
           { title: "Roof Leak Detection in Weston", url: "/roof-leak-detection-weston", excerpt: "How we trace the true source of a Weston roof leak — rarely directly above the stain inside — before water reaches the structure." },
-          { title: "Emergency Roof Tarp in Lighthouse Point", url: "/emergency-roof-tarp-lighthouse-point", excerpt: "Fast, code-correct emergency tarping in Lighthouse Point that stops interior damage and holds until permanent repairs are made." },
+          { title: "Roof Tarp in Lighthouse Point", url: "/emergency-roof-tarp-lighthouse-point", excerpt: "Code-correct roof tarping in Lighthouse Point that stops interior damage and holds until permanent repairs are made." },
           { title: "Storm Damage: Repair or Replace in Davie?", url: "/storm-damage-repair-or-replace-davie", excerpt: "How to decide whether storm-damaged Davie roofing should be repaired or fully replaced — the 25% rule, insurance, and long-term cost." },
         ]}
       />

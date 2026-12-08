@@ -1,5 +1,5 @@
 <!-- Meta Title: Family-Owned Roofing Company in South Florida | All Phase Construction -->
-<!-- Meta Description: All Phase Construction is a family-owned roofing company since 2005. Dual licensed CCC-1331464 and CGC-1526236, serving Broward and Palm Beach Counties with 20+ years experience. -->
+<!-- Meta Description: All Phase Construction is a family-owned roofing company since 2005. Dual licensed CCC-1331464 and CGC-1526236, serving Broward and Palm Beach Counties. -->
 
 # Why We're Proud to Be a Family-Owned Roofing Company
 
@@ -13,7 +13,7 @@ Since 2005, All Phase Construction USA has been the trusted roofing partner for 
 
 When All Phase Construction was founded in 2005 in Deerfield Beach, Florida, our commitment was simple: deliver world-class roofing work with integrity, expertise, and personal accountability. That commitment hasn't wavered.
 
-Over nearly two decades, we've built something special. Not just a roofing company, but a trusted institution in the communities we serve. Every member of the All Phase team—from our licensed roofers to our project managers—shares a common purpose: ensuring that your roof is strong enough to protect what matters most.
+Since 2005, we've built something special. Not just a roofing company, but a trusted institution in the communities we serve. Every member of the All Phase team—from our licensed roofers to our project managers—shares a common purpose: ensuring that your roof is strong enough to protect what matters most.
 
 ## What Dual Licensing Means for You
 
@@ -32,15 +32,13 @@ This dual licensing isn't just paperwork. It means:
 
 Many single-licensed contractors can't oversee complex projects or coordinate multiple trades. Our dual licensing gives you access to a full-service construction company that specializes in roofing.
 
-## 20+ Years of South Florida Roofing Experience
+## South Florida Roofing Experience Since 2005
 
-Two decades in the South Florida roofing industry means we've weathered every challenge the climate throws at us. We've completed roof replacements in hurricane season. We've managed storm damage claims after major events. We've worked with every insurance company and adjuster in the region. We understand HVHZ (High Velocity Hurricane Zone) requirements like few contractors do.
+Since 2005 in the South Florida roofing industry, we've weathered every challenge the climate throws at us. We've completed roof replacements in hurricane season. We understand HVHZ (High Velocity Hurricane Zone) requirements like few contractors do.
 
 This experience translates into real advantages for you:
 
-**Hurricane-Resistant Design** - We understand South Florida's wind loads, pressure dynamics, and the specific fastening patterns required by Miami-Dade County standards. Your roof won't just meet code—it will exceed it.
-
-**Storm Damage Documentation** - After severe weather, we know exactly how to photograph, document, and present damage claims to insurance companies. We've worked with adjusters for two decades and know what evidence they need.
+**Hurricane-Resistant Design** - We understand South Florida's wind loads, pressure dynamics, and the specific fastening patterns required by HVHZ (High Velocity Hurricane Zone) standards. Your roof won't just meet code—it will exceed it.
 
 **Material Knowledge** - We've installed thousands of roofs using tile, metal, shingles, and flat roofing systems. We know which materials perform best in South Florida's humidity, salt air, and intense UV exposure. We're familiar with every major manufacturer's warranty requirements and limitations.
 
@@ -58,7 +56,7 @@ HVHZ certification means:
 - Insurance companies recognize our HVHZ-compliant work and may offer discounts
 - Your roof has the best chance of surviving the next major hurricane
 
-Whether your property is in Broward County or Palm Beach County, HVHZ standards apply to any significant roofing work. We're not just familiar with these requirements—we excel at them.
+In Broward County, HVHZ standards apply to any significant roofing work, and Palm Beach County's codes are very similar. We're not just familiar with these requirements—we excel at them.
 
 ## Serving Broward County and Palm Beach County
 
@@ -75,7 +73,7 @@ From Deerfield Beach (our home since 2005) to every community in Broward County 
 - Lake Worth, Palm Beach Gardens, Jupiter
 - West Palm Beach and surrounding areas
 
-We have crews, equipment, and established relationships throughout both counties. When we arrive at your property, we're not strangers—we're neighbors who've been protecting roofs in your community for nearly two decades.
+We have crews, equipment, and established relationships throughout both counties. When we arrive at your property, we're not strangers—we're neighbors who've been protecting roofs in your community since 2005.
 
 ## The Family in Family-Owned
 
@@ -101,7 +99,7 @@ The roofing industry includes massive national corporations, franchise operation
 
 **Warranty Confidence** - When All Phase provides a warranty, you know who to call. We'll be here in 5 years, 10 years, and beyond. Our family business doesn't disappear overnight.
 
-**Local Knowledge** - We understand Broward County and Palm Beach County building officials, insurance adjusters, weather patterns, and community needs intimately. This knowledge saves you time and money.
+**Local Knowledge** - We understand Broward County and Palm Beach County building officials, weather patterns, and community needs intimately. This knowledge saves you time and money.
 
 **Craftsmanship Pride** - When your roof is on your neighbor's house, we care about that reputation. Family businesses succeed or fail based on word-of-mouth. Your satisfaction drives our future.
 
@@ -113,11 +111,10 @@ Beyond our two primary licenses, All Phase Construction maintains:
 - **Continuing Education Compliance** - Current on Florida Building Code, wind mitigation, insurance requirements
 - **Insurance and Bonding** - Full coverage to protect your investment
 - **Manufacturer Certifications** - Approved installer status with major roofing manufacturers
-- **Storm Damage Experience** - Documented history of proper claim documentation and insurance coordination
 
 ## From Our Family to Your Home
 
-When you choose All Phase Construction, you're choosing a roofing company built on two decades of experience, owned by people who are invested in your satisfaction, and licensed to handle any roofing challenge South Florida's climate presents.
+When you choose All Phase Construction, you're choosing a roofing company founded in 2005, owned by people who are invested in your satisfaction, and licensed to handle any roofing challenge South Florida's climate presents.
 
 We'd be honored to earn your business. Whether you need a free roof inspection, a storm damage assessment, a complete roof replacement, or routine maintenance, contact us today for a consultation with someone who actually makes decisions about your project.
 
@@ -125,6 +122,5 @@ We'd be honored to earn your business. Whether you need a free roof inspection, 
 - Licensed Contractor: CCC-1331464, CGC-1526236
 - Serving Broward and Palm Beach Counties since 2005
 - Based in Deerfield Beach, Florida
-- 20+ years of South Florida roofing expertise
 
 Your roof deserves a family-owned company that takes the job personally.

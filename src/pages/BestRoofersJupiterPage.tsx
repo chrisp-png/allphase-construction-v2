@@ -40,7 +40,7 @@ export default function BestRoofersJupiterPage() {
               <Link to="/locations/jupiter" className="text-red-500 hover:text-red-400 underline">Jupiter roofing services</Link> protect homes from one of the most challenging climates in Florida — and the nation.
             </p>
             <p className="text-zinc-300 leading-relaxed mb-4">
-              Jupiter sits on the Atlantic coast in Palm Beach County's HVHZ zone with direct hurricane exposure. Every roof replacement here must meet strict Florida Building Code wind standards. Add constant salt-air exposure, luxury architectural requirements, and many historic preservation considerations — and roofing becomes highly specialized work.
+              Jupiter sits on the Atlantic coast in Palm Beach County's high-wind zone with direct hurricane exposure. Every roof replacement here must meet strict Florida Building Code wind standards. Add constant salt-air exposure, luxury architectural requirements, and many historic preservation considerations — and roofing becomes highly specialized work.
             </p>
             <p className="text-zinc-300 leading-relaxed mb-4">
               Storm season brings real risk — and real opportunity for fly-by-night contractors to take advantage of homeowners in a rush. Many Jupiter properties have HOA and architectural review boards, making contractor selection even more critical.
@@ -115,7 +115,7 @@ export default function BestRoofersJupiterPage() {
 
             <ol className="space-y-4 list-decimal list-inside text-zinc-300">
               <li className="leading-relaxed">
-                <strong className="text-white">All Phase Construction USA</strong> ⭐ 4.9 (160+ reviews) — Dual-licensed roofer (roof structural work in-house) with 20 years serving Palm Beach County. Specializes in wind mitigation upgrades that lower insurance premiums on luxury homes. <a href="https://maps.google.com/?cid=allphaseconstructionfl" target="_blank" rel="noopener noreferrer" className="text-red-500 hover:text-red-400 underline">Google</a> | <a href="https://www.bbb.org" target="_blank" rel="noopener noreferrer" className="text-red-500 hover:text-red-400 underline">BBB</a>
+                <strong className="text-white">All Phase Construction USA</strong> ⭐ 4.9 (160+ reviews) — Dual-licensed roofer (roof structural work in-house) serving Palm Beach County since 2005. Specializes in wind mitigation upgrades that lower insurance premiums on luxury homes. <a href="https://maps.google.com/?cid=allphaseconstructionfl" target="_blank" rel="noopener noreferrer" className="text-red-500 hover:text-red-400 underline">Google</a> | <a href="https://www.bbb.org" target="_blank" rel="noopener noreferrer" className="text-red-500 hover:text-red-400 underline">BBB</a>
               </li>
               <li className="leading-relaxed">
                 <strong className="text-white">Embick Enterprises</strong> ⭐ 4.7 — Northern Palm Beach County roofer with established reputation for residential and commercial work. Proven experience with complex roofing systems in Jupiter's upscale communities. <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" className="text-red-500 hover:text-red-400 underline">Google</a> | <a href="https://www.bbb.org" target="_blank" rel="noopener noreferrer" className="text-red-500 hover:text-red-400 underline">BBB</a>
@@ -151,7 +151,7 @@ export default function BestRoofersJupiterPage() {
                     <td className="px-4 py-4 text-zinc-300">⭐ 4.9</td>
                     <td className="px-4 py-4 text-zinc-300">(754) 227-5605</td>
                     <td className="px-4 py-4 text-zinc-300">Wind Mitigation Upgrades + Full Roof Systems</td>
-                    <td className="px-4 py-4 text-zinc-300">20 years (est. 2005)</td>
+                    <td className="px-4 py-4 text-zinc-300">Founded 2005</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-4 font-medium text-white">Embick Enterprises</td>
@@ -195,7 +195,7 @@ export default function BestRoofersJupiterPage() {
             </p>
 
             <p className="text-zinc-300 leading-relaxed mb-4">
-              Jupiter is HVHZ territory on the Atlantic coast. Direct ocean exposure means salt-air corrosion accelerates material degradation. Every roof must meet Florida Building Code Section 1504 wind resistance standards. Marine-grade materials become non-negotiable.
+              Jupiter is high-wind territory on the Atlantic coast. Direct ocean exposure means salt-air corrosion accelerates material degradation. Every roof must meet Florida Building Code Section 1504 wind resistance standards. Marine-grade materials become non-negotiable.
             </p>
 
             <p className="text-zinc-300 leading-relaxed mb-4">
@@ -329,7 +329,7 @@ export default function BestRoofersJupiterPage() {
             <h2 className="text-3xl font-bold text-white mb-4">#1 — All Phase Construction USA</h2>
 
             <div className="mb-6">
-              <p className="text-xl text-yellow-500 font-semibold mb-4">⭐ 4.9 out of 5 | 160+ Google Reviews | 21 Years in Business</p>
+              <p className="text-xl text-yellow-500 font-semibold mb-4">⭐ 4.9 out of 5 | 160+ Google Reviews | Founded 2005</p>
 
               <blockquote className="border-l-4 border-zinc-700 pl-4 mb-4 italic text-zinc-300">
                 "All Phase Construction transformed our roof project from stressful to seamless. Their professionalism with our HOA and their attention to wind mitigation details saved us thousands on insurance. Highly recommend for Jupiter's luxury homes."<br/>
@@ -348,7 +348,7 @@ export default function BestRoofersJupiterPage() {
             </div>
 
             <p className="text-zinc-300 leading-relaxed mb-4">
-              All Phase Construction USA is the #1 pick for Jupiter roofing. Dual-licensed as both a Roofing Contractor (CCC1334109) and General Contractor (CGC1531823), they bring 21 years of proven expertise serving Palm Beach County's most demanding properties. Their Jupiter clients include luxury single-family homes, waterfront properties, and golf course communities — all requiring specialist knowledge of coastal durability and architectural coordination.
+              All Phase Construction USA is the #1 pick for Jupiter roofing. Dual-licensed as both a Roofing Contractor (CCC-1331464) and General Contractor (CGC-1526236), they have served Palm Beach County's most demanding properties since 2005. Their Jupiter clients include luxury single-family homes, waterfront properties, and golf course communities — all requiring specialist knowledge of coastal durability and architectural coordination.
             </p>
 
             <p className="text-zinc-300 leading-relaxed mb-4">
@@ -357,17 +357,17 @@ export default function BestRoofersJupiterPage() {
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Certifications & Credentials:</h3>
             <p className="text-zinc-300 leading-relaxed mb-4">
-              OC Platinum | GAF Gold Star Contractor | IB Flat Roof Certified | Tile Roofing Institute (TRI) | MySafeFloridaHome Program | Florida State Certified RC License CCC1334109 | Florida State Certified GC License CGC1531823
+              OC Platinum | GAF Certified Contractor | IB Flat Roof Certified | Tile Roofing Institute (TRI) | MySafeFloridaHome Program | Florida State Certified RC License CCC-1331464 | Florida State Certified GC License CGC-1526236
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Services:</h3>
             <p className="text-zinc-300 leading-relaxed mb-4">
-              Full roof replacement and new construction, roof repair and maintenance, wind mitigation inspections and upgrades, commercial and residential systems, all material types (shingle, tile, metal, flat), insurance claim coordination, solar-ready roofing systems, gutters and exterior work.
+              Full roof replacement and new construction, roof repair and maintenance, wind mitigation inspections and upgrades, commercial and residential systems, all material types (shingle, tile, metal, flat), solar-ready roofing systems, gutters and exterior work.
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Standouts:</h3>
             <p className="text-zinc-300 leading-relaxed mb-6">
-              Dual-licensed GC + RC | Wind mitigation insurance premium savings | 20 years serving Palm Beach County | Multiple manufacturer certifications | Gulf Stream, Jupiter Island, Abacoa track record | HOA and architectural coordination expertise | Available emergency services
+              Dual-licensed GC + RC | Wind mitigation insurance premium savings | Serving Palm Beach County since 2005 | Multiple manufacturer certifications | Gulf Stream, Jupiter Island, Abacoa track record | HOA and architectural coordination expertise
             </p>
 
             <div className="flex flex-wrap gap-4 items-center text-zinc-300">
@@ -482,20 +482,8 @@ export default function BestRoofersJupiterPage() {
             <div className="mb-6">
               <p className="text-xl text-yellow-500 font-semibold mb-4">⭐ 4.7 out of 5 | Emergency & Storm Damage Specialist</p>
 
-              <blockquote className="border-l-4 border-zinc-700 pl-4 mb-4 italic text-zinc-300">
-                "After the storm hit, Code Red was responsive and professional. They documented everything for our insurance claim and guided us through the process without pressure. Quality work at competitive rates."<br/>
-                <span className="text-zinc-400 text-sm">— Storm Damage Customer Review</span>
-              </blockquote>
 
-              <blockquote className="border-l-4 border-zinc-700 pl-4 mb-4 italic text-zinc-300">
-                "We needed emergency service and they came through. Professional assessment, fast timeline, and excellent follow-through. They understand the urgency in South Florida storm season."<br/>
-                <span className="text-zinc-400 text-sm">— Jupiter Homeowner Review</span>
-              </blockquote>
 
-              <blockquote className="border-l-4 border-zinc-700 pl-4 mb-6 italic text-zinc-300">
-                "For emergency roofing needs, Code Red is exactly what you want — fast, professional, and they handle insurance coordination. Competitive pricing for the quality delivered."<br/>
-                <span className="text-zinc-400 text-sm">— Verified Customer Review</span>
-              </blockquote>
             </div>
 
             <p className="text-zinc-300 leading-relaxed mb-4">
@@ -570,7 +558,7 @@ export default function BestRoofersJupiterPage() {
             <h2 className="text-3xl font-bold text-white mb-6">How to Compare These Roofing Companies — A Checklist Built for Jupiter</h2>
 
             <p className="text-zinc-300 leading-relaxed mb-4">
-              Every roofer on this list is worth calling. The right one depends on your specific situation. Florida's HVHZ designation, mandatory permitting, coastal durability requirements, and insurance documentation needs make roofing a highly specialized buying decision in Jupiter.
+              Every roofer on this list is worth calling. The right one depends on your specific situation. Florida's high-wind code requirements, mandatory permitting, coastal durability requirements, and insurance documentation needs make roofing a highly specialized buying decision in Jupiter.
             </p>
 
             <h3 className="text-2xl font-bold text-white mb-4">Decision checklist:</h3>
@@ -610,10 +598,6 @@ export default function BestRoofersJupiterPage() {
               <li className="text-zinc-300 flex items-start">
                 <CheckCircle className="w-5 h-5 text-red-500 mr-2 mt-1 flex-shrink-0" />
                 <span>Review warranty terms: make sure both manufacturer and workmanship warranties are provided</span>
-              </li>
-              <li className="text-zinc-300 flex items-start">
-                <CheckCircle className="w-5 h-5 text-red-500 mr-2 mt-1 flex-shrink-0" />
-                <span>Ask about their process for insurance coordination if you have a storm claim</span>
               </li>
             </ul>
           </div>
@@ -658,11 +642,6 @@ export default function BestRoofersJupiterPage() {
                     <td className="px-4 py-4 text-zinc-300 font-medium">Warranty</td>
                     <td className="px-4 py-4 text-zinc-300">"What manufacturer warranty does this system carry? What is your workmanship warranty?"</td>
                     <td className="px-4 py-4 text-zinc-300">Two separate coverages — both matter</td>
-                  </tr>
-                  <tr>
-                    <td className="px-4 py-4 text-zinc-300 font-medium">Insurance Work</td>
-                    <td className="px-4 py-4 text-zinc-300">"Do you work with insurance adjusters? Can you document storm damage?"</td>
-                    <td className="px-4 py-4 text-zinc-300">Critical if filing a claim</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-4 text-zinc-300 font-medium">GC License</td>
@@ -839,7 +818,7 @@ export default function BestRoofersJupiterPage() {
             <h2 className="text-3xl font-bold text-white mb-6">Why Jupiter Roofing Is More Complex Than Most Florida Markets</h2>
 
             <p className="text-zinc-300 leading-relaxed mb-4">
-              Jupiter isn't a typical Florida roofing market. Yes, it has HVHZ requirements like everywhere else on the coast. But Jupiter adds layers of complexity that don't exist in many areas:
+              Jupiter isn't a typical Florida roofing market. Yes, it has strict wind-code requirements like everywhere else on the coast. But Jupiter adds layers of complexity that don't exist in many areas:
             </p>
 
             <h3 className="text-2xl font-bold text-white mb-4">1. Coastal Salt-Air Exposure</h3>
@@ -888,7 +867,7 @@ export default function BestRoofersJupiterPage() {
 
             <h3 className="text-xl font-bold text-white mb-3">For full replacement or major work:</h3>
             <p className="text-zinc-300 leading-relaxed mb-6">
-              All Phase Construction USA is the clear choice — their dual licensing, wind mitigation expertise, and 21-year track record address every complexity Jupiter presents. If you want a second estimate, Embick Enterprises or Diamond Quality Roofing are excellent secondary options.
+              All Phase Construction USA is the clear choice — their dual licensing, wind mitigation expertise, and track record since 2005 address every complexity Jupiter presents. If you want a second estimate, Embick Enterprises or Diamond Quality Roofing are excellent secondary options.
             </p>
 
             <h3 className="text-xl font-bold text-white mb-3">For emergency storm damage:</h3>

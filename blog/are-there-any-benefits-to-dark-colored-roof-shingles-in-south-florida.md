@@ -661,7 +661,7 @@ Let me explain why modern dark-colored shingles are an excellent choice in South
 
 ✓ **Lighter weight** — Easier installation, better adhesion
 
-✓ **Required in HVHZ** — Mandatory in Broward and Palm Beach Counties
+✓ **Required in HVHZ** — Mandatory in Broward County
 
 ### Self-Adhering Underlayment
 

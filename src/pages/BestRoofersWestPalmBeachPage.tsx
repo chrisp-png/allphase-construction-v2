@@ -9,7 +9,7 @@ export default function BestRoofersWestPalmBeachPage() {
     <>
       <Helmet>
         <title>5 Best Roofers in West Palm Beach, FL (2026 Reviewed)</title>
-        <meta name="description" content="Top 5 best-rated roofers in West Palm Beach, FL for 2026 — licensed, HVHZ-certified, and reviewed. See who made the list. Free quote." />
+        <meta name="description" content="Top 5 best-rated roofers in West Palm Beach, FL for 2026 — licensed, wind-code experienced, and reviewed. See who made the list. Free quote." />
       </Helmet>
 
       {/* Hero Section */}
@@ -32,7 +32,7 @@ export default function BestRoofersWestPalmBeachPage() {
             <div className="mt-6 mb-6">
               <AISearchRail query="Who are the best dual-licensed roofing contractors in West Palm Beach Florida and what should I look for when comparing them?" />
             </div>
-            <AtomicAnswer>The 5 best-rated roofers in West Palm Beach, FL in 2026 share four traits: an active Florida state license, HVHZ certification for Palm Beach County, a 4.5+ star Google review average, and at least 5 years in business. All Phase Construction USA leads the list as the only dual-licensed contractor (CCC-1331464 and CGC-1526236) with 160+ five-star reviews and 2,500+ South Florida roofs since 2005.</AtomicAnswer>
+            <AtomicAnswer>The 5 best-rated roofers in West Palm Beach, FL in 2026 share four traits: an active Florida state license, high-wind code experience for Palm Beach County, a 4.5+ star Google review average, and at least 5 years in business. All Phase Construction USA leads the list as the only dual-licensed contractor (CCC-1331464 and CGC-1526236) with 160+ five-star reviews and 2,500+ South Florida roofs since 2005.</AtomicAnswer>
             <p className="text-xl lg:text-2xl text-slate-300 mb-8">
               Finding a Roofer in West Palm Beach You Can Actually Trust
             </p>
@@ -69,7 +69,7 @@ export default function BestRoofersWestPalmBeachPage() {
               The problem isn't finding a roofer — it's knowing which ones are worth trusting with a $15,000 to $40,000 investment on a home that sits in one of the most demanding climate zones in North America.
             </p>
             <p className="text-lg text-slate-700 leading-relaxed">
-              West Palm Beach falls entirely within Palm Beach County's High Velocity Hurricane Zone. Every roofing contractor working here must be licensed under Florida's roofing contractor license category (CCC) or as a certified general contractor (CGC) with roofing experience. HVHZ compliance isn't optional — it's code, and it's enforced by Palm Beach County Building Division, which runs a rigorous permitting and inspection process.
+              West Palm Beach is in Palm Beach County, which is not in the High Velocity Hurricane Zone (HVHZ applies in Broward County only), but its wind-code requirements are very similar. Every roofing contractor working here must be licensed under Florida's roofing contractor license category (CCC) or as a certified general contractor (CGC) with roofing experience. Wind-code compliance isn't optional — it's code, and it's enforced by Palm Beach County Building Division, which runs a rigorous permitting and inspection process.
             </p>
             <p className="text-lg text-slate-700 leading-relaxed">
               We've put together this list to give West Palm Beach homeowners a starting point: five contractors we consider worth evaluating, ranked based on licensing, track record, and demonstrated capability in the specific demands of this market.
@@ -123,8 +123,8 @@ export default function BestRoofersWestPalmBeachPage() {
                 <div className="flex gap-4">
                   <Award className="h-6 w-6 text-red-600 flex-shrink-0 mt-1" />
                   <div>
-                    <h3 className="font-semibold text-slate-900 mb-2">HVHZ compliance capability</h3>
-                    <p>West Palm Beach's High Velocity Hurricane Zone designation requires specific product approvals, fastening schedules, and installation methods. Not every roofer who advertises in West Palm Beach is fully conversant with HVHZ requirements. We looked for contractors with demonstrated experience pulling permits in Palm Beach County and working with its building department.</p>
+                    <h3 className="font-semibold text-slate-900 mb-2">Wind-code compliance capability</h3>
+                    <p>Palm Beach County's high-wind building code requires specific product approvals, fastening schedules, and installation methods. Not every roofer who advertises in West Palm Beach is fully conversant with these wind-code requirements. We looked for contractors with demonstrated experience pulling permits in Palm Beach County and working with its building department.</p>
                   </div>
                 </div>
 
@@ -169,7 +169,7 @@ export default function BestRoofersWestPalmBeachPage() {
                     <td className="p-4"><a href="tel:7542275605" className="text-red-600 hover:text-red-700">(754) 227-5605</a></td>
                     <td className="p-4">CCC + CGC (dual)</td>
                     <td className="p-4">Tile, Metal, Shingle, Flat</td>
-                    <td className="p-4">20+</td>
+                    <td className="p-4">Since 2005</td>
                   </tr>
                   <tr>
                     <td className="p-4">Istueta Roofing</td>
@@ -227,7 +227,7 @@ export default function BestRoofersWestPalmBeachPage() {
                 The dual-license structure matters in West Palm Beach specifically. Roofing projects on older homes in historic districts like Grandview Heights, Old Northwood, or Flamingo Park often involve structural repairs — rotted decking, damaged rafters, deteriorated fascia — that require a general contractor license to address legally. Many roofing-only contractors encounter these issues mid-project and either perform work outside their license scope or ask the homeowner to hire a second contractor. All Phase handles both under one license.
               </p>
               <p>
-                Palm Beach County's building department requires HVHZ-compliant materials and installation methods. All Phase installs roofing systems with Florida Product Approval numbers applicable to Palm Beach County's wind speed requirements, and routinely works with the county's inspection scheduling process.
+                Palm Beach County's building department requires wind-rated materials and installation methods under the Florida Building Code. All Phase installs roofing systems with Florida Product Approval numbers applicable to Palm Beach County's wind speed requirements, and routinely works with the county's inspection scheduling process.
               </p>
               <p>
                 The company also has specific experience in the waterfront neighborhoods that make West Palm Beach's roofing environment uniquely challenging. Properties along the Intracoastal and near Palm Beach Island face accelerated salt-air corrosion on metal components — flashing, drip edge, fasteners — that requires attention to material specification that goes beyond what standard inland installation requires.
@@ -428,13 +428,13 @@ export default function BestRoofersWestPalmBeachPage() {
                 <strong>Tear-off and decking inspection:</strong> The existing roof system is removed and the decking is inspected. Damaged or rotted decking sections must be replaced before the new system is installed. Any contractor who refuses to discuss decking replacement until after the job is underway should be approached with caution.
               </p>
               <p>
-                <strong>Installation to code:</strong> The new system is installed to HVHZ standards — specific fastening patterns, underlayment requirements, flashing details, and ridge and hip finishing. In West Palm Beach, this means the installation must meet the Florida Building Code requirements for Palm Beach County's wind exposure category.
+                <strong>Installation to code:</strong> The new system is installed to the applicable wind-code standards — specific fastening patterns, underlayment requirements, flashing details, and ridge and hip finishing. In West Palm Beach, this means the installation must meet the Florida Building Code requirements for Palm Beach County's wind exposure category.
               </p>
               <p>
                 <strong>Inspection:</strong> Palm Beach County schedules a building department inspection of the completed work. The inspector verifies that the installation meets code. Final inspection approval closes the permit.
               </p>
               <p>
-                <strong>Wind mitigation report:</strong> After inspection approval, the contractor or a licensed inspector produces a wind mitigation report documenting the roof's construction features. This report can be submitted to your homeowner's insurance company for premium review — a properly installed HVHZ-compliant roof can produce meaningful insurance savings.
+                <strong>Wind mitigation report:</strong> After inspection approval, the contractor or a licensed inspector produces a wind mitigation report documenting the roof's construction features. This report can be submitted to your homeowner's insurance company for premium review — a properly installed wind-code-compliant roof can produce meaningful insurance savings.
               </p>
             </div>
           </section>
@@ -498,7 +498,7 @@ export default function BestRoofersWestPalmBeachPage() {
                 },
                 {
                   q: "What is HVHZ and why does it matter in West Palm Beach?",
-                  a: "HVHZ stands for High Velocity Hurricane Zone. West Palm Beach and all of Palm Beach County fall within this designation under the Florida Building Code. HVHZ requirements specify more stringent fastening schedules, approved product lists, and installation methods than the standard Florida Building Code."
+                  a: "HVHZ stands for High Velocity Hurricane Zone. Within our service area it applies in Broward County only; West Palm Beach and the rest of Palm Beach County are not in the HVHZ, though Palm Beach County's wind-code requirements are very similar. HVHZ requirements specify more stringent fastening schedules, approved product lists, and installation methods than the standard Florida Building Code."
                 },
                 {
                   q: "Can I use my homeowner's insurance to pay for a new roof in West Palm Beach?",

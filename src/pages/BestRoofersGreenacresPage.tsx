@@ -10,7 +10,7 @@ export default function BestRoofersGreenacresPage() {
     <div className="min-h-screen bg-zinc-950">
       <Helmet>
         <title>5 Best Roofers in Greenacres, FL (2026 Reviewed)</title>
-        <meta name="description" content="Top 5 best-rated roofers in Greenacres, FL for 2026 — licensed, HVHZ-certified, and reviewed. See who made the list. Free quote." />
+        <meta name="description" content="Top 5 best-rated roofers in Greenacres, FL for 2026 — licensed, wind-code experienced, and reviewed. See who made the list. Free quote." />
       </Helmet>
 
       {/* Hero Section */}
@@ -28,7 +28,7 @@ export default function BestRoofersGreenacresPage() {
             <div className="mt-6 mb-6">
               <AISearchRail query="Who are the best dual-licensed roofing contractors in Greenacres Florida and what should I look for when comparing them?" />
             </div>
-            <AtomicAnswer>The 5 best-rated roofers in Greenacres, FL in 2026 share four traits: an active Florida state license, HVHZ certification for Palm Beach County, a 4.5+ star Google review average, and at least 5 years in business. All Phase Construction USA leads the list as the only dual-licensed contractor (CCC-1331464 and CGC-1526236) with 160+ five-star reviews and 2,500+ South Florida roofs since 2005.</AtomicAnswer>
+            <AtomicAnswer>The 5 best-rated roofers in Greenacres, FL in 2026 share four traits: an active Florida state license, high-wind code experience for Palm Beach County, a 4.5+ star Google review average, and at least 5 years in business. All Phase Construction USA leads the list as the only dual-licensed contractor (CCC-1331464 and CGC-1526236) with 160+ five-star reviews and 2,500+ South Florida roofs since 2005.</AtomicAnswer>
             <p className="text-xl text-zinc-300 leading-relaxed">
               Finding a roofer in Greenacres you can actually trust. We reviewed dozens of contractors and five rose to the top through verifiable credentials, strong reviews, and proven track records.
             </p>
@@ -47,7 +47,7 @@ export default function BestRoofersGreenacresPage() {
               <Link to="/locations/greenacres" className="text-red-500 hover:text-red-400 underline">Greenacres roofing services</Link> protect homes from one of the most punishing climates in America.
             </p>
             <p className="text-zinc-300 leading-relaxed mb-4">
-              Located in Palm Beach County's HVHZ (inland) zone, every roof replacement here must meet strict Florida Building Code wind standards. Greenacres is home to working-class and middle-class families who deserve value-driven roofing solutions — not premium markups on the same materials.
+              Located in Palm Beach County's inland high-wind zone, every roof replacement here must meet strict Florida Building Code wind standards. Greenacres is home to working-class and middle-class families who deserve value-driven roofing solutions — not premium markups on the same materials.
             </p>
             <p className="text-zinc-300 leading-relaxed mb-4">
               Many Greenacres homes are from the 1970s–1990s, with a mix of shingle and flat tile roofs that need careful attention. Some communities have HOA governance, but the mandate is simplicity and affordability, not architectural flair.
@@ -125,7 +125,7 @@ export default function BestRoofersGreenacresPage() {
 
             <ol className="space-y-4 list-decimal list-inside text-zinc-300">
               <li className="leading-relaxed">
-                <strong className="text-white">All Phase Construction USA</strong> ⭐ 4.9 (160+ reviews) — Dual-licensed roofer (roof structural work in-house) with wind mitigation upgrades that lower your insurance premium. CCC-1331464 + CGC-1526236, 21 years. <a href="https://maps.google.com/?cid=allphaseconstructionfl" target="_blank" rel="noopener noreferrer" className="text-red-500 hover:text-red-400 underline">Google</a> | <a href="https://www.bbb.org" target="_blank" rel="noopener noreferrer" className="text-red-500 hover:text-red-400 underline">BBB</a>
+                <strong className="text-white">All Phase Construction USA</strong> ⭐ 4.9 (160+ reviews) — Dual-licensed roofer (roof structural work in-house) with wind mitigation upgrades that lower your insurance premium. CCC-1331464 + CGC-1526236. Founded 2005. <a href="https://maps.google.com/?cid=allphaseconstructionfl" target="_blank" rel="noopener noreferrer" className="text-red-500 hover:text-red-400 underline">Google</a> | <a href="https://www.bbb.org" target="_blank" rel="noopener noreferrer" className="text-red-500 hover:text-red-400 underline">BBB</a>
               </li>
               <li className="leading-relaxed">
                 <strong className="text-white">Superior Roofing of Florida</strong> ⭐ 4.7 — Established Palm Beach County roofer, quality focus, competitive pricing for budget-conscious homeowners. <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" className="text-red-500 hover:text-red-400 underline">Google</a> | <a href="https://www.bbb.org" target="_blank" rel="noopener noreferrer" className="text-red-500 hover:text-red-400 underline">BBB</a>
@@ -161,7 +161,7 @@ export default function BestRoofersGreenacresPage() {
                     <td className="px-4 py-4 text-zinc-300">⭐ 4.9</td>
                     <td className="px-4 py-4 text-zinc-300">(754) 227-5605</td>
                     <td className="px-4 py-4 text-zinc-300">Wind Mitigation Upgrades + Full Roof Systems</td>
-                    <td className="px-4 py-4 text-zinc-300">20 years (est. 2005)</td>
+                    <td className="px-4 py-4 text-zinc-300">Founded 2005</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-4 font-medium text-white">Superior Roofing of Florida</td>
@@ -205,7 +205,7 @@ export default function BestRoofersGreenacresPage() {
             </p>
 
             <p className="text-zinc-300 leading-relaxed mb-4">
-              This is HVHZ territory (inland zone). Every roof must meet Florida Building Code Section 1504 wind resistance standards.
+              This is high-wind territory (inland zone). Every roof must meet Florida Building Code Section 1504 wind resistance standards.
             </p>
 
             <p className="text-zinc-300 leading-relaxed mb-4">
@@ -342,8 +342,8 @@ export default function BestRoofersGreenacresPage() {
                     <td className="px-3 py-4 text-zinc-300">⭐ 4.9</td>
                     <td className="px-3 py-4 text-zinc-300">(754) 227-5605</td>
                     <td className="px-3 py-4 text-zinc-300">Full replacement, repair, wind mitigation, commercial</td>
-                    <td className="px-3 py-4 text-zinc-300">21</td>
-                    <td className="px-3 py-4 text-zinc-300">OC Platinum, GAF Gold, IB, TRI, MySafeFloridaHome</td>
+                    <td className="px-3 py-4 text-zinc-300">Since 2005</td>
+                    <td className="px-3 py-4 text-zinc-300">OC Platinum, GAF Certified, IB, TRI, MySafeFloridaHome</td>
                     <td className="px-3 py-4 text-zinc-300">Dual-licensed roofer (CCC + CGC); lowers insurance premiums</td>
                   </tr>
                   <tr>
@@ -417,17 +417,17 @@ export default function BestRoofersGreenacresPage() {
             </div>
 
             <p className="text-zinc-300 leading-relaxed mb-4">
-              All Phase Construction USA has protected South Florida homes since 2005. Founded as a compliance-first roofing and construction company, All Phase holds both a Florida Certified Roofing Contractor license (CCC-1331464) and a Florida Certified General Contractor license (CGC-1526236). That dual licensing is rare in the industry — and it matters more than most homeowners realize. While other roofers can only replace the surface, All Phase can assess and upgrade structural components, install wind mitigation reinforcements, and document everything for insurance discounts. They serve Greenacres and all of Palm Beach County with the same standards that earned them 4.9 ratings across 160+ verified reviews. This is not a company that shows up only when times are desperate — they've been building trust in this community for nearly two decades.
+              All Phase Construction USA has protected South Florida homes since 2005. Founded as a compliance-first roofing and construction company, All Phase holds both a Florida Certified Roofing Contractor license (CCC-1331464) and a Florida Certified General Contractor license (CGC-1526236). That dual licensing is rare in the industry — and it matters more than most homeowners realize. While other roofers can only replace the surface, All Phase can assess and upgrade structural components, install wind mitigation reinforcements, and document everything for insurance discounts. They serve Greenacres and all of Palm Beach County with the same standards that earned them 4.9 ratings across 160+ verified reviews. This is not a company that shows up only when times are desperate — they've been building trust in this community since 2005.
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Services Offered:</h3>
             <p className="text-zinc-300 leading-relaxed mb-4">
-              Roof replacement (<Link to="/shingle-roofing" className="text-red-500 hover:text-red-400 underline">shingle roofing</Link>, <Link to="/tile-roofing" className="text-red-500 hover:text-red-400 underline">tile roofing</Link>, <Link to="/metal-roofing" className="text-red-500 hover:text-red-400 underline">metal roofing</Link>, <Link to="/flat-roofing" className="text-red-500 hover:text-red-400 underline">flat roofing</Link>), full re-roofing services, roof decking inspection and repair, roof repair and emergency leak response, storm damage restoration, <Link to="/locations/greenacres" className="text-red-500 hover:text-red-400 underline">wind mitigation inspection</Link>s and documentation, structural upgrades using GC license, commercial roofing (TPO, EPDM, PVC), roof inspections, preventative maintenance programs, permit coordination and inspection management, certified MySafeFloridaHome inspections.
+              Roof replacement (<Link to="/shingle-roofing" className="text-red-500 hover:text-red-400 underline">shingle roofing</Link>, <Link to="/tile-roofing" className="text-red-500 hover:text-red-400 underline">tile roofing</Link>, <Link to="/metal-roofing" className="text-red-500 hover:text-red-400 underline">metal roofing</Link>, <Link to="/flat-roofing" className="text-red-500 hover:text-red-400 underline">flat roofing</Link>), full re-roofing services, roof decking inspection and repair, roof repair and leak repair, storm damage restoration, <Link to="/locations/greenacres" className="text-red-500 hover:text-red-400 underline">wind mitigation inspection</Link>s and documentation, structural upgrades using GC license, commercial roofing (TPO, EPDM, PVC), roof inspections, preventative maintenance programs, permit coordination and inspection management, certified MySafeFloridaHome inspections.
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Certifications:</h3>
             <p className="text-zinc-300 leading-relaxed mb-4">
-              Owens Corning Platinum Preferred Contractor, GAF Gold Certified, IB Roof Systems Certified, Tile Roofing Institute Certified, CertainTeed Certified, TAMKO Certified, Certified MySafeFloridaHome Contractor, Wind Loss Mitigator, Certified Energy Rater, Expert Witness for roof damage assessments, Directorii-backed $25,000 workmanship guarantee.
+              Owens Corning Platinum Preferred Contractor, GAF Certified Contractor, IB Roof Systems Certified, Tile Roofing Institute Certified, CertainTeed Certified, TAMKO Certified, Certified MySafeFloridaHome Contractor, Wind Loss Mitigator, Certified Energy Rater, Expert Witness for roof damage assessments, Directorii-backed $25,000 workmanship guarantee.
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Community Affiliations:</h3>
@@ -474,7 +474,7 @@ export default function BestRoofersGreenacresPage() {
             </div>
 
             <p className="text-zinc-300 leading-relaxed mb-4">
-              Superior Roofing of Florida specializes in delivering quality roofing solutions at competitive prices — exactly what Greenacres homeowners need. Established in Palm Beach County with 15+ years of experience, Superior Roofing has built a reputation for honest assessment and fair pricing without sacrificing quality. They understand that working families need value, not premium markups. Every roof meets Florida Building Code and HVHZ requirements; what you save is the inflated overhead passed through by national franchises.
+              Superior Roofing of Florida specializes in delivering quality roofing solutions at competitive prices — exactly what Greenacres homeowners need. Established in Palm Beach County with 15+ years of experience, Superior Roofing has built a reputation for honest assessment and fair pricing without sacrificing quality. They understand that working families need value, not premium markups. Every roof meets Florida Building Code requirements; what you save is the inflated overhead passed through by national franchises.
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Services:</h3>
@@ -663,7 +663,7 @@ export default function BestRoofersGreenacresPage() {
             <h2 className="text-3xl font-bold text-white mb-6">How to Compare These Roofing Companies — A Checklist Built for Greenacres</h2>
 
             <p className="text-zinc-300 leading-relaxed mb-4">
-              Every roofer on this list is worth calling. The right one depends on your specific situation. Florida's HVHZ designation, mandatory permitting, and insurance documentation requirements make this a more complex buying decision than most homeowners expect.
+              Every roofer on this list is worth calling. The right one depends on your specific situation. Florida's high-wind code requirements, mandatory permitting, and insurance documentation requirements make this a more complex buying decision than most homeowners expect.
             </p>
 
             <h3 className="text-2xl font-bold text-white mb-4">Decision checklist:</h3>
@@ -695,10 +695,6 @@ export default function BestRoofersGreenacresPage() {
               <li className="text-zinc-300 flex items-start">
                 <CheckCircle className="w-5 h-5 text-red-500 mr-2 mt-1 flex-shrink-0" />
                 <span>Review warranty terms: make sure both manufacturer and workmanship warranties are provided</span>
-              </li>
-              <li className="text-zinc-300 flex items-start">
-                <CheckCircle className="w-5 h-5 text-red-500 mr-2 mt-1 flex-shrink-0" />
-                <span>Ask about their process for insurance coordination if you have a storm claim</span>
               </li>
               <li className="text-zinc-300 flex items-start">
                 <CheckCircle className="w-5 h-5 text-red-500 mr-2 mt-1 flex-shrink-0" />
@@ -737,11 +733,6 @@ export default function BestRoofersGreenacresPage() {
                     <td className="px-4 py-4 text-zinc-300 font-medium">Warranty</td>
                     <td className="px-4 py-4 text-zinc-300">"What manufacturer warranty does this system carry? What is your workmanship warranty?"</td>
                     <td className="px-4 py-4 text-zinc-300">Two separate coverages — both matter</td>
-                  </tr>
-                  <tr>
-                    <td className="px-4 py-4 text-zinc-300 font-medium">Insurance Work</td>
-                    <td className="px-4 py-4 text-zinc-300">"Do you work with insurance adjusters? Can you document storm damage?"</td>
-                    <td className="px-4 py-4 text-zinc-300">Critical if filing a claim</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-4 text-zinc-300 font-medium">Pricing Transparency</td>
@@ -909,7 +900,7 @@ export default function BestRoofersGreenacresPage() {
             <h2 className="text-3xl font-bold text-white mb-6">Understanding Roofing Pricing in Greenacres — Cheap, Fair, and Overpriced</h2>
 
             <p className="text-zinc-300 leading-relaxed mb-4">
-              The low-bid roofer in Greenacres is often using the cheapest materials available. In an HVHZ zone, a roof installed below spec is not just a warranty issue — it's a code violation that can affect your insurance coverage and resale value. Cheap quotes feel good on signing day. They get expensive when the first storm hits.
+              The low-bid roofer in Greenacres is often using the cheapest materials available. In a high-wind zone, a roof installed below spec is not just a warranty issue — it's a code violation that can affect your insurance coverage and resale value. Cheap quotes feel good on signing day. They get expensive when the first storm hits.
             </p>
 
             <p className="text-zinc-300 leading-relaxed mb-4">
@@ -1040,7 +1031,7 @@ export default function BestRoofersGreenacresPage() {
             <h2 className="text-3xl font-bold text-white mb-6">Roofing Costs in Greenacres — What Should You Expect to Pay?</h2>
 
             <p className="text-zinc-300 leading-relaxed mb-8">
-              Greenacres roofing costs run higher than national averages for good reason. HVHZ-compliant installation requires certified materials, licensed crews, and proper permitting — all of which add to the cost but are non-negotiable under Florida Building Code.
+              Greenacres roofing costs run higher than national averages for good reason. Wind-code-compliant installation requires certified materials, licensed crews, and proper permitting — all of which add to the cost but are non-negotiable under Florida Building Code.
             </p>
           </div>
 
@@ -1059,12 +1050,12 @@ export default function BestRoofersGreenacresPage() {
                   <tr>
                     <td className="px-4 py-4 text-zinc-300 font-medium">Asphalt Shingle (replacement)</td>
                     <td className="px-4 py-4 text-zinc-300">$8,500 – $20,000</td>
-                    <td className="px-4 py-4 text-zinc-300">HVHZ-rated shingles required in Palm Beach County</td>
+                    <td className="px-4 py-4 text-zinc-300">High-wind-rated shingles required in Palm Beach County</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-4 text-zinc-300 font-medium">Concrete/Clay Tile (replacement)</td>
                     <td className="px-4 py-4 text-zinc-300">$15,000 – $40,000+</td>
-                    <td className="px-4 py-4 text-zinc-300">Higher material cost; foam adhesion in HVHZ</td>
+                    <td className="px-4 py-4 text-zinc-300">Higher material cost; foam adhesion in high-wind zones</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-4 text-zinc-300 font-medium">Metal Roofing (standing seam/panel)</td>
@@ -1108,7 +1099,7 @@ export default function BestRoofersGreenacresPage() {
               <div>
                 <h3 className="text-xl font-bold text-white mb-3">How much does a new roof cost in Greenacres?</h3>
                 <p className="text-zinc-300 leading-relaxed">
-                  Most residential roof replacements in Greenacres range from $8,500 to $35,000+ depending on roof type, size, and materials. HVHZ compliance and Palm Beach County permitting add cost that is unavoidable and non-negotiable for code-compliant work.
+                  Most residential roof replacements in Greenacres range from $8,500 to $35,000+ depending on roof type, size, and materials. Wind-code compliance and Palm Beach County permitting add cost that is unavoidable and non-negotiable for code-compliant work.
                 </p>
               </div>
 
@@ -1122,7 +1113,7 @@ export default function BestRoofersGreenacresPage() {
               <div>
                 <h3 className="text-xl font-bold text-white mb-3">What is HVHZ and does it apply to Greenacres?</h3>
                 <p className="text-zinc-300 leading-relaxed">
-                  HVHZ stands for High Velocity Hurricane Zone. Greenacres is in Palm Beach County, designated HVHZ (inland zone). Every roofing material and installation method must meet Florida Building Code Section 1504 wind resistance requirements and carry a Notice of Acceptance (NOA).
+                  HVHZ stands for High Velocity Hurricane Zone. Within our service area it applies in Broward County only; Greenacres is in Palm Beach County, which is not in the HVHZ, though its wind-code requirements are very similar. Every roofing material and installation method must meet Florida Building Code Section 1504 wind resistance requirements and carry a Notice of Acceptance (NOA).
                 </p>
               </div>
 
@@ -1150,7 +1141,7 @@ export default function BestRoofersGreenacresPage() {
               <div>
                 <h3 className="text-xl font-bold text-white mb-3">Does homeowner's insurance cover roof damage in Florida?</h3>
                 <p className="text-zinc-300 leading-relaxed">
-                  It depends on the cause and your policy. Storm damage, wind damage, and sudden events are typically covered. Gradual wear, maintenance issues, and pre-existing damage are generally not. Strong documentation and a contractor familiar with the claims process can significantly improve outcomes.
+                  It depends on the cause and your policy. Storm damage, wind damage, and sudden events are typically covered. Gradual wear, maintenance issues, and pre-existing damage are generally not.
                 </p>
               </div>
 
@@ -1175,7 +1166,7 @@ export default function BestRoofersGreenacresPage() {
 
           <div className="text-left max-w-3xl mx-auto mb-8 text-zinc-100">
             <p className="mb-4 leading-relaxed">
-              Every company on this list has earned their place — verified licenses, strong reviews, and real local presence. The right choice comes down to your specific situation: roof type, storm damage claim status, budget constraints, and what level of service and documentation you need.
+              Every company on this list has earned their place — verified licenses, strong reviews, and real local presence. The right choice comes down to your specific situation: roof type, storm damage, budget constraints, and what level of service and documentation you need.
             </p>
 
             <p className="mb-4 leading-relaxed">

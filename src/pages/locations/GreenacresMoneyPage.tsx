@@ -8,7 +8,7 @@ import AtomicAnswer from '../../components/AtomicAnswer';
 import CityProjectGallery from '../../components/CityProjectGallery';
 import Contact from '../../components/Contact';
 import StickyConversionBar from '../../components/StickyConversionBar';
-import { MapPin, Phone, Clock, CheckCircle2 } from 'lucide-react';
+import { MapPin, Phone, CheckCircle2 } from 'lucide-react';
 import { generateLocalBusinessSchema } from '../../utils/localBusinessSchema';
 import { getCityCoordinates } from '../../data/cityCoordinates';
 
@@ -37,7 +37,7 @@ export default function GreenacresMoneyPage() {
             <div className="max-w-4xl">
               <div className="flex items-center gap-3 mb-6"><MapPin className="w-8 h-8 text-red-600" /><h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">Roofing Contractor in Greenacres, FL</h1></div>
               <div className="mt-6 mb-6"><AISearchRail query="Who is the best dual-licensed roofing contractor in Greenacres Florida and when should older homes be re-roofed?" /></div>
-              <AtomicAnswer>Greenacres, FL is a six-square-mile planned community in central Palm Beach County, incorporated in 1926 and home to roughly 44,000 residents across more than 17,000 single-family homes, villas, townhomes, and condos, a large share of which are now reaching original-roof end-of-life. All Phase Construction USA is a licensed roofing contractor (CCC-1331464, with CGC-1526236 for roof structural work) that builds every Greenacres roof to Miami-Dade HVHZ wind spec for insurance-discount eligibility. Roof replacements run $11,000 to $30,000.</AtomicAnswer>
+              <AtomicAnswer>Greenacres, FL is a six-square-mile planned community in central Palm Beach County, incorporated in 1926 and home to roughly 44,000 residents across more than 17,000 single-family homes, villas, townhomes, and condos, a large share of which are now reaching original-roof end-of-life. All Phase Construction USA is a licensed roofing contractor (CCC-1331464, with CGC-1526236 for roof structural work) that builds every Greenacres roof to HVHZ (High Velocity Hurricane Zone) wind standards for insurance-discount eligibility. Roof replacements run $11,000 to $30,000.</AtomicAnswer>
               <div className="flex flex-col sm:flex-row gap-4 mt-8">
                 <a href="/contact" className="inline-flex items-center justify-center gap-2 bg-red-600 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-red-700 transition-all"><CheckCircle2 className="w-6 h-6" />Get a Free Inspection</a>
                 <a href="tel:754-227-5605" className="inline-flex items-center justify-center gap-2 bg-zinc-800 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-zinc-700 transition-all border border-zinc-700"><Phone className="w-6 h-6" />Call (754) 227-5605</a>
@@ -61,7 +61,7 @@ export default function GreenacresMoneyPage() {
             <div className="inline-flex items-center gap-2 bg-red-600/10 text-red-400 px-4 py-2 rounded-lg text-sm font-semibold mb-6 border border-red-600/20 uppercase tracking-wide">The Housing Stock</div>
             <h2 className="text-3xl md:text-4xl font-bold mb-6">17,000-Plus Homes, and a Lot of Aging Roofs</h2>
             <p className="text-zinc-300 leading-relaxed mb-4">With more than 17,000 dwelling units — single-family homes, villas, townhomes, and condos — spread across neighborhoods like River Bridge, Pinewood Manor, Maplewood, Eagle Pointe, and Sherwood Forest near John Prince Park and the 1,700-acre Okeeheelee Park, Greenacres has one of the deepest concentrations of aging residential roofs in central Palm Beach County.</p>
-            <p className="text-zinc-300 leading-relaxed mb-4">Many of these homes are still on their original roof, well past service life. Greenacres is inland, so it doesn’t face coastal salt air — but it’s fully exposed to Palm Beach County hurricane winds, which is why we voluntarily install every Greenacres roof to Miami-Dade HVHZ spec, the strictest wind standard in Florida.</p>
+            <p className="text-zinc-300 leading-relaxed mb-4">Many of these homes are still on their original roof, well past service life. Greenacres is inland, so it doesn’t face coastal salt air — but it’s fully exposed to Palm Beach County hurricane winds, which is why we voluntarily install every Greenacres roof to HVHZ (High Velocity Hurricane Zone) standards, the strictest wind standard in Florida.</p>
           </div>
         </section>
 
@@ -88,7 +88,6 @@ export default function GreenacresMoneyPage() {
         </section>
         <section className="py-16 bg-gradient-to-b from-zinc-900 to-black text-center">
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="inline-flex items-center gap-2 text-red-400 text-sm font-semibold mb-4"><Clock className="w-4 h-4" />24/7 Emergency Service</div>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Ready for a Straight Answer on Your Greenacres Roof?</h2>
             <p className="text-zinc-300 mb-8">Free inspection and honest guidance. Serving Greenacres and all of Palm Beach County.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

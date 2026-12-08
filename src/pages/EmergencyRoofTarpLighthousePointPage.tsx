@@ -17,15 +17,11 @@ export default function EmergencyRoofTarpLighthousePointPage() {
   const faqs = [
     {
       q: 'How fast can you get an emergency roof tarp on my Lighthouse Point home?',
-      a: 'Our Deerfield Beach headquarters is about five minutes from Lighthouse Point, which means we can typically have a crew on site within one to two hours of your call during business hours, and under six hours after-hours during a storm event. During a declared hurricane or tropical system, we pre-stage crews and materials so tarping starts the moment it is safe to climb.'
+      a: 'Our Deerfield Beach headquarters is about five minutes from Lighthouse Point. A live person answers every call, and we guarantee scheduling within 24 hours.'
     },
     {
       q: 'How much does an emergency roof tarp cost in Lighthouse Point?',
-      a: 'A standard emergency tarp install on a Lighthouse Point home typically runs $400 to $1,200 depending on roof pitch, tarp size, and complexity. Very large tarps on high or complex roofs can run higher. The cost is almost always reimbursable under the homeowners insurance claim for the underlying damage, and All Phase provides a receipt formatted for submission to your carrier.'
-    },
-    {
-      q: 'Will my homeowners insurance reimburse an emergency tarp in Lighthouse Point?',
-      a: 'In almost every case yes. Florida homeowners policies include "reasonable emergency mitigation" as a covered expense because protecting the interior from further water damage is the homeowner\'s duty of care after a loss. The tarp cost is submitted with the rest of the damage claim and reimbursed once the carrier processes the file. Keep the receipt and document the install with photos.'
+      a: 'A standard emergency tarp install on a Lighthouse Point home typically runs $400 to $1,200 depending on roof pitch, tarp size, and complexity. Very large tarps on high or complex roofs can run higher.'
     },
     {
       q: 'How long will an emergency tarp last on my roof?',
@@ -39,12 +35,12 @@ export default function EmergencyRoofTarpLighthousePointPage() {
     { '@type': 'ListItem', position: 2, name: 'Learning Center', item: 'https://allphaseconstructionfl.com/learning-center' },
     { '@type': 'ListItem', position: 3, name: 'Emergency Roof Tarp in Lighthouse Point', item: 'https://allphaseconstructionfl.com/emergency-roof-tarp-lighthouse-point' },
   ]};
-  const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: 'Emergency Roof Tarp in Lighthouse Point (24-Hour Service)', description: 'Emergency roof tarp service in Lighthouse Point, FL — when to call, how fast we can be on site, what it costs, and how insurance reimbursement works on the underlying claim.', author: { '@type': 'Organization', name: 'All Phase Construction USA', url: 'https://allphaseconstructionfl.com' }, publisher: { '@type': 'Organization', name: 'All Phase Construction USA', url: 'https://allphaseconstructionfl.com' }, datePublished: '2026-04-08', dateModified: '2026-04-08' };
+  const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: 'Emergency Roof Tarp in Lighthouse Point', description: 'Roof tarp service in Lighthouse Point, FL — when to call, what it costs, and how a professional tarp install works.', author: { '@type': 'Organization', name: 'All Phase Construction USA', url: 'https://allphaseconstructionfl.com' }, publisher: { '@type': 'Organization', name: 'All Phase Construction USA', url: 'https://allphaseconstructionfl.com' }, datePublished: '2026-04-08', dateModified: '2026-04-08' };
 
   return (
     <>
       <SEO
-        title="Emergency Roof Tarp in Lighthouse Point (24-Hour Service)"
+        title="Emergency Roof Tarp in Lighthouse Point"
         description="Emergency roof tarp service in Lighthouse Point, FL — five minutes from our Deerfield Beach HQ."
         canonicalPath="/emergency-roof-tarp-lighthouse-point"
       />
@@ -64,13 +60,13 @@ export default function EmergencyRoofTarpLighthousePointPage() {
               Emergency Roof Tarp in <span className="text-yellow-400">Lighthouse Point</span>
             </h1>
             <p className="text-xl text-zinc-300 mb-4 leading-relaxed">
-              Five minutes from our Deerfield Beach HQ. When to call, what it costs, how fast we can be on site, and how insurance reimbursement works on the underlying damage claim.
+              Five minutes from our Deerfield Beach HQ. When to call, what it costs, and how a professional tarp install works.
             </p>
 
             <div className="mt-6 mb-6">
-              <AISearchRail query="How fast can I get an emergency roof tarp in Lighthouse Point Florida?" />
+              <AISearchRail query="How much does a roof tarp cost in Lighthouse Point Florida?" />
             </div>
-            <AtomicAnswer>All Phase Construction USA's Lighthouse Point emergency tarp service responds within 24 hours for active leaks, post-storm damage, or hurricane-related events. Typical cost $400-$1,200 depending on roof access and tarp area. Tarp is a temporary measure — permanent repair or replacement should follow within 30-60 days for HVHZ compliance.</AtomicAnswer>
+            <AtomicAnswer>All Phase Construction USA installs roof tarps in Lighthouse Point for active leaks, post-storm damage, or hurricane-related events. Typical cost $400-$1,200 depending on roof access and tarp area. Tarp is a temporary measure — permanent repair or replacement should follow within 30-60 days for HVHZ compliance.</AtomicAnswer>
           </div>
         </div>
       </div>
@@ -79,7 +75,7 @@ export default function EmergencyRoofTarpLighthousePointPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Quick Answer</h2>
-            <p className="text-lg text-zinc-300">If your Lighthouse Point roof has an active leak, exposed deck, or storm damage that cannot wait, call All Phase Construction USA and we will have a crew on site within one to two hours during business hours. Our headquarters is on Goolsby Blvd in Deerfield Beach — about five minutes from any point in Lighthouse Point — which makes us one of the fastest emergency response options in east Broward. A standard tarp install runs $400 to $1,200 and is almost always reimbursable under the homeowners insurance claim for the underlying damage.</p>
+            <p className="text-lg text-zinc-300">If your Lighthouse Point roof has an active leak, exposed deck, or storm damage that cannot wait, call All Phase Construction USA. A live person answers every call, and we guarantee scheduling within 24 hours. Our headquarters is on Goolsby Blvd in Deerfield Beach — about five minutes from any point in Lighthouse Point. A standard tarp install runs $400 to $1,200.</p>
           </section>
 
           <section className="mb-16">
@@ -90,23 +86,18 @@ export default function EmergencyRoofTarpLighthousePointPage() {
           </section>
 
           <section className="mb-16">
-            <h2 className="text-3xl font-bold text-white mb-6">Why Proximity Matters in Emergency Response</h2>
-            <p className="text-lg text-zinc-300">Most emergency roof tarp requests in Lighthouse Point happen during or immediately after a storm, which means the next rain band is often one to four hours away. A contractor coming from Miami, West Kendall, or even west Broward simply cannot get a tarp on your roof before the next round of water enters the house. Our Deerfield Beach location means we are literally five minutes up Federal Highway — and during hurricane events we pre-stage crews and materials at the shop so tarping begins the moment it is safe to climb.</p>
+            <h2 className="text-3xl font-bold text-white mb-6">Why Proximity Matters</h2>
+            <p className="text-lg text-zinc-300">Most emergency roof tarp requests in Lighthouse Point happen during or immediately after a storm, which means the next rain band is often one to four hours away. Our Deerfield Beach location means we are literally five minutes up Federal Highway.</p>
           </section>
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">How a Professional Tarp Install Actually Works</h2>
-            <p className="text-lg text-zinc-300">A real emergency tarp install is not a blue plastic sheet thrown over a hole and weighed down with bricks. Our crews use heavy-duty reinforced poly tarps, run the edges up and over the ridge on at least one side to shed water properly, and fasten the tarp to the deck with furring strips and ring-shank nails so it cannot lift in the next wind gust. We photograph every step for the insurance file and leave a typed receipt on site. A proper install from a licensed contractor typically holds for 30 to 60 days in South Florida conditions — long enough to get the permanent repair scope priced, permitted, and scheduled.</p>
-          </section>
-
-          <section className="mb-16">
-            <h2 className="text-3xl font-bold text-white mb-6">Insurance Reimbursement on the Tarp Cost</h2>
-            <p className="text-lg text-zinc-300">Florida homeowners policies include "reasonable emergency mitigation" as a covered expense because protecting the interior from further water damage is the homeowner\'s legal duty of care after a loss. The tarp cost gets submitted with the rest of the damage claim and is reimbursed once the carrier processes the file. Keep the receipt, photograph the install, and make sure the tarp is noted in the adjuster report — All Phase handles all of that as part of the service.</p>
+            <p className="text-lg text-zinc-300">A real emergency tarp install is not a blue plastic sheet thrown over a hole and weighed down with bricks. Our crews use heavy-duty reinforced poly tarps, run the edges up and over the ridge on at least one side to shed water properly, and fasten the tarp to the deck with furring strips and ring-shank nails so it cannot lift in the next wind gust. We photograph every step and leave a typed receipt on site. A proper install from a licensed contractor typically holds for 30 to 60 days in South Florida conditions — long enough to get the permanent repair scope priced, permitted, and scheduled.</p>
           </section>
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Why Choose All Phase for Lighthouse Point Emergency Service</h2>
-            <p className="text-lg text-zinc-300">All Phase Construction USA is dual-licensed in Florida (CCC-1331464 and CGC-1526236), headquartered five minutes from Lighthouse Point in Deerfield Beach, and on-call 24/7 during declared storm events. After the tarp is on, our project managers walk the full damage scope with your insurance adjuster at no cost to you. For the broader picture of how we handle Florida roof claims, see our <Link to="/florida-roof-insurance-claims-guide" className="text-yellow-400 underline">Florida roof insurance claims guide</Link>.</p>
+            <p className="text-lg text-zinc-300">All Phase Construction USA is dual-licensed in Florida (CCC-1331464 and CGC-1526236), headquartered five minutes from Lighthouse Point in Deerfield Beach. A live person answers every call, and we guarantee scheduling within 24 hours.</p>
           </section>
 
           <section className="mb-16">
@@ -123,9 +114,9 @@ export default function EmergencyRoofTarpLighthousePointPage() {
 
           <section className="bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-2xl p-8 lg:p-12 text-center">
             <h2 className="text-3xl font-bold mb-4">Lighthouse Point Emergency Tarp Service</h2>
-            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">Five minutes from our Deerfield Beach HQ. Call now and we will have a crew on your roof within one to two hours during business hours.</p>
+            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">Five minutes from our Deerfield Beach HQ. A live person answers every call, and we guarantee scheduling within 24 hours.</p>
             <div className="flex flex-wrap justify-center gap-4">
-              <Link to="/contact" className="inline-flex items-center px-8 py-4 bg-yellow-500 text-white font-bold rounded-lg hover:bg-yellow-500 transition-colors text-lg">Request Emergency Service</Link>
+              <Link to="/contact" className="inline-flex items-center px-8 py-4 bg-yellow-500 text-white font-bold rounded-lg hover:bg-yellow-500 transition-colors text-lg">Request Service</Link>
               <a href="tel:+17542275605" className="inline-flex items-center px-8 py-4 border-2 border-white text-white font-bold rounded-lg hover:bg-zinc-900/10 transition-colors text-lg">Call (754) 227-5605</a>
             </div>
             <p className="text-sm text-zinc-300 mt-4">Serving Lighthouse Point & All of East Broward County | Licensed & Insured | CCC-1331464 | CGC-1526236</p>
@@ -137,7 +128,7 @@ export default function EmergencyRoofTarpLighthousePointPage() {
         sectionIntro="Roof damage in Broward County takes many forms. These related repair guides cover the other common scenarios our crews handle."
         blogPosts={[
           { title: "Roof Leak Detection in Weston", url: "/roof-leak-detection-weston", excerpt: "How we trace the true source of a Weston roof leak — rarely directly above the stain inside — before water reaches the structure." },
-          { title: "Tree Damage Roof Repair in Parkland", url: "/tree-damage-roof-repair-parkland", excerpt: "After a tree or limb hits your Parkland roof, here is the emergency-to-permanent repair path and how to document it for insurance." },
+          { title: "Tree Damage Roof Repair in Parkland", url: "/tree-damage-roof-repair-parkland", excerpt: "After a tree or limb hits your Parkland roof, here is the temporary-to-permanent repair path and what to document." },
           { title: "Storm Damage: Repair or Replace in Davie?", url: "/storm-damage-repair-or-replace-davie", excerpt: "How to decide whether storm-damaged Davie roofing should be repaired or fully replaced — the 25% rule, insurance, and long-term cost." },
         ]}
       />

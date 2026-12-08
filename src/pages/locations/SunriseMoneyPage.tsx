@@ -38,7 +38,7 @@ export default function SunrisePage() {
     },
     {
       title: 'Roof Repair',
-      description: 'Emergency and scheduled repairs for leaks, storm damage, missing shingles, and debris impact damage. 24/7 response for active leaks and storm emergencies.'
+      description: 'Leak and storm-damage repairs, including missing shingles and debris impact damage.'
     },
     {
       title: 'Roof Inspections',
@@ -64,7 +64,7 @@ export default function SunrisePage() {
       description: 'Impact-resistant architectural shingles, algae-resistant, UV-stabilized, 130+ mph wind warranty.'
     },
     {
-      title: 'Flat/TPO Roofing',
+      title: 'Flat Roofing (PVC and TPO)',
       description: 'Single-ply membrane systems for commercial and residential flat sections, 80-90% solar reflectivity.'
     }
   ];
@@ -93,11 +93,6 @@ export default function SunrisePage() {
       name: 'Michael R.',
       location: 'Sunrise Homeowner',
       text: 'Graham and his team at All Phase Construction did an amazing job on our new shingle roof. Communication was excellent throughout the project, and they completed everything on time and on budget. Professional crew, clean worksite, and quality materials. Highly recommend!'
-    },
-    {
-      name: 'Jennifer L.',
-      location: 'Broward County',
-      text: 'We had emergency storm damage and All Phase responded within hours. They secured our roof with a proper tarp system and came back the following week to complete the permanent repairs. Fair pricing, honest service, and excellent workmanship.'
     },
     {
       name: 'David S.',
@@ -192,16 +187,18 @@ export default function SunrisePage() {
               <div className="mt-6 mb-6">
                 <AISearchRail query="Who are the top dual-licensed roofing contractors in Sunrise Florida and what should I know about HVHZ-compliant residential re-roofs?" />
               </div>
-              <AtomicAnswer>All Phase Construction USA serves Sunrise, FL under dual licenses CCC-1331464 (Certified Roofing) and CGC-1526236 (Certified General Contractor). The Deerfield Beach-based team installs tile, metal, shingle, and flat roofing for Sunrise homes, condos, and HOA communities, holding 160+ five-star Google reviews and offering 24-hour scheduling availability.</AtomicAnswer>
+              <AtomicAnswer>All Phase Construction USA serves Sunrise, FL under dual licenses CCC-1331464 (Certified Roofing) and CGC-1526236 (Certified General Contractor). The Deerfield Beach-based team installs tile, metal, shingle, and flat roofing for Sunrise homes, condos, and HOA communities, holding 160+ five-star Google reviews and offering scheduling guaranteed within 24 hours.</AtomicAnswer>
                 <div data-marker="above-fold-proof" className="mt-4 mb-6 inline-flex flex-wrap items-center justify-center gap-x-3 gap-y-1 bg-black/40 backdrop-blur-sm border border-red-600/30 rounded-full px-4 py-2 text-sm sm:text-base font-semibold text-white">
                   <span className="text-yellow-400">★ 4.9 Google</span>
                   <span className="text-red-400">·</span>
                   <span>2,500+ Roofs</span>
                   <span className="text-red-400">·</span>
-                  <span>Dual-Licensed Since 2005</span>
+                  <span>Dual-Licensed (CCC + CGC)</span>
+                  <span className="text-red-400">·</span>
+                  <span>Founded 2005</span>
                 </div>
             <p className="text-lg text-zinc-400 mb-8 leading-relaxed">
-              All Phase Construction USA has served Sunrise homeowners and businesses since 2005 — nearly two decades of roofing excellence delivered from our Deerfield Beach headquarters. As a dual-licensed Florida Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236), we bring capabilities to every Sunrise roofing project that standard roofing-only contractors cannot match. From the established communities near Sawgrass Mills to the canal-front homes of Sunrise Lakes and the family neighborhoods of Welleby, our team delivers comprehensive roofing solutions engineered for Broward County's demanding HVHZ requirements.
+              All Phase Construction USA has served Sunrise homeowners and businesses since 2005 from our Deerfield Beach headquarters. As a dual-licensed Florida Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236), we bring capabilities to every Sunrise roofing project that standard roofing-only contractors cannot match. From the established communities near Sawgrass Mills to the canal-front homes of Sunrise Lakes and the family neighborhoods of Welleby, our team delivers comprehensive roofing solutions engineered for Broward County's demanding HVHZ requirements.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
@@ -444,7 +441,7 @@ export default function SunrisePage() {
               <span className="text-zinc-400">•</span>
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-red-500" />
-                <span>Since 2005</span>
+                <span>Founded 2005</span>
               </div>
             </div>
           </div>

@@ -102,7 +102,7 @@ export default function AnnualRoofInspectionSunrisePage() {
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Why Choose All Phase for a Sunrise Inspection</h2>
-            <p className="text-lg text-zinc-300">All Phase Construction USA has been inspecting Sunrise roofs for years. Every inspection is free, includes time on the roof and in the attic, and produces a dated photo report formatted for your insurance file. For the broader picture of how we work, see our <Link to="/florida-roof-insurance-claims-guide" className="text-yellow-400 underline">Florida roof insurance claims guide</Link>.</p>
+            <p className="text-lg text-zinc-300">All Phase Construction USA has been inspecting Sunrise roofs for years. Every inspection is free, includes time on the roof and in the attic, and produces a dated photo report of your roof's condition.</p>
           </section>
 
           <section className="mb-16">

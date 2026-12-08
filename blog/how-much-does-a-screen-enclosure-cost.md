@@ -9,7 +9,7 @@
 
 ## TL;DR
 
-**Screen enclosures in South Florida cost $5,000 to $15,000+ depending on size, materials, and building code requirements.** Unlike other parts of Florida, Broward and Palm Beach Counties are High Velocity Hurricane Zones (HVHZ), which means your screen enclosure must withstand 180mph winds — not the standard 140mph. This requires engineered frames, enhanced fastening, and strict permitting. Aluminum frames are standard ($8–$15 per square foot installed), while steel frames cost more but offer superior strength ($12–$20+ per square foot). Pool enclosures require additional safety features. Rescreening existing frames runs $2–$4 per square foot, while full rebuilds start at $10,000 for a typical pool cage. Every screen enclosure project in South Florida requires permits and engineering — anyone offering to skip permits is setting you up for insurance problems and code violations.
+**Screen enclosures in South Florida cost $5,000 to $15,000+ depending on size, materials, and building code requirements.** Unlike other parts of Florida, Broward County is a High Velocity Hurricane Zone (HVHZ) — and Palm Beach County's codes are very similar — which means your screen enclosure must withstand 180mph winds — not the standard 140mph. This requires engineered frames, enhanced fastening, and strict permitting. Aluminum frames are standard ($8–$15 per square foot installed), while steel frames cost more but offer superior strength ($12–$20+ per square foot). Pool enclosures require additional safety features. Rescreening existing frames runs $2–$4 per square foot, while full rebuilds start at $10,000 for a typical pool cage. Every screen enclosure project in South Florida requires permits and engineering — anyone offering to skip permits is setting you up for insurance problems and code violations.
 
 ---
 
@@ -64,7 +64,7 @@ Here's why South Florida is different:
 
 ### 1. High Velocity Hurricane Zone (HVHZ) Requirements
 
-**Most of Broward and Palm Beach Counties are HVHZ.**
+**Broward County is HVHZ. Palm Beach County is not in the HVHZ, but its codes are very similar.**
 
 This means screen enclosures must be engineered to withstand:
 
@@ -738,7 +738,7 @@ A typical pool screen enclosure in Broward County costs $10,000–$20,000 for a 
 
 ### Do I need a permit for a screen enclosure in Palm Beach County?
 
-Yes, all screen enclosures in Palm Beach County require a building permit. Since most of Palm Beach County is designated HVHZ (High Velocity Hurricane Zone), you'll also need engineered drawings stamped by a Florida-licensed Professional Engineer. The permit process typically takes 2–4 weeks and costs $300–$800 depending on project size and municipality. Any contractor suggesting you skip permits is asking you to break the law and void your homeowner's insurance — this creates massive liability and can force removal of the structure.
+Yes, all screen enclosures in Palm Beach County require a building permit. Palm Beach County is not in the HVHZ (High Velocity Hurricane Zone), but its wind codes are very similar, and you'll also need engineered drawings stamped by a Florida-licensed Professional Engineer. The permit process typically takes 2–4 weeks and costs $300–$800 depending on project size and municipality. Any contractor suggesting you skip permits is asking you to break the law and void your homeowner's insurance — this creates massive liability and can force removal of the structure.
 
 ### How long do screen enclosures last in South Florida?
 
@@ -746,7 +746,7 @@ Aluminum frames in South Florida typically last 20–30+ years with proper maint
 
 ### What is the difference between HVHZ and non-HVHZ screen enclosures?
 
-HVHZ (High Velocity Hurricane Zone) screen enclosures must be engineered to withstand 180mph winds versus 140mph in non-HVHZ areas. This requires heavier gauge aluminum, enhanced fastening, reinforced post connections, engineered drawings stamped by a Florida PE, and stricter inspections. Most of Broward and Palm Beach Counties are HVHZ, which adds approximately 20–30% to project costs compared to Central or North Florida. The engineering requirement alone adds $500–$1,500, plus higher material costs for compliant extrusions and fasteners. Attempting to use non-HVHZ materials or methods in HVHZ areas is a code violation that won't pass inspection.
+HVHZ (High Velocity Hurricane Zone) screen enclosures must be engineered to withstand 180mph winds versus 140mph in non-HVHZ areas. This requires heavier gauge aluminum, enhanced fastening, reinforced post connections, engineered drawings stamped by a Florida PE, and stricter inspections. Broward County is HVHZ (and Palm Beach County's codes are very similar), which adds approximately 20–30% to project costs compared to Central or North Florida. The engineering requirement alone adds $500–$1,500, plus higher material costs for compliant extrusions and fasteners. Attempting to use non-HVHZ materials or methods in HVHZ areas is a code violation that won't pass inspection.
 
 ### Can I rescreen my existing pool cage or do I need full replacement?
 

@@ -125,7 +125,7 @@ export default function LpRoofReplacementPage() {
 
             <div className="bg-zinc-900 border border-zinc-700 rounded-xl p-6">
               <p className="text-white font-bold text-xl mb-1">Get Your Free Replacement Estimate</p>
-              <p className="text-zinc-400 text-sm mb-4">30 seconds. A real person answers every call, 24/7 &mdash; your inspection is scheduled within 24 hours.</p>
+              <p className="text-zinc-400 text-sm mb-4">30 seconds. A live person answers every call &mdash; scheduling guaranteed within 24 hours.</p>
               <form onSubmit={handleSubmit} method="POST" className="space-y-3">
                 <input type="text" name="_gotcha" tabIndex={-1} autoComplete="off" style={{ display: 'none' }} aria-hidden="true" />
                 <input type="hidden" name="_subject" value="REPLACEMENT LEAD — /lp/roof-replacement" />
@@ -216,7 +216,7 @@ export default function LpRoofReplacementPage() {
         <section className="py-14 px-4 bg-[#27272a]">
           <div className="max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold mb-4 text-center">What Homeowners Say</h2>
-            <p className="text-center text-zinc-300 text-lg">4.9 stars across 160+ Google reviews · A real person answers 24/7</p>
+            <p className="text-center text-zinc-300 text-lg">4.9 stars across 160+ Google reviews · A live person answers every call</p>
           </div>
         </section>
 

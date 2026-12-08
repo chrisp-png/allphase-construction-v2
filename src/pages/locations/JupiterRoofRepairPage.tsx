@@ -41,12 +41,12 @@ export default function JupiterRoofRepairPage() {
       answer: 'Damaged shingles and flashing failures from storms top the list. Salt air corrosion, UV degradation of sealants, and humidity-induced wood rot in attics are also prevalent. Our inspections address all of these Jupiter-specific concerns.'
     },
     {
-      question: 'How quickly can you respond to emergency roof leaks in Jupiter?',
-      answer: 'A live person answers every call, and we guarantee scheduling within 24 hours for Jupiter area emergencies. Every hour of water intrusion increases damage exponentially. Tarping services prevent interior damage that costs far more to repair.'
+      question: 'How quickly can you schedule a roof leak repair in Jupiter?',
+      answer: 'A live person answers every call, and we guarantee scheduling within 24 hours. Every hour of water intrusion increases damage exponentially.'
     },
     {
       question: 'Do you help with insurance claims for storm damage in Jupiter?',
-      answer: 'Absolutely. We document all damage thoroughly, provide detailed repair estimates, and work directly with adjusters when needed. Florida statutes require licensed contractor work for valid claims — our fully licensed status protects your coverage.'
+      answer: 'We don\'t handle insurance claims. Our inspection gives you a written report with photos of your roof\'s condition and a detailed repair estimate; coverage decisions are between you and your insurer.'
     },
     {
       question: 'What is the typical cost difference between roof repair and replacement in Jupiter?',
@@ -87,10 +87,10 @@ export default function JupiterRoofRepairPage() {
         <h2 className="text-3xl font-bold mb-8">Why Choose Our Jupiter Roof Repair Services?</h2>
         <ul className="space-y-4 text-gray-300">
           <li><span className="text-white font-semibold">Expert Storm Damage Restoration</span> — We return roofs to pre-damage condition using durable materials engineered for Florida's demanding climate, including impact-resistant shingles rated for 130 mph winds.</li>
-          <li><span className="text-white font-semibold">Local Jupiter Expertise</span> — Decades of experience understanding Florida Building Code requirements, salt air corrosion patterns, and the specific challenges facing coastal roofing systems in communities like Admiral's Cove, The Bear's Club, Ranch Colony, and Jonathan's Landing.</li>
+          <li><span className="text-white font-semibold">Local Jupiter Expertise</span> — Experience since 2005 understanding Florida Building Code requirements, salt air corrosion patterns, and the specific challenges facing coastal roofing systems in communities like Admiral's Cove, The Bear's Club, Ranch Colony, and Jonathan's Landing.</li>
           <li><span className="text-white font-semibold">Cost Effective Solutions</span> — Repairs typically cost $2,000 to $8,000 compared to $10,000 to $25,000 for complete replacement — saving you 60–80% while achieving the same protective result.</li>
-          <li><span className="text-white font-semibold">Emergency Leak Repair</span> — Scheduling guaranteed within 24 hours for Jupiter area homes, because water intrusion costs far more when ignored.</li>
-          <li><span className="text-white font-semibold">Fully Licensed and Insured</span> — Licenses CCC-1331464 and CGC-1526236. Serving Palm Beach County with all required certifications, protecting you from liability and ensuring insurance claim eligibility.</li>
+          <li><span className="text-white font-semibold">Leak and Storm-Damage Repairs</span> — Scheduling guaranteed within 24 hours for Jupiter area homes, because water intrusion costs far more when ignored.</li>
+          <li><span className="text-white font-semibold">Fully Licensed and Insured</span> — Licenses CCC-1331464 and CGC-1526236. Serving Palm Beach County with all required certifications, protecting you from liability.</li>
         </ul>
       </section>
 
@@ -109,7 +109,7 @@ export default function JupiterRoofRepairPage() {
         <div className="space-y-6">
           <div>
             <h3 className="text-xl font-semibold mb-2">Step 1: Free Comprehensive Roof Inspection</h3>
-            <p className="text-gray-300">Schedule your inspection and our team arrives within 24 hours. We inspect every inch of your roof — including flashing, soffit, and ventilation systems — to identify problems invisible from ground level. Free estimates with zero obligation.</p>
+            <p className="text-gray-300">A live person answers every call, and we guarantee scheduling within 24 hours. We inspect every inch of your roof — including flashing, soffit, and ventilation systems — to identify problems invisible from ground level. Free estimates with zero obligation.</p>
           </div>
           <div>
             <h3 className="text-xl font-semibold mb-2">Step 2: Detailed Repair Plan with Transparent Pricing</h3>
@@ -130,9 +130,9 @@ export default function JupiterRoofRepairPage() {
       <section className="px-6 py-12 max-w-5xl mx-auto">
         <h2 className="text-3xl font-bold mb-8">Our Jupiter Roof Repair Services</h2>
         <div className="space-y-4 text-gray-300">
-          <p><span className="text-white font-semibold">Emergency Leak Repair</span> — Immediate tarping and temporary fixes with permanent repairs scheduled within 48 hours. Prevents interior damage that costs far more when ignored.</p>
+          <p><span className="text-white font-semibold">Leak and Storm-Damage Repairs</span> — Permanent leak repairs that prevent interior damage that costs far more when ignored.</p>
           <p><span className="text-white font-semibold">Tile and Shingle Repair</span> — Precise matching for clay, barrel, cement tile, and asphalt shingle systems. Includes corrosion-resistant fasteners essential for salt air environments. Typical repairs $2,000–$5,000.</p>
-          <p><span className="text-white font-semibold">Storm Damage Restoration</span> — Complete assessment, insurance claim documentation, and professional restoration. We handle everything from missing shingles to compromised flashing.</p>
+          <p><span className="text-white font-semibold">Storm Damage Restoration</span> — Complete assessment, photo documentation of your roof's condition, and professional restoration. We handle everything from missing shingles to compromised flashing.</p>
           <p><span className="text-white font-semibold">Preventive Maintenance Plans</span> — Biannual inspections recommended for Jupiter homes due to salt air accelerating wear. Proactive maintenance cuts lifetime costs and prevents small leaks from becoming major repairs.</p>
           <p><span className="text-white font-semibold">Commercial Roofing Repair</span> — Serving Jupiter businesses with the same quality and responsiveness we bring to residential projects.</p>
         </div>
