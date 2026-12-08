@@ -88,7 +88,7 @@ export default function AssessmentModal({ isOpen, onClose }: AssessmentModalProp
               <div className="bg-amber-50 border-l-4 border-amber-500 p-3 rounded-r-lg flex items-start gap-2">
                 <Clock className="w-5 h-5 text-amber-600 flex-shrink-0 mt-0.5" />
                 <p className="text-sm text-gray-700">
-                  <span className="font-semibold">A real person answers 24/7.</span> Reach us during business hours and we book your inspection right then; after hours, we follow up within the first 60 minutes of the next business day.
+                  <span className="font-semibold">A live person answers every call, scheduling guaranteed within 24 hours.</span>
                 </p>
               </div>
             </div>

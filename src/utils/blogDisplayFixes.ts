@@ -28,9 +28,22 @@ const COMPARISON = /\bvs\b|versus|difference|compar|\bwhich\b|better/i;
 // goes through pvcFirst (title, content, excerpt, meta title/description).
 const FOUNDING = /(serving Broward and Palm Beach Count(?:y|ies) since )2006\b/g;
 
+// PR-282: /blog/certified-vs-licensed-roofer-florida (database text) lists
+// "GAF Master Elite® Contractor (Top 3% nationwide)" and "25+ years serving…"
+// among OUR credentials. Both are false: remove the Master Elite line and
+// state the real founding date. (General descriptions of what GAF Master Elite
+// is, elsewhere in that post, are not claims about us and stay.)
+const MASTER_ELITE_CREDENTIAL = /^[ \t]*[-*][ \t]*\*\*GAF Master Elite®? Contractor\*\*[ \t]*\(Top 3% nationwide\)[ \t]*\r?\n/gm;
+const TENURE_25 = /\*\*25\+ years\*\* serving Broward and Palm Beach Counties/g;
+
 export function pvcFirst(text: string | null | undefined): string {
   if (!text) return text || '';
-  let out = text.replace(FOUNDING, '$12005').replace(LIST, (_m, sep) => `PVC${sep}TPO`);
+  let out = text
+    .replace(MASTER_ELITE_CREDENTIAL, '')
+    .replace(TENURE_25, '**Founded December 2005**, serving Broward and Palm Beach Counties')
+    .replace(/\bFlat\/TPO\b/g, 'Flat roofing (PVC and TPO)') // PR-282: never "flat/TPO"
+    .replace(FOUNDING, '$12005')
+    .replace(LIST, (_m, sep) => `PVC${sep}TPO`);
   if (!/\bTPO( and | or | & | &amp; )PVC\b/.test(out)) return out;
   // Work sentence by sentence so comparison sentences keep their order.
   out = out.replace(/[^.!?\n]+[.!?]?/g, (sentence) =>

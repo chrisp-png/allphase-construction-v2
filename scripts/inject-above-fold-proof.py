@@ -9,7 +9,7 @@ STRIP = '''<div data-marker="above-fold-proof" className="mt-4 mb-6 inline-flex 
                   <span className="text-red-400">·</span>
                   <span>2,500+ Roofs</span>
                   <span className="text-red-400">·</span>
-                  <span>Dual-Licensed Since 2005</span>
+                  <span>Dual-Licensed (CCC + CGC)</span>
                 </div>'''
 
 files = sorted(glob.glob("src/pages/locations/*MoneyPage.tsx"))

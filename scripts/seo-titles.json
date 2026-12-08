@@ -42,7 +42,7 @@
     },
     "/blog": {
       "title": "Roofing Blog | Expert Tips from All Phase Construction USA",
-      "description": "Roofing tips, cost guides, and hurricane prep for South Florida homeowners. Written by a dual-licensed contractor with 20+ years experience.",
+      "description": "Roofing tips, cost guides, and hurricane prep for South Florida homeowners. Written by a dual-licensed contractor, founded 2005.",
       "canonical": "https://allphaseconstructionfl.com/blog"
     },
     "/roof-replacement": {
@@ -116,8 +116,8 @@
       "canonical": "https://allphaseconstructionfl.com/community"
     },
     "/roof-repair": {
-      "title": "Emergency Roof Repair South Florida | 24/7 Line",
-      "description": "Reach a live person 24/7 for emergency roof repair in Broward & Palm Beach County. We book your call and get a technician out fast.",
+      "title": "Roof Repair South Florida | Broward & Palm Beach",
+      "description": "Roof repair in Broward & Palm Beach County. A live person answers every call, scheduling guaranteed within 24 hours.",
       "canonical": "https://allphaseconstructionfl.com/roof-repair"
     },
     "/easy-payments": {
@@ -162,7 +162,7 @@
     },
     "/roof-inspection/deerfield-beach": {
       "title": "Free Deerfield Beach Roof Inspection — 21-Point Report",
-      "description": "Free roof inspection in Deerfield Beach, FL, scheduled within 24 hours. 21-point report with photos. Licensed roofer since 2005.",
+      "description": "Free roof inspection in Deerfield Beach, FL, scheduled within 24 hours. 21-point report with photos. Licensed roofer, founded 2005.",
       "canonical": "https://allphaseconstructionfl.com/roof-inspection/deerfield-beach"
     },
     "/roof-inspection/fort-lauderdale": {
@@ -217,12 +217,12 @@
     },
     "/roof-repair/deerfield-beach": {
       "title": "Deerfield Beach Roof Repair | All Phase USA",
-      "description": "Emergency roof repair in Deerfield Beach. HVHZ-compliant, inspection-first diagnostics, insurance coordination. Licensed contractor.",
+      "description": "Roof repair in Deerfield Beach. HVHZ-compliant, inspection-first diagnostics. Licensed contractor.",
       "canonical": "https://allphaseconstructionfl.com/roof-repair/deerfield-beach"
     },
     "/roof-repair/pompano-beach": {
       "title": "Pompano Beach Roof Repair | All Phase USA",
-      "description": "Emergency roof repair in Pompano Beach near Palm Aire and Harbor Village. HVHZ-compliant, insurance coordination.",
+      "description": "Roof repair in Pompano Beach near Palm Aire and Harbor Village. HVHZ-compliant, inspection-first diagnostics.",
       "canonical": "https://allphaseconstructionfl.com/roof-repair/pompano-beach"
     },
     "/locations/fort-lauderdale/best-roofers-fort-lauderdale": {
@@ -287,7 +287,7 @@
     },
     "/lp/roof-repair": {
       "title": "Roofer Near You | Leak Repair & Free Inspections | All Phase",
-      "description": "Local roofer for Broward & Palm Beach — roof leak repair and free inspections from a dual-licensed contractor. Real person answers 24/7.",
+      "description": "Local roofer for Broward & Palm Beach — roof leak repair and free inspections from a dual-licensed contractor. A live person answers every call.",
       "canonical": "https://allphaseconstructionfl.com/lp/roof-repair"
     },
     "/free-roof-estimate": {
@@ -382,7 +382,7 @@
     },
     "/roof-repair/jupiter": {
       "title": "Jupiter Roof Repair | All Phase USA",
-      "description": "Emergency roof repair in Jupiter, FL. Wind-code compliant, inspection-first diagnostics, insurance coordination. Licensed contractor.",
+      "description": "Roof repair in Jupiter, FL. Wind-code compliant, inspection-first diagnostics. Licensed contractor.",
       "canonical": "https://allphaseconstructionfl.com/roof-repair/jupiter"
     },
     "/roof-inspection/jupiter": {
@@ -391,8 +391,8 @@
       "canonical": "https://allphaseconstructionfl.com/roof-inspection/jupiter"
     },
     "/hurricane-help": {
-      "title": "Roof Emergency & Hurricane Help South Florida | All Phase",
-      "description": "South Florida roof emergency response + hurricane-season preparation. Scheduling within 24 hours from Deerfield Beach HQ. HVHZ-spec.",
+      "title": "Roof Storm & Hurricane Help South Florida | All Phase",
+      "description": "South Florida storm-damage roof help + hurricane-season preparation. Scheduling guaranteed within 24 hours from Deerfield Beach HQ.",
       "canonical": "https://allphaseconstructionfl.com/hurricane-help"
     },
     "/lp/roof-cost-calculator": {
@@ -407,8 +407,13 @@
     },
     "/lp/roofing-company": {
       "title": "Top-Rated Roofing Company — Broward & Palm Beach | All Phase",
-      "description": "Dual-licensed, GAF Certified Contractor in Deerfield Beach — 4.9 stars, 160+ reviews, 2,500+ roofs across Broward & Palm Beach since 2005. Answered 24/7.",
+      "description": "Dual-licensed, GAF Certified Contractor in Deerfield Beach — 4.9 stars, 160+ reviews, 2,500+ roofs across Broward & Palm Beach since 2005. A live person answers every call.",
       "canonical": "https://allphaseconstructionfl.com/lp/roofing-company"
+    },
+    "/accessibility": {
+      "title": "Accessibility | All Phase Construction USA",
+      "description": "Information about accessibility features on our website. We are committed to making our content accessible to all users.",
+      "canonical": "https://allphaseconstructionfl.com/accessibility"
     }
   },
   "cityNames": {

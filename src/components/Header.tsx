@@ -117,7 +117,7 @@ export default function Header() {
     { name: 'Pricing Guide', path: '/pricing-guide/' },
     { name: 'Financing Options', path: '/easy-payments/' },
     { name: 'City & County Guides', path: '/learning-center/#city-county-guides' },
-    { name: 'Insurance & Claims', path: '/learning-center/#insurance-claims' },
+    { name: 'Insurance & Wind Mitigation', path: '/learning-center/#insurance-wind-mitigation' },
     { name: 'Frequently Asked Questions', path: '/frequently-asked-questions/' },
     { name: 'All Articles', path: '/blog/' },
   ];
@@ -133,7 +133,7 @@ export default function Header() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between py-2 text-xs">
             <div className="flex items-center gap-4 md:gap-6">
-              <span className="text-gray-300 font-medium">Talk to a real person 24/7</span>
+              <span className="text-gray-300 font-medium">A live person answers every call, scheduling guaranteed within 24 hours.</span>
               <span className="hidden md:inline text-gray-400">
                 Licensed Roofing Contractor — CCC-1331464 | CGC-1526236
               </span>

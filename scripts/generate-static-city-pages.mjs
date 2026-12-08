@@ -108,8 +108,8 @@ function getSEOMetadata(urlPath, cityName = null) {
   if (cityName) {
     if (normalizedPath.includes('/roof-repair/')) {
       return {
-        title: `Roof Repair in ${cityName}, FL | Emergency Service Available`,
-        description: `Need roof repair in ${cityName}? Emergency leak repair, storm damage, and professional roofing services. Dual-licensed CCC/CGC contractor.`,
+        title: `Roof Repair in ${cityName}, FL | Free Inspection`,
+        description: `Need roof repair in ${cityName}? Leak repair, storm damage, and professional roofing services. Dual-licensed CCC/CGC contractor.`,
         canonical: `https://allphaseconstructionfl.com${normalizedPath}/`
       };
     }
@@ -158,17 +158,17 @@ function generateServiceHubContent(cityName, citySlug) {
 
     <h2>Our ${cityName} Roofing Services</h2>
 
-    <h3>Emergency Roof Repair</h3>
+    <h3>Roof Repair</h3>
     <p>
-      Storm damage? Leak in your ceiling? We provide 24/7 emergency roof repair services throughout ${cityName}. Our rapid-response team can be on-site quickly to assess damage, implement temporary repairs to prevent further water intrusion, and develop a comprehensive repair plan.
+      Storm damage? Leak in your ceiling? We repair leaks and storm damage throughout ${cityName}. A live person answers every call, scheduling guaranteed within 24 hours.
     </p>
     <p>
-      <a href="/roof-repair/${citySlug}/">Learn more about emergency roof repair in ${cityName} →</a>
+      <a href="/roof-repair/${citySlug}/">Learn more about roof repair in ${cityName} →</a>
     </p>
 
     <h3>Professional Roof Inspection</h3>
     <p>
-      Our comprehensive 21-point roof inspection service provides ${cityName} property owners with detailed documentation of their roof's condition. Whether you're buying a home, filing an insurance claim, or conducting routine maintenance, our certified inspectors deliver thorough assessments with photo documentation.
+      Our comprehensive 21-point roof inspection service provides ${cityName} property owners with detailed documentation of their roof's condition. Whether you're buying a home or conducting routine maintenance, our certified inspectors deliver thorough assessments with photo documentation.
     </p>
     <p>
       <a href="/roof-inspection/${citySlug}/">Schedule a roof inspection in ${cityName} →</a>
@@ -207,17 +207,17 @@ function generateServiceHubContent(cityName, citySlug) {
  */
 function generateRoofRepairContent(cityName, citySlug) {
   return `
-    <h1>Roof Repair in ${cityName}, FL | Emergency Service Available</h1>
+    <h1>Roof Repair in ${cityName}, FL</h1>
 
     <p>
-      <strong>24/7 Emergency Response from Our Deerfield Beach HQ.</strong> When you need fast, reliable roof repair in ${cityName}, All Phase Construction USA responds quickly. We're a dual-licensed contractor (CCC-1331464 & CGC-1526236) equipped to handle any roofing emergency.
+      <strong>A live person answers every call, scheduling guaranteed within 24 hours.</strong> For reliable roof repair in ${cityName}, We're a dual-licensed contractor (CCC-1331464 & CGC-1526236) equipped to handle any roof repair.
     </p>
 
     <h2>Common ${cityName} Roof Repairs</h2>
 
     <h3>Storm Damage Repair</h3>
     <p>
-      South Florida storms can cause significant roof damage: missing shingles, torn underlayment, punctured membranes, and water intrusion. Our emergency response team assesses storm damage in ${cityName} and implements immediate repairs to prevent further water damage to your property.
+      South Florida storms can cause significant roof damage: missing shingles, torn underlayment, punctured membranes, and water intrusion. Our team assesses storm damage in ${cityName} and makes repairs to prevent further water damage to your property.
     </p>
 
     <h3>Leak Repair</h3>
@@ -237,9 +237,9 @@ function generateRoofRepairContent(cityName, citySlug) {
       We respond quickly to repair calls in ${cityName}. Our certified inspectors conduct a thorough assessment, documenting all damage with photos and providing you with a detailed repair estimate.
     </p>
 
-    <h3>2. Emergency Tarping</h3>
+    <h3>2. Temporary Tarping</h3>
     <p>
-      If needed, we provide emergency tarping services to protect your ${cityName} property from further water damage while permanent repairs are scheduled. Our secure tarping methods withstand South Florida weather.
+      If needed, we install a temporary tarp to protect your ${cityName} property from further water damage while permanent repairs are scheduled. Our secure tarping methods withstand South Florida weather.
     </p>
 
     <h3>3. Permanent Repair</h3>
@@ -254,14 +254,9 @@ function generateRoofRepairContent(cityName, citySlug) {
       Our dual licensing (CCC-1331464 roofing + CGC-1526236 general contracting) means we can address structural issues discovered during roof repairs. If we find underlying problems, we have the credentials to fix them properly.
     </p>
 
-    <h3>Insurance Claim Support</h3>
+    <h2>Roof Repair in ${cityName}</h2>
     <p>
-      We work directly with insurance adjusters on ${cityName} roofing claims. We document damage thoroughly, provide detailed repair estimates, and can assist with the claim process to ensure you receive fair compensation.
-    </p>
-
-    <h2>Emergency Roof Repair in ${cityName}</h2>
-    <p>
-      Don't wait when you have a roofing emergency. Call <a href="tel:+17542275605">(754) 227-5605</a> now for immediate assistance. We provide 24/7 emergency roof repair services throughout ${cityName} and surrounding areas.
+      Call <a href="tel:+17542275605">(754) 227-5605</a>. A live person answers every call, scheduling guaranteed within 24 hours.
     </p>`;
 }
 
@@ -307,7 +302,7 @@ function generateRoofInspectionContent(cityName, citySlug) {
 
     <h3>Storm Damage Assessment</h3>
     <p>
-      After severe weather, our inspectors assess storm damage to ${cityName} roofs. We document all damage thoroughly to support your insurance claim and provide repair estimates.
+      After severe weather, our inspectors assess storm damage to ${cityName} roofs. We document all damage with photos in a written report and provide repair estimates.
     </p>
 
     <h3>Routine Maintenance Inspection</h3>
@@ -317,7 +312,7 @@ function generateRoofInspectionContent(cityName, citySlug) {
 
     <h2>Schedule Your ${cityName} Roof Inspection</h2>
     <p>
-      Get peace of mind with a professional roof inspection. Call <a href="tel:+17542275605">(754) 227-5605</a> to schedule your ${cityName} roof inspection today. Most inspections can be scheduled within 48 hours.
+      Get peace of mind with a professional roof inspection. Call <a href="tel:+17542275605">(754) 227-5605</a> to schedule your ${cityName} roof inspection today. A live person answers every call, scheduling guaranteed within 24 hours.
     </p>`;
 }
 
@@ -417,7 +412,7 @@ function createHybridHTMLPage(title, description, canonical, seoContent, cityNam
         <p><strong>Email:</strong> <a href="mailto:leads@allphaseusa.com">leads@allphaseusa.com</a></p>
         <p><strong>Address:</strong> 590 Goolsby Blvd, Deerfield Beach, FL 33442</p>
         <p><strong>Licenses:</strong> CCC-1331464 (Roofing) • CGC-1526236 (General Contractor)</p>
-        <p><strong>Hours:</strong> 24/7 Emergency Service Available</p>
+        <p><strong>Availability:</strong> A live person answers every call, scheduling guaranteed within 24 hours.</p>
       </div>
     </div>
 

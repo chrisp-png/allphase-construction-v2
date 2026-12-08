@@ -150,7 +150,7 @@ function companyAuthorityFooter(county = null) {
 
   <h3 style="font-size: 1.25rem; font-weight: bold; color: #111827; margin-bottom: 0.75rem;">Complete Roofing Services</h3>
   <p style="color: #374151; line-height: 1.75; margin-bottom: 1rem;">
-    All Phase Construction USA provides comprehensive residential and commercial roofing services including roof replacement, emergency roof repair, professional roof inspections, tile roofing, metal roofing, shingle roofing, flat roofing (PVC/TPO), roof maintenance programs, and storm damage restoration. We work with all major roofing materials and provide manufacturer-backed warranties on every installation.
+    All Phase Construction USA provides comprehensive residential and commercial roofing services including roof replacement, roof repair, professional roof inspections, tile roofing, metal roofing, shingle roofing, flat roofing (PVC/TPO), roof maintenance programs, and storm damage restoration. We work with all major roofing materials and provide manufacturer-backed warranties on every installation.
   </p>
 
   <h3 style="font-size: 1.25rem; font-weight: bold; color: #111827; margin-bottom: 0.75rem;">Our Service Area</h3>
@@ -180,13 +180,13 @@ function generateDeerfieldBeachHQContent() {
   <div style="background: #fef2f2; border-left: 4px solid #dc2626; padding: 1.5rem; margin: 2rem 0;">
     <h3 style="font-size: 1.25rem; font-weight: bold; color: #991b1b; margin-bottom: 0.75rem;">Need Immediate Roofing Help in Deerfield Beach?</h3>
     <p style="margin-bottom: 1rem; color: #7f1d1d;">
-      🔍 <strong>Emergency Roof Repairs:</strong> <a href="/roof-repair/deerfield-beach" style="color: #dc2626; text-decoration: underline; font-weight: bold;">Fast Deerfield Beach Repair Service</a> ✅ Active leaks, storm damage, emergency tarping available 24/7
+      🔍 <strong>Roof Repairs:</strong> <a href="/roof-repair/deerfield-beach" style="color: #dc2626; text-decoration: underline; font-weight: bold;">Deerfield Beach Repair Service</a> ✅ Active leaks and storm damage
     </p>
     <p style="margin-bottom: 0; color: #7f1d1d;">
       🔍 <strong>Free Professional Roof Inspections:</strong> <a href="/roof-inspection/deerfield-beach" style="color: #dc2626; text-decoration: underline; font-weight: bold;">21-Point Deerfield Beach Roof Inspection</a> ✅ Comprehensive assessment with photo documentation
     </p>
     <p style="margin-bottom: 0; color: #7f1d1d;">
-      🌀 <strong>Hurricane Season (June–November):</strong> <a href="/hurricane-help" style="color: #dc2626; text-decoration: underline; font-weight: bold;">Pre-season inspection + post-storm response</a> ✅ Emergency tarping and structural assessment, scheduled within 24 hours
+      🌀 <strong>Hurricane Season (June–November):</strong> <a href="/hurricane-help" style="color: #dc2626; text-decoration: underline; font-weight: bold;">Pre-season inspection + post-storm inspection</a> ✅ Structural assessment, scheduling guaranteed within 24 hours
     </p>
   </div>
 
@@ -199,24 +199,24 @@ function generateDeerfieldBeachHQContent() {
   <ul style="line-height: 1.75; margin-bottom: 1.5rem;">
     <li><strong>Dual-Licensed Roofing Authority:</strong> We hold both State Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236) licenses. This dual-licensing provides structural engineering oversight that standard CCC-only contractors cannot match. Our CGC license means we understand building structure, load-bearing requirements, and comprehensive building code compliance — not just roofing materials and installation.</li>
     <li><strong>HVHZ Certified & Hurricane Compliant:</strong> Every Deerfield Beach installation meets High Velocity Hurricane Zone (HVHZ) compliance with 175+ mph wind ratings, enhanced fastening schedules, and reinforced roof-to-wall connections. We specialize in hurricane-resistant roofing systems engineered to protect your property during severe weather events.</li>
-    <li><strong>Local Deerfield Beach Presence:</strong> Operating from our Deerfield Beach headquarters at 590 Goolsby Blvd enables rapid response to emergency calls, inspection scheduling within 24 hours, and direct contractor oversight on every project. We're not a remote franchise — we're your local roofing experts.</li>
+    <li><strong>Local Deerfield Beach Presence:</strong> Operating from our Deerfield Beach headquarters at 590 Goolsby Blvd enables inspection scheduling within 24 hours and direct contractor oversight on every project. We're not a remote franchise — we're your local roofing experts.</li>
     <li><strong>Owner-Operator Accountability:</strong> Direct contractor involvement on every Deerfield Beach project ensures quality control, transparent communication, and accountability that large franchise operations and lead-generation companies cannot provide.</li>
   </ul>
 
   <h2>Comprehensive Roofing Services from Our Deerfield Beach Headquarters</h2>
   <p>All Phase Construction USA provides complete residential and commercial roofing solutions throughout Deerfield Beach and surrounding South Florida communities:</p>
 
-  <h3 style="font-size: 1.15rem; font-weight: bold; margin-top: 1.5rem;">Emergency Roof Repair in Deerfield Beach</h3>
-  <p>Active leaks and storm damage require immediate professional attention. Our Deerfield Beach emergency repair team provides 24/7 response for water intrusion, missing shingles, tile displacement, flashing failures, and structural damage. We deploy fully-equipped service vehicles from our Goolsby Blvd headquarters within hours of your call, providing emergency tarping, moisture detection, and permanent repairs that address both symptoms and underlying causes. <a href="/roof-repair/deerfield-beach" style="color: #dc2626; text-decoration: underline;">Get emergency roof repair in Deerfield Beach</a>.</p>
+  <h3 style="font-size: 1.15rem; font-weight: bold; margin-top: 1.5rem;">Roof Repair in Deerfield Beach</h3>
+  <p>Active leaks and storm damage require professional attention. Our Deerfield Beach repair team handles water intrusion, missing shingles, tile displacement, flashing failures, and structural damage from our Goolsby Blvd headquarters, providing moisture detection and permanent repairs that address both symptoms and underlying causes. A live person answers every call, scheduling guaranteed within 24 hours. <a href="/roof-repair/deerfield-beach" style="color: #dc2626; text-decoration: underline;">Get roof repair in Deerfield Beach</a>.</p>
 
   <h3 style="font-size: 1.15rem; font-weight: bold; margin-top: 1.5rem;">Professional Roof Inspections</h3>
-  <p>Our comprehensive 21-point roof inspection protocol evaluates every critical roofing system component from our Deerfield Beach base. We inspect exterior roofing materials (shingles, tiles, membranes), flashing integrity at all penetrations and transitions, valley condition, ridge cap installation, soffit and fascia condition, interior attic ventilation, insulation adequacy, structural decking soundness, and evidence of water intrusion or biological growth. Every Deerfield Beach inspection includes detailed photo documentation, written professional reports, cost estimates for recommended repairs, and lifespan assessments for budget planning. Perfect for pre-purchase evaluations, insurance documentation, storm damage assessment, and proactive maintenance planning. <a href="/roof-inspection/deerfield-beach" style="color: #dc2626; text-decoration: underline;">Schedule a free Deerfield Beach roof inspection</a>.</p>
+  <p>Our comprehensive 21-point roof inspection protocol evaluates every critical roofing system component from our Deerfield Beach base. We inspect exterior roofing materials (shingles, tiles, membranes), flashing integrity at all penetrations and transitions, valley condition, ridge cap installation, soffit and fascia condition, interior attic ventilation, insulation adequacy, structural decking soundness, and evidence of water intrusion or biological growth. Every Deerfield Beach inspection includes detailed photo documentation, written professional reports, cost estimates for recommended repairs, and lifespan assessments for budget planning. Perfect for pre-purchase evaluations, insurance renewal documentation, storm damage assessment, and proactive maintenance planning. <a href="/roof-inspection/deerfield-beach" style="color: #dc2626; text-decoration: underline;">Schedule a free Deerfield Beach roof inspection</a>.</p>
 
   <h3 style="font-size: 1.15rem; font-weight: bold; margin-top: 1.5rem;">Roof Replacement & New Construction</h3>
   <p>All Phase Construction USA installs all major roofing systems throughout Deerfield Beach including architectural asphalt shingles, concrete and clay tile roofing, standing seam and corrugated metal roofing, PVC and TPO single-ply membranes, and modified bitumen systems. Every installation includes manufacturer-backed warranties, building department permitting and inspections, HVHZ compliance where required, and comprehensive project documentation. Our dual-licensing (CCC & CGC) enables us to handle complex structural modifications, load-bearing assessments, and integrated building envelope improvements that standard roofing contractors cannot perform.</p>
 
   <h3 style="font-size: 1.15rem; font-weight: bold; margin-top: 1.5rem;">Commercial Roofing Services</h3>
-  <p>We serve Deerfield Beach commercial properties including multi-family buildings, retail centers, office buildings, industrial facilities, and HOA communities with specialized commercial roofing expertise. Our services include flat roof restoration, cool roof coatings, preventative maintenance programs, emergency repairs, and complete roof replacement. Our CGC license provides authority to handle structural modifications, parapet repairs, and comprehensive building envelope projects.</p>
+  <p>We serve Deerfield Beach commercial properties including multi-family buildings, retail centers, office buildings, industrial facilities, and HOA communities with specialized commercial roofing expertise. Our services include flat roof restoration, cool roof coatings, preventative maintenance programs, leak and storm-damage repairs, and complete roof replacement. Our CGC license provides authority to handle structural modifications, parapet repairs, and comprehensive building envelope projects.</p>
 
   <h2>Our 21-Point Roof Inspection System</h2>
   <p>Every Deerfield Beach roof inspection follows our comprehensive 21-point assessment protocol:</p>
@@ -259,7 +259,7 @@ function generateDeerfieldBeachHQContent() {
   </ul>
 
   <h2>Service Area from Our Deerfield Beach Location</h2>
-  <p>From our centrally-located Deerfield Beach headquarters at 590 Goolsby Blvd, All Phase Construction USA serves over 50 cities throughout Broward County and Palm Beach County. Our strategic Deerfield Beach location enables efficient project coordination, inspection scheduling within 24 hours, and rapid emergency response throughout South Florida including Boca Raton, Fort Lauderdale, Coral Springs, Pompano Beach, Parkland, Coconut Creek, West Palm Beach, Delray Beach, Boynton Beach, Wellington, and all surrounding communities.</p>
+  <p>From our centrally-located Deerfield Beach headquarters at 590 Goolsby Blvd, All Phase Construction USA serves over 50 cities throughout Broward County and Palm Beach County. Our strategic Deerfield Beach location enables efficient project coordination and inspection scheduling within 24 hours throughout South Florida including Boca Raton, Fort Lauderdale, Coral Springs, Pompano Beach, Parkland, Coconut Creek, West Palm Beach, Delray Beach, Boynton Beach, Wellington, and all surrounding communities.</p>
 
   <h2>Contact All Phase Construction USA in Deerfield Beach</h2>
   <p><strong>Address:</strong> 590 Goolsby Blvd, Deerfield Beach, FL 33442<br>
@@ -276,7 +276,6 @@ function generateDeerfieldBeachHQContent() {
     <li><a href="/blog/how-to-hire-a-roofer-in-south-florida" style="color: #dc2626; text-decoration: underline;">How to Hire a Roofer in South Florida</a></li>
     <li><a href="/blog/our-roofing-company-is-proud-to-be-a-family-owned-business" style="color: #dc2626; text-decoration: underline;">Why We're a Proud Family-Owned Business</a></li>
     <li><a href="/broward-county-roof-replacement-guide" style="color: #dc2626; text-decoration: underline;">Broward County Roof Replacement Guide</a></li>
-    <li><a href="/florida-roof-insurance-claims-guide" style="color: #dc2626; text-decoration: underline;">Florida Roof Insurance Claims Guide</a></li>
     <li><a href="/learning-center" style="color: #dc2626; text-decoration: underline;">Learning Center</a></li>
   </ul>
 
@@ -317,7 +316,7 @@ function generateBocaRatonServiceHubContent() {
       <!-- Premium CTA Row -->
       <div style="display: flex; flex-wrap: wrap; gap: 2rem; align-items: center; padding: 1.5rem 0; border-top: 1px solid rgba(255,255,255,0.15); border-bottom: 1px solid rgba(255,255,255,0.15);">
         <div style="display: flex; align-items: center; gap: 0.5rem;">
-          <span style="font-size: 0.9rem; color: #9ca3af; text-transform: uppercase; letter-spacing: 0.05em;">Call 24/7:</span>
+          <span style="font-size: 0.9rem; color: #9ca3af; text-transform: uppercase; letter-spacing: 0.05em;">Call:</span>
           <a href="tel:7542275605" style="color: #dc2626; font-size: 1.35rem; font-weight: 700; text-decoration: none;">(754) 227-5605</a>
         </div>
         <div style="width: 1px; height: 30px; background: rgba(255,255,255,0.15);"></div>
@@ -380,7 +379,7 @@ function generateBocaRatonServiceHubContent() {
     <h2 style="color: #111827; font-size: 2rem; font-weight: 700; margin-bottom: 1.5rem;">Dedicated to the Boca Raton Community</h2>
 
     <p style="max-width: 750px; color: #374151; font-size: 1.05rem; line-height: 1.75; margin-bottom: 3rem;">
-      As a long-standing business in the area, we are dedicated to the local community and our customers. Emergency roofing services are available 24/7, providing fast response for roof leaks and storm damage — crucial for maintaining the safety and comfort of your home.
+      As a long-standing business in the area, we are dedicated to the local community and our customers. We repair roof leaks and storm damage — crucial for maintaining the safety and comfort of your home. A live person answers every call, scheduling guaranteed within 24 hours.
     </p>
 
     <!-- 2-Column Service Grid -->
@@ -388,7 +387,7 @@ function generateBocaRatonServiceHubContent() {
       <!-- Left Column -->
       <div style="background: white; padding: 2rem; border: 1px solid #e5e7eb; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
         <ul style="list-style: none; padding: 0; margin: 0;">
-          <li style="padding: 0.75rem 0; border-bottom: 1px solid #f3f4f6; color: #1f2937; font-weight: 500;">Emergency Roof Repairs</li>
+          <li style="padding: 0.75rem 0; border-bottom: 1px solid #f3f4f6; color: #1f2937; font-weight: 500;">Leak and Storm-Damage Repairs</li>
           <li style="padding: 0.75rem 0; border-bottom: 1px solid #f3f4f6; color: #1f2937; font-weight: 500;">Storm Damage Response</li>
           <li style="padding: 0.75rem 0; border-bottom: 1px solid #f3f4f6; color: #1f2937; font-weight: 500;">Roof Leak Detection</li>
           <li style="padding: 0.75rem 0; color: #1f2937; font-weight: 500;">Residential & Commercial Roofing</li>
@@ -702,10 +701,10 @@ function generateBocaRatonServiceHubContent() {
   <h3>Do you handle permits and inspections in Boca Raton?</h3>
   <p>Yes. We manage permits and coordinate inspections as part of a proper reroof process.</p>
   <h3>How fast can you inspect a leak?</h3>
-  <p>We prioritize active leaks and storm-related damage. Call and we will schedule the fastest available inspection slot.</p>
+  <p>We prioritize active leaks and storm-related damage. A live person answers every call, scheduling guaranteed within 24 hours.</p>
   <h2>CTA</h2>
   <p><strong>If you need a roofer in Boca Raton FL, start with an inspection that shows you what is happening and what it costs to fix correctly.</strong></p>
-  <p><strong>Call All Phase Construction USA 24/7: (754) 227-5605</strong></p>
+  <p><strong>Call All Phase Construction USA: (754) 227-5605</strong></p>
 
   <h2>Additional Resources for Boca Raton Roofing</h2>
   <ul style="line-height: 1.75; margin-bottom: 1.5rem;">
@@ -715,7 +714,6 @@ function generateBocaRatonServiceHubContent() {
     <li><a href="/blog/can-your-hoa-say-no-to-a-metal-roof-a-guide-for-homeowners" style="color: #dc2626; text-decoration: underline;">Can Your HOA Say No to a Metal Roof?</a></li>
     <li><a href="/blog/why-choose-tile-roofing-in-south-florida" style="color: #dc2626; text-decoration: underline;">Why Choose Tile Roofing in South Florida</a></li>
     <li><a href="/palm-beach-county-roof-replacement-guide" style="color: #dc2626; text-decoration: underline;">Palm Beach County Roof Replacement Guide</a></li>
-    <li><a href="/florida-roof-insurance-claims-guide" style="color: #dc2626; text-decoration: underline;">Florida Roof Insurance Claims Guide</a></li>
   </ul>
 
   <p>Trusted industry resources: <a href="https://www.gaf.com" target="_blank" rel="noopener noreferrer" style="color: #dc2626; text-decoration: underline;">GAF Roofing</a> · <a href="https://www.owenscorning.com/en-us/roofing" target="_blank" rel="noopener noreferrer" style="color: #dc2626; text-decoration: underline;">Owens Corning</a> · <a href="https://www.nrca.net" target="_blank" rel="noopener noreferrer" style="color: #dc2626; text-decoration: underline;">NRCA</a></p>
@@ -760,7 +758,7 @@ const CITY_UNIQUE_CONTENT = {
     neighborhoods: 'the Historic District, College Park, South Palm Park, Lucerne Lakes, and downtown Lake Worth Beach',
     localContext: `Lake Worth Beach combines historic charm with coastal living, featuring a vibrant arts district and direct beach access along the Lake Worth Municipal Beach. The city's diverse housing stock includes 1920s-era historic bungalows, mid-century concrete block homes, and modern coastal construction. This architectural variety demands a roofing contractor experienced with multiple roofing systems and building code eras.`,
     buildingNotes: `Lake Worth Beach properties range from historic structures with original roof framing to modern coastal construction built to current Florida Building Code standards. Our dual licensing is particularly valuable here &mdash; many older homes require structural assessment before reroofing to ensure the existing framing can support modern wind-rated roofing systems. Properties east of I-95 face increased salt air exposure that accelerates fastener and flashing corrosion, requiring marine-grade components for lasting installations.`,
-    popularServices: 'historic home reroofing, coastal property wind-rated upgrades, flat roof restoration for mid-century homes, and insurance claim support for storm damage',
+    popularServices: 'historic home reroofing, coastal property wind-rated upgrades, flat roof restoration for mid-century homes, and storm damage repair',
     localFact: 'Lake Worth Beach has one of Palm Beach County\'s most diverse architectural landscapes, with structures spanning over 100 years of Florida building practices.'
   },
   'weston': {
@@ -776,7 +774,7 @@ const CITY_UNIQUE_CONTENT = {
     neighborhoods: 'the beachfront district along El Mar Drive, Commercial Boulevard corridor, and the residential neighborhoods along Terra Mar Drive and Bougainvilla Drive',
     localContext: `Lauderdale-by-the-Sea is a small, walkable beach town known for its laid-back atmosphere and world-class shore diving along the nearshore reef system. Located on a barrier island between the Atlantic Ocean and the Intracoastal Waterway, every property here faces intense coastal environmental stress. Salt spray, constant UV exposure, and direct hurricane wind loads make roofing system selection and installation quality critical for property protection and longevity.`,
     buildingNotes: `As a barrier island community within Broward County's HVHZ zone, Lauderdale-by-the-Sea properties face the most demanding roofing requirements in South Florida. Roofing installations must meet both HVHZ wind-speed ratings and withstand aggressive saltwater corrosion. We specify marine-grade stainless steel fasteners, corrosion-resistant flashing systems, and premium underlayments rated for coastal exposure on every Lauderdale-by-the-Sea project. Many properties here are condominiums and multi-family buildings requiring commercial roofing expertise.`,
-    popularServices: 'salt-resistant coastal reroofing, condominium and multi-family roof replacement, flat roof membrane systems for commercial properties, and emergency storm damage repairs',
+    popularServices: 'salt-resistant coastal reroofing, condominium and multi-family roof replacement, flat roof membrane systems for commercial properties, and storm damage repairs',
     localFact: 'Lauderdale-by-the-Sea\'s position on a narrow barrier island means every structure faces direct coastal exposure &mdash; making premium roofing installation the single most important structural investment for property protection.'
   },
   'wilton-manors': {
@@ -801,7 +799,7 @@ const CITY_UNIQUE_CONTENT = {
     neighborhoods: 'Victoria Park, Rio Vista, Central Beach, and the Downtown Las Olas corridor',
     localContext: `Fort Lauderdale is Broward County's largest city and a major hub for both residential and commercial roofing demand. Properties near the <a href="https://www.britannica.com/place/Fort-Lauderdale" target="_blank" rel="noopener noreferrer" style="color: #dc2626; text-decoration: underline;">Las Olas Boulevard corridor</a> and Rio Vista's waterfront canals face intense salt air exposure from the Intracoastal Waterway and Atlantic Ocean. Victoria Park's walkable urban neighborhoods feature diverse housing stock from mid-century ranch homes to modern construction. Hugh Taylor Birch State Park &mdash; positioned between the ocean and the Intracoastal &mdash; marks the transition zone where coastal roofing demands are most extreme.`,
     buildingNotes: `Fort Lauderdale sits entirely within Broward County's HVHZ zone. The I-95 and I-595 interchange &mdash; one of the region's most critical transportation intersections &mdash; divides the city's eastern coastal properties from western suburban developments, each with distinct roofing challenges. Coastal properties near Central Beach and The Galleria at Fort Lauderdale require marine-grade fasteners and corrosion-resistant flashing, while inland neighborhoods need standard HVHZ-compliant systems. Our dual licensing enables structural assessment of Fort Lauderdale's many mid-century homes where original roof framing may need reinforcement before supporting modern wind-rated tile or metal systems.`,
-    popularServices: 'waterfront property reroofing near Rio Vista canals, high-rise and condo flat roof systems for Central Beach, tile-to-metal conversions in Victoria Park, and emergency storm damage repair throughout the I-595 corridor',
+    popularServices: 'waterfront property reroofing near Rio Vista canals, high-rise and condo flat roof systems for Central Beach, tile-to-metal conversions in Victoria Park, and storm damage repair throughout the I-595 corridor',
     localFact: 'Fort Lauderdale receives 62 inches of rainfall annually. During hurricane season, wind speeds can exceed 155 mph &mdash; forces that can strip unprotected roofing materials in minutes, making HVHZ-compliant installation essential for every property.'
   },
   'coral-springs': {
@@ -841,7 +839,7 @@ const CITY_UNIQUE_CONTENT = {
     neighborhoods: 'the Central Davie corridor, equestrian districts along Flamingo Road, and neighborhoods near the Everglades',
     localContext: `Davie is Broward County's historic horse country &mdash; a unique community where equestrian estates sit alongside suburban developments. <a href="https://en.wikipedia.org/wiki/Flamingo_Gardens" target="_blank" rel="noopener noreferrer" style="color: #dc2626; text-decoration: underline;">Flamingo Gardens</a>, a 60-acre botanical garden established in 1927, represents the town's deep roots. Tree Tops Park &mdash; 23 acres with boardwalks through freshwater marsh and nature trails &mdash; anchors the eastern residential neighborhoods. The Flamingo Road and Griffin Road intersection serves as a commercial hub where residential and commercial roofing demands converge.`,
     buildingNotes: `Davie falls within Broward County's HVHZ zone. The town's equestrian properties feature unique roofing challenges: larger barn-style structures, extended covered areas, and estate homes with complex roof lines that require experienced installation crews. Davie sits within a special flood-hazard area where heavy monsoon rains from May through October create persistent moisture exposure. Nova Southeastern University's 314-acre campus on the Davie-Fort Lauderdale border generates commercial roofing demand. Our dual licensing enables us to handle both the structural complexity of equestrian estates and standard residential reroofing.`,
-    popularServices: 'equestrian estate and barn roofing, ranch-style home reroofing in Central Davie, flood-zone waterproof roofing systems, and emergency storm damage repair for properties near the Everglades corridor',
+    popularServices: 'equestrian estate and barn roofing, ranch-style home reroofing in Central Davie, flood-zone waterproof roofing systems, and storm damage repair for properties near the Everglades corridor',
     localFact: 'Davie sits within a special flood-hazard zone where 100-year flood events have a 26% chance of occurring during any 30-year period. Approximately all Davie buildings face some flooding risk, making waterproof roofing systems and proper drainage critical.'
   },
   'miramar': {
@@ -921,8 +919,8 @@ const CITY_UNIQUE_CONTENT = {
     neighborhoods: 'The Cove, Deer Creek, Century Village East, and the Hillsboro Boulevard corridor',
     localContext: `Deerfield Beach is home to All Phase Construction USA's headquarters at 590 Goolsby Blvd &mdash; the center of our operations serving all of Broward and Palm Beach County. <a href="https://en.wikipedia.org/wiki/Deerfield_Beach,_Florida" target="_blank" rel="noopener noreferrer" style="color: #dc2626; text-decoration: underline;">The Cove</a> is a premier boating community with waterfront homes between Hillsboro Inlet and Boca Raton Inlet. The 431-acre Quiet Waters Park &mdash; featuring Ski Rixen USA cable water-skiing, marina, and fishing lakes &mdash; anchors the western residential zones. Century Village East, a 750-acre 55+ community with 8,500+ condos, represents one of South Florida's largest concentrations of aging roof systems. Deer Creek features an excellent public golf course with surrounding single-family homes and townhomes.`,
     buildingNotes: `Deerfield Beach falls within Broward County's HVHZ zone requiring the nation's strictest wind-resistant installation standards. The US-1 and Hillsboro Boulevard intersection serves as the traditional business district center. As our home community, we have completed more roofing projects in Deerfield Beach than any other city &mdash; giving us unmatched familiarity with local HOA requirements, building department processes, and neighborhood-specific roofing challenges. Century Village East's 8,500+ units require ongoing roof maintenance and replacement coordination. Our dual licensing enables the structural assessment capability that Deerfield Beach's diverse housing stock demands.`,
-    popularServices: 'Century Village condo roof replacement coordination, waterfront property reroofing in The Cove, golf community tile replacement in Deer Creek, and emergency storm damage response from our local headquarters',
-    localFact: 'Deerfield Beach faced major hurricanes in 1926 and a Category 4 storm in 1928. Current HVHZ standards require roofs to withstand 130-175+ mph winds. As our headquarters city, we provide the fastest emergency response times to Deerfield Beach properties.'
+    popularServices: 'Century Village condo roof replacement coordination, waterfront property reroofing in The Cove, golf community tile replacement in Deer Creek, and storm damage repair from our local headquarters',
+    localFact: 'Deerfield Beach faced major hurricanes in 1926 and a Category 4 storm in 1928. Current HVHZ standards require roofs to withstand 130-175+ mph winds. Deerfield Beach is our headquarters city.'
   }
 };
 
@@ -941,12 +939,12 @@ function generateEnhancedServiceHubContent(cityName, citySlug, location = null) 
 <section id="seo-static-content">
   <h1>Roof Replacement in ${cityName}, FL | All Phase USA</h1>
 
-  <p><strong>All Phase Construction USA</strong> provides professional roofing services throughout ${cityName}, ${data.county}, Florida. Dual-licensed as both a State Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236), we bring structural engineering expertise and ${complianceLabel} installation quality to every ${cityName} roofing project — from emergency repairs to complete roof replacements.</p>
+  <p><strong>All Phase Construction USA</strong> provides professional roofing services throughout ${cityName}, ${data.county}, Florida. Dual-licensed as both a State Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236), we bring structural engineering expertise and ${complianceLabel} installation quality to every ${cityName} roofing project — from leak and storm-damage repairs to complete roof replacements.</p>
 
   <div style="background: #fef2f2; border-left: 4px solid #dc2626; padding: 1.5rem; margin: 2rem 0;">
     <h3 style="font-size: 1.25rem; font-weight: bold; color: #991b1b; margin-bottom: 0.75rem;">Need Roofing Help in ${cityName}?</h3>
     <p style="margin-bottom: 1rem; color: #7f1d1d;">
-      🔍 <strong>Emergency Roof Repairs:</strong> <a href="/roof-repair/${citySlug}" style="color: #dc2626; text-decoration: underline; font-weight: bold;">Fast ${cityName} Repair Service</a> ✅ Active leaks, storm damage, emergency tarping
+      🔍 <strong>Roof Repairs:</strong> <a href="/roof-repair/${citySlug}" style="color: #dc2626; text-decoration: underline; font-weight: bold;">${cityName} Repair Service</a> ✅ Active leaks and storm damage
     </p>
     <p style="margin-bottom: 0; color: #7f1d1d;">
       🔍 <strong>Professional Inspections:</strong> <a href="/roof-inspection/${citySlug}" style="color: #dc2626; text-decoration: underline; font-weight: bold;">21-Point ${cityName} Roof Inspection</a> ✅ Free estimates, photo documentation
@@ -965,8 +963,8 @@ function generateEnhancedServiceHubContent(cityName, citySlug, location = null) 
   <h2>Popular Roofing Services in ${cityName}</h2>
   <p>Our most requested services throughout ${cityName} neighborhoods including ${data.neighborhoods} include ${data.popularServices}. Every installation includes manufacturer-backed warranties, full building department permitting, and comprehensive project documentation.</p>
 
-  <h3 style="font-size: 1.15rem; font-weight: bold; margin-top: 1.5rem;">Emergency Roof Repair in ${cityName}</h3>
-  <p>Active leaks and storm damage require immediate professional attention. Our ${cityName} emergency repair team provides rapid response from our Deerfield Beach headquarters for water intrusion, missing shingles, tile displacement, flashing failures, and structural damage. We deploy fully-equipped service vehicles and provide emergency tarping, moisture detection, and permanent repairs. <a href="/roof-repair/${citySlug}" style="color: #dc2626; text-decoration: underline;">Get emergency roof repair in ${cityName}</a>.</p>
+  <h3 style="font-size: 1.15rem; font-weight: bold; margin-top: 1.5rem;">Roof Repair in ${cityName}</h3>
+  <p>Active leaks and storm damage require professional attention. Our ${cityName} repair team works from our Deerfield Beach headquarters on water intrusion, missing shingles, tile displacement, flashing failures, and structural damage, providing moisture detection and permanent repairs. <a href="/roof-repair/${citySlug}" style="color: #dc2626; text-decoration: underline;">Get roof repair in ${cityName}</a>.</p>
 
   <h3 style="font-size: 1.15rem; font-weight: bold; margin-top: 1.5rem;">Professional 21-Point Roof Inspections</h3>
   <p>Our comprehensive inspection protocol evaluates every critical roofing system component for ${cityName} properties: exterior material condition, flashing integrity, valley and ridge condition, soffit and fascia health, structural decking soundness, attic ventilation adequacy, and moisture intrusion evidence. Every inspection includes detailed photo documentation, written professional reports, and maintenance recommendations. <a href="/roof-inspection/${citySlug}" style="color: #dc2626; text-decoration: underline;">Schedule a free roof inspection in ${cityName}</a>.</p>
@@ -978,7 +976,7 @@ function generateEnhancedServiceHubContent(cityName, citySlug, location = null) 
   <p>${data.localFact}</p>
 
   <h2>Serving ${cityName} from Our Deerfield Beach Headquarters</h2>
-  <p>All Phase Construction USA operates from 590 Goolsby Blvd in Deerfield Beach, strategically positioned to serve ${cityName} and all of ${data.county}. Our central location enables inspection scheduling within 24 hours, rapid emergency response, and consistent contractor oversight on every project.</p>
+  <p>All Phase Construction USA operates from 590 Goolsby Blvd in Deerfield Beach, strategically positioned to serve ${cityName} and all of ${data.county}. Our central location enables inspection scheduling within 24 hours and consistent contractor oversight on every project.</p>
 
   <h2>Contact All Phase Construction USA for ${cityName} Roofing</h2>
   <p><strong>Call (754) 227-5605</strong> to speak with a licensed roofing specialist about your ${cityName} roofing project. We provide free professional inspections, transparent estimates, and detailed project timelines.</p>
@@ -989,7 +987,6 @@ function generateEnhancedServiceHubContent(cityName, citySlug, location = null) 
     <li><a href="/roof-cost-calculator" style="color: #dc2626; text-decoration: underline;">Free Roof Cost Calculator</a></li>
     <li><a href="/blog/how-to-hire-a-roofer-in-south-florida" style="color: #dc2626; text-decoration: underline;">How to Hire a Roofer in South Florida</a></li>
     <li><a href="/blog/the-cost-of-waiting-why-delaying-roof-replacement-in-south-florida-hurts-your-wallet" style="color: #dc2626; text-decoration: underline;">How Often Should I Replace My Roof?</a></li>
-    <li><a href="/florida-roof-insurance-claims-guide" style="color: #dc2626; text-decoration: underline;">Florida Roof Insurance Claims Guide</a></li>
     <li><a href="/learning-center" style="color: #dc2626; text-decoration: underline;">Learning Center</a></li>
   </ul>
 
@@ -1022,25 +1019,21 @@ function generateEnhancedServiceHubContent(cityName, citySlug, location = null) 
     <li><a href="/boynton-beach-55-plus-community-roofing">55+ Community Roofing</a></li>
     <li><a href="/boynton-beach-tile-roof-replacement">Tile Roof Replacement</a></li>
     <li><a href="/boynton-beach-commercial-roofing">Commercial Roofing</a></li>
-    <li><a href="/boynton-beach-roof-insurance-claim">Roof Insurance Claim</a></li>
     ` : ''}${citySlug === 'lake-worth-beach' ? `
     <li><a href="/lake-worth-beach-historic-roofing">Historic District Roofing</a></li>
     <li><a href="/lake-worth-beach-coastal-roofing">Coastal Roofing</a></li>
     <li><a href="/lake-worth-beach-flat-roof-replacement">Flat Roof Replacement</a></li>
     <li><a href="/lake-worth-beach-tile-roof-replacement">Tile Roof Replacement</a></li>
-    <li><a href="/lake-worth-beach-roof-insurance-claim">Roof Insurance Claim</a></li>
     ` : ''}${citySlug === 'wellington' ? `
     <li><a href="/wellington-equestrian-estate-roofing">Equestrian Estate Roofing</a></li>
     <li><a href="/wellington-hoa-roof-replacement">HOA Roof Replacement</a></li>
     <li><a href="/wellington-tile-roof-replacement">Tile Roof Replacement</a></li>
     <li><a href="/wellington-metal-roofing">Metal Roofing</a></li>
-    <li><a href="/wellington-roof-insurance-claim">Roof Insurance Claim</a></li>
     ` : ''}${citySlug === 'west-palm-beach' ? `
     <li><a href="/west-palm-beach-historic-roofing">Historic District Roofing</a></li>
     <li><a href="/west-palm-beach-waterfront-roofing">Waterfront Roofing</a></li>
     <li><a href="/west-palm-beach-commercial-roofing">Commercial Roofing</a></li>
     <li><a href="/west-palm-beach-tile-roof-replacement">Tile Roof Replacement</a></li>
-    <li><a href="/west-palm-beach-roof-insurance-claim">Roof Insurance Claim</a></li>
     ` : ''}
   </ul>
 </div>
@@ -1078,7 +1071,7 @@ function generateServiceHubContent(cityName, citySlug, location = null) {
     ? `<a href="/roof-inspection/${citySlug}" style="color: #dc2626; text-decoration: underline; font-weight: bold;">21-Point ${cityName} Roof Inspection</a>`
     : `<a href="tel:7542275605" style="color: #dc2626; text-decoration: underline; font-weight: bold;">Call (754) 227-5605</a>`;
   const inlineRepairCta = hasSpokes
-    ? ` <a href="/roof-repair/${citySlug}" style="color: #dc2626; text-decoration: underline;">Get emergency repairs in ${cityName}</a>.`
+    ? ` <a href="/roof-repair/${citySlug}" style="color: #dc2626; text-decoration: underline;">Get roof repairs in ${cityName}</a>.`
     : '';
   const inlineInspectCta = hasSpokes
     ? ` <a href="/roof-inspection/${citySlug}" style="color: #dc2626; text-decoration: underline;">Schedule a ${cityName} roof inspection</a>.`
@@ -1092,12 +1085,12 @@ function generateServiceHubContent(cityName, citySlug, location = null) {
 <section id="seo-static-content">
   <h1>Roof Replacement in ${cityName}, FL | All Phase USA</h1>
 
-  <p><strong>Dispatched from our Deerfield Beach HQ to provide rapid roof replacement and repair services in ${cityName}</strong>, All Phase Construction USA delivers comprehensive roofing solutions with dual-licensed expertise (CCC-1331464 & CGC-1526236) and ${complianceCert} on every residential and commercial project.</p>
+  <p><strong>Dispatched from our Deerfield Beach HQ to provide roof replacement and repair services in ${cityName}</strong>, All Phase Construction USA delivers comprehensive roofing solutions with dual-licensed expertise (CCC-1331464 & CGC-1526236) and ${complianceCert} on every residential and commercial project.</p>
 
   <div style="background: #fef2f2; border-left: 4px solid #dc2626; padding: 1.5rem; margin: 2rem 0;">
     <h3 style="font-size: 1.25rem; font-weight: bold; color: #991b1b; margin-bottom: 0.75rem;">Need Immediate Help in ${cityName}?</h3>
     <p style="margin-bottom: 1rem; color: #7f1d1d;">
-      🔍 <strong>Emergency Roof Repairs:</strong> ${urgentCtaRepair} ✅ Active leaks, storm damage, emergency tarping
+      🔍 <strong>Roof Repairs:</strong> ${urgentCtaRepair} ✅ Active leaks and storm damage
     </p>
     <p style="margin-bottom: 0; color: #7f1d1d;">
       🔍 <strong>Professional Roof Inspections:</strong> ${urgentCtaInspect} ✅ Free estimates, insurance documentation
@@ -1110,15 +1103,15 @@ function generateServiceHubContent(cityName, citySlug, location = null) {
   <ul style="line-height: 1.75; margin-bottom: 1.5rem;">
     <li><strong>Dual-Licensed Authority:</strong> We hold both State Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236) licenses. This means we bring structural engineering expertise that standard roofers cannot match.</li>
     <li><strong>${isBroward ? 'HVHZ Certified' : 'Wind-Code Compliant'}:</strong> ${complianceSentence}</li>
-    <li><strong>Local Deerfield Beach Headquarters:</strong> Our central South Florida location enables inspection scheduling within 24 hours and rapid emergency response throughout ${cityName}.</li>
+    <li><strong>Local Deerfield Beach Headquarters:</strong> Our central South Florida location enables inspection scheduling within 24 hours throughout ${cityName}.</li>
     <li><strong>Owner-Operator Accountability:</strong> Direct contractor involvement on every ${cityName} project ensures precision and quality that large franchise operations cannot match.</li>
   </ul>
 
   <h2>Complete Roofing Services in ${cityName}</h2>
   <p>All Phase Construction USA provides full-spectrum roofing solutions for ${cityName} properties:</p>
 
-  <h3 style="font-size: 1.15rem; font-weight: bold; margin-top: 1.5rem;">Emergency Roof Repairs</h3>
-  <p>Active leaks require immediate attention. Our ${cityName} emergency repair team provides 24/7 response for storm damage, missing shingles, flashing failures, and water intrusion.${inlineRepairCta}</p>
+  <h3 style="font-size: 1.15rem; font-weight: bold; margin-top: 1.5rem;">Leak and Storm-Damage Repairs</h3>
+  <p>Active leaks require prompt attention. Our ${cityName} repair team handles storm damage, missing shingles, flashing failures, and water intrusion. A live person answers every call, scheduling guaranteed within 24 hours.${inlineRepairCta}</p>
 
   <h3 style="font-size: 1.15rem; font-weight: bold; margin-top: 1.5rem;">Professional Roof Inspections</h3>
   <p>Our comprehensive 21-point roof inspection covers every critical component including underlayment condition, flashing integrity, ventilation adequacy, and structural soundness. Perfect for pre-purchase evaluations, insurance documentation, and maintenance planning.${inlineInspectCta}</p>
@@ -1127,7 +1120,7 @@ function generateServiceHubContent(cityName, citySlug, location = null) {
   <p>We install all major roof replacement systems in ${cityName} including architectural shingles, concrete and clay tile, standing seam metal, and PVC/TPO flat roofing. ${replacementSentence}</p>
 
   <h2>Serving ${cityName} from Our Deerfield Beach Headquarters</h2>
-  <p>All Phase Construction USA operates from 590 Goolsby Blvd in Deerfield Beach, providing consistent, reliable roofing services throughout ${cityName} and surrounding South Florida communities. Our central location enables rapid response times and efficient project coordination across Broward and Palm Beach Counties.</p>
+  <p>All Phase Construction USA operates from 590 Goolsby Blvd in Deerfield Beach, providing consistent, reliable roofing services throughout ${cityName} and surrounding South Florida communities. Our central location enables efficient project coordination across Broward and Palm Beach Counties.</p>
 
   <h2>Get Started with Your ${cityName} Roofing Project</h2>
   <p><strong>Call (754) 227-5605</strong> to speak with a licensed roofing specialist. We provide free professional inspections, transparent estimates, and detailed project timelines for all ${cityName} roofing services.</p>
@@ -1138,7 +1131,6 @@ function generateServiceHubContent(cityName, citySlug, location = null) {
     <li><a href="/roof-cost-calculator" style="color: #dc2626; text-decoration: underline;">Free Roof Cost Calculator</a></li>
     <li><a href="/blog/how-to-hire-a-roofer-in-south-florida" style="color: #dc2626; text-decoration: underline;">How to Hire a Roofer in South Florida</a></li>
     <li><a href="/blog/the-cost-of-waiting-why-delaying-roof-replacement-in-south-florida-hurts-your-wallet" style="color: #dc2626; text-decoration: underline;">How Often Should I Replace My Roof?</a></li>
-    <li><a href="/florida-roof-insurance-claims-guide" style="color: #dc2626; text-decoration: underline;">Florida Roof Insurance Claims Guide</a></li>
     <li><a href="/learning-center" style="color: #dc2626; text-decoration: underline;">Learning Center</a></li>
   </ul>
 
@@ -1167,11 +1159,11 @@ function generateRoofRepairHubContent() {
 
   return `
 <section id="seo-static-content">
-  <h1>Emergency Roof Repair Services | South Florida</h1>
+  <h1>Roof Repair Services | South Florida</h1>
 
-  <p><strong>Roof leaking? We can help today.</strong> All Phase Construction USA handles emergency leaks, storm damage, and flashing failures across South Florida. We're dual-licensed (CCC & CGC), so we fix both the roof and any structural damage underneath. Call <strong>(754) 227-5605</strong> to schedule a free inspection — typically booked within 24–48 hours.</p>
+  <p><strong>Roof leaking? We can help.</strong> All Phase Construction USA handles active leaks, storm damage, and flashing failures across South Florida. We're dual-licensed (CCC & CGC), so we fix both the roof and any structural damage underneath. Call <strong>(754) 227-5605</strong> to schedule a free inspection. A live person answers every call, scheduling guaranteed within 24 hours.</p>
 
-  <p style="background: #fef2f2; border-left: 4px solid #dc2626; padding: 1rem; margin: 1.5rem 0; color: #7f1d1d;">🌀 <strong>During hurricane season (June–November):</strong> Visit our <a href="/hurricane-help" style="color: #dc2626; text-decoration: underline; font-weight: bold;">hurricane prep + emergency response page</a> for the post-storm 24-hour checklist, pre-season inspection details, and emergency tarping availability.</p>
+  <p style="background: #fef2f2; border-left: 4px solid #dc2626; padding: 1rem; margin: 1.5rem 0; color: #7f1d1d;">🌀 <strong>During hurricane season (June–November):</strong> Visit our <a href="/hurricane-help" style="color: #dc2626; text-decoration: underline; font-weight: bold;">hurricane prep page</a> for the post-storm 24-hour checklist and pre-season inspection details.</p>
 
   <h2>Roof Repair Service Areas</h2>
   <p>We serve over 50 cities across Broward County and Palm Beach County. Select your city for local roof repair services:</p>
@@ -1180,14 +1172,13 @@ function generateRoofRepairHubContent() {
   </ul>
 
   <div style="background: #fef2f2; border-left: 4px solid #dc2626; padding: 1.5rem; margin: 2rem 0;">
-    <h3 style="font-size: 1.25rem; font-weight: bold; color: #991b1b; margin-bottom: 0.75rem;">Emergency Roof Repair Available 24/7</h3>
+    <h3 style="font-size: 1.25rem; font-weight: bold; color: #991b1b; margin-bottom: 0.75rem;">Leak and Storm-Damage Repairs</h3>
     <p style="margin-bottom: 0.5rem; color: #7f1d1d; font-weight: bold;">🔍 Call (754) 227-5605 — Scheduling Guaranteed Within 24 Hours</p>
-    <p style="margin-bottom: 0; color: #7f1d1d;">Active leaks, storm damage, missing shingles, and emergency tarping available throughout South Florida.</p>
+    <p style="margin-bottom: 0; color: #7f1d1d;">Active leaks, storm damage, and missing shingles repaired throughout South Florida.</p>
   </div>
 
-  <h2>24-Hour Emergency Roof Repair: Your Questions Answered</h2>
-  <p><strong>Can I reach you in the middle of the night?</strong> Yes. A live person answers our line 24 hours a day, seven days a week — never just a machine. If you wake up to a leak at 2 a.m., you can call, get your emergency booked on the spot, and go back to sleep knowing we will call you first thing in the morning to schedule a technician right out to you.</p>
-  <p><strong>Do you send someone out at 3 a.m.?</strong> Honestly, no — and that's a good thing for you. Working on a wet, dark roof is dangerous, and a middle-of-the-night visit would mean an emergency premium for work that can't be done safely or well in the dark. Our answering service captures your call any hour, and we reach back out at the start of the next business day to get someone to your home promptly.</p>
+  <h2>Roof Repair: Your Questions Answered</h2>
+  <p><strong>Do you send someone out at 3 a.m.?</strong> Honestly, no — and that's a good thing for you. Working on a wet, dark roof is dangerous, and a middle-of-the-night visit would mean an emergency premium for work that can't be done safely or well in the dark. We reach back out at the start of the next business day to get you scheduled.</p>
   <p><strong>How fast can you get here?</strong> A live person answers every call, and we guarantee scheduling within 24 hours. Urgent leaks are prioritized. Overnight and after-hours calls are scheduled first thing the next morning from our Deerfield Beach headquarters, serving Broward and Palm Beach County.</p>
   <p><strong>What counts as a roofing emergency?</strong> An active interior leak, missing or storm-lifted shingles or tiles that expose the bare deck, a tree limb through the roof, or water entering around a chimney or skylight. If water is getting inside your home, call right away so we can get you booked and out to you as soon as possible.</p>
 
@@ -1208,7 +1199,6 @@ function generateRoofRepairHubContent() {
     <li><a href="/blog/dont-replace-your-roof-restore-it-instead" style="color: #dc2626; text-decoration: underline;">Don't Replace Your Roof — Restore It Instead</a></li>
     <li><a href="/blog/what-is-25-percent-rule-roofing-florida" style="color: #dc2626; text-decoration: underline;">What Is Florida's 25% Roof Rule?</a></li>
     <li><a href="/blog/complete-roof-replacement-process-10-steps" style="color: #dc2626; text-decoration: underline;">What to Expect During a Roof Replacement</a></li>
-    <li><a href="/florida-roof-insurance-claims-guide" style="color: #dc2626; text-decoration: underline;">Florida Roof Insurance Claims Guide</a></li>
     <li><a href="/roof-cost-calculator" style="color: #dc2626; text-decoration: underline;">Free Roof Cost Calculator</a></li>
   </ul>
 
@@ -1272,14 +1262,14 @@ function generateRoofRepairContent(cityName, citySlug) {
   const phoneDisplay = AD_TARGET_REPAIR_SLUGS.has(citySlug) ? '(754) 258-6135' : '(754) 227-5605';
   return `
 <section id="seo-static-content">
-  <h1>Roof Repair in ${cityName}, FL | Emergency Response Available</h1>
+  <h1>Roof Repair in ${cityName}, FL</h1>
 
-  <p><strong>Need roof repair in ${cityName}?</strong> All Phase Construction USA provides fast, professional roof repair services throughout ${cityName}, Florida. Serving ${cityName} from our Deerfield Beach headquarters, we handle emergency leaks, storm damage, flashing failures, and all structural roofing issues with dual-licensed expertise (CCC-1331464 & CGC-1526236).</p>
+  <p><strong>Need roof repair in ${cityName}?</strong> All Phase Construction USA provides professional roof repair services throughout ${cityName}, Florida. Serving ${cityName} from our Deerfield Beach headquarters, we handle active leaks, storm damage, flashing failures, and all structural roofing issues with dual-licensed expertise (CCC-1331464 & CGC-1526236).</p>
 
   <div style="background: #fef2f2; border-left: 4px solid #dc2626; padding: 1.5rem; margin: 2rem 0;">
-    <h3 style="font-size: 1.25rem; font-weight: bold; color: #991b1b; margin-bottom: 0.75rem;">Emergency Roof Repair in ${cityName}</h3>
+    <h3 style="font-size: 1.25rem; font-weight: bold; color: #991b1b; margin-bottom: 0.75rem;">Roof Repair in ${cityName}</h3>
     <p style="margin-bottom: 0.5rem; color: #7f1d1d; font-weight: bold;">🔍 Call ${phoneDisplay} — Scheduling Guaranteed Within 24 Hours</p>
-    <p style="margin-bottom: 1rem; color: #7f1d1d;">Active leaks, storm damage, missing shingles, and emergency tarping available throughout ${cityName}.</p>
+    <p style="margin-bottom: 1rem; color: #7f1d1d;">Active leaks, storm damage, and missing shingles repaired throughout ${cityName}.</p>
     <p style="margin-bottom: 0; color: #7f1d1d;">
       🔎 <strong>Not sure if you need a repair?</strong> Start with our <a href="/roof-inspection/${citySlug}" style="color: #dc2626; text-decoration: underline; font-weight: bold;">professional ${cityName} roof inspection</a> ✅ free estimates included.
     </p>
@@ -1289,10 +1279,10 @@ function generateRoofRepairContent(cityName, citySlug) {
   <p>All Phase Construction USA diagnoses and repairs all roofing system failures throughout ${cityName}:</p>
 
   <h3 style="font-size: 1.15rem; font-weight: bold; margin-top: 1.5rem;">Active Leak Detection & Repair</h3>
-  <p>Water intrusion requires immediate professional attention. We use advanced moisture detection to locate hidden leaks, trace water paths through the roof assembly, and implement permanent repairs that address both visible symptoms and underlying causes. Our ${cityName} leak repair service includes comprehensive moisture mapping and documentation for insurance claims.</p>
+  <p>Water intrusion requires prompt professional attention. We use advanced moisture detection to locate hidden leaks, trace water paths through the roof assembly, and implement permanent repairs that address both visible symptoms and underlying causes. Our ${cityName} leak repair service includes comprehensive moisture mapping and written documentation.</p>
 
   <h3 style="font-size: 1.15rem; font-weight: bold; margin-top: 1.5rem;">Storm Damage Assessment & Mitigation</h3>
-  <p>South Florida storms can cause significant roofing damage. We provide rapid storm damage assessment throughout ${cityName} including missing shingle replacement, tile re-bedding, flashing reconstruction, and emergency tarping to prevent additional water intrusion. Our detailed documentation supports insurance claim submissions.</p>
+  <p>South Florida storms can cause significant roofing damage. We provide storm damage assessment throughout ${cityName} including missing shingle replacement, tile re-bedding, and flashing reconstruction to prevent additional water intrusion. You receive a written report with photos of your roof's condition.</p>
 
   <h3 style="font-size: 1.15rem; font-weight: bold; margin-top: 1.5rem;">Flashing Failures & Penetration Repairs</h3>
   <p>Roof penetrations (chimneys, vents, skylights) and transition points (walls, valleys, eaves) require specialized flashing systems. We repair failed flashing installations, upgrade inadequate flashing details, and ensure all penetrations are properly sealed and code-compliant for ${cityName} building requirements.</p>
@@ -1303,15 +1293,13 @@ function generateRoofRepairContent(cityName, citySlug) {
   <h2>Why ${cityName} Property Owners Trust Our Repair Service</h2>
   <ul style="line-height: 1.75; margin-bottom: 1.5rem;">
     <li><strong>Dual-Licensed Expertise:</strong> Our CCC and CGC licenses mean we assess structural integrity alongside surface repairs ✅ critical for identifying hidden damage that standard roofers miss.</li>
-    <li><strong>Emergency Response:</strong> Our Deerfield Beach headquarters enables rapid deployment to ${cityName} emergency repair calls with fully-equipped service vehicles.</li>
-    <li><strong>Insurance Documentation:</strong> We provide detailed photo documentation, moisture readings, and scope-of-work reports that support ${cityName} insurance claim submissions.</li>
+    <li><strong>Written Documentation:</strong> We provide detailed photo documentation, moisture readings, and scope-of-work reports for ${cityName} homeowners.</li>
     <li><strong>Permanent Solutions:</strong> We address root causes, not just symptoms, ensuring repairs last and preventing recurring problems.</li>
   </ul>
 
   <h2>The All Phase Construction USA Repair Process</h2>
   <p>Our ${cityName} roof repair service follows a proven diagnostic and repair protocol:</p>
   <ol style="line-height: 1.75; margin-bottom: 1.5rem;">
-    <li><strong>Emergency Response:</strong> We deploy to ${cityName} locations within hours for active leaks and storm damage emergencies.</li>
     <li><strong>Comprehensive Inspection:</strong> Our technicians perform thorough roof inspections to identify all damage ✅ not just obvious problems.</li>
     <li><strong>Detailed Estimate:</strong> We provide transparent pricing with itemized repair scopes and photo documentation.</li>
     <li><strong>Professional Repair:</strong> All work follows manufacturer specifications and building code requirements.</li>
@@ -1319,14 +1307,14 @@ function generateRoofRepairContent(cityName, citySlug) {
   </ol>
 
   <h2>Serving ${cityName} from Our Deerfield Beach Headquarters</h2>
-  <p>All Phase Construction USA operates from 590 Goolsby Blvd in Deerfield Beach, providing consistent, reliable roof repair services throughout ${cityName} and surrounding Broward and Palm Beach County communities. Our central location enables rapid emergency response and efficient project coordination.</p>
+  <p>All Phase Construction USA operates from 590 Goolsby Blvd in Deerfield Beach, providing consistent, reliable roof repair services throughout ${cityName} and surrounding Broward and Palm Beach County communities. Our central location enables efficient project coordination.</p>
 
   <h2>Schedule Your ${cityName} Roof Repair</h2>
-  <p><strong>Call ${phoneDisplay}</strong> to speak with a licensed roofing specialist. We provide emergency service and free professional inspections, with scheduling guaranteed within 24 hours, for all ${cityName} roof repair needs.</p>
+  <p><strong>Call ${phoneDisplay}</strong> to speak with a licensed roofing specialist. We provide free professional inspections, with scheduling guaranteed within 24 hours, for all ${cityName} roof repair needs.</p>
 
   <div style="margin-top: 1.5rem; padding: 1.5rem; background: #f3f4f6; border-radius: 0.5rem;">
     <p><strong>Explore More Services:</strong> <a href="/locations/${citySlug}" style="color: #dc2626; text-decoration: underline;">Complete ${cityName} roofing services</a> | <a href="/roof-inspection/${citySlug}" style="color: #dc2626; text-decoration: underline;">Professional ${cityName} roof inspection</a> | <a href="/roof-cost-calculator" style="color: #dc2626; text-decoration: underline;">Free Roof Cost Calculator</a></p>
-    <p style="margin-top: 0.75rem;"><strong>Related Articles:</strong> <a href="/blog/the-cost-of-waiting-why-delaying-roof-replacement-in-south-florida-hurts-your-wallet" style="color: #dc2626; text-decoration: underline;">How Often to Replace Your Roof</a> | <a href="/blog/complete-roof-replacement-process-10-steps" style="color: #dc2626; text-decoration: underline;">What to Expect During Replacement</a> | <a href="/florida-roof-insurance-claims-guide" style="color: #dc2626; text-decoration: underline;">Insurance Claims Guide</a></p>
+    <p style="margin-top: 0.75rem;"><strong>Related Articles:</strong> <a href="/blog/the-cost-of-waiting-why-delaying-roof-replacement-in-south-florida-hurts-your-wallet" style="color: #dc2626; text-decoration: underline;">How Often to Replace Your Roof</a> | <a href="/blog/complete-roof-replacement-process-10-steps" style="color: #dc2626; text-decoration: underline;">What to Expect During Replacement</a></p>
   </div>
 
 <div class="seo-service-links">
@@ -1392,7 +1380,7 @@ function generateRoofInspectionContent(cityName, citySlug) {
 <section id="seo-static-content">
   <h1>${cityName} Roof Inspection | 21-Point Professional Assessment</h1>
 
-  <p><strong>Professional roof inspection in ${cityName}, Florida.</strong> All Phase Construction USA provides comprehensive 21-point roof inspections throughout ${cityName} for pre-purchase evaluations, insurance documentation, maintenance planning, and storm damage assessment. Serving ${cityName} from our Deerfield Beach headquarters with dual-licensed expertise (CCC-1331464 & CGC-1526236).</p>
+  <p><strong>Professional roof inspection in ${cityName}, Florida.</strong> All Phase Construction USA provides comprehensive 21-point roof inspections throughout ${cityName} for pre-purchase evaluations, insurance renewal documentation, maintenance planning, and storm damage assessment. Serving ${cityName} from our Deerfield Beach headquarters with dual-licensed expertise (CCC-1331464 & CGC-1526236).</p>
 
   <div style="background: #ecfdf5; border-left: 4px solid #059669; padding: 1.5rem; margin: 2rem 0;">
     <h3 style="font-size: 1.25rem; font-weight: bold; color: #065f46; margin-bottom: 0.75rem;">Free ${cityName} Roof Inspection</h3>
@@ -1457,13 +1445,13 @@ function generateRoofInspectionContent(cityName, citySlug) {
   <h2>Common ${cityName} Roof Inspection Scenarios</h2>
 
   <h3 style="font-size: 1.15rem; font-weight: bold; margin-top: 1.5rem;">Pre-Purchase Home Inspections</h3>
-  <p>Buying a ${cityName} property? Our roof inspection provides accurate remaining lifespan estimates, identifies required repairs, and establishes negotiation leverage. We deliver detailed reports within 24 hours to meet <a href="/locations/${citySlug}" style="color: #dc2626; text-decoration: underline;">real estate closing timelines</a>.</p>
+  <p>Buying a ${cityName} property? Our roof inspection provides accurate remaining lifespan estimates, identifies required repairs, and establishes negotiation leverage. We deliver detailed reports to meet <a href="/locations/${citySlug}" style="color: #dc2626; text-decoration: underline;">real estate closing timelines</a>.</p>
 
-  <h3 style="font-size: 1.15rem; font-weight: bold; margin-top: 1.5rem;">Insurance Documentation</h3>
-  <p>Insurance companies require professional roof inspections for policy renewals and claim submissions. Our ${cityName} inspections include comprehensive photo documentation, moisture readings, and detailed condition reports that meet insurance adjuster requirements.</p>
+  <h3 style="font-size: 1.15rem; font-weight: bold; margin-top: 1.5rem;">Policy Renewal Inspections</h3>
+  <p>Insurance companies may require professional roof inspections for policy renewals. Our ${cityName} inspections include comprehensive photo documentation, moisture readings, and detailed condition reports.</p>
 
   <h3 style="font-size: 1.15rem; font-weight: bold; margin-top: 1.5rem;">Storm Damage Assessment</h3>
-  <p>After severe weather events, our ${cityName} storm damage inspections identify all wind and hail damage including subtle underlayment compromise that untrained observers miss. We provide documentation that supports insurance claim submissions.</p>
+  <p>After severe weather events, our ${cityName} storm damage inspections identify all wind and hail damage including subtle underlayment compromise that untrained observers miss. You receive a written report with photos of your roof's condition.</p>
 
   <h3 style="font-size: 1.15rem; font-weight: bold; margin-top: 1.5rem;">Maintenance Planning</h3>
   <p>Proactive maintenance extends roof lifespan and prevents expensive emergency repairs. Our <a href="/roof-inspection/${citySlug}" style="color: #dc2626; text-decoration: underline;">annual ${cityName} inspection service</a> identifies minor issues before they become major problems.</p>
@@ -1478,14 +1466,14 @@ function generateRoofInspectionContent(cityName, citySlug) {
   </ul>
 
   <h2>Serving ${cityName} from Our Deerfield Beach Headquarters</h2>
-  <p>All Phase Construction USA operates from <a href="/locations/deerfield-beach" style="color: #dc2626; text-decoration: underline;">590 Goolsby Blvd in Deerfield Beach</a>, providing professional roof inspection services throughout ${cityName} and surrounding Broward and Palm Beach County communities. Our central location enables inspection scheduling within 24 hours and rapid report delivery.</p>
+  <p>All Phase Construction USA operates from <a href="/locations/deerfield-beach" style="color: #dc2626; text-decoration: underline;">590 Goolsby Blvd in Deerfield Beach</a>, providing professional roof inspection services throughout ${cityName} and surrounding Broward and Palm Beach County communities. Our central location enables inspection scheduling within 24 hours.</p>
 
   <h2>Schedule Your Free ${cityName} Roof Inspection</h2>
   <p><strong>Call (754) 227-5605</strong> to schedule your professional 21-point roof inspection. We guarantee scheduling within 24 hours and provide detailed photo documentation and written reports within 24 hours for all ${cityName} properties.</p>
 
   <div style="margin-top: 1.5rem; padding: 1.5rem; background: #f3f4f6; border-radius: 0.5rem;">
-    <p><strong>Explore More Services:</strong> <a href="/locations/${citySlug}" style="color: #dc2626; text-decoration: underline;">Complete ${cityName} roofing services</a> | <a href="/roof-repair/${citySlug}" style="color: #dc2626; text-decoration: underline;">Emergency ${cityName} roof repairs</a> | <a href="/roof-cost-calculator" style="color: #dc2626; text-decoration: underline;">Free Roof Cost Calculator</a></p>
-    <p style="margin-top: 0.75rem;"><strong>Related Articles:</strong> <a href="/blog/professional-roof-inspection-south-florida" style="color: #dc2626; text-decoration: underline;">What a Roof Inspection Looks Like</a> | <a href="/blog/how-to-hire-a-roofer-in-south-florida" style="color: #dc2626; text-decoration: underline;">How to Hire a Roofer</a> | <a href="/florida-roof-insurance-claims-guide" style="color: #dc2626; text-decoration: underline;">Insurance Claims Guide</a></p>
+    <p><strong>Explore More Services:</strong> <a href="/locations/${citySlug}" style="color: #dc2626; text-decoration: underline;">Complete ${cityName} roofing services</a> | <a href="/roof-repair/${citySlug}" style="color: #dc2626; text-decoration: underline;">${cityName} roof repairs</a> | <a href="/roof-cost-calculator" style="color: #dc2626; text-decoration: underline;">Free Roof Cost Calculator</a></p>
+    <p style="margin-top: 0.75rem;"><strong>Related Articles:</strong> <a href="/blog/professional-roof-inspection-south-florida" style="color: #dc2626; text-decoration: underline;">What a Roof Inspection Looks Like</a> | <a href="/blog/how-to-hire-a-roofer-in-south-florida" style="color: #dc2626; text-decoration: underline;">How to Hire a Roofer</a></p>
   </div>
 
 <div class="seo-service-links">
@@ -1510,7 +1498,7 @@ function generateRoofingServicesContent() {
     <section id="seo-static-content">
       <h1>Roofing Services | Broward &amp; Palm Beach County</h1>
 
-      <p>All Phase Construction USA is a dual-licensed roofing contractor serving Broward and Palm Beach Counties since 2005. With over 2,500 completed projects and certifications from Owens Corning, CertainTeed, and Tamko, we specialize in HVHZ-compliant roofing built to South Florida&rsquo;s 146 mph wind load requirements.</p>
+      <p>All Phase Construction USA is a dual-licensed roofing contractor serving Broward and Palm Beach Counties, founded in 2005. With over 2,500 completed projects and certifications from Owens Corning, CertainTeed, and Tamko, we specialize in HVHZ-compliant roofing built to South Florida&rsquo;s 146 mph wind load requirements.</p>
 
       <h2>Residential Roofing Services</h2>
       <p>Complete roof replacement, repair, and inspection services for South Florida homeowners. Every residential project includes HVHZ-compliant installation, proper permitting, and manufacturer warranty documentation.</p>
@@ -1518,25 +1506,25 @@ function generateRoofingServicesContent() {
         <li><strong><a href="/tile-roofing" style="color: #dc2626; text-decoration: underline;">Tile Roofing</a></strong> &mdash; Concrete and clay tile installation and repair with proper foam adhesive application, verified flashing, and HVHZ wind-code compliance.</li>
         <li><strong><a href="/metal-roofing" style="color: #dc2626; text-decoration: underline;">Metal Roofing</a></strong> &mdash; Standing seam and corrugated metal roof systems rated for 150+ mph winds in South Florida.</li>
         <li><strong><a href="/shingle-roofing" style="color: #dc2626; text-decoration: underline;">Shingle Roofing</a></strong> &mdash; Architectural and impact-resistant shingle installation. Owens Corning Platinum and CertainTeed Master certified contractor.</li>
-        <li><strong><a href="/flat-roofing" style="color: #dc2626; text-decoration: underline;">Flat Roofing</a></strong> &mdash; Built-up roofing (BUR), TPO, modified bitumen, and single-ply systems for flat and low-slope residential roofs.</li>
+        <li><strong><a href="/flat-roofing" style="color: #dc2626; text-decoration: underline;">Flat Roofing</a></strong> &mdash; Built-up roofing (BUR), PVC and TPO, modified bitumen, and single-ply systems for flat and low-slope residential roofs.</li>
         <li><strong><a href="/roof-replacement-process" style="color: #dc2626; text-decoration: underline;">Roof Replacement</a></strong> &mdash; Full reroof with HVHZ-compliant materials, manufacturer-backed warranties, and complete permit documentation.</li>
-        <li><strong><a href="/roof-repair" style="color: #dc2626; text-decoration: underline;">Roof Repair</a></strong> &mdash; Emergency and scheduled repairs including leak detection, flashing repair, tile replacement, and storm damage restoration.</li>
+        <li><strong><a href="/roof-repair" style="color: #dc2626; text-decoration: underline;">Roof Repair</a></strong> &mdash; Leak and storm-damage repairs including leak detection, flashing repair, tile replacement, and storm damage restoration.</li>
       </ul>
 
       <h2>Commercial Roofing Services</h2>
       <p>All Phase Construction USA holds dual licenses &mdash; General Contractor (CGC-1526236) and Roofing Contractor (CCC-1331464) &mdash; allowing us to handle structural and roofing work under one contract. We serve commercial buildings, multi-family properties, HOA communities, and condo associations throughout Broward and Palm Beach Counties.</p>
       <ul>
-        <li><strong>Flat Roof Systems</strong> &mdash; TPO, EPDM, PVC, and built-up roofing for commercial properties with proper drainage design and seam welding.</li>
+        <li><strong>Flat Roof Systems</strong> &mdash; PVC, TPO, EPDM, and built-up roofing for commercial properties with proper drainage design and seam welding.</li>
         <li><strong>Single-Ply Membrane</strong> &mdash; Energy-efficient single-ply roofing systems engineered for South Florida&rsquo;s UV exposure and wind loads.</li>
         <li><strong>HOA &amp; Condo Associations</strong> &mdash; We work directly with property managers and HOA boards to minimize disruption and keep projects on schedule.</li>
         <li><strong><a href="/roof-maintenance-programs" style="color: #dc2626; text-decoration: underline;">Roof Maintenance Programs</a></strong> &mdash; Preventive maintenance plans for commercial properties. Extend your roof&rsquo;s life and catch problems before they become emergencies.</li>
       </ul>
 
       <h2>Free Professional Roof Inspections</h2>
-      <p>Our licensed inspectors perform comprehensive 21-point roof assessments covering material condition, structural integrity, flashing details, ventilation, and HVHZ compliance. Every inspection includes detailed photo documentation suitable for insurance submissions and real estate transactions.</p>
+      <p>Our licensed inspectors perform comprehensive 21-point roof assessments covering material condition, structural integrity, flashing details, ventilation, and HVHZ compliance. Every inspection includes detailed photo documentation suitable for policy renewals and real estate transactions.</p>
       <ul>
         <li><strong>HVHZ Compliance Checks</strong> &mdash; Verify your roof meets High Velocity Hurricane Zone requirements for 146+ mph wind loads.</li>
-        <li><strong>Insurance Documentation</strong> &mdash; Detailed reports with photos, moisture readings, and condition assessments that meet insurance adjuster requirements.</li>
+        <li><strong>Written Documentation</strong> &mdash; Detailed reports with photos, moisture readings, and condition assessments.</li>
         <li><strong>Pre-Purchase Evaluations</strong> &mdash; Accurate remaining lifespan estimates and repair cost projections for real estate transactions.</li>
         <li><strong>Storm Damage Assessment</strong> &mdash; Post-storm inspections identifying wind and hail damage including subtle underlayment compromise.</li>
       </ul>
@@ -1567,7 +1555,7 @@ function defaultServicePageContent(pageTitle) {
   </ul>
 
   <h2>Professional Service Throughout South Florida</h2>
-  <p>From our centrally located Deerfield Beach headquarters, we serve over 50 cities across Broward and Palm Beach Counties including Boca Raton, Fort Lauderdale, Coral Springs, Pompano Beach, West Palm Beach, Delray Beach, Boynton Beach, Wellington, Parkland, and all surrounding communities. Our strategic location enables inspection scheduling within 24 hours and prompt emergency response throughout the region.</p>
+  <p>From our centrally located Deerfield Beach headquarters, we serve over 50 cities across Broward and Palm Beach Counties including Boca Raton, Fort Lauderdale, Coral Springs, Pompano Beach, West Palm Beach, Delray Beach, Boynton Beach, Wellington, Parkland, and all surrounding communities. Our strategic location enables inspection scheduling within 24 hours throughout the region.</p>
 
   <h2>Trusted Industry Resources</h2>
   <p>All Phase Construction USA works with leading roofing manufacturers and follows industry best practices. Learn more from these authoritative sources: <a href="https://www.gaf.com" target="_blank" rel="noopener noreferrer" style="color: #dc2626; text-decoration: underline;">GAF Roofing</a>, <a href="https://www.owenscorning.com/en-us/roofing" target="_blank" rel="noopener noreferrer" style="color: #dc2626; text-decoration: underline;">Owens Corning Roofing</a>, and the <a href="https://www.nrca.net" target="_blank" rel="noopener noreferrer" style="color: #dc2626; text-decoration: underline;">National Roofing Contractors Association (NRCA)</a>.</p>
@@ -1868,9 +1856,9 @@ function generateLearningCenterHubContent() {
 function generateHurricaneHelpContent() {
   return `
 <section id="seo-static-content">
-  <h1>Roof Emergency Response &amp; Hurricane-Season Preparation — South Florida</h1>
+  <h1>Roof Storm Help &amp; Hurricane-Season Preparation — South Florida</h1>
 
-  <p><strong>Storm just hit, leak in the ceiling, tree on the roof — call (754) 227-5605.</strong> All Phase Construction USA provides emergency response and post-storm inspections, with scheduling guaranteed within 24 hours, throughout Broward County and Palm Beach County from our Deerfield Beach headquarters. Hurricane season runs June 1 through November 30 — this page is the playbook for what to do before, during, and after a storm.</p>
+  <p><strong>Storm just hit, leak in the ceiling, tree on the roof — call (754) 227-5605.</strong> All Phase Construction USA provides post-storm inspections and repairs, with scheduling guaranteed within 24 hours, throughout Broward County and Palm Beach County from our Deerfield Beach headquarters. Hurricane season runs June 1 through November 30 — this page is the playbook for what to do before, during, and after a storm.</p>
 
   <h2>The First 24 Hours After a Storm</h2>
   <p>In order of priority, here is what to do once the storm passes and it is safe to assess your property:</p>
@@ -1879,11 +1867,11 @@ function generateHurricaneHelpContent() {
     <li><strong>Document from the ground.</strong> Take wide-angle photos and short videos of every elevation of the home. Capture date and time. Useful regardless of next steps.</li>
     <li><strong>Document the interior.</strong> Photo or video every room, especially any active leaks, ceiling stains, or visible water intrusion.</li>
     <li><strong>Contain interior water intrusion.</strong> Buckets, plastic sheeting, and towels. Move furniture and electronics away from active drips.</li>
-    <li><strong>Call a licensed roofing contractor for emergency tarping.</strong> Prompt tarping prevents secondary water intrusion through compromised roof sections. We provide emergency tarping throughout Broward and Palm Beach County.</li>
+    <li><strong>Call a licensed roofing contractor about temporary tarping.</strong> Prompt tarping prevents secondary water intrusion through compromised roof sections.</li>
   </ol>
 
-  <h2>Emergency Response from Deerfield Beach HQ</h2>
-  <p>All Phase Construction USA operates from 590 Goolsby Blvd in Deerfield Beach, centrally positioned to reach every corner of Broward County and most of Palm Beach County within 60 minutes. During hurricane season, we maintain on-call crews for emergency tarping, leak mitigation, and structural assessment. Call <strong>(754) 227-5605</strong> at any hour — voicemails left outside business hours are routed to the on-call project manager during active storm periods.</p>
+  <h2>Post-Storm Help from Deerfield Beach HQ</h2>
+  <p>All Phase Construction USA operates from 590 Goolsby Blvd in Deerfield Beach, centrally positioned to serve Broward County and Palm Beach County. After a storm, we provide leak repair and structural assessment. Call <strong>(754) 227-5605</strong> — a live person answers every call, scheduling guaranteed within 24 hours.</p>
 
   <h2>Pre-Season Roof Inspection — May and June</h2>
   <p>The single most effective hurricane-season precaution is a pre-season inspection of the existing roof in late May or early June. The inspection identifies:</p>
@@ -1904,7 +1892,7 @@ function generateHurricaneHelpContent() {
     <li>Identification of any structural concerns requiring immediate attention.</li>
     <li>A repair-or-replace recommendation with line-item scope.</li>
   </ul>
-  <p>Post-storm inspections are scheduled on a priority basis after major events, typically within 24-72 hours of the request depending on demand. Call <strong>(754) 227-5605</strong> or use the <a href="/contact" style="color: #dc2626; text-decoration: underline;">contact form</a> to schedule.</p>
+  <p>Post-storm inspections are scheduled on a priority basis after major events. A live person answers every call, scheduling guaranteed within 24 hours. Call <strong>(754) 227-5605</strong> or use the <a href="/contact" style="color: #dc2626; text-decoration: underline;">contact form</a> to schedule.</p>
 
   <h2>Why HVHZ Construction Matters in Hurricane Season</h2>
   <p>Broward County is a legal High-Velocity Hurricane Zone (HVHZ) under the Florida Building Code. Every roof installed in Broward must use Florida Notice of Acceptance (NOA)-approved products, code-current fastening patterns, and a full secondary water barrier (typically SBS-modified peel-and-stick underlayment bonded to the deck). Palm Beach County is not legally HVHZ but the prevailing standard for replacements is to build voluntarily to HVHZ spec because the coastal wind exposure is identical.</p>
@@ -1914,7 +1902,7 @@ function generateHurricaneHelpContent() {
   <p>Florida Building Code 2001 was the first code cycle that required engineered roof-to-wall connectors — commonly called hurricane straps — on new construction. Homes permitted before roughly 2002 frequently lack them. The lowest-cost moment in the life of the home to retrofit hurricane straps is during a full roof replacement, when the truss-to-wall connection is exposed at tear-off. We document the connector condition on every replacement and provide engineered retrofit pricing when applicable.</p>
 
   <h2>Get Help Now</h2>
-  <p>Call <strong>(754) 227-5605</strong> for emergency response or to schedule a pre-season or post-storm inspection. Free in-person assessment throughout Broward County and Palm Beach County. Dual-licensed: CCC-1331464 (Florida State Certified Roofing Contractor) and CGC-1526236 (Certified General Contractor).</p>
+  <p>Call <strong>(754) 227-5605</strong> for roof repair or to schedule a pre-season or post-storm inspection. Free in-person assessment throughout Broward County and Palm Beach County. Dual-licensed: CCC-1331464 (Florida State Certified Roofing Contractor) and CGC-1526236 (Certified General Contractor).</p>
 
   ${companyAuthorityFooter()}
 </section>
@@ -2017,7 +2005,7 @@ function generateCommunityContent() {
 <section id="seo-static-content">
   <h1>Rooted in South Florida</h1>
 
-  <p>All Phase Construction USA has been headquartered in Deerfield Beach since 2005 — we started the year Hurricane Wilma reminded South Florida what a roof is really for. Two decades later, the people who work here still live here. Our kids play in these leagues. Our neighbors are the ones calling at 2 a.m. with a leak.</p>
+  <p>All Phase Construction USA has been headquartered in Deerfield Beach since 2005 — we started the year Hurricane Wilma reminded South Florida what a roof is really for. Today, the people who work here still live here. Our kids play in these leagues. Our neighbors are the ones calling at 2 a.m. with a leak.</p>
 
   <p>Community involvement isn't a marketing program for us. It's a short list of organizations we actually put money and hours behind — and we'd rather show you exactly who they are than post a wall of logos.</p>
 
@@ -2322,7 +2310,7 @@ function generateHoaRoofFinancingContent() {
 function generateLpRoofingCompanyContent() {
   return `
   <h1>Top-Rated Roofing Company in Broward &amp; Palm Beach County</h1>
-  <p>All Phase Construction USA, LLC is a dual-licensed roofing contractor (CCC-1331464 &amp; CGC-1526236), a GAF Certified Contractor &#8212; GAF GoldElite&#8482; Commercial Contractor for commercial and low-slope systems &#8212;, with more than 2,500 roofs installed and repaired across Broward and Palm Beach County since 2005 &#8212; 4.9 stars across 160+ Google reviews and an A+ BBB rating. Headquarters: 590 Goolsby Blvd, Deerfield Beach, FL 33442. A live person answers every call, 24/7, and scheduling is guaranteed within 24 hours.</p>
+  <p>All Phase Construction USA, LLC is a dual-licensed roofing contractor (CCC-1331464 &amp; CGC-1526236), a GAF Certified Contractor &#8212; GAF GoldElite&#8482; Commercial Contractor for commercial and low-slope systems &#8212;, with more than 2,500 roofs installed and repaired across Broward and Palm Beach County since 2005 &#8212; 4.9 stars across 160+ Google reviews and an A+ BBB rating. Headquarters: 590 Goolsby Blvd, Deerfield Beach, FL 33442. A live person answers every call, and we guarantee scheduling within 24 hours.</p>
   <p>Repairs, replacements, and inspections for tile, metal, shingle and flat roofs. Free inspection with photo documentation and a written, line-item estimate.</p>
 `;
 }
@@ -2339,7 +2327,7 @@ function generateLpRoofReplacementContent() {
     <li><strong>Metal</strong> — roughly $16,000 to $50,000.</li>
     <li><strong>Flat / low-slope</strong> — roughly $9 to $14 per square foot.</li>
   </ul>
-  <p>Call <strong>(754) 227-5605</strong> — a real person answers 24/7.</p>
+  <p>Call <strong>(754) 227-5605</strong> — a live person answers every call, scheduling guaranteed within 24 hours.</p>
 `;
 }
 
@@ -2356,14 +2344,14 @@ function generateLpRoofCalculatorContent() {
     <li><strong>Metal (snap-lock to premium aluminum)</strong> — roughly $8 to $25 per square foot installed.</li>
     <li><strong>Flat / low-slope systems</strong> — roughly $5 to $18 per square foot installed.</li>
   </ul>
-  <p>All Phase Construction USA is dual-licensed (CCC-1331464 roofing &amp; CGC-1526236 general contractor), serving Broward and Palm Beach County from Deerfield Beach since 2005 — 4.9 stars across 160+ Google reviews. Call <strong>(754) 227-5605</strong> — a real person answers 24/7.</p>
+  <p>All Phase Construction USA is dual-licensed (CCC-1331464 roofing &amp; CGC-1526236 general contractor) and has served Broward and Palm Beach County from Deerfield Beach since its founding in 2005 — 4.9 stars across 160+ Google reviews. Call <strong>(754) 227-5605</strong> — a live person answers every call, scheduling guaranteed within 24 hours.</p>
 `;
 }
 
 function generateLpRoofRepairContent() {
   return `
     <h1>Need a Roofer Near You? Leak Repair & Free Inspections | All Phase USA</h1>
-    <p><strong>Roof leak repairs and free inspections across Broward & Palm Beach County</strong> from a dual-licensed contractor (CCC-1331464 & CGC-1526236), dispatched daily from our Deerfield Beach headquarters. A real person answers our phone 24/7. Call <strong>(754) 227-5605</strong>.</p>
+    <p><strong>Roof leak repairs and free inspections across Broward & Palm Beach County</strong> from a dual-licensed contractor (CCC-1331464 & CGC-1526236), dispatched daily from our Deerfield Beach headquarters. A live person answers every call, scheduling guaranteed within 24 hours. Call <strong>(754) 227-5605</strong>.</p>
     <h2>Why Is My Roof Leaking?</h2>
     <p>In South Florida, four culprits cause most of the leaks we repair — and all four are usually repairs, not full replacements: cracked rubber boots around vent pipes, wind-lifted shingles or slipped tiles, failed flashing at walls and valleys, and ponding water on flat roofs.</p>
     <h2>What Happens When You Call</h2>
@@ -2395,7 +2383,7 @@ function generateFreeRoofEstimateContent() {
   <h2>How to Get Your Roof Estimate</h2>
   <p>Getting a roofing estimate from us is simple, and there is never a charge or obligation:</p>
   <ul style="line-height:1.75;margin-bottom:1.5rem;">
-    <li><strong>1. Request your estimate.</strong> Call or text <strong>(754) 227-5605</strong>, or request one online. A live person answers 24/7.</li>
+    <li><strong>1. Request your estimate.</strong> Call or text <strong>(754) 227-5605</strong>, or request one online. A live person answers every call, scheduling guaranteed within 24 hours.</li>
     <li><strong>2. We measure and inspect.</strong> A licensed estimator visits your home, usually within a few business days, and evaluates the full roof system.</li>
     <li><strong>3. You get a written quote.</strong> We deliver a clear, line-item estimate you can actually compare &mdash; no high-pressure sales pitch.</li>
   </ul>
@@ -2422,7 +2410,7 @@ function generateLicensedRoofingContractorContent() {
 <section id="seo-static-content">
   <h1>Licensed &amp; Certified Roofing Contractor in South Florida</h1>
 
-  <p><strong>All Phase Construction USA is a Florida State Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236)</strong> serving Broward County and Palm Beach County from Deerfield Beach since 2005. This page explains what a roofing license actually covers, how to verify any Florida roofer&rsquo;s license in under two minutes, and the red flags that separate a certified roofing contractor from an unlicensed operator.</p>
+  <p><strong>All Phase Construction USA is a Florida State Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236)</strong> serving Broward County and Palm Beach County from Deerfield Beach. The company was founded in 2005. This page explains what a roofing license actually covers, how to verify any Florida roofer&rsquo;s license in under two minutes, and the red flags that separate a certified roofing contractor from an unlicensed operator.</p>
 
   <h2>How to Verify a Florida Roofing Contractor&rsquo;s License</h2>
   <ul style="line-height:1.75;margin-bottom:1.5rem;">
@@ -2665,7 +2653,7 @@ function generateContactHubContent() {
 <section id="seo-static-content">
   <h1>Contact All Phase Construction USA</h1>
 
-  <p><strong>The fastest way to reach us is by phone: <a href="tel:7542275605" style="color: #dc2626; text-decoration: underline; font-weight: bold;">(754) 227-5605</a>.</strong> Calls during business hours are answered by a person, not a call center. Voicemails outside business hours are returned the next business morning. Emergency leak calls are routed to a project manager day or night.</p>
+  <p><strong>The fastest way to reach us is by phone: <a href="tel:7542275605" style="color: #dc2626; text-decoration: underline; font-weight: bold;">(754) 227-5605</a>.</strong> Calls during business hours are answered by a person, not a call center. Voicemails outside business hours are returned the next business morning.</p>
 
   <h2>Headquarters</h2>
   <p>All Phase Construction USA<br/>
@@ -2674,7 +2662,7 @@ function generateContactHubContent() {
   Phone: (754) 227-5605</p>
 
   <h2>Hours</h2>
-  <p>Monday through Friday, 7:00 AM to 6:00 PM. Saturday by appointment for inspections. Emergency leak response 24/7.</p>
+  <p>Monday through Friday, 7:00 AM to 6:00 PM. Saturday by appointment for inspections.</p>
 
   <h2>What to Expect on the First Call</h2>
   <p>The first call is short. We ask three things: the property address, what you're seeing or what you want quoted, and a good time for a free in-person inspection. We do not run a sales script over the phone, we don't ask for a deposit to schedule the inspection, and we don't send a salesperson — the inspection is performed by a project manager who will actually run the job if you decide to move forward.</p>
@@ -2685,8 +2673,8 @@ function generateContactHubContent() {
   <h2>Service Area</h2>
   <p>From our Deerfield Beach headquarters we cover Broward County and Palm Beach County, including <a href="/locations/boca-raton" style="color: #dc2626; text-decoration: underline;">Boca Raton</a>, <a href="/locations/fort-lauderdale" style="color: #dc2626; text-decoration: underline;">Fort Lauderdale</a>, <a href="/locations/pompano-beach" style="color: #dc2626; text-decoration: underline;">Pompano Beach</a>, <a href="/locations/boynton-beach" style="color: #dc2626; text-decoration: underline;">Boynton Beach</a>, <a href="/locations/delray-beach" style="color: #dc2626; text-decoration: underline;">Delray Beach</a>, <a href="/locations/west-palm-beach" style="color: #dc2626; text-decoration: underline;">West Palm Beach</a>, <a href="/locations/wellington" style="color: #dc2626; text-decoration: underline;">Wellington</a>, and 40+ other cities. The full service area lists is on the <a href="/locations" style="color: #dc2626; text-decoration: underline;">locations page</a>.</p>
 
-  <h2>Emergency Roof Repair</h2>
-  <p>If water is actively coming into the home right now, call <strong>(754) 227-5605</strong> and stay on the line for the after-hours routing. We guarantee scheduling within 24 hours, including emergency tarping, across Broward and Palm Beach. The <a href="/roof-repair" style="color: #dc2626; text-decoration: underline;">roof repair hub</a> has more detail on what we cover.</p>
+  <h2>Active Roof Leaks</h2>
+  <p>If water is actively coming into the home right now, call <strong>(754) 227-5605</strong>. A live person answers every call, and we guarantee scheduling within 24 hours across Broward and Palm Beach. The <a href="/roof-repair" style="color: #dc2626; text-decoration: underline;">roof repair hub</a> has more detail on what we cover.</p>
 
   <h2>Licenses</h2>
   <p>State-issued license numbers, verifiable at <a href="https://www2.myfloridalicense.com/" target="_blank" rel="noopener noreferrer" style="color: #dc2626; text-decoration: underline;">MyFloridaLicense.com</a>:</p>
@@ -2755,23 +2743,23 @@ function homepageContent() {
     <li><strong>Dual-Licensed Authority:</strong> Both State Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236) licenses provide structural engineering expertise standard roofers lack.</li>
     <li><strong>HVHZ Specialist:</strong> Every South Florida installation meets High Velocity Hurricane Zone compliance with 175+ mph wind ratings.</li>
     <li><strong>Owner-Operator Accountability:</strong> Direct contractor involvement on every project ensures precision and quality franchise operations cannot match.</li>
-    <li><strong>Deerfield Beach Headquarters:</strong> Central location enables inspection scheduling within 24 hours and rapid emergency response throughout Broward and Palm Beach Counties.</li>
+    <li><strong>Deerfield Beach Headquarters:</strong> Central location enables inspection scheduling within 24 hours throughout Broward and Palm Beach Counties.</li>
   </ul>
 
   <h2>Comprehensive Roofing Services</h2>
-  <p>All Phase Construction USA provides complete residential and commercial roofing solutions throughout South Florida including <a href="/roof-repair" style="color: #dc2626; text-decoration: underline;">emergency roof repairs</a>, <a href="/roof-inspection" style="color: #dc2626; text-decoration: underline;">professional roof inspections</a>, <a href="/roof-replacement-process" style="color: #dc2626; text-decoration: underline;">complete roof replacements</a>, <a href="/tile-roofing" style="color: #dc2626; text-decoration: underline;">tile roofing</a>, <a href="/metal-roofing" style="color: #dc2626; text-decoration: underline;">metal roofing</a>, <a href="/shingle-roofing" style="color: #dc2626; text-decoration: underline;">shingle roofing</a>, <a href="/flat-roofing" style="color: #dc2626; text-decoration: underline;">flat roofing (PVC/TPO)</a>, <a href="/roof-maintenance-programs" style="color: #dc2626; text-decoration: underline;">roof maintenance programs</a>, and storm damage restoration.</p>
+  <p>All Phase Construction USA provides complete residential and commercial roofing solutions throughout South Florida including <a href="/roof-repair" style="color: #dc2626; text-decoration: underline;">roof repairs</a>, <a href="/roof-inspection" style="color: #dc2626; text-decoration: underline;">professional roof inspections</a>, <a href="/roof-replacement-process" style="color: #dc2626; text-decoration: underline;">complete roof replacements</a>, <a href="/tile-roofing" style="color: #dc2626; text-decoration: underline;">tile roofing</a>, <a href="/metal-roofing" style="color: #dc2626; text-decoration: underline;">metal roofing</a>, <a href="/shingle-roofing" style="color: #dc2626; text-decoration: underline;">shingle roofing</a>, <a href="/flat-roofing" style="color: #dc2626; text-decoration: underline;">flat roofing (PVC/TPO)</a>, <a href="/roof-maintenance-programs" style="color: #dc2626; text-decoration: underline;">roof maintenance programs</a>, and storm damage restoration.</p>
   <p style="color: #374151; line-height: 1.75;">Owner-led service from <a href="/team/chris-porosky" style="color: #dc2626; text-decoration: underline;">Chris Porosky</a>, Florida State Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236) — appointed member of the Professional Roofers Advisory Council (PRAC) and the National Roofing Contractors Association (NRCA).</p>
 
   <div style="background: #fef2f2; border-left: 4px solid #dc2626; padding: 1.25rem; margin: 1.5rem 0;">
     <h3 style="font-size: 1.15rem; font-weight: bold; color: #991b1b; margin-bottom: 0.5rem;">Hurricane Season Is Here — June 1 to November 30</h3>
-    <p style="color: #7f1d1d; margin-bottom: 0.5rem;">Before the first named storm, a pre-season inspection identifies loose tile, compromised flashing, soft decking, and pre-2002 homes missing hurricane straps. After a storm, our Deerfield Beach HQ provides emergency response — tarping, leak mitigation, and structural assessment, with scheduling guaranteed within 24 hours of the call. <a href="/hurricane-help" style="color: #dc2626; text-decoration: underline; font-weight: bold;">Hurricane prep and emergency roof response →</a></p>
+    <p style="color: #7f1d1d; margin-bottom: 0.5rem;">Before the first named storm, a pre-season inspection identifies loose tile, compromised flashing, soft decking, and pre-2002 homes missing hurricane straps. After a storm, our Deerfield Beach HQ provides leak repair and structural assessment, with scheduling guaranteed within 24 hours of the call. <a href="/hurricane-help" style="color: #dc2626; text-decoration: underline; font-weight: bold;">Hurricane prep and post-storm help →</a></p>
   </div>
 
   <h2>Service Area</h2>
   <p>From our Deerfield Beach headquarters at 590 Goolsby Blvd, we serve over 50 cities across Broward County and Palm Beach County including <a href="/locations/boca-raton" style="color: #dc2626; text-decoration: underline;">Boca Raton</a>, <a href="/locations/fort-lauderdale" style="color: #dc2626; text-decoration: underline;">Fort Lauderdale</a>, <a href="/locations/coral-springs" style="color: #dc2626; text-decoration: underline;">Coral Springs</a>, <a href="/locations/pompano-beach" style="color: #dc2626; text-decoration: underline;">Pompano Beach</a>, <a href="/locations/parkland" style="color: #dc2626; text-decoration: underline;">Parkland</a>, <a href="/locations/coconut-creek" style="color: #dc2626; text-decoration: underline;">Coconut Creek</a>, <a href="/locations/west-palm-beach" style="color: #dc2626; text-decoration: underline;">West Palm Beach</a>, <a href="/locations/delray-beach" style="color: #dc2626; text-decoration: underline;">Delray Beach</a>, <a href="/locations/boynton-beach" style="color: #dc2626; text-decoration: underline;">Boynton Beach</a>, <a href="/locations/wellington" style="color: #dc2626; text-decoration: underline;">Wellington</a>, and all surrounding communities.</p>
 
   <h2>Roofing Guides & Resources</h2>
-  <p>Make informed roofing decisions with our expert guides: <a href="/roof-replacement-cost-florida" style="color: #dc2626; text-decoration: underline;">Florida Roof Replacement Cost Guide</a>, <a href="/broward-county-roof-replacement-guide" style="color: #dc2626; text-decoration: underline;">Broward County Roof Replacement Guide</a>, <a href="/palm-beach-county-roof-replacement-guide" style="color: #dc2626; text-decoration: underline;">Palm Beach County Roof Replacement Guide</a>, <a href="/boca-raton-roof-replacement-guide" style="color: #dc2626; text-decoration: underline;">Boca Raton Roof Replacement Guide</a>, and our <a href="/florida-roof-insurance-claims-guide" style="color: #dc2626; text-decoration: underline;">Florida Roof Insurance Claims Guide</a>. Try our <a href="/roof-cost-calculator" style="color: #dc2626; text-decoration: underline;">Roof Cost Calculator</a> for a free estimate, or visit our <a href="/learning-center" style="color: #dc2626; text-decoration: underline;">Learning Center</a> or <a href="/blog" style="color: #dc2626; text-decoration: underline;">Roofing Blog</a> for more homeowner tips and industry updates.</p>
+  <p>Make informed roofing decisions with our expert guides: <a href="/roof-replacement-cost-florida" style="color: #dc2626; text-decoration: underline;">Florida Roof Replacement Cost Guide</a>, <a href="/broward-county-roof-replacement-guide" style="color: #dc2626; text-decoration: underline;">Broward County Roof Replacement Guide</a>, <a href="/palm-beach-county-roof-replacement-guide" style="color: #dc2626; text-decoration: underline;">Palm Beach County Roof Replacement Guide</a>, and <a href="/boca-raton-roof-replacement-guide" style="color: #dc2626; text-decoration: underline;">Boca Raton Roof Replacement Guide</a>. Try our <a href="/roof-cost-calculator" style="color: #dc2626; text-decoration: underline;">Roof Cost Calculator</a> for a free estimate, or visit our <a href="/learning-center" style="color: #dc2626; text-decoration: underline;">Learning Center</a> or <a href="/blog" style="color: #dc2626; text-decoration: underline;">Roofing Blog</a> for more homeowner tips and industry updates.</p>
 
   <p><strong>Call (754) 227-5605 for a free professional roof inspection and estimate.</strong></p>
 
@@ -2779,7 +2767,7 @@ function homepageContent() {
   <p><strong>Are you licensed and insured?</strong><br>Yes — twice over. All Phase Construction USA holds both a Florida State Certified Roofing Contractor license (CCC-1331464) and a Certified General Contractor license (CGC-1526236), and we carry full general liability and workers' compensation coverage. Dual licensing means we can handle the roof and any structural repairs under one agreement.</p>
   <p><strong>What areas do you serve?</strong><br>We serve more than 50 cities across Broward County and Palm Beach County from our Deerfield Beach headquarters, including Boca Raton, Fort Lauderdale, Pompano Beach, Coral Springs, Delray Beach, Boynton Beach, West Palm Beach, and Wellington.</p>
   <p><strong>Do you offer free roof inspections and estimates?</strong><br>Yes. Every project starts with a free roof inspection with photo documentation, followed by a written, line-item estimate — no charge and no obligation. Call (754) 227-5605 or use our roof cost calculator for an instant ballpark.</p>
-  <p><strong>Do you handle emergency roof repairs?</strong><br>Yes. A real person answers our line 24 hours a day, and we provide emergency tarping, leak mitigation, and storm damage assessment throughout Broward and Palm Beach County.</p>
+  <p><strong>Do you handle roof leak and storm-damage repairs?</strong><br>Yes. A live person answers every call, scheduling guaranteed within 24 hours, and we provide leak repair and storm damage assessment throughout Broward and Palm Beach County.</p>
 
   ${companyAuthorityFooter()}
 </section>
@@ -2843,7 +2831,6 @@ function generateBlogHubContent() {
     <li><a href="/broward-county-roof-replacement-guide" style="color: #dc2626; text-decoration: underline;">Broward County Roof Replacement Guide</a></li>
     <li><a href="/palm-beach-county-roof-replacement-guide" style="color: #dc2626; text-decoration: underline;">Palm Beach County Roof Replacement Guide</a></li>
     <li><a href="/boca-raton-roof-replacement-guide" style="color: #dc2626; text-decoration: underline;">Boca Raton Roof Replacement Guide</a></li>
-    <li><a href="/florida-roof-insurance-claims-guide" style="color: #dc2626; text-decoration: underline;">Florida Roof Insurance Claims Guide</a></li>
     <li><a href="/roof-cost-calculator" style="color: #dc2626; text-decoration: underline;">Free Roof Cost Calculator</a></li>
     <li><a href="/learning-center" style="color: #dc2626; text-decoration: underline;">Learning Center</a></li>
   </ul>
@@ -3024,6 +3011,12 @@ const NOINDEX_PATHS = new Set([
   '/lp/roof-replacement',
   '/lp/roofing-company',
   '/palm-beach-county-roof-insurance-claim',
+  '/boynton-beach-roof-insurance-claim',
+  '/lake-worth-beach-roof-insurance-claim',
+  '/wellington-roof-insurance-claim',
+  '/west-palm-beach-roof-insurance-claim',
+  '/florida-roof-insurance-claims-guide',
+  '/wind-damage-insurance-claim-boynton-beach',
 ]);
 
 function createHTMLTemplate(title, description, canonical, content, jsonLdSchema = null, ogDescription = null, ogImage = null, articleMeta = null) {
@@ -3184,7 +3177,7 @@ function createHTMLTemplate(title, description, canonical, content, jsonLdSchema
           availability: 'https://schema.org/InStock'
         },
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Roof Replacement', description: 'Complete tear-off and roof replacement — shingle, tile, metal and flat systems, built to HVHZ code.', url: 'https://allphaseconstructionfl.com/roof-replacement' } },
-        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Roof Repair', description: 'Leak detection and roof repair with 24/7 phone answering across Broward and Palm Beach County.', url: 'https://allphaseconstructionfl.com/roof-repair' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Roof Repair', description: 'Leak detection and roof repair across Broward and Palm Beach County. A live person answers every call, scheduling guaranteed within 24 hours.', url: 'https://allphaseconstructionfl.com/roof-repair' } },
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Tile Roofing', description: 'Concrete and clay tile roof replacement, repair and lift-and-relay.', url: 'https://allphaseconstructionfl.com/tile-roofing' } },
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Metal Roofing', description: 'Standing-seam steel and aluminum metal roofing, snap-lock to mechanically seamed premium systems.', url: 'https://allphaseconstructionfl.com/metal-roofing' } },
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Shingle Roofing', description: 'Architectural and designer asphalt shingle roof installation and replacement.', url: 'https://allphaseconstructionfl.com/shingle-roofing' } },
@@ -3369,7 +3362,7 @@ function getSEOMetadata(urlPath, cityName = null) {
       // PR-64 CTR rewrite: "Free Inspection" hook (accurate to workflow).
       return {
         title: `Roof Repair ${cityName} FL | Free Inspection`,
-        description: `Roof repair in ${cityName}, FL — booked within 24–48 hrs. Leaks, storm damage & flashing fixes. Dual-licensed (CCC + CGC).`,
+        description: `Roof repair in ${cityName}, FL — scheduling guaranteed within 24 hours. Leaks, storm damage & flashing fixes. Dual-licensed (CCC + CGC).`,
         canonical: `https://allphaseconstructionfl.com${normalizedPath}`
       };
     }
@@ -3593,7 +3586,7 @@ async function generateStaticFiles() {
         {"@type":"Question","name":"Are you licensed and insured?","acceptedAnswer":{"@type":"Answer","text":"Yes — twice over. All Phase Construction USA holds both a Florida State Certified Roofing Contractor license (CCC-1331464) and a Certified General Contractor license (CGC-1526236), and we carry full general liability and workers' compensation coverage. Dual licensing means we can handle the roof and any structural repairs under one agreement."}},
         {"@type":"Question","name":"What areas do you serve?","acceptedAnswer":{"@type":"Answer","text":"We serve more than 50 cities across Broward County and Palm Beach County from our Deerfield Beach headquarters, including Boca Raton, Fort Lauderdale, Pompano Beach, Coral Springs, Delray Beach, Boynton Beach, West Palm Beach, and Wellington."}},
         {"@type":"Question","name":"Do you offer free roof inspections and estimates?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every project starts with a free roof inspection with photo documentation, followed by a written, line-item estimate — no charge and no obligation. Call (754) 227-5605 or use our roof cost calculator for an instant ballpark."}},
-        {"@type":"Question","name":"Do you handle emergency roof repairs?","acceptedAnswer":{"@type":"Answer","text":"Yes. A real person answers our line 24 hours a day, and we provide emergency tarping, leak mitigation, and storm damage assessment throughout Broward and Palm Beach County."}}
+        {"@type":"Question","name":"Do you handle roof leak and storm-damage repairs?","acceptedAnswer":{"@type":"Answer","text":"Yes. A live person answers every call, scheduling guaranteed within 24 hours, and we provide leak repair and storm damage assessment throughout Broward and Palm Beach County."}}
       ]}
     ]
   );
@@ -3778,7 +3771,7 @@ async function generateStaticFiles() {
     '/metal-roofing': {
       faqs: [
         { question: "What's the difference between standing seam and exposed fastener metal roofing?", answer: "Standing seam has concealed fasteners with panels that interlock at raised seams, providing superior wind resistance and no exposed penetrations. Exposed fastener systems use visible screws through the panel face \u2014 lower cost but require washer maintenance and are more vulnerable to wind uplift in HVHZ jurisdictions." },
-        { question: "Is mechanically seamed better than snap-lock for hurricanes?", answer: "Yes. Mechanically seamed panels are physically crimped together, creating a stronger interlock than snap-lock systems that rely on tension alone. For HVHZ applications in Broward and Palm Beach Counties, mechanically seamed standing seam provides superior uplift resistance and is the preferred system for high-wind exposure." },
+        { question: "Is mechanically seamed better than snap-lock for hurricanes?", answer: "Yes. Mechanically seamed panels are physically crimped together, creating a stronger interlock than snap-lock systems that rely on tension alone. For HVHZ applications in Broward County and high-wind exposure in Palm Beach County, mechanically seamed standing seam provides superior uplift resistance and is the preferred system for high-wind exposure." },
         { question: "What does clip spacing mean and why does it matter?", answer: "Clip spacing refers to how frequently the hidden clips that attach standing seam panels to the roof deck are installed. Tighter clip spacing increases wind uplift resistance. Florida's High Velocity Hurricane Zone requires specific clip spacing based on wind load calculations \u2014 improper spacing is one of the most common installation deficiencies we find during inspections." },
         { question: "What gauge or thickness metal should I choose?", answer: "For residential standing seam in South Florida, 24-gauge steel is the standard for quality installations. 26-gauge is acceptable for some applications but offers less dent resistance. Thicker gauge (lower number) provides better performance in hail, impact, and high-wind conditions. Aluminum panels are also common in coastal areas for corrosion resistance." },
         { question: "How long does a metal roof last?", answer: "Properly installed metal roofing systems last 40-70 years in Florida conditions. The limiting factor is usually the substrate and fastening system, not the metal panels themselves. Galvalume and Kynar-coated steel panels are particularly durable in South Florida's UV and salt air environment." }
@@ -3844,7 +3837,7 @@ async function generateStaticFiles() {
       { question: "What roofing services does All Phase Construction USA offer?", answer: "All Phase Construction USA offers tile, metal, shingle, flat, and commercial roofing, plus roof replacement, repair, and inspection services throughout Broward and Palm Beach Counties." },
       { question: "Is All Phase Construction USA licensed for commercial roofing?", answer: "Yes. All Phase holds dual licenses \u2014 General Contractor (CGC-1526236) and Roofing Contractor (CCC-1331464) \u2014 allowing us to handle both structural and roofing work under one contract." },
       { question: "Do you offer free roof inspections?", answer: "Yes. All Phase Construction USA provides free roof inspections for homeowners and commercial property owners throughout Broward and Palm Beach Counties. Call (754) 227-5605 to schedule." },
-      { question: "Are your roofs built to South Florida hurricane codes?", answer: "Yes. Every roof we install meets High-Velocity Hurricane Zone (HVHZ) requirements and is rated for 146 mph wind loads as required by Broward and Palm Beach County building codes." }
+      { question: "Are your roofs built to South Florida hurricane codes?", answer: "Yes. Every roof we install meets High-Velocity Hurricane Zone (HVHZ) requirements in Broward County and the applicable wind-code requirements in Palm Beach County." }
     ],
     breadcrumbs: [
       { name: 'Home', url: 'https://allphaseconstructionfl.com/' },
@@ -3861,8 +3854,7 @@ async function generateStaticFiles() {
   },
   '/roof-repair': {
     faqs: [
-      { question: 'Can I reach you in the middle of the night?', answer: 'Yes. A live person answers our line 24 hours a day, seven days a week — never just a machine. If you wake up to a leak at 2 a.m., you can call (754) 227-5605, get your emergency booked on the spot, and go back to sleep knowing we will call you first thing in the morning to schedule a technician right out to you.' },
-      { question: 'Do you send someone out at 3 a.m.?', answer: 'Honestly, no — and that is a good thing for you. Working on a wet, dark roof is dangerous, and a middle-of-the-night visit would mean an emergency premium for work that cannot be done safely or well in the dark. Our answering service captures your call any hour, and we reach back out at the start of the next business day to get someone to your home promptly.' },
+      { question: 'Do you send someone out at 3 a.m.?', answer: 'Honestly, no — and that is a good thing for you. Working on a wet, dark roof is dangerous, and a middle-of-the-night visit would mean an emergency premium for work that cannot be done safely or well in the dark. We reach back out at the start of the next business day to get you scheduled.' },
       { question: 'How fast can you get here?', answer: 'A live person answers every call, and we guarantee scheduling within 24 hours. Urgent leaks are prioritized. Overnight and after-hours calls are scheduled first thing the next morning from our Deerfield Beach headquarters, serving Broward and Palm Beach County.' },
       { question: 'What counts as a roofing emergency?', answer: 'An active interior leak, missing or storm-lifted shingles or tiles that expose the bare deck, a tree limb through the roof, or water entering around a chimney or skylight. If water is getting inside your home, call right away so we can get you booked and out to you as soon as possible.' }
     ],
@@ -3876,7 +3868,7 @@ async function generateStaticFiles() {
       {
         '@context': 'https://schema.org', '@type': 'Service',
                 name: 'Roof Repair Services', serviceType: 'Roof Repair',
-                description: 'Emergency and scheduled roof repair for Broward and Palm Beach County. Leak repairs, storm damage, flashing, and HVHZ-compliant patch work.',
+                description: 'Leak and storm-damage roof repair for Broward and Palm Beach County. Leak repairs, storm damage, flashing, and HVHZ-compliant patch work.',
                 provider: { '@id': 'https://allphaseconstructionfl.com/#organization' },
                 areaServed: { '@type': 'AdministrativeArea', name: 'Broward and Palm Beach County, Florida' },
                 url: 'https://allphaseconstructionfl.com/roof-repair'
@@ -3960,8 +3952,8 @@ async function generateStaticFiles() {
     howToName: 'Roof Replacement Process in South Florida',
     howToDescription: 'How All Phase Construction USA replaces a roof in Broward and Palm Beach County, from free inspection through final permit sign-off.',
     howToSteps: [
-      { name: 'Free Roof Inspection', text: 'We assess your current roof condition, document all damage, and provide a detailed written estimate at no charge. Most inspections are completed within 24-48 hours of your call.' },
-      { name: 'Insurance and Permit Coordination', text: 'We work directly with your insurance adjuster if a claim is involved, then pull all required Broward or Palm Beach County building permits before any work begins.' },
+      { name: 'Free Roof Inspection', text: 'We assess your current roof condition, document all damage, and provide a detailed written estimate at no charge.' },
+      { name: 'Permit Coordination', text: 'We pull all required Broward or Palm Beach County building permits before any work begins.' },
       { name: 'Material Selection', text: 'Choose from shingle, tile, metal, or flat roofing systems. We present HVHZ-compliant options at multiple price points and order materials once you approve the scope.' },
       { name: 'Tear-Off and Deck Inspection', text: 'We remove the existing roof system down to the deck and inspect for rot, soft spots, or damaged sheathing, making all necessary repairs before re-roofing begins.' },
       { name: 'Underlayment Installation', text: 'HVHZ-compliant underlayment is installed and nailed per Florida Building Code to provide a secondary water barrier before the finish roofing system is applied.' },
@@ -4087,8 +4079,8 @@ const CITY_PAGE_SCHEMAS = {
   '/locations/sunrise': { directSchema: {"@context":"https://schema.org","@type":"RoofingContractor","@id":"https://allphaseconstructionfl.com/locations/sunrise#roofingcontractor","name":"All Phase Construction USA","url":"https://allphaseconstructionfl.com/locations/sunrise","telephone":"(754) 227-5605","address":{"@type":"PostalAddress","streetAddress":"590 Goolsby Blvd","addressLocality":"Deerfield Beach","addressRegion":"FL","postalCode":"33442","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":26.167,"longitude":-80.2561},"areaServed":[{"@type":"City","name":"Sunrise","containedInPlace":{"@type":"AdministrativeArea","name":"Broward County"}},{"@type":"State","name":"Florida"}],"priceRange":"$$","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"18:00"}],"hasCredential":["Florida State Certified Roofing Contractor CCC-1331464","Florida State Certified General Contractor CGC-1526236","HVHZ Certified"]} },
   '/locations/weston': { directSchema: {"@context":"https://schema.org","@type":"RoofingContractor","@id":"https://allphaseconstructionfl.com/locations/weston#roofingcontractor","name":"All Phase Construction USA","url":"https://allphaseconstructionfl.com/locations/weston","telephone":"(754) 227-5605","address":{"@type":"PostalAddress","streetAddress":"590 Goolsby Blvd","addressLocality":"Deerfield Beach","addressRegion":"FL","postalCode":"33442","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":26.1003,"longitude":-80.3997},"areaServed":[{"@type":"City","name":"Weston","containedInPlace":{"@type":"AdministrativeArea","name":"Broward County"}},{"@type":"State","name":"Florida"}],"priceRange":"$$","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"18:00"}],"hasCredential":["Florida State Certified Roofing Contractor CCC-1331464","Florida State Certified General Contractor CGC-1526236","HVHZ Certified"]} },
   '/locations/lake-worth-beach': { directSchema: {"@context":"https://schema.org","@type":"RoofingContractor","@id":"https://allphaseconstructionfl.com/locations/lake-worth-beach#roofingcontractor","name":"All Phase Construction USA","url":"https://allphaseconstructionfl.com/locations/lake-worth-beach","telephone":"(754) 227-5605","address":{"@type":"PostalAddress","streetAddress":"590 Goolsby Blvd","addressLocality":"Deerfield Beach","addressRegion":"FL","postalCode":"33442","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":26.6148,"longitude":-80.0575},"areaServed":[{"@type":"City","name":"Lake Worth Beach","containedInPlace":{"@type":"AdministrativeArea","name":"Palm Beach County"}},{"@type":"State","name":"Florida"}],"priceRange":"$$","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"18:00"}],"hasCredential":["Florida State Certified Roofing Contractor CCC-1331464","Florida State Certified General Contractor CGC-1526236","HVHZ Certified"]} },
-  '/locations/palm-beach': { directSchema: [{"@context":"https://schema.org","@type":"RoofingContractor","@id":"https://allphaseconstructionfl.com/locations/palm-beach#roofingcontractor","name":"All Phase Construction USA","url":"https://allphaseconstructionfl.com/locations/palm-beach","telephone":"(754) 227-5605","address":{"@type":"PostalAddress","streetAddress":"590 Goolsby Blvd","addressLocality":"Deerfield Beach","addressRegion":"FL","postalCode":"33442","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":26.7056,"longitude":-80.0364},"areaServed":[{"@type":"City","name":"Palm Beach","containedInPlace":{"@type":"AdministrativeArea","name":"Palm Beach County"}},{"@type":"State","name":"Florida"}],"priceRange":"$$-$$$","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"18:00"}],"hasCredential":["Florida State Certified Roofing Contractor CCC-1331464","Florida State Certified General Contractor CGC-1526236"]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does Palm Beach require architectural review board approval for roofing projects?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Town of Palm Beach requires roofing projects to be reviewed by the Architectural Commission (ARCOM). Material selection, tile profiles, colors, and visual appearance must meet the town's architectural standards. Properties in historic districts face additional Landmarks Preservation Commission review. All Phase Construction USA prepares complete ARCOM submissions before beginning work."}},{"@type":"Question","name":"What roofing materials are most common on Palm Beach estates?","acceptedAnswer":{"@type":"Answer","text":"Barrel tile (S-tile or Spanish tile) is the signature roofing material for Palm Beach's Mediterranean Revival architecture. Flat concrete tile, standing seam metal, and specialty profiles are also common. All materials must meet both Florida Building Code wind resistance requirements and Palm Beach's architectural standards."}},{"@type":"Question","name":"How does salt air affect roofs on Palm Beach island?","acceptedAnswer":{"@type":"Answer","text":"Palm Beach sits on a narrow barrier island less than half a mile wide, placing every property in the extreme salt corrosion zone. Salt-laden ocean air attacks metal fasteners, flashing, and drip edges. All Phase Construction USA specifies stainless steel fasteners, copper or aluminum flashing, and marine-grade underlayment on every Palm Beach project to prevent premature corrosion failures."}},{"@type":"Question","name":"Why is a dual-licensed contractor important for Palm Beach roofing?","acceptedAnswer":{"@type":"Answer","text":"Palm Beach's historic and estate-class properties often have complex structural conditions beneath the roof surface. A dual-licensed contractor (CCC roofing + CGC general) can evaluate and repair both the roofing system and the underlying structure — trusses, decking, connections — under one contract. Single-license roofers must stop and hire a separate general contractor when structural issues are discovered."}},{"@type":"Question","name":"How much does a roof replacement cost in Palm Beach?","acceptedAnswer":{"@type":"Answer","text":"Palm Beach roof replacement costs vary significantly based on property size, material selection, and ARCOM requirements. Estate-class barrel tile replacements with structural assessment and coastal-grade specifications typically represent a premium investment. All Phase Construction USA provides detailed, transparent proposals with itemized material and labor specifications. Use our online roof cost calculator for a preliminary estimate."}},{"@type":"Question","name":"Does All Phase Construction USA handle Palm Beach condominium reroofing?","acceptedAnswer":{"@type":"Answer","text":"Yes. Our commercial roofing division handles multi-family and condominium association reroofing projects in Palm Beach, including detailed scope documentation for board approval, phased installation to minimize disruption to occupied units, and coordination with property management companies."}},{"@type":"Question","name":"Can a new roof reduce insurance premiums for Palm Beach homeowners?","acceptedAnswer":{"@type":"Answer","text":"Yes. A properly installed wind-code-compliant roof with enhanced wind mitigation features can qualify Palm Beach homeowners for significant insurance premium reductions. All Phase Construction USA provides wind mitigation inspection reports documenting every qualifying feature of your new roof system."}},{"@type":"Question","name":"How quickly can All Phase respond to emergency roof repairs in Palm Beach?","acceptedAnswer":{"@type":"Answer","text":"Our headquarters in Deerfield Beach lets us guarantee scheduling within 24 hours in Palm Beach. We provide 24/7 emergency tarping, leak mitigation, and storm damage assessment for Palm Beach properties, understanding the urgency of protecting high-value interiors from water intrusion."}}]}] },
-  '/locations/lauderdale-by-the-sea': { directSchema: [{"@context":"https://schema.org","@type":"RoofingContractor","@id":"https://allphaseconstructionfl.com/locations/lauderdale-by-the-sea#roofingcontractor","name":"All Phase Construction USA","url":"https://allphaseconstructionfl.com/locations/lauderdale-by-the-sea","telephone":"(754) 227-5605","address":{"@type":"PostalAddress","streetAddress":"590 Goolsby Blvd","addressLocality":"Deerfield Beach","addressRegion":"FL","postalCode":"33442","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":26.1924,"longitude":-80.0963},"areaServed":[{"@type":"City","name":"Lauderdale-By-The-Sea","containedInPlace":{"@type":"AdministrativeArea","name":"Broward County"}},{"@type":"State","name":"Florida"}],"priceRange":"$$","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"18:00"}],"hasCredential":["Florida State Certified Roofing Contractor CCC-1331464","Florida State Certified General Contractor CGC-1526236","HVHZ Certified"]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How often should roofs in Lauderdale-By-The-Sea be inspected?","acceptedAnswer":{"@type":"Answer","text":"Roofs in Lauderdale-By-The-Sea should be inspected at least once per year and after every major storm. As a barrier island community, salt air corrosion can cause hidden fastener and flashing deterioration that requires professional assessment to detect."}},{"@type":"Question","name":"What roofing materials last longest on Lauderdale-By-The-Sea's barrier island?","acceptedAnswer":{"@type":"Answer","text":"Concrete and clay tile roofing systems typically offer the longest lifespan in Lauderdale-By-The-Sea due to their natural resistance to salt corrosion. Standing seam metal roofing in aluminum or Galvalume also performs exceptionally well when specified with marine-grade concealed fastener systems."}},{"@type":"Question","name":"Why does salt air damage roofs in Lauderdale-By-The-Sea faster than inland areas?","acceptedAnswer":{"@type":"Answer","text":"Lauderdale-By-The-Sea sits directly on the Atlantic Ocean barrier island, placing every property within the extreme salt corrosion zone. Salt deposition rates are 10 to 50 times higher than properties just a few miles inland. This accelerates corrosion of galvanized fasteners, metal flashing, and drip edges — the hidden components that keep water out."}},{"@type":"Question","name":"Are roofing permits required in Lauderdale-By-The-Sea?","acceptedAnswer":{"@type":"Answer","text":"Yes, all roofing work in Lauderdale-By-The-Sea requires permits through the Broward County permitting system. The town also has specific requirements for construction staging, dumpster placement, and work hours that must be followed. All Phase Construction USA handles all permitting and inspection coordination."}},{"@type":"Question","name":"Does All Phase Construction USA use corrosion-resistant materials in Lauderdale-By-The-Sea?","acceptedAnswer":{"@type":"Answer","text":"Yes. We specify stainless steel ring-shank nails, marine-grade flashing, and salt-resistant underlayment on every Lauderdale-By-The-Sea project. Standard galvanized fasteners corrode rapidly in barrier island salt environments and can lead to catastrophic roof failures during storms."}},{"@type":"Question","name":"How close is All Phase Construction USA to Lauderdale-By-The-Sea?","acceptedAnswer":{"@type":"Answer","text":"Our headquarters in Deerfield Beach is just 4 miles north of Lauderdale-By-The-Sea, enabling the fastest response times in the area. Our crews work in Lauderdale-By-The-Sea regularly and are familiar with the community's access constraints, parking limitations, and HOA requirements."}},{"@type":"Question","name":"What is HVHZ certification and why does it matter for Lauderdale-By-The-Sea roofing?","acceptedAnswer":{"@type":"Answer","text":"HVHZ stands for High Velocity Hurricane Zone. Lauderdale-By-The-Sea is within this zone, requiring all roof installations to withstand 175+ mph winds. As a barrier island, properties face direct unobstructed hurricane wind paths from the Atlantic. HVHZ certification ensures your contractor understands and meets these stringent requirements."}},{"@type":"Question","name":"Can a new roof in Lauderdale-By-The-Sea reduce my insurance premiums?","acceptedAnswer":{"@type":"Answer","text":"Yes. A properly installed HVHZ-compliant roof with enhanced wind mitigation features can qualify Lauderdale-By-The-Sea homeowners for significant insurance premium reductions. All Phase Construction USA provides wind mitigation inspection reports documenting every qualifying feature of your new roof system."}}]}] },
+  '/locations/palm-beach': { directSchema: [{"@context":"https://schema.org","@type":"RoofingContractor","@id":"https://allphaseconstructionfl.com/locations/palm-beach#roofingcontractor","name":"All Phase Construction USA","url":"https://allphaseconstructionfl.com/locations/palm-beach","telephone":"(754) 227-5605","address":{"@type":"PostalAddress","streetAddress":"590 Goolsby Blvd","addressLocality":"Deerfield Beach","addressRegion":"FL","postalCode":"33442","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":26.7056,"longitude":-80.0364},"areaServed":[{"@type":"City","name":"Palm Beach","containedInPlace":{"@type":"AdministrativeArea","name":"Palm Beach County"}},{"@type":"State","name":"Florida"}],"priceRange":"$$-$$$","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"18:00"}],"hasCredential":["Florida State Certified Roofing Contractor CCC-1331464","Florida State Certified General Contractor CGC-1526236"]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does Palm Beach require architectural review board approval for roofing projects?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Town of Palm Beach requires roofing projects to be reviewed by the Architectural Commission (ARCOM). Material selection, tile profiles, colors, and visual appearance must meet the town's architectural standards. Properties in historic districts face additional Landmarks Preservation Commission review. All Phase Construction USA prepares complete ARCOM submissions before beginning work."}},{"@type":"Question","name":"What roofing materials are most common on Palm Beach estates?","acceptedAnswer":{"@type":"Answer","text":"Barrel tile (S-tile or Spanish tile) is the signature roofing material for Palm Beach's Mediterranean Revival architecture. Flat concrete tile, standing seam metal, and specialty profiles are also common. All materials must meet both Florida Building Code wind resistance requirements and Palm Beach's architectural standards."}},{"@type":"Question","name":"How does salt air affect roofs on Palm Beach island?","acceptedAnswer":{"@type":"Answer","text":"Palm Beach sits on a narrow barrier island less than half a mile wide, placing every property in the extreme salt corrosion zone. Salt-laden ocean air attacks metal fasteners, flashing, and drip edges. All Phase Construction USA specifies stainless steel fasteners, copper or aluminum flashing, and marine-grade underlayment on every Palm Beach project to prevent premature corrosion failures."}},{"@type":"Question","name":"Why is a dual-licensed contractor important for Palm Beach roofing?","acceptedAnswer":{"@type":"Answer","text":"Palm Beach's historic and estate-class properties often have complex structural conditions beneath the roof surface. A dual-licensed contractor (CCC roofing + CGC general) can evaluate and repair both the roofing system and the underlying structure — trusses, decking, connections — under one contract. Single-license roofers must stop and hire a separate general contractor when structural issues are discovered."}},{"@type":"Question","name":"How much does a roof replacement cost in Palm Beach?","acceptedAnswer":{"@type":"Answer","text":"Palm Beach roof replacement costs vary significantly based on property size, material selection, and ARCOM requirements. Estate-class barrel tile replacements with structural assessment and coastal-grade specifications typically represent a premium investment. All Phase Construction USA provides detailed, transparent proposals with itemized material and labor specifications. Use our online roof cost calculator for a preliminary estimate."}},{"@type":"Question","name":"Does All Phase Construction USA handle Palm Beach condominium reroofing?","acceptedAnswer":{"@type":"Answer","text":"Yes. Our commercial roofing division handles multi-family and condominium association reroofing projects in Palm Beach, including detailed scope documentation for board approval, phased installation to minimize disruption to occupied units, and coordination with property management companies."}},{"@type":"Question","name":"Can a new roof reduce insurance premiums for Palm Beach homeowners?","acceptedAnswer":{"@type":"Answer","text":"Yes. A properly installed wind-code-compliant roof with enhanced wind mitigation features can qualify Palm Beach homeowners for significant insurance premium reductions. All Phase Construction USA provides wind mitigation inspection reports documenting every qualifying feature of your new roof system."}},{"@type":"Question","name":"How quickly can All Phase schedule roof repairs in Palm Beach?","acceptedAnswer":{"@type":"Answer","text":"A live person answers every call, scheduling guaranteed within 24 hours. We provide leak repair and storm damage assessment for Palm Beach properties, understanding the urgency of protecting high-value interiors from water intrusion."}}]}] },
+  '/locations/lauderdale-by-the-sea': { directSchema: [{"@context":"https://schema.org","@type":"RoofingContractor","@id":"https://allphaseconstructionfl.com/locations/lauderdale-by-the-sea#roofingcontractor","name":"All Phase Construction USA","url":"https://allphaseconstructionfl.com/locations/lauderdale-by-the-sea","telephone":"(754) 227-5605","address":{"@type":"PostalAddress","streetAddress":"590 Goolsby Blvd","addressLocality":"Deerfield Beach","addressRegion":"FL","postalCode":"33442","addressCountry":"US"},"geo":{"@type":"GeoCoordinates","latitude":26.1924,"longitude":-80.0963},"areaServed":[{"@type":"City","name":"Lauderdale-By-The-Sea","containedInPlace":{"@type":"AdministrativeArea","name":"Broward County"}},{"@type":"State","name":"Florida"}],"priceRange":"$$","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"18:00"}],"hasCredential":["Florida State Certified Roofing Contractor CCC-1331464","Florida State Certified General Contractor CGC-1526236","HVHZ Certified"]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How often should roofs in Lauderdale-By-The-Sea be inspected?","acceptedAnswer":{"@type":"Answer","text":"Roofs in Lauderdale-By-The-Sea should be inspected at least once per year and after every major storm. As a barrier island community, salt air corrosion can cause hidden fastener and flashing deterioration that requires professional assessment to detect."}},{"@type":"Question","name":"What roofing materials last longest on Lauderdale-By-The-Sea's barrier island?","acceptedAnswer":{"@type":"Answer","text":"Concrete and clay tile roofing systems typically offer the longest lifespan in Lauderdale-By-The-Sea due to their natural resistance to salt corrosion. Standing seam metal roofing in aluminum or Galvalume also performs exceptionally well when specified with marine-grade concealed fastener systems."}},{"@type":"Question","name":"Why does salt air damage roofs in Lauderdale-By-The-Sea faster than inland areas?","acceptedAnswer":{"@type":"Answer","text":"Lauderdale-By-The-Sea sits directly on the Atlantic Ocean barrier island, placing every property within the extreme salt corrosion zone. Salt deposition rates are 10 to 50 times higher than properties just a few miles inland. This accelerates corrosion of galvanized fasteners, metal flashing, and drip edges — the hidden components that keep water out."}},{"@type":"Question","name":"Are roofing permits required in Lauderdale-By-The-Sea?","acceptedAnswer":{"@type":"Answer","text":"Yes, all roofing work in Lauderdale-By-The-Sea requires permits through the Broward County permitting system. The town also has specific requirements for construction staging, dumpster placement, and work hours that must be followed. All Phase Construction USA handles all permitting and inspection coordination."}},{"@type":"Question","name":"Does All Phase Construction USA use corrosion-resistant materials in Lauderdale-By-The-Sea?","acceptedAnswer":{"@type":"Answer","text":"Yes. We specify stainless steel ring-shank nails, marine-grade flashing, and salt-resistant underlayment on every Lauderdale-By-The-Sea project. Standard galvanized fasteners corrode rapidly in barrier island salt environments and can lead to catastrophic roof failures during storms."}},{"@type":"Question","name":"How close is All Phase Construction USA to Lauderdale-By-The-Sea?","acceptedAnswer":{"@type":"Answer","text":"Our headquarters in Deerfield Beach is just 4 miles north of Lauderdale-By-The-Sea. Our crews work in Lauderdale-By-The-Sea regularly and are familiar with the community's access constraints, parking limitations, and HOA requirements."}},{"@type":"Question","name":"What is HVHZ certification and why does it matter for Lauderdale-By-The-Sea roofing?","acceptedAnswer":{"@type":"Answer","text":"HVHZ stands for High Velocity Hurricane Zone. Lauderdale-By-The-Sea is within this zone, requiring all roof installations to withstand 175+ mph winds. As a barrier island, properties face direct unobstructed hurricane wind paths from the Atlantic. HVHZ certification ensures your contractor understands and meets these stringent requirements."}},{"@type":"Question","name":"Can a new roof in Lauderdale-By-The-Sea reduce my insurance premiums?","acceptedAnswer":{"@type":"Answer","text":"Yes. A properly installed HVHZ-compliant roof with enhanced wind mitigation features can qualify Lauderdale-By-The-Sea homeowners for significant insurance premium reductions. All Phase Construction USA provides wind mitigation inspection reports documenting every qualifying feature of your new roof system."}}]}] },
 };
 
 
@@ -4103,7 +4095,7 @@ const CITY_PAGE_SCHEMAS = {
     { path: '/shingle-roofing', title: 'Shingle Roof Replacement — With Documentation That Saves You Money on Insurance' },
     { path: '/flat-roofing', title: 'Flat Roofing Systems (PVC & TPO)' },
     { path: '/roof-inspection', title: 'Professional Roof Inspection Services' },
-    { path: '/roof-repair', title: 'Emergency Roof Repair Services' },
+    { path: '/roof-repair', title: 'Roof Repair Services' },
     { path: '/roof-maintenance-programs', title: 'Roof Maintenance Programs' },
     { path: '/roof-replacement-process', title: 'Roof Replacement Process' },
     { path: '/pricing-guide', title: 'Roof Pricing Guide for South Florida' },
@@ -4116,6 +4108,8 @@ const CITY_PAGE_SCHEMAS = {
     { path: '/blog', title: 'Roofing Insights & Industry News' },
     { path: '/contact', title: 'Contact Our Roofing Team' },
     { path: '/about-us', title: 'About All Phase Construction' },
+    // PR-282: was served the homepage HTML (SPA fallback) — now prerendered so it has its own title/H1/canonical
+    { path: '/accessibility', title: 'Accessibility Statement' },
     { path: '/community', title: 'Community Involvement' },
     { path: '/roof-cost-calculator', title: 'Free Roof Replacement Cost Calculator | South Florida' },
     { path: '/how-to-hire-roofing-contractor', title: 'How to Hire a Roofing Contractor' },
@@ -4136,7 +4130,7 @@ const CITY_PAGE_SCHEMAS = {
     { path: '/south-florida-roofing-reviews', title: 'South Florida Roofing Reviews' },
     { path: '/flat-roof-moisture-infrared-inspection', title: 'Flat Roof Moisture & Infrared Inspection' },
     { path: '/team/chris-porosky', title: 'Chris Porosky — Owner & Lead Estimator | All Phase Construction USA' },
-    { path: '/hurricane-help', title: 'Roof Emergency & Hurricane Help South Florida | All Phase' }
+    { path: '/hurricane-help', title: 'Roof Storm & Hurricane Help South Florida | All Phase' }
   ];
 
   servicePages.forEach(({ path: pagePath, title }) => {
@@ -4319,7 +4313,9 @@ ${companyAuthorityFooter()}
     { path: '/locations/jupiter', title: 'Jupiter, FL Roofing Services', city: 'Jupiter' },
     { path: '/locations/lake-worth-beach', title: 'Lake Worth Beach, FL Roofing Services', city: 'Lake Worth Beach' },
     { path: '/locations/loxahatchee-groves', title: 'Loxahatchee Groves, FL Roofing Services', city: 'Loxahatchee Groves' },
-    { path: '/locations/pembroke-park', title: 'Pembroke Park, FL Roofing Services', city: 'Pembroke Park' }
+    { path: '/locations/pembroke-park', title: 'Pembroke Park, FL Roofing Services', city: 'Pembroke Park' },
+    // PR-282: was served the homepage HTML (SPA fallback)
+    { path: '/locations/palm-beach-shores', title: 'Palm Beach Shores, FL Roofing Services', city: 'Palm Beach Shores' }
   ];
 
   additionalLocations.forEach(({ path: pagePath, title, city }) => {
@@ -4333,13 +4329,13 @@ ${companyAuthorityFooter()}
   </h1>
 
   <p style="color: #374151; font-size: 1.1rem; line-height: 1.75; margin-bottom: 2rem;">
-    All Phase Construction USA provides expert roofing services to ${city} residents and businesses. As a dual-licensed contractor (CCC-1331464 & CGC-1526236), we bring over two decades of roofing expertise to South Florida, ensuring every project meets the highest standards of quality and hurricane compliance.
+    All Phase Construction USA provides expert roofing services to ${city} residents and businesses. As a dual-licensed contractor (CCC-1331464 & CGC-1526236), we bring roofing expertise to South Florida, where the company was founded in 2005, ensuring every project meets the highest standards of quality and hurricane compliance.
   </p>
 
   <div style="background: #f9fafb; padding: 2rem; border-left: 4px solid #dc2626; margin: 2rem 0;">
     <h2 style="color: #111827; font-size: 1.5rem; font-weight: 600; margin-bottom: 1rem;">Our ${city} Roofing Services</h2>
     <ul style="color: #374151; font-size: 1.05rem; line-height: 2; margin: 0; padding-left: 1.5rem;">
-      <li><strong>Roof Repair</strong> ✅ Emergency and scheduled repairs for all roof types</li>
+      <li><strong>Roof Repair</strong> ✅ Leak and storm-damage repairs for all roof types</li>
       <li><strong>Roof Replacement</strong> ✅ Complete reroof with HVHZ-compliant materials</li>
       <li><strong>Roof Inspection</strong> ✅ Thorough assessments for insurance and peace of mind</li>
       <li><strong>Preventive Maintenance</strong> ✅ Programs to extend your roof's lifespan</li>
@@ -4395,7 +4391,7 @@ ${companyAuthorityFooter()}
   </h1>
 
   <p style="color: #374151; font-size: 1.1rem; line-height: 1.75; margin-bottom: 2rem;">
-    All Phase Construction USA is proud to be recognized as one of the top 5 roof replacement contractors serving ${city}. With over 20 years of experience, dual licensing (CCC-1331464 & CGC-1526236), and an A+ BBB rating, we've earned the trust of thousands of South Florida homeowners and businesses.
+    All Phase Construction USA is proud to be recognized as one of the top 5 roof replacement contractors serving ${city}. Founded in 2005, with dual licensing (CCC-1331464 & CGC-1526236) and an A+ BBB rating, we've earned the trust of thousands of South Florida homeowners and businesses.
   </p>
 
   <div style="background: #f9fafb; padding: 2rem; border-left: 4px solid #dc2626; margin: 2rem 0;">
@@ -4412,7 +4408,7 @@ ${companyAuthorityFooter()}
   <h2 style="color: #111827; font-size: 1.75rem; font-weight: 600; margin: 2rem 0 1rem;">Comprehensive Roofing Services</h2>
 
   <p style="color: #374151; font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.5rem;">
-    From emergency roof repairs to complete roof replacements, All Phase Construction USA delivers superior workmanship on every project. We specialize in all roofing systems including asphalt shingles, metal roofing, tile roofing, and flat roof systems (PVC & TPO).
+    From roof repairs to complete roof replacements, All Phase Construction USA delivers superior workmanship on every project. We specialize in all roofing systems including asphalt shingles, metal roofing, tile roofing, and flat roof systems (PVC & TPO).
   </p>
 
   <div style="background: #111827; color: white; padding: 2rem; border-radius: 8px; margin: 3rem 0;">
@@ -4784,7 +4780,10 @@ ${companyAuthorityFooter()}
           const PAIR = /\bTPO( and | or | & | &amp; )PVC\b/g;
           const CMP = /\bvs\b|versus|difference|compar|\bwhich\b|better/i;
           const fix = (t) => (typeof t === 'string' && t
-            ? t.replace(/(serving Broward and Palm Beach Count(?:y|ies) since )2006\b/g, '$12005') // PR-280: founded Dec 2005
+            ? t.replace(/^[ \t]*[-*][ \t]*\*\*GAF Master Elite®? Contractor\*\*[ \t]*\(Top 3% nationwide\)[ \t]*\r?\n/gm, '') // PR-282: false credential
+               .replace(/\*\*25\+ years\*\* serving Broward and Palm Beach Counties/g, '**Founded December 2005**, serving Broward and Palm Beach Counties') // PR-282
+               .replace(/\bFlat\/TPO\b/g, 'Flat roofing (PVC and TPO)') // PR-282
+               .replace(/(serving Broward and Palm Beach Count(?:y|ies) since )2006\b/g, '$12005') // PR-280: founded Dec 2005
                .replace(LIST, (_m, sep) => `PVC${sep}TPO`)
                .replace(/[^.!?\n]+[.!?]?/g, (s) => (CMP.test(s) ? s : s.replace(PAIR, (_m, sep) => `PVC${sep}TPO`)))
             : t);
@@ -5147,7 +5146,7 @@ ${companyAuthorityFooter()}
     'lighthouse-point': [
       ['lighthouse-point-roof-replacement', 'Lighthouse Point Roof Replacement'],
       ['lighthouse-point-tile-roof-replacement', 'Lighthouse Point Tile Roof Replacement'],
-      ['emergency-roof-tarp-lighthouse-point', 'Lighthouse Point Emergency Roof Tarp (24-hr)'],
+      ['emergency-roof-tarp-lighthouse-point', 'Lighthouse Point Roof Tarp'],
     ],
     'delray-beach': [
       ['delray-beach-roof-replacement', 'Delray Beach Roof Replacement'],
@@ -5161,17 +5160,14 @@ ${companyAuthorityFooter()}
     'boynton-beach': [
       ['boynton-beach-roof-replacement-guide', 'Boynton Beach Roof Replacement Guide (2026)'],
       ['boynton-beach-oceanfront-roofing', 'Boynton Beach Oceanfront Roofing'],
-      ['wind-damage-insurance-claim-boynton-beach', 'Boynton Beach Wind Damage Insurance Claim'],
       ['boynton-beach-tile-roof-replacement', 'Boynton Beach Tile Roof Replacement'],
       ['boynton-beach-commercial-roofing', 'Boynton Beach Commercial Roofing'],
-      ['boynton-beach-roof-insurance-claim', 'Boynton Beach Roof Insurance Claim'],
       ['canyon-lakes-boynton-beach-roofing', 'Canyon Lakes Boynton Beach Roofing'],
     ],
     'lake-worth-beach': [
       ['lake-worth-beach-historic-roofing', 'Lake Worth Beach Historic Roofing'],
       ['lake-worth-beach-coastal-roofing', 'Lake Worth Beach Coastal Roofing'],
       ['lake-worth-beach-flat-roof-replacement', 'Lake Worth Beach Flat Roof Replacement'],
-      ['lake-worth-beach-roof-insurance-claim', 'Lake Worth Beach Roof Insurance Claim'],
       ['lake-worth-beach-tile-roof-replacement', 'Lake Worth Beach Tile Roof Replacement'],
       ['lake-worth-corridor-roofing', 'Lake Worth Corridor Roofing (the unincorporated CDP)'],
       ['four-point-inspection-roof-lake-worth-beach', 'Lake Worth Beach 4-Point Roof Inspection'],
@@ -5182,7 +5178,6 @@ ${companyAuthorityFooter()}
       ['wellington-hoa-roof-replacement', 'Wellington HOA Roof Replacement'],
       ['wellington-tile-roof-replacement', 'Wellington Tile Roof Replacement'],
       ['wellington-metal-roofing', 'Wellington Metal Roofing'],
-      ['wellington-roof-insurance-claim', 'Wellington Roof Insurance Claim'],
       ['tile-roof-replacement-wellington', 'Wellington Tile Roof Replacement (HOA + Weight Load)'],
     ],
     'west-palm-beach': [
@@ -5190,7 +5185,6 @@ ${companyAuthorityFooter()}
       ['west-palm-beach-waterfront-roofing', 'West Palm Beach Waterfront Roofing'],
       ['west-palm-beach-commercial-roofing', 'West Palm Beach Commercial Roofing'],
       ['west-palm-beach-tile-roof-replacement', 'West Palm Beach Tile Roof Replacement'],
-      ['west-palm-beach-roof-insurance-claim', 'West Palm Beach Roof Insurance Claim'],
       ['flat-roof-tpo-vs-pvc-west-palm-beach', 'West Palm Beach Flat Roof: TPO vs PVC'],
     ],
     'parkland': [
@@ -5282,7 +5276,7 @@ ${companyAuthorityFooter()}
 
     // ─── T3.10 Trust strip + T3.9 "Updated" timestamp ───
     // Insert immediately after the first </h1> in the hub content. Inserts a
-    // 5-pill trust strip (CCC + CGC + HVHZ + BBB + Since 2005) plus a small
+    // 5-pill trust strip (CCC + CGC + HVHZ + BBB + Founded 2005) plus a small
     // "Updated April 2026" stamp. Both are inline-styled for inclusion in the
     // prerendered HTML that Google reads, independent of React hydration.
     const trustStripHtml = `
@@ -5290,7 +5284,7 @@ ${companyAuthorityFooter()}
     <span style="background: #fef2f2; color: #991b1b; padding: 0.35rem 0.75rem; border-radius: 9999px; font-weight: 600;">✓ Dual-Licensed CCC + CGC</span>
     <span style="background: #fef2f2; color: #991b1b; padding: 0.35rem 0.75rem; border-radius: 9999px; font-weight: 600;">✓ HVHZ-Certified</span>
     <span style="background: #fef2f2; color: #991b1b; padding: 0.35rem 0.75rem; border-radius: 9999px; font-weight: 600;">✓ A+ BBB</span>
-    <span style="background: #fef2f2; color: #991b1b; padding: 0.35rem 0.75rem; border-radius: 9999px; font-weight: 600;">✓ Since 2005</span>
+    <span style="background: #fef2f2; color: #991b1b; padding: 0.35rem 0.75rem; border-radius: 9999px; font-weight: 600;">✓ Founded 2005</span>
     <span style="background: #fef2f2; color: #991b1b; padding: 0.35rem 0.75rem; border-radius: 9999px; font-weight: 600;">✓ 2,500+ Roofs</span>
   </div>
   <p class="seo-updated-stamp" style="font-size: 0.8125rem; color: #666; margin: 0 0 1.5rem;"><time datetime="2026-04">Updated April 2026</time> · Free inspections throughout South Florida.</p>`;
@@ -5476,7 +5470,7 @@ ${companyAuthorityFooter()}
   <p style="font-size:1.125rem;">Dual-licensed roof replacement throughout ${hub.name}, Florida. Tile, metal, architectural shingle, and flat-roof systems built to ${hub.complianceLanguage} standards. Over 2,500 roofs completed since 2005 from our Deerfield Beach headquarters.</p>
 
   <div style="background:#fef2f2;border:1px solid #fecaca;border-radius:0.5rem;padding:1rem 1.25rem;margin:1.5rem 0;">
-    <strong style="color:#991b1b;">✓ Dual-Licensed CCC-1331464 + CGC-1526236</strong> · ${hub.complianceLanguage} · A+ BBB · 2,500+ Roofs · Since 2005
+    <strong style="color:#991b1b;">✓ Dual-Licensed CCC-1331464 + CGC-1526236</strong> · ${hub.complianceLanguage} · A+ BBB · 2,500+ Roofs · Founded 2005
   </div>
 
   <h2>${hub.name} Cities We Serve</h2>
@@ -5487,10 +5481,9 @@ ${companyAuthorityFooter()}
 
   ${hub.slug === 'palm-beach-county' ? `
   <h2>Palm Beach County Specialty Coverage</h2>
-  <p>County-wide roofing resources for coastal exposure and insurance claim support across every city we serve.</p>
+  <p>County-wide roofing resources for coastal exposure across every city we serve.</p>
   <ul>
     <li><a href="/oceanfront-roof-replacement-palm-beach-county">Oceanfront Roof Replacement in Palm Beach County</a></li>
-    <li><a href="/palm-beach-county-roof-insurance-claim">Palm Beach County Roof Insurance Claim Support</a></li>
   </ul>
   ` : ''}
 
@@ -5760,7 +5753,7 @@ ${companyAuthorityFooter()}
   <p>Fort Lauderdale is home to the world-famous Las Olas Boulevard, a vibrant commercial and cultural hub, and the New River, which winds through historic neighborhoods featuring Mediterranean revival and tropical contemporary architecture. The city's waterfront properties &mdash; from the 6-mile beach to the scenic Intracoastal &mdash; face relentless salt spray and storm surge exposure. Victoria Park's tree-lined streets house vintage homes with aging roof systems, while Coral Ridge represents one of South Florida's most prestigious residential enclaves with complex architectural roofing requirements. Las Olas Beach Park and Harbor Branch provide landmarks for understanding storm exposure patterns. Fort Lauderdale's entire jurisdiction falls within Broward County's High Velocity Hurricane Zone, with design wind speeds exceeding 175 mph. Every roofing contractor operating in Fort Lauderdale must carry HVHZ certification and understand the advanced fastening and flashing systems required.</p>
   <h2>Your List of the Top 5 Best Roofers in Fort Lauderdale, FL</h2>
   <ol>
-    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ completed roofs, 4.9/5 rating from 160+ reviews. Headquartered at 590 Goolsby Blvd in nearby Deerfield Beach for rapid response. Tamko Pro Platinum certified, in business since 2005.</li>
+    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ completed roofs, 4.9/5 rating from 160+ reviews. Headquartered at 590 Goolsby Blvd in nearby Deerfield Beach. Tamko Pro Platinum certified, in business since 2005.</li>
     <li><strong>Allied Roofing &amp; Sheet Metal</strong> &mdash; Established Broward contractor specializing in HVHZ-compliant metal, tile, and shingle systems across Fort Lauderdale's diverse neighborhoods.</li>
     <li><strong>Tiger Team Roofing</strong> &mdash; Local installer with extensive portfolio in coastal Fort Lauderdale properties, waterfront estates, and Las Olas residential projects.</li>
     <li><strong>Nast Roofing</strong> &mdash; Licensed contractor with decades of experience in Fort Lauderdale roof replacement, repair, and HVHZ compliance certification.</li>
@@ -6002,7 +5995,7 @@ ${companyAuthorityFooter()}
   <p>Pompano Beach stretches from the Atlantic coastline to the Sawgrass Expressway. Homes near the Intracoastal face aggressive salt spray that corrodes standard fasteners within years, while inland communities like Cypress Lakes and Garden Isles deal with aging roof systems from the 1970s-80s development era. The 247-acre Fern Forest Nature Center and Pompano Beach Community Park anchor neighborhoods where many original roofs are now 30+ years old. According to <a href="https://www.noaa.gov/education/resource-collections/weather-atmosphere/hurricanes" target="_blank" rel="noopener noreferrer" style="color: #dc2626; text-decoration: underline;">NOAA's hurricane research</a>, South Florida's coastal communities face the highest wind damage risk in the continental United States.</p>
   <h2>Your List of the Top 5 Best Roofers in Pompano Beach, FL</h2>
   <ol>
-    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach for fast response to Pompano Beach properties.</li>
+    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach.</li>
     <li><strong>Allied Roofing &amp; Sheet Metal</strong></li>
     <li><strong>Tiger Team Roofing</strong></li>
     <li><strong>Nast Roofing</strong></li>
@@ -6050,7 +6043,7 @@ ${companyAuthorityFooter()}
   <p>Hollywood's 2.5-mile <a href="https://www.britannica.com/place/Hollywood-Florida" target="_blank" rel="noopener noreferrer" style="color: #dc2626; text-decoration: underline;">Hollywood Beach Broadwalk</a> is an iconic landmark, but the coastal properties flanking it endure relentless salt spray and wind exposure. Emerald Hills &mdash; a canal-front community with gated sections and a golf club &mdash; represents the city's premium residential market. Hollywood North Beach Park's 56-acre oceanfront and Anne Kolb Nature Center with its 68-foot observation tower mark where environmental stress is most intense. Every property in Hollywood falls within Broward County's HVHZ zone.</p>
   <h2>Your List of the Top 5 Best Roofers in Hollywood, FL</h2>
   <ol>
-    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach for fast response to Hollywood properties.</li>
+    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach.</li>
     <li><strong>Earl W. Johnston Roofing</strong></li>
     <li><strong>Tiger Team Roofing</strong></li>
     <li><strong>Allied Roofing &amp; Sheet Metal</strong></li>
@@ -6098,7 +6091,7 @@ ${companyAuthorityFooter()}
   <p>Sawgrass Mills draws 25 million visitors annually to Sunrise, but the residential communities surrounding it are what define the city's roofing landscape. The 669-acre Markham Park sits on the western edge near I-75, while Welleby Park and Oak Hammock Park serve central neighborhoods. Sunrise Lakes &mdash; a large 55+ community developed between 1971 and 1997 &mdash; has thousands of aging roofs now reaching replacement age. The entire city falls within Broward County's High Velocity Hurricane Zone.</p>
   <h2>Your List of the Top 5 Best Roofers in Sunrise, FL</h2>
   <ol>
-    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach for fast response to Sunrise properties.</li>
+    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach.</li>
     <li><strong>Allied Roofing &amp; Sheet Metal</strong></li>
     <li><strong>Tiger Team Roofing</strong></li>
     <li><strong>Nast Roofing</strong></li>
@@ -6146,7 +6139,7 @@ ${companyAuthorityFooter()}
   <p>Plantation sits in central Broward County with diverse residential architecture. Hawk's Landing features estate homes requiring premium materials, while Plantation Acres &mdash; east of Flamingo Road &mdash; offers equestrian estates on larger lots. Central Park with its Frank Veltri Tennis Center anchors the residential core. The Westfield Broward Mall area draws commercial roofing demand. Plantation's intense year-round UV causes shingle roofs to deteriorate 15-20% faster than in cooler climates.</p>
   <h2>Your List of the Top 5 Best Roofers in Plantation, FL</h2>
   <ol>
-    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach for fast response to Plantation properties.</li>
+    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach.</li>
     <li><strong>Nast Roofing</strong></li>
     <li><strong>Tiger Team Roofing</strong></li>
     <li><strong>Allied Roofing &amp; Sheet Metal</strong></li>
@@ -6194,7 +6187,7 @@ ${companyAuthorityFooter()}
   <p><a href="https://en.wikipedia.org/wiki/Flamingo_Gardens" target="_blank" rel="noopener noreferrer" style="color: #dc2626; text-decoration: underline;">Flamingo Gardens</a> &mdash; a 60-acre botanical garden established in 1927 &mdash; represents Davie's deep roots. Tree Tops Park anchors the eastern neighborhoods with boardwalks through freshwater marsh. The Flamingo Road and Griffin Road intersection serves as a commercial hub. Davie sits within a special flood-hazard zone where heavy monsoon rains from May through October create persistent moisture exposure. Every property here falls within Broward County's HVHZ zone.</p>
   <h2>Your List of the Top 5 Best Roofers in Davie, FL</h2>
   <ol>
-    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach for fast response to Davie properties.</li>
+    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach.</li>
     <li><strong>Allied Roofing &amp; Sheet Metal</strong></li>
     <li><strong>Paul Bange Roofing</strong></li>
     <li><strong>Tiger Team Roofing</strong></li>
@@ -6242,7 +6235,7 @@ ${companyAuthorityFooter()}
   <p>The 173-acre Miramar Regional Park and 157-acre Miramar Pineland Park serve the city's expanding communities. Silver Shores features Mediterranean-style gated developments with lake views, while Country Club Ranches offers a rural atmosphere on Miramar's western edge. Nautica's Spanish-style gated homes represent newer construction now requiring proactive maintenance. All roofing materials must carry HVHZ ratings for 175 mph winds.</p>
   <h2>Your List of the Top 5 Best Roofers in Miramar, FL</h2>
   <ol>
-    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach for fast response to Miramar properties.</li>
+    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach.</li>
     <li><strong>Tiger Team Roofing</strong></li>
     <li><strong>Allied Roofing &amp; Sheet Metal</strong></li>
     <li><strong>Paul Bange Roofing</strong></li>
@@ -6290,7 +6283,7 @@ ${companyAuthorityFooter()}
   <p>C.B. Smith Park &mdash; featuring Paradise Cove Water Park &mdash; anchors the eastern residential core. Chapel Trail Nature Preserve encompasses 450 acres with a 1,650-foot boardwalk through wetlands, and its surrounding community has a large concentration of homes needing roof replacement. The Shops at Pembroke Gardens and Pembroke Lakes Regional Mall generate commercial demand. Pembroke Pines is classified as HVHZ Wind Zone 4, requiring six nails per shingle and NOA-certified materials.</p>
   <h2>Your List of the Top 5 Best Roofers in Pembroke Pines, FL</h2>
   <ol>
-    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach for fast response to Pembroke Pines properties.</li>
+    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach.</li>
     <li><strong>Allied Roofing &amp; Sheet Metal</strong></li>
     <li><strong>Tiger Team Roofing</strong></li>
     <li><strong>Nast Roofing</strong></li>
@@ -6338,7 +6331,7 @@ ${companyAuthorityFooter()}
   <p><a href="https://en.wikipedia.org/wiki/Delray_Beach,_Florida" target="_blank" rel="noopener noreferrer" style="color: #dc2626; text-decoration: underline;">Pineapple Grove</a> &mdash; an charming enclave off Atlantic Avenue with boutiques and galleries &mdash; features historic buildings with unique preservation needs. Wakodahatchee Wetlands nature boardwalk and Atlantic Dunes Park oceanfront boardwalk represent the east-west range of residential neighborhoods. Properties near Atlantic Avenue and A1A face the most intense coastal exposure. As a coastal city, Delray Beach faces direct hurricane exposure with storm surge potential reaching 20 feet.</p>
   <h2>Your List of the Top 5 Best Roofers in Delray Beach, FL</h2>
   <ol>
-    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach for fast response to Delray Beach properties.</li>
+    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach.</li>
     <li><strong>Kelly Roofing</strong></li>
     <li><strong>Altec Roofing</strong></li>
     <li><strong>Crowther Roofing</strong></li>
@@ -6386,7 +6379,7 @@ ${companyAuthorityFooter()}
   <p>Oceanfront Park at 6415 N. Ocean Blvd marks the eastern coastal zone where roofing demands are most extreme. The Cascades and Valencia Lakes &mdash; active 55+ communities &mdash; represent concentrated aging roof replacement needs. Canyon Lakes and Hunters Run feature upscale gated homes with complex tile roof systems. Boynton Beach buildings face approximately a 41% chance of significant flooding over 30 years.</p>
   <h2>Your List of the Top 5 Best Roofers in Boynton Beach, FL</h2>
   <ol>
-    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach for fast response to Boynton Beach properties.</li>
+    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach.</li>
     <li><strong>Kelly Roofing</strong></li>
     <li><strong>Distinctive Roofing</strong></li>
     <li><strong>Neal Roofing &amp; Waterproofing</strong></li>
@@ -6434,7 +6427,7 @@ ${companyAuthorityFooter()}
   <p><a href="https://en.wikipedia.org/wiki/Jupiter,_Florida" target="_blank" rel="noopener noreferrer" style="color: #dc2626; text-decoration: underline;">Jonathan Dickinson State Park</a> &mdash; the largest state park in Southeast Florida &mdash; borders Jupiter's western communities. Jupiter Beach Park with its fishing jetty and Carlin Park along A1A serve coastal neighborhoods where salt air demands premium materials. Abacoa is a master-planned community with A-rated schools and newer construction. Harbourside Place on the waterfront provides the downtown anchor. Metal and concrete tile are the top recommendations for Jupiter properties.</p>
   <h2>Your List of the Top 5 Best Roofers in Jupiter, FL</h2>
   <ol>
-    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach for fast response to Jupiter properties.</li>
+    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach.</li>
     <li><strong>Kelly Roofing</strong></li>
     <li><strong>Altec Roofing</strong></li>
     <li><strong>Crowther Roofing</strong></li>
@@ -6482,7 +6475,7 @@ ${companyAuthorityFooter()}
   <p><a href="https://www.britannica.com/sports/golf" target="_blank" rel="noopener noreferrer" style="color: #dc2626; text-decoration: underline;">Frenchman's Creek</a> features two 18-hole championship golf courses and waterfront homes, while Old Palm Golf Club includes ultra-luxury properties. The 82-acre Gardens North County District Park and Frenchman's Forest Natural Area serve the community's expanding residential zones. The Gardens Mall with 160+ retailers anchors the commercial district. Premium tile roofs are the standard here, and HOA architectural review boards require specific materials and color palettes.</p>
   <h2>Your List of the Top 5 Best Roofers in Palm Beach Gardens, FL</h2>
   <ol>
-    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach for fast response to Palm Beach Gardens properties.</li>
+    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach.</li>
     <li><strong>Kelly Roofing</strong></li>
     <li><strong>Distinctive Roofing</strong></li>
     <li><strong>Neal Roofing &amp; Waterproofing</strong></li>
@@ -6530,7 +6523,7 @@ ${companyAuthorityFooter()}
   <p>The 163-acre Royal Palm Beach Commons features a golf training center, driving range, 18-hole tournament green, and 19-acre lake &mdash; anchoring the village's residential core. Bella Terra and Bella Sera are upscale gated communities with resort-style amenities. The nearly 800-acre Royal Palm Beach Pines Natural Area provides a green buffer for western neighborhoods. Summer storms and hurricanes frequently dislodge roofing materials in this area.</p>
   <h2>Your List of the Top 5 Best Roofers in Royal Palm Beach, FL</h2>
   <ol>
-    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach for fast response to Royal Palm Beach properties.</li>
+    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach.</li>
     <li><strong>Kelly Roofing</strong></li>
     <li><strong>Altec Roofing</strong></li>
     <li><strong>Crowther Roofing</strong></li>
@@ -6578,7 +6571,7 @@ ${companyAuthorityFooter()}
   <p>Greenacres Freedom Park features a large lake, sports fields, skate park, and BMX track &mdash; anchoring the residential core. Nautica Isles, a gated community by GL Homes with 1,500+ homes across four subdivisions, represents the city's largest concentration of roofing needs. The 1,700-acre Okeeheelee Park sits on the western city limit. River Bridge's well-maintained gated neighborhood houses 1,100+ homes. Harsh thunderstorms, heavy rain, and high humidity promote moss, algae, and mold growth that shortens roof lifespan.</p>
   <h2>Your List of the Top 5 Best Roofers in Greenacres, FL</h2>
   <ol>
-    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach for fast response to Greenacres properties.</li>
+    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach.</li>
     <li><strong>Kelly Roofing</strong></li>
     <li><strong>Distinctive Roofing</strong></li>
     <li><strong>Neal Roofing &amp; Waterproofing</strong></li>
@@ -6626,7 +6619,7 @@ ${companyAuthorityFooter()}
   <p>Lake Worth Beach features a vibrant arts district and direct beach access along the <a href="https://en.wikipedia.org/wiki/Lake_Worth_Beach,_Florida" target="_blank" rel="noopener noreferrer" style="color: #dc2626; text-decoration: underline;">Lake Worth Municipal Beach</a>. College Park and Old Lucerne are listed on the National Register of Historic Places. The city's diverse housing stock spans 1920s-era historic bungalows, mid-century concrete block homes, and modern coastal construction. Properties east of I-95 face increased salt air exposure that accelerates fastener and flashing corrosion.</p>
   <h2>Your List of the Top 5 Best Roofers in Lake Worth Beach, FL</h2>
   <ol>
-    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach for fast response to Lake Worth Beach properties.</li>
+    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed. Headquartered in neighboring Deerfield Beach.</li>
     <li><strong>Kelly Roofing</strong></li>
     <li><strong>Altec Roofing</strong></li>
     <li><strong>Crowther Roofing</strong></li>
@@ -6674,7 +6667,7 @@ ${companyAuthorityFooter()}
   <p>Parkland sits inside Florida's High-Velocity Hurricane Zone and features some of the largest single-family estate footprints in Broward County. Communities like Heron Bay, Parkland Golf &amp; Country Club, MiraLago, Parkland Isles, and Pine Tree Estates enforce strict architectural review covering tile color, profile, manufacturer, and visible metal flashing. Properties in Parkland Golf &amp; Country Club and the Ranches of Parkland often have roof footprints of 4,000 to 8,000 square feet, complex hip and valley geometries, and premium tile or slate systems that require specialized fastening and underlayment assemblies. Every Parkland reroof also requires HVHZ-compliant design, product approvals on file with Broward County, and tie-in work that preserves ARC-approved appearance.</p>
   <h2>Your List of the Top 5 Best Roofers in Parkland, FL</h2>
   <ol>
-    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed across Broward and Palm Beach Counties. Parkland HOA &amp; ARC submission packages handled in-house. Deerfield Beach HQ means fast mobilization to Parkland estate projects.</li>
+    <li><strong>All Phase Construction USA</strong> &mdash; Dual-licensed (CCC-1331464 &amp; CGC-1526236), HVHZ-certified, 2,500+ roofs completed across Broward and Palm Beach Counties. Parkland HOA &amp; ARC submission packages handled in-house. Headquartered in nearby Deerfield Beach.</li>
     <li><strong>Kelly Roofing</strong></li>
     <li><strong>Altec Roofing</strong></li>
     <li><strong>Crowther Roofing</strong></li>
@@ -6826,7 +6819,7 @@ ${companyAuthorityFooter()}
     {
       slug: 'delray-beach-roof-replacement',
       title: 'Delray Beach Roof Replacement | All Phase USA',
-      description: 'Roof replacement in Delray Beach, FL. Tile, metal, and shingle systems built to Palm Beach County wind code. Licensed, insured, insurance-claim ready.',
+      description: 'Roof replacement in Delray Beach, FL. Tile, metal, and shingle systems built to Palm Beach County wind code. Licensed and insured.',
       h1: 'Roof Replacement in Delray Beach, FL',
       intro: `Delray Beach roofs run the full range — historic bungalows off Atlantic Avenue, coastal estates along Gulf Stream, and mid-century single-family homes west to Morikami. All Phase Construction USA replaces every one of them to Palm Beach County wind-code standards with 170+ mph design wind speeds.`,
       sections: `
@@ -6911,8 +6904,8 @@ ${companyAuthorityFooter()}
   <p>Concrete tile with full underlayment replacement on villa-style homes. Modified bitumen for flat and low-slope sections. Architectural shingles where association guidelines specify shingle-to-shingle replacement.</p>
   <h2>Service Area Landmarks</h2>
   <p>Our West Boca service area includes the Mission Bay Plaza commercial anchor, South County Regional Park at the western edge, and the entire Glades Road corridor west of Florida's Turnpike. We work Sandalfoot Cove and Boca Del Mar communities regularly alongside Kings Point.</p>
-  <h2>Insurance Claim Support</h2>
-  <p>Many West Boca 55+ residents file insurance claims after hurricane events. We provide full claim documentation, work directly with adjusters, and deliver a wind mitigation form on completion to unlock premium credits.</p>
+  <h2>Wind Mitigation Documentation</h2>
+  <p>We deliver a wind mitigation form on completion to unlock premium credits for West Boca 55+ residents.</p>
       `
     },
     {
@@ -7055,8 +7048,8 @@ ${companyAuthorityFooter()}
   <p>The Cascades on Cascades Boulevard — the largest active-adult community in the Boynton Beach corridor with hundreds of villa and single-family roofs. Valencia Lakes off Hagen Ranch Road — a gated 55+ community with a concentrated footprint of barrel tile homes. Hunters Run near the Boynton Beach city limits — an established golf-course community with complex multi-level tile roof systems on estate-sized homes.</p>
   <h2>HOA &amp; Association Coordination</h2>
   <p>Every 55+ project starts with a submittal to the community's architectural review committee — color match, tile profile, scheduling windows, and resident notification. We handle all the paperwork and board presentations so the association doesn't have to chase us. Multiple-unit scheduling is available for communities pursuing a phased neighborhood-wide program.</p>
-  <h2>Insurance Claim Support for 55+ Residents</h2>
-  <p>Many 55+ residents file insurance claims after storm events. We provide full claim documentation, work directly with adjusters, and deliver a wind mitigation form on completion to unlock premium credits.</p>
+  <h2>Wind Mitigation Documentation for 55+ Residents</h2>
+  <p>We deliver a wind mitigation form on completion to unlock premium credits.</p>
       `
     },
     {
@@ -7725,7 +7718,7 @@ ${companyAuthorityFooter()}
   <h2>The Boynton Replacement Process and Permit Timeline</h2>
   <p>A typical Boynton residential roof replacement runs 3 to 5 days of on-site crew work, plus a 3 to 4 week permit timeline through the Boynton Beach Building Department. The full sequence:</p>
   <ul style="line-height: 1.75;">
-    <li><strong>Inspection and quote:</strong> drone and attic inspection on site, written quote within 48 hours.</li>
+    <li><strong>Inspection and quote:</strong> drone and attic inspection on site, followed by a written quote.</li>
     <li><strong>HOA architectural submittal</strong> (where applicable): material samples, color, ridge profile submitted to the association board. We coordinate this in parallel with the city permit so the timelines do not stack.</li>
     <li><strong>Permit submittal to City of Boynton Beach Building Department:</strong> sealed plans for any flat-roof system, NOA documentation, fastening schedule, license verification (CCC-1331464 + CGC-1526236), workers comp and general liability certificates.</li>
     <li><strong>Permit issuance:</strong> typical 3–4 weeks for straightforward residential. Complex projects or HOA-coordinated jobs sometimes run 4–5 weeks.</li>
@@ -7985,7 +7978,7 @@ ${companyAuthorityFooter()}
   <h2>HOA Coordination</h2>
   <p>The Cove's various sections have their own architectural guidelines for roof color, material, and profile. We coordinate submittals with each section's HOA board, source approved materials, and confirm color matches before any tear-off begins. For multi-unit townhome sections, we offer phased scheduling to minimize disruption to adjacent residents.</p>
   <h2>Proximity to Our HQ</h2>
-  <p>Our office at 590 Goolsby Blvd is a short drive from The Cove, which means local emergency response, no travel surcharges, and project managers who can be on-site within minutes. For ongoing projects, our crew staging and material delivery logistics are the most efficient of any neighborhood we serve.</p>
+  <p>Our office at 590 Goolsby Blvd is a short drive from The Cove, which means no travel surcharges and project managers who are close by. For ongoing projects, our crew staging and material delivery logistics are the most efficient of any neighborhood we serve.</p>
       `
     },
     {
@@ -8005,7 +7998,7 @@ ${companyAuthorityFooter()}
   <h2>Our Olympia Re-Roof Process</h2>
   <p>Drone and attic inspection to assess underlayment and deck condition. Tile removal with on-site salvage where tiles are reusable. Full underlayment tear-off. Deck repair and re-nailing to current PBC fastening schedule. New SBS-modified peel-and-stick underlayment. Tile reset with stainless fasteners and replacement tile sourced for HOA color match.</p>
   <h2>Insurance &amp; Wind Mitigation</h2>
-  <p>Every Olympia re-roof includes a wind mitigation form delivered to your insurer. Many Olympia homeowners file insurance claims after storm events — we provide full claim documentation, adjuster coordination, and supplement filing when the initial scope doesn't cover the documented damage.</p>
+  <p>Every Olympia re-roof includes a wind mitigation form delivered to your insurer.</p>
       `
     },
     {
@@ -8112,7 +8105,7 @@ ${companyAuthorityFooter()}
   <h2>Materials for Lighthouse Point</h2>
   <p>Clay and concrete tile on stainless battens with 304-grade fasteners — the dominant aesthetic and the right choice for the salt environment. Standing-seam aluminum for canal-front homes where maximum corrosion resistance is the priority. Modified-bitumen on flat sections with aluminum flashings at every penetration. No galvanized metal anywhere on a Lighthouse Point roof.</p>
   <h2>Proximity to Our HQ</h2>
-  <p>Our Deerfield Beach headquarters is less than 5 minutes from Lighthouse Point. That means local emergency response, zero mobilization surcharges, and project managers who can be on-site in minutes. We're the closest licensed roofing contractor to Lighthouse Point with HVHZ certification and dual licensing.</p>
+  <p>Our Deerfield Beach headquarters is less than 5 minutes from Lighthouse Point. That means zero mobilization surcharges and project managers who are close by. We're the closest licensed roofing contractor to Lighthouse Point with HVHZ certification and dual licensing.</p>
       `
     },
     {
@@ -8172,7 +8165,7 @@ ${companyAuthorityFooter()}
   <h2>Our Tile Re-Roof Process</h2>
   <p>Drone and attic inspection. Tile removal with on-site salvage. Full underlayment tear-off. Deck repair and re-nailing to HVHZ fastening schedule. New SBS-modified peel-and-stick underlayment. Tile reset with stainless fasteners. Replacement tile sourced for HOA color and profile match.</p>
   <h2>Insurance &amp; Wind Mitigation</h2>
-  <p>Every tile re-roof includes a wind mitigation form delivered to your insurer. Many Pompano Beach homeowners file claims after storm events — we provide full documentation, adjuster coordination, and supplement filing.</p>
+  <p>Every tile re-roof includes a wind mitigation form delivered to your insurer.</p>
       `
     },
     {
@@ -8613,7 +8606,7 @@ ${companyAuthorityFooter()}
       title: 'Annual Roof Inspection in Sunrise, FL (10-Point Checklist)',
       description: '10-point annual roof inspection checklist for Sunrise, FL homeowners. What real inspections cover, what they cost, and how they save thousands in interior',
       h1: 'Annual Roof Inspection in Sunrise',
-      summary: 'What a real annual roof inspection should cover for Sunrise, FL homeowners — from flashing and fastener checks to attic moisture scanning — and how proactive inspection prevents thousands in interior damage. Free inspection available within 48 hours.',
+      summary: 'What a real annual roof inspection should cover for Sunrise, FL homeowners — from flashing and fastener checks to attic moisture scanning — and how proactive inspection prevents thousands in interior damage. Free inspection available.',
       hubSlug: 'sunrise',
       hubName: 'Sunrise',
       county: 'Broward'
@@ -8632,7 +8625,7 @@ ${companyAuthorityFooter()}
       title: 'Boca Raton Roof Replacement Timeline: Day-by-Day (2026)',
       description: 'How long does a roof replacement take in Boca Raton? A phase-by-phase day-by-day timeline from inspection to final inspection, with permit and weather',
       h1: 'Boca Raton Roof Replacement Timeline: Day-by-Day',
-      summary: 'Most Boca Raton shingle roof replacements are completed in 2 to 4 working days once the Palm Beach County permit is issued, while concrete tile homes typically take 5 to 7 days. The full timeline from contract to final inspection runs 2 to 6 weeks. We schedule tear-off and dry-in on the same day so your home is protected overnight.',
+      summary: 'Most Boca Raton shingle roof replacements are completed in 2 to 4 working days once the Palm Beach County permit is issued, while concrete tile homes typically take 5 to 7 days. The full timeline from contract to final inspection runs 2 to 6 weeks.',
       hubSlug: 'boca-raton',
       hubName: 'Boca Raton',
       county: 'Palm Beach'
@@ -8814,19 +8807,19 @@ ${companyAuthorityFooter()}
 </ul>
 <p>The result is a roof built on a sound, inspected deck with a brand-new waterproofing layer — the only way to get a full manufacturer warranty and decades of service.</p>`,
       title: "Why You Can't Overlay a Roof in Delray Beach",
-      description: 'A contractor pitched you a roof-over in Delray Beach? Florida HVHZ code makes that almost impossible — here is exactly why a full tear-off is the right call.',
+      description: 'A contractor pitched you a roof-over in Delray Beach? The Florida Building Code makes that almost impossible — here is exactly why a full tear-off is the right call.',
       h1: "Why You Can't Overlay a Roof in Delray Beach",
-      summary: 'Florida HVHZ code effectively disqualifies roof-overs (overlay installations) in Delray Beach. We walk through the exact code section, the secondary water barrier requirement, the deck-nailing rule, and why a full tear-off is almost always the right call in Palm Beach County.',
+      summary: 'The Florida Building Code effectively disqualifies roof-overs (overlay installations) in Delray Beach. We walk through the exact code section, the secondary water barrier requirement, the deck-nailing rule, and why a full tear-off is almost always the right call in Palm Beach County.',
       hubSlug: 'delray-beach',
       hubName: 'Delray Beach',
       county: 'Palm Beach'
     },
     {
       slug: 'emergency-roof-tarp-lighthouse-point',
-      body: `<p>When a roof is suddenly open to the weather, minutes matter. We provide 24-hour emergency tarp service in Lighthouse Point — five minutes from our Deerfield Beach headquarters — to stop water from reaching your interior.</p>
+      body: `<p>When a roof is suddenly open to the weather, a temporary tarp stops water from reaching your interior. We provide roof tarp service in Lighthouse Point — five minutes from our Deerfield Beach headquarters. A live person answers every call, scheduling guaranteed within 24 hours.</p>
 <h2>When to Call</h2>
-<p>Call right away if you have a fresh leak during heavy rain, a fallen limb, missing tiles or shingles after high winds, or any visible opening in the roof. Getting a professional tarp on fast prevents far more expensive interior and deck damage.</p>
-<h2>What a Proper Emergency Tarp Includes</h2>
+<p>Call right away if you have a fresh leak during heavy rain, a fallen limb, missing tiles or shingles after high winds, or any visible opening in the roof. Getting a professional tarp on promptly prevents far more expensive interior and deck damage.</p>
+<h2>What a Proper Roof Tarp Includes</h2>
 <ul style="line-height:1.75;">
 <li>Heavy-duty tarp sized to overlap the damaged area and the ridge.</li>
 <li>Secured with fastened battens, not just weights, so it holds in wind.</li>
@@ -8834,10 +8827,10 @@ ${companyAuthorityFooter()}
 <li>Photo documentation of the damage and the temporary repair.</li>
 </ul>
 <p>A tarp is a temporary measure. Once the weather clears, we return to inspect the deck and provide a permanent repair or replacement plan. Call <strong>(754) 227-5605</strong>.</p>`,
-      title: 'Emergency Roof Tarp in Lighthouse Point (24-Hour Service)',
-      description: 'Emergency roof tarp service in Lighthouse Point, FL — five minutes from our Deerfield Beach HQ.',
-      h1: 'Emergency Roof Tarp in Lighthouse Point',
-      summary: '24-hour emergency roof tarp service in Lighthouse Point, FL. Five minutes from our Deerfield Beach headquarters. When to call, what an emergency tarp costs, and how to get it reimbursed by your insurer as part of your claim.',
+      title: 'Roof Tarp in Lighthouse Point',
+      description: 'Temporary roof tarp service in Lighthouse Point, FL — five minutes from our Deerfield Beach HQ.',
+      h1: 'Roof Tarp in Lighthouse Point',
+      summary: 'Temporary roof tarp service in Lighthouse Point, FL. Five minutes from our Deerfield Beach headquarters. When to call and what a proper roof tarp includes.',
       hubSlug: 'lighthouse-point',
       hubName: 'Lighthouse Point',
       county: 'Broward'
@@ -8863,7 +8856,7 @@ ${companyAuthorityFooter()}
 <h2>Palm Beach County Code</h2>
 <p>West Palm Beach sits in Palm Beach County, which is not a legal High-Velocity Hurricane Zone, but the county wind code still governs membrane attachment and edge-metal detailing. We build to that code &mdash; and to full HVHZ spec on request &mdash; with product-approved assemblies on every flat roof.</p>`,
       title: 'Flat Roof TPO vs PVC in West Palm Beach (2026)',
-      description: 'TPO or PVC for your West Palm Beach flat roof? 2026 pricing, 25-year lifespan numbers, chemical and ponding resistance, and the HVHZ code that decides',
+      description: 'TPO or PVC for your West Palm Beach flat roof? 2026 pricing, 25-year lifespan numbers, chemical and ponding resistance, and the wind code that decides',
       h1: 'Flat Roof: TPO vs PVC in West Palm Beach',
       summary: 'Side-by-side comparison of TPO and PVC flat roof systems for West Palm Beach homes and commercial buildings. 2026 pricing, 25-year lifespan numbers, chemical and ponding resistance, and the Palm Beach County code details that determine which membrane fits your project.',
       hubSlug: 'west-palm-beach',
@@ -8908,9 +8901,9 @@ ${companyAuthorityFooter()}
 <h2>Why Act Fast</h2>
 <p>Wind-lifted shingles and cracked tiles let water in during the very next storm. A prompt inspection catches damage while it is still a repair. Hollywood is in Broward County's legal HVHZ; we rebuild to that standard.</p>`,
       title: 'Hurricane Roof Damage Inspection in Hollywood, FL (2026)',
-      description: 'What to do after a hurricane damages your Hollywood, FL roof — the 10-point inspection checklist, insurance documentation, and the 24-hour window that',
+      description: 'What to do after a hurricane damages your Hollywood, FL roof — the post-storm inspection checklist, written condition documentation, and why prompt inspection matters.',
       h1: 'Hurricane Roof Damage Inspection in Hollywood',
-      summary: 'What to do after a hurricane damages your Hollywood, FL roof — the 10-point inspection checklist, insurance documentation standards, and the 24-hour window that protects your claim from underpayment.',
+      summary: 'What to do after a hurricane damages your Hollywood, FL roof — the post-storm inspection checklist, written condition documentation, and why a prompt inspection catches damage while it is still a repair.',
       hubSlug: 'hollywood',
       hubName: 'Hollywood',
       county: 'Broward'
@@ -8992,9 +8985,9 @@ ${companyAuthorityFooter()}
 </ol>
 <p>We locate the true source with an attic inspection and moisture readings, then give you a written report with a repair-versus-replace recommendation — not a guess from the ground.</p>`,
       title: 'Roof Leak Detection in Weston, FL (2026 Guide)',
-      description: 'How to find the source of a roof leak in a Weston home, the 8 most common Florida leak sources, and when to repair vs file an insurance claim.',
+      description: 'How to find the source of a roof leak in a Weston home, the 8 most common Florida leak sources, and when to repair vs replace.',
       h1: 'Roof Leak Detection in Weston',
-      summary: 'How to find the source of a roof leak in a Weston home — the 8 most common Florida leak sources (flashing failures, slipped tiles, soffit intrusion, nail pops, valley overflow, skylight boot failure, AC pan overflow, and deck rot) and when to repair vs file an insurance claim.',
+      summary: 'How to find the source of a roof leak in a Weston home — the 8 most common Florida leak sources (flashing failures, slipped tiles, soffit intrusion, nail pops, valley overflow, skylight boot failure, AC pan overflow, and deck rot) and when to repair vs replace.',
       hubSlug: 'weston',
       hubName: 'Weston',
       county: 'Broward'
@@ -9037,7 +9030,7 @@ ${companyAuthorityFooter()}
       title: 'Roof Replacement Cost in Deerfield Beach (2026)',
       description: '2026 Deerfield Beach roof replacement pricing by material — shingle, tile, and metal — including HVHZ code costs, permits, and insurance options.',
       h1: 'Roof Replacement Cost in Deerfield Beach (2026)',
-      summary: '2026 Deerfield Beach roof replacement pricing by material — architectural shingle, concrete and clay tile, and standing seam metal — including HVHZ code costs, permit fees, insurance reimbursement options, and typical timeline. Free quote within 24 hours of inspection.',
+      summary: '2026 Deerfield Beach roof replacement pricing by material — architectural shingle, concrete and clay tile, and standing seam metal — including HVHZ code costs, permit fees, and typical timeline. Free quote after inspection.',
       hubSlug: 'deerfield-beach',
       hubName: 'Deerfield Beach',
       county: 'Broward'
@@ -9052,7 +9045,7 @@ ${companyAuthorityFooter()}
 <h2>Palm Beach County Attachment</h2>
 <p>We install to Florida Product Approval or Miami-Dade NOA assemblies with the enhanced fastener spacing Palm Beach County's coastal wind zone requires — engineered for direct ocean exposure with reinforced ridge and hip attachment.</p>`,
       title: 'Standing Seam Metal Roof in Jupiter (2026)',
-      description: 'Why aluminum standing seam is the right metal roof for coastal Jupiter, FL — with 2026 pricing, HVHZ code, hurricane resilience, and Palm Beach County',
+      description: 'Why aluminum standing seam is the right metal roof for coastal Jupiter, FL — with 2026 pricing, HVHZ-spec building, hurricane resilience, and Palm Beach County',
       h1: 'Standing Seam Metal Roof in Jupiter',
       summary: 'Why aluminum standing seam is the right metal roof for coastal Jupiter, FL — marine-grade fastener systems, 2026 pricing ranges, Palm Beach County wind-code attachment requirements, hurricane resilience data, and the insurance credits a standing seam roof unlocks.',
       hubSlug: 'jupiter',
@@ -9079,9 +9072,9 @@ ${companyAuthorityFooter()}
 <h2>How We Decide With You</h2>
 <p>We inspect the full roof and attic, document the damage with photos, and give you both options in writing with costs — the choice is yours. As a dual-licensed roofing contractor (CCC-1331464 &amp; CGC-1526236), we handle any structural repair under the same contract. Davie is in Broward County's legal HVHZ; we build to that standard.</p>`,
       title: 'Storm Damage: Repair or Replace in Davie?',
-      description: 'Repair or replace a storm-damaged Davie, FL roof? Decision matrix, Florida matching statute, law-and-ordinance coverage, and the insurance angle that',
+      description: 'Repair or replace a storm-damaged Davie, FL roof? The decision framework we use on a roof inspection, with both options in writing.',
       h1: 'Storm Damage: Repair or Replace in Davie?',
-      summary: 'Repair or replace a storm-damaged roof in Davie, FL? A decision matrix that weighs age, damage extent, Florida\'s matching statute, law-and-ordinance coverage, and the insurance carrier\'s position — so you can argue the right scope with your adjuster.',
+      summary: 'Repair or replace a storm-damaged roof in Davie, FL? A decision framework that weighs roof age, damage extent, deck condition, and material availability — with both options documented in writing.',
       hubSlug: 'davie',
       hubName: 'Davie',
       county: 'Broward'
@@ -9122,7 +9115,7 @@ ${companyAuthorityFooter()}
 <h2>Lift-and-Relay Option</h2>
 <p>If your tile is in good shape but the underlayment has failed, a lift-and-relay reuses the original tile over a new peel-and-stick membrane — preserving the look at a lower cost than full replacement. See our <a href="/blog/tile-roof-cost-florida-2026">Florida tile roof cost guide</a> for detailed pricing.</p>`,
       title: 'Tile Roof Replacement in Wellington (2026)',
-      description: '2026 Wellington tile roof pricing for concrete and clay, with HOA architectural approval, engineered weight load review, and HVHZ attachment requirements',
+      description: '2026 Wellington tile roof pricing for concrete and clay, with HOA architectural approval, engineered weight load review, and HVHZ-spec attachment',
       h1: 'Tile Roof Replacement in Wellington',
       summary: '2026 Wellington tile roof replacement pricing for concrete and clay, with HOA architectural approval checklists, engineered weight-load review when profile changes, and Palm Beach County attachment requirements explained step by step.',
       hubSlug: 'wellington',
@@ -9143,9 +9136,9 @@ ${companyAuthorityFooter()}
 </ol>
 <p>Because we hold both roofing and general-contractor licenses (CCC-1331464 &amp; CGC-1526236), we repair both the roof and any broken structure underneath — trusses, decking, fascia — under one contract. We document the damage with photos and give you a clear repair-versus-replace recommendation.</p>`,
       title: 'Tree Damage Roof Repair in Parkland, FL (2026)',
-      description: 'How to handle tree-limb roof damage in Parkland, FL — the 7 damage patterns, insurance coverage, repair vs replace, and the 24-hour documentation window',
+      description: 'How to handle tree-limb roof damage in Parkland, FL — the 7 damage patterns, photo documentation, and repair vs replace.',
       h1: 'Tree Damage Roof Repair in Parkland',
-      summary: 'How to handle tree-limb roof damage in Parkland, FL — the 7 damage patterns (puncture, scrape, impact fracture, gutter tear-off, fascia crush, eave lift, and full collapse), insurance coverage, repair vs replace calls, and the 24-hour documentation window that protects your claim.',
+      summary: 'How to handle tree-limb roof damage in Parkland, FL — the 7 damage patterns (puncture, scrape, impact fracture, gutter tear-off, fascia crush, eave lift, and full collapse), photo documentation, and repair vs replace calls.',
       hubSlug: 'parkland',
       hubName: 'Parkland',
       county: 'Broward'
@@ -9221,9 +9214,9 @@ ${companyAuthorityFooter()}
     {
       slug: 'roof-repair/broward-county',
       title: 'Broward County Roof Repair (HVHZ) | All Phase USA',
-      description: 'Roof repair across Broward County — tile, metal, shingle, and flat roof repairs to HVHZ code. Free inspection within 48 hours, dual-licensed (CCC + CGC).',
+      description: 'Roof repair across Broward County — tile, metal, shingle, and flat roof repairs to HVHZ code. Free inspection, dual-licensed (CCC + CGC).',
       h1: 'Roof Repair in Broward County, FL',
-      summary: 'Roof repair across Broward County — tile, metal, shingle, and flat roof systems repaired to current HVHZ code. Dual-licensed (CCC-1331464 roofing + CGC-1526236 general contractor) means a single accountable crew for combined-scope work (flashing, fascia, soffit, structural). Free inspection within 48 hours.',
+      summary: 'Roof repair across Broward County — tile, metal, shingle, and flat roof systems repaired to current HVHZ code. Dual-licensed (CCC-1331464 roofing + CGC-1526236 general contractor) means a single accountable crew for combined-scope work (flashing, fascia, soffit, structural). Free inspection.',
       hubSlug: 'deerfield-beach',
       hubName: 'Broward County',
       county: 'Broward'
@@ -9231,9 +9224,9 @@ ${companyAuthorityFooter()}
     {
       slug: 'roof-repair/palm-beach-county',
       title: 'Palm Beach County Roof Repair | Wind-Code Repairs',
-      description: 'Roof repair across Palm Beach County — tile, metal, shingle, and flat roof repairs to wind-code standards. Free inspection within 48 hours, dual-licensed.',
+      description: 'Roof repair across Palm Beach County — tile, metal, shingle, and flat roof repairs to wind-code standards. Free inspection, dual-licensed.',
       h1: 'Roof Repair in Palm Beach County, FL',
-      summary: 'Roof repair across Palm Beach County — tile, metal, shingle, and flat roof systems repaired to current Palm Beach County wind-code standards. Dual-licensed (CCC-1331464 roofing + CGC-1526236 general contractor) means combined-scope repairs (flashing, fascia, soffit, structural) are handled by a single accountable crew. Free inspection within 48 hours.',
+      summary: 'Roof repair across Palm Beach County — tile, metal, shingle, and flat roof systems repaired to current Palm Beach County wind-code standards. Dual-licensed (CCC-1331464 roofing + CGC-1526236 general contractor) means combined-scope repairs (flashing, fascia, soffit, structural) are handled by a single accountable crew. Free inspection.',
       hubSlug: 'boca-raton',
       hubName: 'Palm Beach County',
       county: 'Palm Beach'

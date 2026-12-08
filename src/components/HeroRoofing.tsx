@@ -138,11 +138,11 @@ export default function HeroRoofing() {
         <div className="hero-grid grid lg:grid-cols-2 gap-8 lg:items-start" style={{ overflow: 'visible', pointerEvents: 'auto' }}>
           <div className="hero-content-left" style={{ width: '100%', maxWidth: '100%', boxSizing: 'border-box', overflow: 'visible', pointerEvents: 'auto' }}>
             <h1 className="hero-headline text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-4 sm:mb-3 leading-[1.2] sm:leading-tight">
-              Free Roof Inspection in 48 Hours — Dual-Licensed South Florida Roofer Since 2005
+              Free Roof Inspection from a Dual-Licensed South Florida Roofer
             </h1>
 
             <h2 className="text-lg sm:text-xl md:text-2xl text-[#C5A572] mb-5 sm:mb-4 font-semibold leading-[1.5] sm:leading-snug">
-              60-Minute Response · No Obligation · Broward &amp; Palm Beach
+              No Obligation · Broward &amp; Palm Beach · Founded 2005
             </h2>
 
             <p className="text-base sm:text-lg md:text-xl text-gray-200 sm:text-gray-300 mb-6 leading-[1.6] sm:leading-relaxed">
@@ -261,7 +261,7 @@ export default function HeroRoofing() {
               <div className="bg-amber-50 border-l-4 border-amber-500 p-3 rounded-r-lg flex items-start gap-2">
                 <Clock className="w-5 h-5 text-amber-600 flex-shrink-0 mt-0.5" />
                 <p className="text-sm text-gray-700">
-                  <span className="font-semibold">A real person answers 24/7.</span> Reach us during business hours and we book your inspection right then; after hours, we follow up within the first 60 minutes of the next business day.
+                  <span className="font-semibold">A live person answers every call, scheduling guaranteed within 24 hours.</span>
                 </p>
               </div>
             </div>
@@ -340,7 +340,7 @@ export default function HeroRoofing() {
               </button>
 
               <p className="text-center text-xs text-gray-600 leading-relaxed">
-                ★ 4.9 Google · A+ BBB · Licensed CCC-1331464 / CGC-1526236 · Since 2005
+                ★ 4.9 Google · A+ BBB · Licensed CCC-1331464 / CGC-1526236 · Founded 2005
               </p>
 
               <p className="text-center text-sm text-gray-600">

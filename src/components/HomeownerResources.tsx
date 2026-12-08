@@ -32,14 +32,8 @@ const featuredPosts: BlogPost[] = [
     href: '/blog/metal-roof-vs-tile-roof-south-florida-hurricanes',
     excerpt: 'Side-by-side comparison of performance, cost, lifespan, and wind resistance for South Florida homes.',
     category: 'Comparison'
-  },
-  {
-    title: 'How to File a Roof Insurance Claim After Storm Damage',
-    href: '/blog/how-to-file-a-roof-insurance-claim-after-storm-damage',
-    excerpt: 'Step-by-step guide to documenting damage, filing your claim, and working with your insurance adjuster.',
-    category: 'Insurance Guide'
   }
-];
+];  // PR-282: insurance-claim guide card removed (no insurance-claim help)
 
 export default function HomeownerResources() {
   return (

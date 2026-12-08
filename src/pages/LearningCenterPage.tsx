@@ -113,8 +113,7 @@ const materialsAndSystems = [
 
 const stormAndHurricaneDamage = [
   { title: 'Hurricane Roof Damage Inspection in Hollywood', href: '/hurricane-roof-damage-inspection-hollywood' },
-  { title: 'Wind Damage Insurance Claim in Boynton Beach (Step-by-Step)', href: '/wind-damage-insurance-claim-boynton-beach' },
-  { title: 'Emergency Roof Tarp in Lighthouse Point (24-Hour Service)', href: '/emergency-roof-tarp-lighthouse-point' },
+  { title: 'Roof Tarp in Lighthouse Point', href: '/emergency-roof-tarp-lighthouse-point' },
   { title: 'Tree Damage Roof Repair in Parkland', href: '/tree-damage-roof-repair-parkland' },
   { title: 'Storm Damage: Repair or Replace in Davie? (Decision Matrix)', href: '/storm-damage-repair-or-replace-davie' }
 ];
@@ -129,7 +128,8 @@ const inspectionsAndMaintenance = [
 ];
 
 const insuranceAndContractor = [
-  { title: 'Florida Roof Insurance Claims Guide', href: '/florida-roof-insurance-claims-guide' },
+  { title: 'Wind Mitigation for South Florida Roofs', href: '/blog/wind-mitigation-roof-south-florida' },
+  { title: 'Wind Mitigation Inspection in Palm Beach Gardens', href: '/wind-mitigation-inspection-palm-beach-gardens' },
   { title: 'Roof Replacement Cost in Florida', href: '/roof-replacement-cost-florida' },
   { title: 'Best Roofing Companies in South Florida', href: '/blog/best-roofing-companies-south-florida' },
   { title: 'How to Hire a Roofing Contractor in Florida', href: '/how-to-hire-roofing-contractor' },
@@ -162,7 +162,7 @@ export default function LearningCenterPage() {
   const location = useLocation();
 
   // React Router's <Link> does not auto-scroll to hash fragments (#city-county-guides,
-  // #insurance-claims, etc.). This effect handles both initial loads and in-page nav
+  // #insurance-wind-mitigation, etc.). This effect handles both initial loads and in-page nav
   // clicks so header menu links like /learning-center/#city-county-guides actually jump
   // to the right section.
   useEffect(() => {
@@ -484,7 +484,7 @@ export default function LearningCenterPage() {
                 <h2 className="text-3xl md:text-4xl font-bold text-white">Storm & Hurricane Damage</h2>
               </div>
               <p className="text-xl text-zinc-400 max-w-3xl">
-                Post-storm inspection, emergency tarp, and insurance claim guides for hurricane, wind, and hail damage across Broward and Palm Beach County.
+                Post-storm inspection and roof tarp guides for hurricane, wind, and hail damage across Broward and Palm Beach County.
               </p>
             </div>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -515,16 +515,16 @@ export default function LearningCenterPage() {
           </div>
         </section>
 
-        {/* Insurance & Choosing a Contractor */}
-        <section id="insurance-claims" className="py-16 px-4 scroll-mt-24">
+        {/* Insurance & Wind Mitigation (PR-282; was "Insurance & Claims") */}
+        <section id="insurance-wind-mitigation" className="py-16 px-4 scroll-mt-24">
           <div className="max-w-7xl mx-auto">
             <div className="mb-12">
               <div className="flex items-center gap-3 mb-4">
                 <FileCheck className="w-8 h-8 text-red-500" />
-                <h2 className="text-3xl md:text-4xl font-bold text-white">Insurance & Choosing a Contractor</h2>
+                <h2 className="text-3xl md:text-4xl font-bold text-white">Insurance & Wind Mitigation</h2>
               </div>
               <p className="text-xl text-zinc-400 max-w-3xl">
-                Everything South Florida homeowners need to navigate roof insurance claims and pick the right licensed contractor.
+                Wind-mitigation inspections, insurance-premium savings from a new roof, and how to pick the right licensed contractor.
               </p>
             </div>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">

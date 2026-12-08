@@ -54,6 +54,9 @@ const EXCLUDED_PATH_PATTERNS = [
   /^\/qa\//,
   /^\/calculator$/,
   /^\/sitemap$/,
+  /-roof-insurance-claim$/,                          // noindex (claim pages)
+  /^\/florida-roof-insurance-claims-guide$/,        // PR-282: noindex pending counsel review
+  /^\/wind-damage-insurance-claim-boynton-beach$/,  // PR-282: noindex pending counsel review
 ];
 
 function isExcluded(p) {
@@ -217,8 +220,7 @@ const SECTIONS = [
     name: 'County Resources',
     match: (p) =>
       /^\/(broward|palm-beach)-county-/.test(p) ||
-      /^\/oceanfront-roof-replacement-palm-beach-county$/.test(p) ||
-      /^\/florida-roof-insurance-claims-guide$/.test(p),
+      /^\/oceanfront-roof-replacement-palm-beach-county$/.test(p),
   },
 
   {

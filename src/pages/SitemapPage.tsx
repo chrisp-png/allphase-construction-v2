@@ -159,7 +159,6 @@ export default function SitemapPage() {
         { to: '/south-florida-roofing-reviews', label: 'Best Roofing Companies in South Florida (2026)' },
         { to: '/broward-county-roof-replacement-guide', label: 'Broward County Roof Replacement Guide' },
         { to: '/roof-replacement-cost-florida', label: 'Roof Replacement Cost in Florida' },
-        { to: '/florida-roof-insurance-claims-guide', label: 'Florida Roof Insurance Claims Guide' },
         { to: '/boca-raton-roof-replacement-guide', label: 'Boca Raton Roof Replacement Guide' },
         { to: '/palm-beach-county-roof-replacement-guide', label: 'Palm Beach County Roof Replacement Guide' }
       ]
