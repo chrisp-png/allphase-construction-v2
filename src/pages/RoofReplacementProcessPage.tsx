@@ -18,8 +18,10 @@ import step09Image from '../assets/step-09-installed.jpg';
 import step10Image from '../assets/step-10-piece-of-mind-optimized.jpg';
 import deckInspectionImage from '../assets/deck-inspection.jpg';
 import flashingDetailsImage from '../assets/flashing-details.jpg';
+import { useCtaPhone } from '../utils/ctaPhone';
 
 export default function RoofReplacementProcessPage() {
+  const cta = useCtaPhone(); // PR-285: ad destination -> trackable paid number
   const [openFAQ, setOpenFAQ] = useState<number | null>(null);
 
   useEffect(() => {
@@ -293,11 +295,11 @@ export default function RoofReplacementProcessPage() {
               Request 21-Point Inspection
             </Link>
             <a
-              href="tel:+17542275605"
+              href={cta.href}
               className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-zinc-900 text-white rounded-lg font-semibold hover:bg-zinc-800 transition-all duration-300 border border-zinc-800 text-lg"
             >
               <Phone className="w-5 h-5" />
-              (754) 227-5605
+              {cta.display}
             </a>
           </div>
 
@@ -2331,11 +2333,11 @@ export default function RoofReplacementProcessPage() {
               Schedule Free Inspection
             </Link>
             <a
-              href="tel:+17542275605"
+              href={cta.href}
               className="inline-flex items-center justify-center gap-2 px-10 py-5 bg-zinc-900 text-white rounded-lg font-semibold hover:bg-zinc-800 transition-all duration-300 border border-zinc-800 text-lg"
             >
               <Phone className="w-5 h-5" />
-              (754) 227-5605
+              {cta.display}
             </a>
           </div>
 

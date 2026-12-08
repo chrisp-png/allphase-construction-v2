@@ -4,8 +4,10 @@ import AISearchRail from '../components/AISearchRail';
 import InlineSchema from '../components/InlineSchema';
 import { Link } from 'react-router-dom';
 import GetYourNumberCta from '../components/GetYourNumberCta';
+import { useCtaPhone } from '../utils/ctaPhone';
 
 export default function RoofReplacementCostFloridaPage() {
+  const cta = useCtaPhone(); // PR-285: ad destination -> trackable paid number
   const faqs = [
     {
       q: 'How much does a roof replacement cost in Florida in 2026?',
@@ -298,8 +300,8 @@ export default function RoofReplacementCostFloridaPage() {
             <Link to="/roof-cost-calculator" className="inline-flex items-center px-8 py-4 border-2 border-white text-white font-bold rounded-lg hover:bg-zinc-900/10 transition-colors text-lg">
               Try Our Cost Calculator
             </Link>
-            <a href="tel:+17542275605" className="inline-flex items-center px-8 py-4 border-2 border-white text-white font-bold rounded-lg hover:bg-zinc-900/10 transition-colors text-lg">
-              Call (754) 227-5605
+            <a href={cta.href} className="inline-flex items-center px-8 py-4 border-2 border-white text-white font-bold rounded-lg hover:bg-zinc-900/10 transition-colors text-lg">
+              Call {cta.display}
             </a>
           </div>
           <p className="text-sm text-zinc-300 mt-4">Licensed & Insured | CCC-1331464 | CGC-1526236 | 2,500+ Roofs Completed</p>

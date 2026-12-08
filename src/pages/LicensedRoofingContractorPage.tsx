@@ -4,6 +4,7 @@ import AtomicAnswer from '../components/AtomicAnswer';
 import SEO from '../components/SEO';
 import AISearchRail from '../components/AISearchRail';
 import { Phone, CheckCircle2, Shield, AlertTriangle, FileText, Scale, Award, Building2 } from 'lucide-react';
+import { useCtaPhone } from '../utils/ctaPhone';
 
 const faqData = [
   {
@@ -33,6 +34,7 @@ const faqData = [
 ];
 
 export default function LicensedRoofingContractorPage() {
+  const cta = useCtaPhone(); // PR-285: ad destination -> trackable paid number
   return (
     <>
       <SEO
@@ -84,11 +86,11 @@ export default function LicensedRoofingContractorPage() {
                 Request Free Roof Assessment
               </Link>
               <a
-                href="tel:7542275605"
+                href={cta.href}
                 className="inline-flex items-center justify-center gap-2 px-8 py-4 text-lg font-semibold text-white bg-zinc-800 border border-zinc-700 rounded-lg hover:bg-zinc-700 transition-colors"
               >
                 <Phone className="w-5 h-5" />
-                Call (754) 227-5605
+                Call {cta.display}
               </a>
             </div>
           </div>
@@ -382,11 +384,11 @@ export default function LicensedRoofingContractorPage() {
                 Request Free Assessment
               </Link>
               <a
-                href="tel:7542275605"
+                href={cta.href}
                 className="inline-flex items-center justify-center gap-2 px-8 py-4 text-lg font-semibold text-white bg-red-800 border-2 border-white rounded-lg hover:bg-red-900 transition-colors"
               >
                 <Phone className="w-5 h-5" />
-                Call (754) 227-5605
+                Call {cta.display}
               </a>
             </div>
           </div>

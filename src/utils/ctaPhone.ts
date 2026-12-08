@@ -16,6 +16,15 @@ import { useLocation } from 'react-router-dom';
  */
 const CTA_FALLBACK_PATHS = new Set<string>([
   '/', // Performance Max final URL since Nov 4, 2026
+  // PR-285: every Google Ads final-URL / sitelink destination. These pages are
+  // served static at build time with the fallback number (prerender-static
+  // AD_DESTINATION_PATHS) but React re-renders them in the browser; without
+  // this, the header/footer/sticky/CTA buttons switched back to the main line.
+  // Keep in sync with AD_DESTINATION_PATHS in scripts/prerender-static.mjs.
+  '/roof-cost-calculator', '/roof-replacement-process', '/tile-roofing',
+  '/metal-roofing', '/shingle-roofing', '/easy-payments', '/projects',
+  '/reviews', '/licensed-roofing-contractor', '/flat-roofing',
+  '/roof-replacement-cost-florida', '/free-roof-estimate', '/roof-replacement',
 ]);
 
 export interface CtaPhone {

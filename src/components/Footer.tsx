@@ -103,11 +103,13 @@ export default function Footer() {
               <p>590 Goolsby Blvd</p>
               <p>Deerfield Beach, FL 33442</p>
               <p>
+                {/* PR-285: route-aware like the CTAs, so ad destinations never
+                    show the main line (the static build already does this). */}
                 <a
-                  href="tel:+17542275605"
+                  href={cta.href}
                   className="hover:text-red-600 transition-colors"
                 >
-                  (754) 227-5605
+                  {cta.display}
                 </a>
               </p>
               <p>

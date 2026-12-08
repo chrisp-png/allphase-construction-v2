@@ -68,7 +68,7 @@ export function extractLeadUserData(
 }
 
 export function trackLeadConversion(formId: string, userData?: LeadUserData): void {
-  // PR-277: OpenAI Ads custom event "other_website_form" for every form except
+  // PR-277/285: OpenAI Ads custom event named for the exact form (e.g. "lead_contact-page") for every form except
   // /lp/roof-replacement (which sends lead_created itself). Placed first so it
   // counts every confirmed lead on its own event_id guard, independent of the
   // Google per-form guard below. The Google and Meta calls are unchanged.

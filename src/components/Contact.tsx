@@ -2,8 +2,10 @@ import { useState } from 'react';
 import { appendClickIds } from '../utils/clickId';
 import { trackLeadConversion, extractLeadUserData } from '../utils/leadConversion';
 import { Mail, Phone, MapPin, Send, CheckCircle } from 'lucide-react';
+import { useCtaPhone } from '../utils/ctaPhone';
 
 export default function Contact() {
+  const cta = useCtaPhone(); // PR-285: paid number on ad destinations
   const [formData, setFormData] = useState({
     first_name: '',
     last_name: '',
@@ -65,7 +67,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <h4 className="font-semibold text-lg mb-1">Phone</h4>
-                  <a href="tel:+17542275605" className="text-gray-300 hover:text-red-600 transition-colors">(754) 227-5605</a>
+                  <a href={cta.href} className="text-gray-300 hover:text-red-600 transition-colors">{cta.display}</a>
                 </div>
               </div>
 

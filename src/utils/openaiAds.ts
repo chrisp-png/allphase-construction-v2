@@ -90,8 +90,13 @@ export function trackOpenAiLead(eventId: string): boolean {
 
 // ---------------------------------------------------------------------------
 // PR-277: the OTHER main-site forms (everything except /lp/roof-replacement)
-// report a separate custom event, "other_website_form", so the
-// "Roof Replacement LP Form" conversion keeps meaning the LP form only.
+// report a custom event so the "Roof Replacement LP Form" conversion keeps
+// meaning the LP form only.
+// PR-285: the custom event name now identifies the exact form, e.g.
+// "lead_lp-chatgpt-roof-pricing", "lead_contact-page", "lead_hero-roof-inspection",
+// "lead_roof-repair-boca-raton" — so Ads Manager shows where each lead came
+// from (the pixel also records the page URL). Names follow OpenAI's rules:
+// 1–64 chars, letters/numbers/underscores/dashes, start and end alphanumeric.
 //
 // How the event_id gets onto both the Formspree payload and the event without
 // touching every form: appendClickIds() (run by every form just before it
@@ -101,7 +106,18 @@ export function trackOpenAiLead(eventId: string): boolean {
 // that ID and clears it, so the next lead gets a new ID. A failed submit keeps
 // the staged ID, so its retry reuses it.
 // ---------------------------------------------------------------------------
+/** Fallback name if a form id can't be turned into a valid event name. */
 export const OPENAI_OTHER_FORM_EVENT = 'other_website_form';
+
+/** Exact, per-form custom event name, e.g. "lead_lp-chatgpt-roof-pricing". */
+export function openAiEventNameForForm(formId: string): string {
+  const slug = String(formId || '')
+    .toLowerCase()
+    .replace(/[^a-z0-9_-]+/g, '-')
+    .replace(/^[-_]+|[-_]+$/g, '');
+  if (!slug) return OPENAI_OTHER_FORM_EVENT;
+  return `lead_${slug}`.slice(0, 64).replace(/[-_]+$/g, '');
+}
 /** Form IDs that report their own OpenAI event and must not send this one. */
 const OWN_EVENT_FORMS = new Set(['lp-roof-replacement']);
 let stagedEventId = '';
@@ -135,7 +151,7 @@ export function trackOpenAiOtherForm(formId: string): boolean {
     const oaiq = (window as unknown as { oaiq?: Oaiq }).oaiq;
     if (typeof oaiq !== 'function') return false;
     markFired(eventId);
-    oaiq('measure', 'custom', { type: 'custom' }, { event_id: eventId, custom_event_name: OPENAI_OTHER_FORM_EVENT });
+    oaiq('measure', 'custom', { type: 'custom' }, { event_id: eventId, custom_event_name: openAiEventNameForForm(formId) });
     return true;
   } catch {
     return false;
