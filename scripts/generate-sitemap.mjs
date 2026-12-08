@@ -61,6 +61,7 @@ const EXCLUDED_PATH_PATTERNS = [
   /^\/calculator$/,              // Redirect-only route, canonical is /roof-cost-calculator
   /^\/sitemap$/,                 // Avoid recursion — sitemap.html lives at /sitemap.html not /sitemap
   /-roof-insurance-claim$/,       // Insurance-claim pages: noindex'd via _headers, keep out of sitemap
+  /^\/lp\/chatgpt-roof-pricing$/,              // PR-284: noindexed paid LP
   /^\/florida-roof-insurance-claims-guide$/,        // PR-282: noindex pending counsel review
   /^\/wind-damage-insurance-claim-boynton-beach$/,  // PR-282: noindex pending counsel review
 ];
