@@ -1,4 +1,5 @@
 import SEO from '../components/SEO';
+import { CityCoreLinks } from '../components/CoreTopicLinks';
 import GetYourNumberCta from '../components/GetYourNumberCta';
 import InlineSchema from '../components/InlineSchema';
 import { Link } from 'react-router-dom';
@@ -171,6 +172,7 @@ export default function RoofReplacementCostDeerfieldBeachPage() {
           </section>
         </div>
       </div>
+      <CityCoreLinks /> {/* PR-291: links up to the core pages */}
     </>
   );
 }

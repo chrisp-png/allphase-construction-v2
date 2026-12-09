@@ -5,6 +5,7 @@
  */
 
 import { useEffect, useState } from 'react';
+import { CityCoreLinks } from '../../components/CoreTopicLinks';
 import MoneyPageEnhancements from '../../components/MoneyPageEnhancements';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
@@ -623,6 +624,7 @@ export default function PlantationMoneyPage() {
         <MoneyPageEnhancements cityName="Plantation" county="Broward" hvhz={true} />
         <Contact />
       </div>
+      <CityCoreLinks /> {/* PR-291: links up to the core pages */}
     </>
   );
 }

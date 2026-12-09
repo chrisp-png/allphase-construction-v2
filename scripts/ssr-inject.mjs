@@ -142,6 +142,40 @@ function excluded(url) {
   );
 }
 
+// PR-291: city pages kept static (not server-rendered) still get the same "Roofing guides"
+// links up to the core pages that <CityCoreLinks /> renders in React. Body only, no phone.
+const CITY_SPECIAL = { 'lauderdale-by-the-sea': 'Lauderdale-by-the-Sea', 'palm-beach-county-unincorporated': 'unincorporated Palm Beach County' };
+function cityCoreLinksHtml(url) {
+  const m = url.match(/^\/(locations|roof-inspection|roof-repair)\/([a-z0-9-]+)$/) || url.match(/^\/(roof-replacement-cost)-([a-z0-9-]+)$/);
+  if (!m || ['florida', 'service-areas', 'service-area'].includes(m[2])) return '';
+  const kind = m[1];
+  const city = CITY_SPECIAL[m[2]] || m[2].split('-').map((w) => (w.length > 2 || w === 'by' ? w[0].toUpperCase() + w.slice(1) : w)).join(' ');
+  const a = (to, t) => (to === url ? t : `<a href="${to}" style="color:#dc2626;text-decoration:underline;">${t}</a>`);
+  let h = `<section data-marker="core-topic-links" style="max-width:56rem;margin:2rem auto;padding:0 1rem;"><h2>Roofing guides for ${city} homeowners</h2>`;
+  if (kind === 'roof-inspection') h += `<p>This page covers what's specific to ${city}. For the full checklist, see our ${a('/roof-inspection', '21-point roof inspection')} guide.</p>`;
+  if (kind === 'roof-repair') h += `<p>This page covers what's specific to ${city}. For how we diagnose and price repairs, see ${a('/roof-repair', 'roof repair in Broward and Palm Beach')}.</p>`;
+  h += `<p>Planning a new roof? Start with ${a('/roof-replacement', 'roof replacement in Broward and Palm Beach')}, ${a('/roof-replacement-cost-florida', 'what a new roof costs in Florida')}, and our guides to ${a('/tile-roofing', 'tile roofing')} and ${a('/metal-roofing', 'metal roofing')}. Before you hire anyone, ${a('/licensed-roofing-contractor', 'check that your roofer is a licensed roofing contractor')}. `;
+  h += kind === 'roof-inspection' ? `If the inspection finds a problem, see ${a('/roof-repair', 'roof repair')}` : `Every job starts with a ${a('/roof-inspection', 'free roof inspection')}`;
+  h += ` from ${a('/locations/deerfield-beach', 'our Deerfield Beach headquarters')}.</p></section>`;
+  return h;
+}
+function addStaticCityLinks(file, url) {
+  const html = fs.readFileSync(file, 'utf-8');
+  if (html.includes('data-marker="core-topic-links"')) return false;
+  const block = cityCoreLinksHtml(url);
+  if (!block) return false;
+  const root = findRoot(html);
+  if (!root) return false;
+  // Before the shared "About All Phase" company block when present, else at the end of #root.
+  const inner = html.slice(root.innerStart, root.innerEnd);
+  const about = inner.search(/<h2[^>]*>About All Phase Construction USA<\/h2>/);
+  const at = about === -1 ? root.innerEnd : root.innerStart + about;
+  const next = html.slice(0, at) + block + html.slice(at);
+  if (headOf(next) !== headOf(html)) return false;
+  fs.writeFileSync(file, next);
+  return true;
+}
+
 async function main() {
   if (!fs.existsSync(BUNDLE)) {
     console.log('⚠️  ssr-inject: dist-ssr/entry-server.mjs not found — skipping (pages keep static prerender).');
@@ -201,6 +235,12 @@ async function main() {
     stats.injected++;
   }
   stats.skipped = skipped.length;
+  let cityLinksAdded = 0;
+  for (const [u] of skipped) {
+    const pg = pages.find((x) => x.url === u);
+    if (pg && addStaticCityLinks(pg.file, u)) cityLinksAdded++;
+  }
+  console.log(`PR-291: static core-page links added to ${cityLinksAdded} kept-static city pages`);
 
   console.log('\n' + '='.repeat(70));
   console.log(`SSR INJECT: ${stats.injected} pages server-rendered, ${stats.skipped} kept static (${((Date.now() - t0) / 1000).toFixed(1)}s)`);

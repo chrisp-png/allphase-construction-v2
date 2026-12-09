@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { CityCoreLinks } from '../../components/CoreTopicLinks';
 import AtomicAnswer from '../../components/AtomicAnswer';
 import AISearchRail from '../../components/AISearchRail';
 import MoneyPageEnhancements from '../../components/MoneyPageEnhancements';
@@ -549,6 +550,7 @@ export default function DelrayBeachMoneyPage() {
 
       {/* PR-73: Real city project photos */}
       <CityProjectGallery slug="delray-beach" />
+      <CityCoreLinks /> {/* PR-291: links up to the core pages */}
     </div>
   );
 }

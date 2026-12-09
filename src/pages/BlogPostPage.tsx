@@ -1,5 +1,6 @@
 import { pvcFirst, HIDDEN_BLOG_SLUGS } from '../utils/blogDisplayFixes';
 import GetYourNumberCta, { COST_PAGE_BLOG_SLUGS } from '../components/GetYourNumberCta';
+import { BlogCoreLinks } from '../components/CoreTopicLinks';
 import { useEffect, useState } from 'react';
 import AISearchRail from '../components/AISearchRail';
 import { useParams, Link } from 'react-router-dom';
@@ -953,6 +954,8 @@ export default function BlogPostPage() {
 
             {/* PR-278: and once more near the end */}
             {COST_PAGE_BLOG_SLUGS.has(post.slug) && <GetYourNumberCta position="end" />}
+            {/* PR-291: links up to the core pages, from the topics this post mentions */}
+            <BlogCoreLinks text={post.content} />
 
             {post.tags && post.tags.length > 0 && (
               <div className="mt-12 pt-8 border-t border-zinc-800">

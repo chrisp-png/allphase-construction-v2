@@ -1,0 +1,14 @@
+{
+  "_note": "PR-291: internal links up to the 8 core pages. Blog posts get a 'Related guides' line built from the topics their text mentions (same rules in BlogPostPage.tsx and prerender-static.mjs). Max 5 links, in this order, never a link to the page itself.",
+  "max": 5,
+  "rules": [
+    { "href": "/roof-replacement", "anchor": "roof replacement in Broward and Palm Beach", "pattern": "roof replacement|replac(e|ing) (your|the|a|an) roof|new roof|re-?roof" },
+    { "href": "/roof-replacement-cost-florida", "anchor": "what a new roof costs in Florida", "pattern": "\\bcosts?\\b|\\bprice|\\$\\s?\\d" },
+    { "href": "/licensed-roofing-contractor", "anchor": "how to verify a licensed roofing contractor", "pattern": "licens|hir(e|ing) a roofer|\\bccc\\b|contractor" },
+    { "href": "/tile-roofing", "anchor": "tile roofing", "pattern": "\\btiles?\\b" },
+    { "href": "/metal-roofing", "anchor": "metal roofing", "pattern": "metal roof|standing[- ]seam" },
+    { "href": "/roof-inspection", "anchor": "a free 21-point roof inspection", "pattern": "inspect" },
+    { "href": "/roof-repair", "anchor": "roof repair", "pattern": "repair|\\bleak" },
+    { "href": "/locations/deerfield-beach", "anchor": "our Deerfield Beach roofing team", "pattern": "deerfield" }
+  ]
+}
