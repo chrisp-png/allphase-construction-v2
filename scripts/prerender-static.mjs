@@ -271,7 +271,6 @@ function generateDeerfieldBeachHQContent() {
 
   <h2>Additional Resources for Deerfield Beach Roofing</h2>
   <ul style="line-height: 1.75; margin-bottom: 1.5rem;">
-    <li><a href="/locations/deerfield-beach/best-roofers-deerfield-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in Deerfield Beach</a></li>
     <li><a href="/roof-cost-calculator" style="color: #dc2626; text-decoration: underline;">Free Roof Cost Calculator</a></li>
     <li><a href="/blog/how-to-hire-a-roofer-in-south-florida" style="color: #dc2626; text-decoration: underline;">How to Hire a Roofer in South Florida</a></li>
     <li><a href="/blog/our-roofing-company-is-proud-to-be-a-family-owned-business" style="color: #dc2626; text-decoration: underline;">Why We're a Proud Family-Owned Business</a></li>
@@ -708,7 +707,6 @@ function generateBocaRatonServiceHubContent() {
 
   <h2>Additional Resources for Boca Raton Roofing</h2>
   <ul style="line-height: 1.75; margin-bottom: 1.5rem;">
-    <li><a href="/locations/boca-raton/best-roofers-boca-raton" style="color: #dc2626; text-decoration: underline;">Best Roofers in Boca Raton</a></li>
     <li><a href="/boca-raton-roof-replacement-guide" style="color: #dc2626; text-decoration: underline;">Boca Raton Roof Replacement Guide</a></li>
     <li><a href="/roof-cost-calculator" style="color: #dc2626; text-decoration: underline;">Free Roof Cost Calculator</a></li>
     <li><a href="/blog/can-your-hoa-say-no-to-a-metal-roof-a-guide-for-homeowners" style="color: #dc2626; text-decoration: underline;">Can Your HOA Say No to a Metal Roof?</a></li>
@@ -983,7 +981,6 @@ function generateEnhancedServiceHubContent(cityName, citySlug, location = null) 
 
   <h2>Additional Resources for ${cityName} Roofing</h2>
   <ul style="line-height: 1.75; margin-bottom: 1.5rem;">
-    ${['deerfield-beach','fort-lauderdale','west-palm-beach','boca-raton','coral-springs','wellington','pompano-beach','hollywood','sunrise','plantation','davie','miramar','pembroke-pines','delray-beach','boynton-beach','jupiter','palm-beach-gardens','royal-palm-beach','greenacres','lake-worth-beach','parkland'].includes(citySlug) ? `<li><a href="/locations/${citySlug}/best-roofers-${citySlug}" style="color: #dc2626; text-decoration: underline;">Best Roofers in ${cityName}</a></li>` : ''}
     <li><a href="/roof-cost-calculator" style="color: #dc2626; text-decoration: underline;">Free Roof Cost Calculator</a></li>
     <li><a href="/blog/how-to-hire-a-roofer-in-south-florida" style="color: #dc2626; text-decoration: underline;">How to Hire a Roofer in South Florida</a></li>
     <li><a href="/blog/the-cost-of-waiting-why-delaying-roof-replacement-in-south-florida-hurts-your-wallet" style="color: #dc2626; text-decoration: underline;">How Often Should I Replace My Roof?</a></li>
@@ -1127,7 +1124,6 @@ function generateServiceHubContent(cityName, citySlug, location = null) {
 
   <h2>Additional Resources for ${cityName} Roofing</h2>
   <ul style="line-height: 1.75; margin-bottom: 1.5rem;">
-    ${['deerfield-beach','fort-lauderdale','west-palm-beach','boca-raton','coral-springs','wellington','pompano-beach','hollywood','sunrise','plantation','davie','miramar','pembroke-pines','delray-beach','boynton-beach','jupiter','palm-beach-gardens','royal-palm-beach','greenacres','lake-worth-beach','parkland'].includes(citySlug) ? `<li><a href="/locations/${citySlug}/best-roofers-${citySlug}" style="color: #dc2626; text-decoration: underline;">Best Roofers in ${cityName}</a></li>` : ''}
     <li><a href="/roof-cost-calculator" style="color: #dc2626; text-decoration: underline;">Free Roof Cost Calculator</a></li>
     <li><a href="/blog/how-to-hire-a-roofer-in-south-florida" style="color: #dc2626; text-decoration: underline;">How to Hire a Roofer in South Florida</a></li>
     <li><a href="/blog/the-cost-of-waiting-why-delaying-roof-replacement-in-south-florida-hurts-your-wallet" style="color: #dc2626; text-decoration: underline;">How Often Should I Replace My Roof?</a></li>
@@ -3086,8 +3082,17 @@ const NOINDEX_PATHS = new Set([
   '/wind-damage-insurance-claim-boynton-beach',
 ]);
 
+// PR-293: pages consolidated by 301 (src/data/consolidatedRedirects.json). Every static
+// page's links to them are rewritten to the destination so nothing links into a redirect.
+const CONSOLIDATED = JSON.parse(fs.readFileSync(path.join(__dirname, '../src/data/consolidatedRedirects.json'), 'utf8'));
+function rewriteConsolidatedLinks(html) {
+  return String(html).replace(/href="(https:\/\/allphaseconstructionfl\.com)?(\/(?:roof-inspection|locations)\/[a-z0-9\/-]+?)\/?"/g,
+    (m, host, p) => (CONSOLIDATED[p] ? `href="${host || ''}${CONSOLIDATED[p]}"` : m));
+}
+
 function createHTMLTemplate(title, description, canonical, content, jsonLdSchema = null, ogDescription = null, ogImage = null, articleMeta = null) {
   const ogDesc = ogDescription || description;
+  if (!(canonical && CONSOLIDATED[String(canonical).replace('https://allphaseconstructionfl.com', '')])) content = rewriteConsolidatedLinks(content);
 
   // Load the production template
   const productionHTML = loadProductionTemplate();
@@ -5875,9 +5880,6 @@ ${companyAuthorityFooter()}
 
   <h2>Best Roofers in Nearby Cities</h2>
   <ul style="line-height: 1.75;">
-    <li><a href="/locations/pompano-beach/best-roofers-pompano-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in Pompano Beach</a></li>
-    <li><a href="/locations/boca-raton/best-roofers-boca-raton" style="color: #dc2626; text-decoration: underline;">Best Roofers in Boca Raton</a></li>
-    <li><a href="/locations/coral-springs/best-roofers-coral-springs" style="color: #dc2626; text-decoration: underline;">Best Roofers in Coral Springs</a></li>
     <li><a href="/locations/deerfield-beach" style="color: #dc2626; text-decoration: underline;">Deerfield Beach Roofing Services</a></li>
     <li><a href="/roof-repair/deerfield-beach" style="color: #dc2626; text-decoration: underline;">Deerfield Beach Roof Repair</a></li>
     <li><a href="/roof-inspection/deerfield-beach" style="color: #dc2626; text-decoration: underline;">Deerfield Beach Roof Inspection</a></li>
@@ -5923,12 +5925,9 @@ ${companyAuthorityFooter()}
 
   <h2>Best Roofers in Nearby Cities</h2>
   <ul style="line-height: 1.75;">
-    <li><a href="/locations/pompano-beach/best-roofers-pompano-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in Pompano Beach</a></li>
-    <li><a href="/locations/hollywood/best-roofers-hollywood" style="color: #dc2626; text-decoration: underline;">Best Roofers in Hollywood</a></li>
-    <li><a href="/locations/deerfield-beach/best-roofers-deerfield-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in Deerfield Beach</a></li>
     <li><a href="/locations/fort-lauderdale" style="color: #dc2626; text-decoration: underline;">Fort Lauderdale Roofing Services</a></li>
     <li><a href="/roof-repair/fort-lauderdale" style="color: #dc2626; text-decoration: underline;">Fort Lauderdale Roof Repair</a></li>
-    <li><a href="/roof-inspection/fort-lauderdale" style="color: #dc2626; text-decoration: underline;">Fort Lauderdale Roof Inspection</a></li>
+    <li><a href="/locations/fort-lauderdale" style="color: #dc2626; text-decoration: underline;">Roofing in Fort Lauderdale</a></li>
   </ul>
 `;
   fs.writeFileSync(path.join(bestRoofersFTLDir, 'index.html'), createHTMLTemplate(
@@ -5971,12 +5970,9 @@ ${companyAuthorityFooter()}
 
   <h2>Best Roofers in Nearby Cities</h2>
   <ul style="line-height: 1.75;">
-    <li><a href="/locations/wellington/best-roofers-wellington" style="color: #dc2626; text-decoration: underline;">Best Roofers in Wellington</a></li>
-    <li><a href="/locations/boca-raton/best-roofers-boca-raton" style="color: #dc2626; text-decoration: underline;">Best Roofers in Boca Raton</a></li>
-    <li><a href="/locations/boynton-beach/best-roofers-boynton-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in Boynton Beach</a></li>
     <li><a href="/locations/west-palm-beach" style="color: #dc2626; text-decoration: underline;">West Palm Beach Roofing Services</a></li>
     <li><a href="/roof-repair/west-palm-beach" style="color: #dc2626; text-decoration: underline;">West Palm Beach Roof Repair</a></li>
-    <li><a href="/roof-inspection/west-palm-beach" style="color: #dc2626; text-decoration: underline;">West Palm Beach Roof Inspection</a></li>
+    <li><a href="/locations/west-palm-beach" style="color: #dc2626; text-decoration: underline;">Roofing in West Palm Beach</a></li>
   </ul>
 `;
   fs.writeFileSync(path.join(bestRoofersWPBDir, 'index.html'), createHTMLTemplate(
@@ -6019,9 +6015,6 @@ ${companyAuthorityFooter()}
 
   <h2>Best Roofers in Nearby Cities</h2>
   <ul style="line-height: 1.75;">
-    <li><a href="/locations/deerfield-beach/best-roofers-deerfield-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in Deerfield Beach</a></li>
-    <li><a href="/locations/delray-beach/best-roofers-delray-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in Delray Beach</a></li>
-    <li><a href="/locations/coral-springs/best-roofers-coral-springs" style="color: #dc2626; text-decoration: underline;">Best Roofers in Coral Springs</a></li>
     <li><a href="/locations/boca-raton" style="color: #dc2626; text-decoration: underline;">Boca Raton Roofing Services</a></li>
     <li><a href="/roof-repair/boca-raton" style="color: #dc2626; text-decoration: underline;">Boca Raton Roof Repair</a></li>
     <li><a href="/roof-inspection/boca-raton" style="color: #dc2626; text-decoration: underline;">Boca Raton Roof Inspection</a></li>
@@ -6067,12 +6060,9 @@ ${companyAuthorityFooter()}
 
   <h2>Best Roofers in Nearby Cities</h2>
   <ul style="line-height: 1.75;">
-    <li><a href="/locations/pompano-beach/best-roofers-pompano-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in Pompano Beach</a></li>
-    <li><a href="/locations/deerfield-beach/best-roofers-deerfield-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in Deerfield Beach</a></li>
-    <li><a href="/locations/parkland/best-roofers-parkland" style="color: #dc2626; text-decoration: underline;">Best Roofers in Parkland</a></li>
     <li><a href="/locations/coral-springs" style="color: #dc2626; text-decoration: underline;">Coral Springs Roofing Services</a></li>
     <li><a href="/roof-repair/coral-springs" style="color: #dc2626; text-decoration: underline;">Coral Springs Roof Repair</a></li>
-    <li><a href="/roof-inspection/coral-springs" style="color: #dc2626; text-decoration: underline;">Coral Springs Roof Inspection</a></li>
+    <li><a href="/locations/coral-springs" style="color: #dc2626; text-decoration: underline;">Roofing in Coral Springs</a></li>
   </ul>
 `;
   fs.writeFileSync(path.join(bestRoofersCoralDir, 'index.html'), createHTMLTemplate(
@@ -6115,9 +6105,6 @@ ${companyAuthorityFooter()}
 
   <h2>Best Roofers in Nearby Cities</h2>
   <ul style="line-height: 1.75;">
-    <li><a href="/locations/west-palm-beach/best-roofers-west-palm-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in West Palm Beach</a></li>
-    <li><a href="/locations/royal-palm-beach/best-roofers-royal-palm-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in Royal Palm Beach</a></li>
-    <li><a href="/locations/lake-worth-beach/best-roofers-lake-worth-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in Lake Worth Beach</a></li>
     <li><a href="/locations/wellington" style="color: #dc2626; text-decoration: underline;">Wellington Roofing Services</a></li>
     <li><a href="/roof-repair/wellington" style="color: #dc2626; text-decoration: underline;">Wellington Roof Repair</a></li>
     <li><a href="/roof-inspection/wellington" style="color: #dc2626; text-decoration: underline;">Wellington Roof Inspection</a></li>
@@ -6165,12 +6152,9 @@ ${companyAuthorityFooter()}
 
   <h2>Best Roofers in Nearby Cities</h2>
   <ul style="line-height: 1.75;">
-    <li><a href="/locations/fort-lauderdale/best-roofers-fort-lauderdale" style="color: #dc2626; text-decoration: underline;">Best Roofers in Fort Lauderdale</a></li>
-    <li><a href="/locations/deerfield-beach/best-roofers-deerfield-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in Deerfield Beach</a></li>
-    <li><a href="/locations/coral-springs/best-roofers-coral-springs" style="color: #dc2626; text-decoration: underline;">Best Roofers in Coral Springs</a></li>
     <li><a href="/locations/pompano-beach" style="color: #dc2626; text-decoration: underline;">Pompano Beach Roofing Services</a></li>
     <li><a href="/roof-repair/pompano-beach" style="color: #dc2626; text-decoration: underline;">Pompano Beach Roof Repair</a></li>
-    <li><a href="/roof-inspection/pompano-beach" style="color: #dc2626; text-decoration: underline;">Pompano Beach Roof Inspection</a></li>
+    <li><a href="/locations/pompano-beach" style="color: #dc2626; text-decoration: underline;">Roofing in Pompano Beach</a></li>
   </ul>
 `;
   fs.writeFileSync(path.join(bestRoofersPompanoDir, 'index.html'), createHTMLTemplate(
@@ -6213,12 +6197,9 @@ ${companyAuthorityFooter()}
 
   <h2>Best Roofers in Nearby Cities</h2>
   <ul style="line-height: 1.75;">
-    <li><a href="/locations/pembroke-pines/best-roofers-pembroke-pines" style="color: #dc2626; text-decoration: underline;">Best Roofers in Pembroke Pines</a></li>
-    <li><a href="/locations/fort-lauderdale/best-roofers-fort-lauderdale" style="color: #dc2626; text-decoration: underline;">Best Roofers in Fort Lauderdale</a></li>
-    <li><a href="/locations/miramar/best-roofers-miramar" style="color: #dc2626; text-decoration: underline;">Best Roofers in Miramar</a></li>
     <li><a href="/locations/hollywood" style="color: #dc2626; text-decoration: underline;">Hollywood Roofing Services</a></li>
     <li><a href="/roof-repair/hollywood" style="color: #dc2626; text-decoration: underline;">Hollywood Roof Repair</a></li>
-    <li><a href="/roof-inspection/hollywood" style="color: #dc2626; text-decoration: underline;">Hollywood Roof Inspection</a></li>
+    <li><a href="/roof-inspection" style="color: #dc2626; text-decoration: underline;">Hollywood Roof Inspection</a></li>
   </ul>
 `;
   fs.writeFileSync(path.join(bestRoofersHollywoodDir, 'index.html'), createHTMLTemplate(
@@ -6261,12 +6242,9 @@ ${companyAuthorityFooter()}
 
   <h2>Best Roofers in Nearby Cities</h2>
   <ul style="line-height: 1.75;">
-    <li><a href="/locations/plantation/best-roofers-plantation" style="color: #dc2626; text-decoration: underline;">Best Roofers in Plantation</a></li>
-    <li><a href="/locations/fort-lauderdale/best-roofers-fort-lauderdale" style="color: #dc2626; text-decoration: underline;">Best Roofers in Fort Lauderdale</a></li>
-    <li><a href="/locations/coral-springs/best-roofers-coral-springs" style="color: #dc2626; text-decoration: underline;">Best Roofers in Coral Springs</a></li>
     <li><a href="/locations/sunrise" style="color: #dc2626; text-decoration: underline;">Sunrise Roofing Services</a></li>
     <li><a href="/roof-repair/sunrise" style="color: #dc2626; text-decoration: underline;">Sunrise Roof Repair</a></li>
-    <li><a href="/roof-inspection/sunrise" style="color: #dc2626; text-decoration: underline;">Sunrise Roof Inspection</a></li>
+    <li><a href="/roof-inspection" style="color: #dc2626; text-decoration: underline;">Sunrise Roof Inspection</a></li>
   </ul>
 `;
   fs.writeFileSync(path.join(bestRoofersSunriseDir, 'index.html'), createHTMLTemplate(
@@ -6309,12 +6287,9 @@ ${companyAuthorityFooter()}
 
   <h2>Best Roofers in Nearby Cities</h2>
   <ul style="line-height: 1.75;">
-    <li><a href="/locations/davie/best-roofers-davie" style="color: #dc2626; text-decoration: underline;">Best Roofers in Davie</a></li>
-    <li><a href="/locations/sunrise/best-roofers-sunrise" style="color: #dc2626; text-decoration: underline;">Best Roofers in Sunrise</a></li>
-    <li><a href="/locations/fort-lauderdale/best-roofers-fort-lauderdale" style="color: #dc2626; text-decoration: underline;">Best Roofers in Fort Lauderdale</a></li>
     <li><a href="/locations/plantation" style="color: #dc2626; text-decoration: underline;">Plantation Roofing Services</a></li>
     <li><a href="/roof-repair/plantation" style="color: #dc2626; text-decoration: underline;">Plantation Roof Repair</a></li>
-    <li><a href="/roof-inspection/plantation" style="color: #dc2626; text-decoration: underline;">Plantation Roof Inspection</a></li>
+    <li><a href="/roof-inspection" style="color: #dc2626; text-decoration: underline;">Plantation Roof Inspection</a></li>
   </ul>
 `;
   fs.writeFileSync(path.join(bestRoofersPlantationDir, 'index.html'), createHTMLTemplate(
@@ -6357,12 +6332,9 @@ ${companyAuthorityFooter()}
 
   <h2>Best Roofers in Nearby Cities</h2>
   <ul style="line-height: 1.75;">
-    <li><a href="/locations/plantation/best-roofers-plantation" style="color: #dc2626; text-decoration: underline;">Best Roofers in Plantation</a></li>
-    <li><a href="/locations/hollywood/best-roofers-hollywood" style="color: #dc2626; text-decoration: underline;">Best Roofers in Hollywood</a></li>
-    <li><a href="/locations/sunrise/best-roofers-sunrise" style="color: #dc2626; text-decoration: underline;">Best Roofers in Sunrise</a></li>
     <li><a href="/locations/davie" style="color: #dc2626; text-decoration: underline;">Davie Roofing Services</a></li>
     <li><a href="/roof-repair/davie" style="color: #dc2626; text-decoration: underline;">Davie Roof Repair</a></li>
-    <li><a href="/roof-inspection/davie" style="color: #dc2626; text-decoration: underline;">Davie Roof Inspection</a></li>
+    <li><a href="/locations/davie" style="color: #dc2626; text-decoration: underline;">Roofing in Davie</a></li>
   </ul>
 `;
   fs.writeFileSync(path.join(bestRoofersDavieDir, 'index.html'), createHTMLTemplate(
@@ -6405,12 +6377,9 @@ ${companyAuthorityFooter()}
 
   <h2>Best Roofers in Nearby Cities</h2>
   <ul style="line-height: 1.75;">
-    <li><a href="/locations/pembroke-pines/best-roofers-pembroke-pines" style="color: #dc2626; text-decoration: underline;">Best Roofers in Pembroke Pines</a></li>
-    <li><a href="/locations/hollywood/best-roofers-hollywood" style="color: #dc2626; text-decoration: underline;">Best Roofers in Hollywood</a></li>
-    <li><a href="/locations/davie/best-roofers-davie" style="color: #dc2626; text-decoration: underline;">Best Roofers in Davie</a></li>
     <li><a href="/locations/miramar" style="color: #dc2626; text-decoration: underline;">Miramar Roofing Services</a></li>
     <li><a href="/roof-repair/miramar" style="color: #dc2626; text-decoration: underline;">Miramar Roof Repair</a></li>
-    <li><a href="/roof-inspection/miramar" style="color: #dc2626; text-decoration: underline;">Miramar Roof Inspection</a></li>
+    <li><a href="/roof-inspection" style="color: #dc2626; text-decoration: underline;">Miramar Roof Inspection</a></li>
   </ul>
 `;
   fs.writeFileSync(path.join(bestRoofersMiramarDir, 'index.html'), createHTMLTemplate(
@@ -6453,12 +6422,9 @@ ${companyAuthorityFooter()}
 
   <h2>Best Roofers in Nearby Cities</h2>
   <ul style="line-height: 1.75;">
-    <li><a href="/locations/miramar/best-roofers-miramar" style="color: #dc2626; text-decoration: underline;">Best Roofers in Miramar</a></li>
-    <li><a href="/locations/hollywood/best-roofers-hollywood" style="color: #dc2626; text-decoration: underline;">Best Roofers in Hollywood</a></li>
-    <li><a href="/locations/davie/best-roofers-davie" style="color: #dc2626; text-decoration: underline;">Best Roofers in Davie</a></li>
     <li><a href="/locations/pembroke-pines" style="color: #dc2626; text-decoration: underline;">Pembroke Pines Roofing Services</a></li>
     <li><a href="/roof-repair/pembroke-pines" style="color: #dc2626; text-decoration: underline;">Pembroke Pines Roof Repair</a></li>
-    <li><a href="/roof-inspection/pembroke-pines" style="color: #dc2626; text-decoration: underline;">Pembroke Pines Roof Inspection</a></li>
+    <li><a href="/roof-inspection" style="color: #dc2626; text-decoration: underline;">Pembroke Pines Roof Inspection</a></li>
   </ul>
 `;
   fs.writeFileSync(path.join(bestRoofersPPinesDir, 'index.html'), createHTMLTemplate(
@@ -6501,12 +6467,9 @@ ${companyAuthorityFooter()}
 
   <h2>Best Roofers in Nearby Cities</h2>
   <ul style="line-height: 1.75;">
-    <li><a href="/locations/boynton-beach/best-roofers-boynton-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in Boynton Beach</a></li>
-    <li><a href="/locations/boca-raton/best-roofers-boca-raton" style="color: #dc2626; text-decoration: underline;">Best Roofers in Boca Raton</a></li>
-    <li><a href="/locations/west-palm-beach/best-roofers-west-palm-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in West Palm Beach</a></li>
     <li><a href="/locations/delray-beach" style="color: #dc2626; text-decoration: underline;">Delray Beach Roofing Services</a></li>
     <li><a href="/roof-repair/delray-beach" style="color: #dc2626; text-decoration: underline;">Delray Beach Roof Repair</a></li>
-    <li><a href="/roof-inspection/delray-beach" style="color: #dc2626; text-decoration: underline;">Delray Beach Roof Inspection</a></li>
+    <li><a href="/locations/delray-beach" style="color: #dc2626; text-decoration: underline;">Roofing in Delray Beach</a></li>
   </ul>
 `;
   fs.writeFileSync(path.join(bestRoofersDelrayDir, 'index.html'), createHTMLTemplate(
@@ -6549,12 +6512,9 @@ ${companyAuthorityFooter()}
 
   <h2>Best Roofers in Nearby Cities</h2>
   <ul style="line-height: 1.75;">
-    <li><a href="/locations/delray-beach/best-roofers-delray-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in Delray Beach</a></li>
-    <li><a href="/locations/lake-worth-beach/best-roofers-lake-worth-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in Lake Worth Beach</a></li>
-    <li><a href="/locations/west-palm-beach/best-roofers-west-palm-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in West Palm Beach</a></li>
     <li><a href="/locations/boynton-beach" style="color: #dc2626; text-decoration: underline;">Boynton Beach Roofing Services</a></li>
     <li><a href="/roof-repair/boynton-beach" style="color: #dc2626; text-decoration: underline;">Boynton Beach Roof Repair</a></li>
-    <li><a href="/roof-inspection/boynton-beach" style="color: #dc2626; text-decoration: underline;">Boynton Beach Roof Inspection</a></li>
+    <li><a href="/locations/boynton-beach" style="color: #dc2626; text-decoration: underline;">Roofing in Boynton Beach</a></li>
   </ul>
 `;
   fs.writeFileSync(path.join(bestRoofersBoyntonDir, 'index.html'), createHTMLTemplate(
@@ -6597,12 +6557,9 @@ ${companyAuthorityFooter()}
 
   <h2>Best Roofers in Nearby Cities</h2>
   <ul style="line-height: 1.75;">
-    <li><a href="/locations/palm-beach-gardens/best-roofers-palm-beach-gardens" style="color: #dc2626; text-decoration: underline;">Best Roofers in Palm Beach Gardens</a></li>
-    <li><a href="/locations/west-palm-beach/best-roofers-west-palm-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in West Palm Beach</a></li>
-    <li><a href="/locations/royal-palm-beach/best-roofers-royal-palm-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in Royal Palm Beach</a></li>
     <li><a href="/locations/jupiter" style="color: #dc2626; text-decoration: underline;">Jupiter Roofing Services</a></li>
     <li><a href="/roof-repair/jupiter" style="color: #dc2626; text-decoration: underline;">Jupiter Roof Repair</a></li>
-    <li><a href="/roof-inspection/jupiter" style="color: #dc2626; text-decoration: underline;">Jupiter Roof Inspection</a></li>
+    <li><a href="/locations/jupiter" style="color: #dc2626; text-decoration: underline;">Roofing in Jupiter</a></li>
   </ul>
 `;
   fs.writeFileSync(path.join(bestRoofersJupiterDir, 'index.html'), createHTMLTemplate(
@@ -6645,9 +6602,6 @@ ${companyAuthorityFooter()}
 
   <h2>Best Roofers in Nearby Cities</h2>
   <ul style="line-height: 1.75;">
-    <li><a href="/locations/jupiter/best-roofers-jupiter" style="color: #dc2626; text-decoration: underline;">Best Roofers in Jupiter</a></li>
-    <li><a href="/locations/west-palm-beach/best-roofers-west-palm-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in West Palm Beach</a></li>
-    <li><a href="/locations/royal-palm-beach/best-roofers-royal-palm-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in Royal Palm Beach</a></li>
     <li><a href="/locations/palm-beach-gardens" style="color: #dc2626; text-decoration: underline;">Palm Beach Gardens Roofing Services</a></li>
     <li><a href="/roof-repair/palm-beach-gardens" style="color: #dc2626; text-decoration: underline;">Palm Beach Gardens Roof Repair</a></li>
     <li><a href="/roof-inspection/palm-beach-gardens" style="color: #dc2626; text-decoration: underline;">Palm Beach Gardens Roof Inspection</a></li>
@@ -6693,12 +6647,9 @@ ${companyAuthorityFooter()}
 
   <h2>Best Roofers in Nearby Cities</h2>
   <ul style="line-height: 1.75;">
-    <li><a href="/locations/greenacres/best-roofers-greenacres" style="color: #dc2626; text-decoration: underline;">Best Roofers in Greenacres</a></li>
-    <li><a href="/locations/wellington/best-roofers-wellington" style="color: #dc2626; text-decoration: underline;">Best Roofers in Wellington</a></li>
-    <li><a href="/locations/west-palm-beach/best-roofers-west-palm-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in West Palm Beach</a></li>
     <li><a href="/locations/royal-palm-beach" style="color: #dc2626; text-decoration: underline;">Royal Palm Beach Roofing Services</a></li>
     <li><a href="/roof-repair/royal-palm-beach" style="color: #dc2626; text-decoration: underline;">Royal Palm Beach Roof Repair</a></li>
-    <li><a href="/roof-inspection/royal-palm-beach" style="color: #dc2626; text-decoration: underline;">Royal Palm Beach Roof Inspection</a></li>
+    <li><a href="/locations/royal-palm-beach" style="color: #dc2626; text-decoration: underline;">Roofing in Royal Palm Beach</a></li>
   </ul>
 `;
   fs.writeFileSync(path.join(bestRoofersRPBDir, 'index.html'), createHTMLTemplate(
@@ -6741,12 +6692,9 @@ ${companyAuthorityFooter()}
 
   <h2>Best Roofers in Nearby Cities</h2>
   <ul style="line-height: 1.75;">
-    <li><a href="/locations/royal-palm-beach/best-roofers-royal-palm-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in Royal Palm Beach</a></li>
-    <li><a href="/locations/lake-worth-beach/best-roofers-lake-worth-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in Lake Worth Beach</a></li>
-    <li><a href="/locations/west-palm-beach/best-roofers-west-palm-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in West Palm Beach</a></li>
     <li><a href="/locations/greenacres" style="color: #dc2626; text-decoration: underline;">Greenacres Roofing Services</a></li>
     <li><a href="/roof-repair/greenacres" style="color: #dc2626; text-decoration: underline;">Greenacres Roof Repair</a></li>
-    <li><a href="/roof-inspection/greenacres" style="color: #dc2626; text-decoration: underline;">Greenacres Roof Inspection</a></li>
+    <li><a href="/locations/greenacres" style="color: #dc2626; text-decoration: underline;">Roofing in Greenacres</a></li>
   </ul>
 `;
   fs.writeFileSync(path.join(bestRoofersGreenacresDir, 'index.html'), createHTMLTemplate(
@@ -6789,12 +6737,9 @@ ${companyAuthorityFooter()}
 
   <h2>Best Roofers in Nearby Cities</h2>
   <ul style="line-height: 1.75;">
-    <li><a href="/locations/boynton-beach/best-roofers-boynton-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in Boynton Beach</a></li>
-    <li><a href="/locations/greenacres/best-roofers-greenacres" style="color: #dc2626; text-decoration: underline;">Best Roofers in Greenacres</a></li>
-    <li><a href="/locations/west-palm-beach/best-roofers-west-palm-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in West Palm Beach</a></li>
     <li><a href="/locations/lake-worth-beach" style="color: #dc2626; text-decoration: underline;">Lake Worth Beach Roofing Services</a></li>
     <li><a href="/roof-repair/lake-worth-beach" style="color: #dc2626; text-decoration: underline;">Lake Worth Beach Roof Repair</a></li>
-    <li><a href="/roof-inspection/lake-worth-beach" style="color: #dc2626; text-decoration: underline;">Lake Worth Beach Roof Inspection</a></li>
+    <li><a href="/locations/lake-worth-beach" style="color: #dc2626; text-decoration: underline;">Roofing in Lake Worth Beach</a></li>
   </ul>
 `;
   fs.writeFileSync(path.join(bestRoofersLWBDir, 'index.html'), createHTMLTemplate(
@@ -6837,12 +6782,9 @@ ${companyAuthorityFooter()}
 
   <h2>Best Roofers in Nearby Cities</h2>
   <ul style="line-height: 1.75;">
-    <li><a href="/locations/coral-springs/best-roofers-coral-springs" style="color: #dc2626; text-decoration: underline;">Best Roofers in Coral Springs</a></li>
-    <li><a href="/locations/deerfield-beach/best-roofers-deerfield-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in Deerfield Beach</a></li>
-    <li><a href="/locations/pompano-beach/best-roofers-pompano-beach" style="color: #dc2626; text-decoration: underline;">Best Roofers in Pompano Beach</a></li>
     <li><a href="/locations/parkland" style="color: #dc2626; text-decoration: underline;">Parkland Roofing Services</a></li>
     <li><a href="/roof-repair/parkland" style="color: #dc2626; text-decoration: underline;">Parkland Roof Repair</a></li>
-    <li><a href="/roof-inspection/parkland" style="color: #dc2626; text-decoration: underline;">Parkland Roof Inspection</a></li>
+    <li><a href="/locations/parkland" style="color: #dc2626; text-decoration: underline;">Roofing in Parkland</a></li>
   </ul>
 `;
   fs.writeFileSync(path.join(bestRoofersParklandDir, 'index.html'), createHTMLTemplate(
@@ -7267,7 +7209,7 @@ ${companyAuthorityFooter()}
   <ul style="line-height: 1.75;">
     <li><a href="/locations/boynton-beach" style="color: #dc2626; text-decoration: underline;">Boynton Beach Roof Replacement</a></li>
     <li><a href="/roof-repair/boynton-beach" style="color: #dc2626; text-decoration: underline;">Boynton Beach Roof Repair</a></li>
-    <li><a href="/roof-inspection/boynton-beach" style="color: #dc2626; text-decoration: underline;">Boynton Beach Roof Inspection</a></li>
+    <li><a href="/locations/boynton-beach" style="color: #dc2626; text-decoration: underline;">Roofing in Boynton Beach</a></li>
     <li><a href="/locations/palm-beach-county" style="color: #dc2626; text-decoration: underline;">Palm Beach County Roofing Contractor</a></li>
     <li><a href="/locations/delray-beach" style="color: #dc2626; text-decoration: underline;">Delray Beach Roof Replacement</a></li>
   </ul>
@@ -7389,7 +7331,7 @@ ${companyAuthorityFooter()}
   <ul style="line-height: 1.75;">
     <li><a href="/locations/lake-worth-beach" style="color: #dc2626; text-decoration: underline;">Lake Worth Beach Roof Replacement</a></li>
     <li><a href="/roof-repair/lake-worth-beach" style="color: #dc2626; text-decoration: underline;">Lake Worth Beach Roof Repair</a></li>
-    <li><a href="/roof-inspection/lake-worth-beach" style="color: #dc2626; text-decoration: underline;">Lake Worth Beach Roof Inspection</a></li>
+    <li><a href="/locations/lake-worth-beach" style="color: #dc2626; text-decoration: underline;">Roofing in Lake Worth Beach</a></li>
     <li><a href="/locations/palm-beach-county" style="color: #dc2626; text-decoration: underline;">Palm Beach County Roofing Contractor</a></li>
     <li><a href="/locations/boynton-beach" style="color: #dc2626; text-decoration: underline;">Boynton Beach Roof Replacement</a></li>
   </ul>
@@ -7680,7 +7622,7 @@ ${companyAuthorityFooter()}
   <ul style="line-height: 1.75;">
     <li><a href="/locations/pompano-beach" style="color: #dc2626; text-decoration: underline;">Pompano Beach Roof Replacement</a></li>
     <li><a href="/roof-repair/pompano-beach" style="color: #dc2626; text-decoration: underline;">Pompano Beach Roof Repair</a></li>
-    <li><a href="/roof-inspection/pompano-beach" style="color: #dc2626; text-decoration: underline;">Pompano Beach Roof Inspection</a></li>
+    <li><a href="/locations/pompano-beach" style="color: #dc2626; text-decoration: underline;">Roofing in Pompano Beach</a></li>
     <li><a href="/pompano-beach-tile-roof-replacement" style="color: #dc2626; text-decoration: underline;">Pompano Beach Tile Roof Replacement</a></li>
     <li><a href="/pompano-beach-commercial-roofing" style="color: #dc2626; text-decoration: underline;">Pompano Beach Commercial Roofing</a></li>
     <li><a href="/palm-aire-pompano-beach-roofing" style="color: #dc2626; text-decoration: underline;">Palm-Aire Pompano Beach Roofing</a></li>
@@ -7897,7 +7839,7 @@ ${companyAuthorityFooter()}
   <ul style="line-height: 1.75;">
     <li><a href="/locations/boynton-beach" style="color: #dc2626; text-decoration: underline;">Boynton Beach Roof Replacement (city hub)</a></li>
     <li><a href="/roof-repair/boynton-beach" style="color: #dc2626; text-decoration: underline;">Boynton Beach Roof Repair</a></li>
-    <li><a href="/roof-inspection/boynton-beach" style="color: #dc2626; text-decoration: underline;">Boynton Beach Roof Inspection</a></li>
+    <li><a href="/locations/boynton-beach" style="color: #dc2626; text-decoration: underline;">Roofing in Boynton Beach</a></li>
     <li><a href="/boynton-beach-tile-roof-replacement" style="color: #dc2626; text-decoration: underline;">Boynton Beach Tile Roof Replacement</a></li>
     <li><a href="/boynton-beach-oceanfront-roofing" style="color: #dc2626; text-decoration: underline;">Boynton Beach Oceanfront Roofing</a></li>
     <li><a href="/canyon-lakes-boynton-beach-roofing" style="color: #dc2626; text-decoration: underline;">Canyon Lakes Boynton Beach Roofing</a></li>
@@ -8645,7 +8587,7 @@ ${companyAuthorityFooter()}
   <ul style="line-height: 1.75;">
     <li><a href="/locations/west-palm-beach" style="color: #dc2626; text-decoration: underline;">West Palm Beach Roof Replacement</a></li>
     <li><a href="/roof-repair/west-palm-beach" style="color: #dc2626; text-decoration: underline;">West Palm Beach Roof Repair</a></li>
-    <li><a href="/roof-inspection/west-palm-beach" style="color: #dc2626; text-decoration: underline;">West Palm Beach Roof Inspection</a></li>
+    <li><a href="/locations/west-palm-beach" style="color: #dc2626; text-decoration: underline;">Roofing in West Palm Beach</a></li>
     <li><a href="/locations/palm-beach-county" style="color: #dc2626; text-decoration: underline;">Palm Beach County Roofing Contractor</a></li>
     <li><a href="/locations/wellington" style="color: #dc2626; text-decoration: underline;">Wellington Roof Replacement</a></li>
   </ul>

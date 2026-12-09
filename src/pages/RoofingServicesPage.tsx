@@ -335,7 +335,7 @@ export default function RoofingServicesPage() {
                 Areas We Serve
               </h2>
               <p className="text-xl text-zinc-400 max-w-3xl mx-auto">
-                Licensed and insured across Broward and Palm Beach Counties, FL. We serve residential and commercial properties in every municipality we work in — pulling all permits, meeting local wind codes, and ensuring full code compliance on every project. Want to see how All Phase stacks up? Read our independent review of the <Link to="/locations/deerfield-beach/best-roofers-deerfield-beach/" className="text-red-400 hover:text-red-300 underline">top-rated roofers in Deerfield Beach</Link>.
+                Licensed and insured across Broward and Palm Beach Counties, FL. We serve residential and commercial properties in every municipality we work in — pulling all permits, meeting local wind codes, and ensuring full code compliance on every project. Want to see how All Phase stacks up? Read our independent review of the <Link to="/locations/deerfield-beach" className="text-red-400 hover:text-red-300 underline">top-rated roofers in Deerfield Beach</Link>.
               </p>
             </div>
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 mb-8">

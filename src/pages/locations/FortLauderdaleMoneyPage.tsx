@@ -134,7 +134,7 @@ export default function FortLauderdaleMoneyPage() {
 
               <div className="flex flex-col sm:flex-row gap-4 mb-8">
                 <Link
-                  to="/roof-inspection/fort-lauderdale"
+                  to="/locations/fort-lauderdale"
                   className="inline-flex items-center justify-center gap-2 bg-red-600 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-red-700 transition-all"
                 >
                   <FileCheck className="w-6 h-6" />
@@ -370,7 +370,7 @@ export default function FortLauderdaleMoneyPage() {
                   <div>
                     <h3 className="text-2xl font-bold mb-3">Professional Inspections</h3>
                     <p className="text-zinc-300 leading-relaxed">
-                      Comprehensive 21-point <Link to="/roof-inspection/fort-lauderdale" className="text-red-600 hover:text-red-500 underline transition-colors">roof inspections</Link> for {cityName} properties. Insurance documentation, pre-purchase evaluations, and <Link to="/roof-maintenance-programs" className="text-red-600 hover:text-red-500 underline transition-colors">maintenance assessments</Link>. These inspections can also reveal other <Link to="/blog/how-to-spot-early-signs-of-roof-damage-before-it-gets-expensive" className="text-red-600 hover:text-red-500 underline transition-colors">signs of roof damage</Link> or installation problems that may not be immediately visible.
+                      Comprehensive 21-point <Link to="/locations/fort-lauderdale" className="text-red-600 hover:text-red-500 underline transition-colors">roof inspections</Link> for {cityName} properties. Insurance documentation, pre-purchase evaluations, and <Link to="/roof-maintenance-programs" className="text-red-600 hover:text-red-500 underline transition-colors">maintenance assessments</Link>. These inspections can also reveal other <Link to="/blog/how-to-spot-early-signs-of-roof-damage-before-it-gets-expensive" className="text-red-600 hover:text-red-500 underline transition-colors">signs of roof damage</Link> or installation problems that may not be immediately visible.
                     </p>
                   </div>
                 </div>
@@ -423,7 +423,7 @@ export default function FortLauderdaleMoneyPage() {
               </p>
 
               <p>
-                Our roofing professionals begin with a thorough <Link to="/roof-inspection/fort-lauderdale" className="text-red-600 hover:text-red-500 underline transition-colors">inspection</Link> to pinpoint the source of any problem, then recommend the most effective solution — whether it's a quick repair, ongoing maintenance, or a complete replacement. With our commitment to quality and customer satisfaction, you can trust that your roof will be restored to optimal condition, protecting your home from water damage and the elements for years to come.
+                Our roofing professionals begin with a thorough <Link to="/locations/fort-lauderdale" className="text-red-600 hover:text-red-500 underline transition-colors">inspection</Link> to pinpoint the source of any problem, then recommend the most effective solution — whether it's a quick repair, ongoing maintenance, or a complete replacement. With our commitment to quality and customer satisfaction, you can trust that your roof will be restored to optimal condition, protecting your home from water damage and the elements for years to come.
               </p>
             </div>
           </div>
@@ -629,7 +629,7 @@ export default function FortLauderdaleMoneyPage() {
                 Learn how to identify the most qualified roofing contractors in Fort Lauderdale, what credentials matter, and what questions to ask before hiring.
               </p>
               <Link
-                to="/locations/fort-lauderdale/best-roofers-fort-lauderdale"
+                to="/locations/fort-lauderdale"
                 className="inline-flex items-center gap-2 text-red-500 hover:text-red-400 font-semibold transition-colors"
               >
                 <span>Best Roofers in Fort Lauderdale</span>

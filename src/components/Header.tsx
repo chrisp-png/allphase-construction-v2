@@ -306,10 +306,10 @@ export default function Header() {
               Service Areas
             </Link>
             <Link
-              to="/locations/deerfield-beach/best-roofers-deerfield-beach/"
+              to="/locations/deerfield-beach"
               className="block px-4 py-3 text-white hover:bg-red-600 transition-colors first:rounded-t-lg last:rounded-b-lg"
             >
-              Best Roofers in Deerfield Beach
+              Roofing in Deerfield Beach (HQ)
             </Link>
               </div>
             </div>
@@ -516,11 +516,11 @@ export default function Header() {
                     Service Areas
                   </Link>
                   <Link
-                    to="/locations/deerfield-beach/best-roofers-deerfield-beach/"
+                    to="/locations/deerfield-beach"
                     className="block text-gray-400 hover:text-red-600 transition-colors py-3"
                     onClick={() => setIsMobileMenuOpen(false)}
                   >
-                    Best Roofers in Deerfield Beach
+                    Roofing in Deerfield Beach (HQ)
                   </Link>
                 </div>
               )}

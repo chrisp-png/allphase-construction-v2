@@ -503,7 +503,7 @@ export default function BocaRatonMoneyPage() {
                 { to: '/blog/understanding-your-roofing-warranty-whats-covered-and-whats-not', label: 'Understanding Your Roofing Warranty' },
                 { to: '/blog/how-to-hire-a-roofer-in-south-florida-what-to-look-for-and-what-to-avoid', label: 'How to Hire a Roofer in South Florida' },
                 { to: '/blog/why-homeowners-should-avoid-pulling-their-own-roofing-permit-in-south-florida', label: 'Why You Should Never Pull Your Own Roofing Permit' },
-                { to: '/locations/boca-raton/best-roofers-boca-raton', label: 'Best Roofers in Boca Raton — Top Picks for 2026' },
+                { to: '/locations/boca-raton', label: 'Best Roofers in Boca Raton — Top Picks for 2026' },
               ].map((item, i) => (
                 <Link key={i} to={item.to} className="flex items-center gap-3 bg-zinc-900 border border-zinc-800 rounded-lg px-5 py-4 hover:border-red-600/40 transition-colors group">
                   <ChevronRight className="w-4 h-4 text-red-600 flex-shrink-0 group-hover:translate-x-1 transition-transform" />
@@ -539,7 +539,7 @@ export default function BocaRatonMoneyPage() {
               <Link to="/locations/fort-lauderdale" className="hover:text-red-600 transition-colors">Fort Lauderdale</Link>
             </div>
             <div className="text-center">
-              <Link to="/locations/boca-raton/best-roofers-boca-raton" className="inline-flex items-center gap-2 bg-red-600/10 text-red-500 px-6 py-3 rounded-lg font-semibold border border-red-600/20 hover:bg-red-600/20 transition-colors">
+              <Link to="/locations/boca-raton" className="inline-flex items-center gap-2 bg-red-600/10 text-red-500 px-6 py-3 rounded-lg font-semibold border border-red-600/20 hover:bg-red-600/20 transition-colors">
                 <Award className="w-4 h-4" />
                 See the Best Roofers in Boca Raton →
               </Link>

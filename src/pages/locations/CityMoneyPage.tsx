@@ -11,6 +11,7 @@
  */
 
 import { useEffect } from 'react';
+import { inspectionHref } from '../../utils/consolidated';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { MapPin, Phone, Award, Shield, Clock, Users, FileCheck, Camera, CheckCircle, ArrowRight } from 'lucide-react';
@@ -119,7 +120,7 @@ export default function CityMoneyPage({ city }: CityMoneyPageProps) {
           {/* High-Visibility CTA Buttons - TWO REQUIRED BUTTONS */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8">
             <Link
-              to={`/roof-inspection/${city.slug}`}
+              to={inspectionHref(city.slug)}
               className="inline-flex items-center gap-2 bg-[#C5A572] text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-[#B08D5B] transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105"
             >
               <FileCheck className="w-6 h-6" />
@@ -322,7 +323,7 @@ export default function CityMoneyPage({ city }: CityMoneyPageProps) {
               </div>
 
                           <p className="text-gray-700 mt-6">
-              Whether you need <Link to={`/roof-repair/${city.slug}`} className="text-red-600 hover:text-red-700 underline font-semibold">roof repair in {city.name}</Link> or a comprehensive <Link to={`/roof-inspection/${city.slug}`} className="text-red-600 hover:text-red-700 underline font-semibold">roof inspection in {city.name}</Link>, our dual-licensed team delivers expert service backed by manufacturer warranties.
+              Whether you need <Link to={`/roof-repair/${city.slug}`} className="text-red-600 hover:text-red-700 underline font-semibold">roof repair in {city.name}</Link> or a comprehensive <Link to={inspectionHref(city.slug)} className="text-red-600 hover:text-red-700 underline font-semibold">roof inspection in {city.name}</Link>, our dual-licensed team delivers expert service backed by manufacturer warranties.
             </p>
 
               <div className="bg-red-50 border-l-4 border-red-600 p-6 mt-8 rounded-r-lg">
@@ -402,7 +403,7 @@ export default function CityMoneyPage({ city }: CityMoneyPageProps) {
                 Learn how to identify the most qualified roofing contractors in Boca Raton, what credentials matter, and what questions to ask before hiring.
               </p>
               <Link
-                to="/locations/boca-raton/best-roofers-boca-raton"
+                to="/locations/boca-raton"
                 className="inline-flex items-center gap-2 text-red-600 hover:text-red-700 font-semibold transition-colors"
               >
                 <span>Best Roofers in Boca Raton</span>

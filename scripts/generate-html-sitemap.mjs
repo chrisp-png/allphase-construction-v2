@@ -57,6 +57,8 @@ const EXCLUDED_PATH_PATTERNS = [
   /-roof-insurance-claim$/,                          // noindex (claim pages)
   /^\/florida-roof-insurance-claims-guide$/,        // PR-282: noindex pending counsel review
   /^\/wind-damage-insurance-claim-boynton-beach$/,  // PR-282: noindex pending counsel review
+  /^\/locations\/[^/]+\/best-roofers-[^/]+$/,   // PR-293: 301'd to /locations/<city>
+  /^\/roof-inspection\/(?!(boca-raton|deerfield-beach|wellington|palm-beach-gardens)$)[^/]+$/, // PR-293: 301'd
 ];
 
 function isExcluded(p) {

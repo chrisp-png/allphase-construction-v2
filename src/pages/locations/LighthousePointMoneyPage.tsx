@@ -13,6 +13,7 @@
  */
 
 import { useEffect } from 'react';
+import { inspectionHref } from '../../utils/consolidated';
 import MoneyPageEnhancements from '../../components/MoneyPageEnhancements';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
@@ -100,7 +101,7 @@ export default function LighthousePointMoneyPage() {
               </div>
               <div className="flex flex-col sm:flex-row gap-4 mb-8">
                 <Link
-                  to={`/roof-inspection/${slug}`}
+                  to={inspectionHref(slug)}
                   className="inline-flex items-center justify-center gap-2 bg-red-600 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-red-700 transition-all"
                 >
                   <FileCheck className="w-6 h-6" />
@@ -345,7 +346,7 @@ export default function LighthousePointMoneyPage() {
                   <h3 className="text-2xl font-bold">Professional Inspections</h3>
                 </div>
                 <p className="text-zinc-300 leading-relaxed">
-                  Comprehensive 21-point <Link to={`/roof-inspection/${slug}`} className="text-red-500 hover:text-red-400 underline">roof inspections</Link> for {cityName} properties identify issues early and extend roof lifespan. Includes pre-purchase evaluations and <Link to="/roof-maintenance-programs" className="text-red-500 hover:text-red-400 underline">maintenance assessments</Link>. Understand <Link to="/blog/understanding-your-roofing-warranty-whats-covered-and-whats-not" className="text-red-500 hover:text-red-400 underline">your roofing warranty</Link> before you sign.
+                  Comprehensive 21-point <Link to={inspectionHref(slug)} className="text-red-500 hover:text-red-400 underline">roof inspections</Link> for {cityName} properties identify issues early and extend roof lifespan. Includes pre-purchase evaluations and <Link to="/roof-maintenance-programs" className="text-red-500 hover:text-red-400 underline">maintenance assessments</Link>. Understand <Link to="/blog/understanding-your-roofing-warranty-whats-covered-and-whats-not" className="text-red-500 hover:text-red-400 underline">your roofing warranty</Link> before you sign.
                 </p>
               </div>
               <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-8">
@@ -434,7 +435,7 @@ export default function LighthousePointMoneyPage() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link
-                  to={`/roof-inspection/${slug}`}
+                  to={inspectionHref(slug)}
                   className="inline-flex items-center justify-center gap-2 bg-white text-red-600 px-8 py-4 rounded-lg text-lg font-bold hover:bg-zinc-100 transition-all"
                 >
                   <FileCheck className="w-6 h-6" />

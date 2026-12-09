@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { inspectionHref } from '../../utils/consolidated';
 import { Link, useParams } from 'react-router-dom';
 import { MapPin, Phone, Clock, Shield, Award, ChevronRight } from 'lucide-react';
 import Header from '../../components/Header';
@@ -139,7 +140,7 @@ export default function GenericLocationTemplate() {
               </Link>
 
               <Link
-                to={`/roof-inspection/${citySlug}`}
+                to={inspectionHref(citySlug || "")}
                 className="bg-black border border-zinc-800 rounded-xl p-8 hover:border-red-600 transition-all duration-300 group"
               >
                 <div className="w-16 h-16 bg-red-600/10 rounded-lg flex items-center justify-center mb-6 group-hover:bg-red-600/20 transition-colors">
