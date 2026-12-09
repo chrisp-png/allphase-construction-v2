@@ -3025,6 +3025,23 @@ function blogPostingSchema({ slug, title, description, image, published, modifie
   return schema;
 }
 
+
+// PR-288: answer blocks for the core pages' static HTML (same copy as the React <AtomicAnswer>).
+const CORE_PAGE_ANSWERS = {
+  "/roof-replacement": "A roof replacement removes the old roof down to the deck, replaces damaged decking and installs a new code-approved roof with permits and inspections. For a 2,000 sq ft home in Broward or Palm Beach it typically costs $9,500–$16,000 for shingle and $16,000–$38,000 for tile or standing-seam metal. All Phase Construction USA (CCC-1331464 / CGC-1526236) starts with a free inspection.",
+  "/licensed-roofing-contractor": "A licensed roofing contractor in Florida holds a state Certified Roofing Contractor license (CCC), which you can verify on the DBPR website at myfloridalicense.com. All Phase Construction USA holds CCC-1331464 and is also a Certified General Contractor (CGC-1526236), so structural problems found under a roof are handled by one company. We serve Broward and Palm Beach County.",
+  "/roof-replacement-cost-florida": "In Broward and Palm Beach County, replacing the roof on a 2,000 sq ft home typically costs $9,500–$16,000 for architectural shingle, $16,000–$30,000 for concrete tile, $22,000–$38,000 for clay tile and $20,000–$38,000 for standing-seam metal. Size, pitch, deck condition and county code set your price. All Phase Construction USA (CCC-1331464 / CGC-1526236) gives free inspections and written estimates.",
+  "/tile-roofing": "Tile roofing in South Florida means concrete or clay tile installed over a sealed underlayment and attached to meet hurricane wind code. For a 2,000 sq ft home in Broward or Palm Beach, concrete tile typically runs $16,000–$30,000 and clay tile $22,000–$38,000 installed. All Phase Construction USA (CCC-1331464 / CGC-1526236) installs and repairs tile roofs. Start with a free inspection.",
+  "/metal-roofing": "A metal roof in South Florida is usually standing-seam or 5V-crimp panels, attached to meet Florida Building Code wind requirements. For a 2,000 sq ft home in Broward or Palm Beach, standing-seam metal typically runs $20,000–$38,000 installed and lasts 40–70 years. All Phase Construction USA (CCC-1331464 / CGC-1526236) installs metal roofs across both counties. Start with a free inspection.",
+  "/roof-inspection": "A roof inspection from All Phase Construction USA is free. Our 21-point inspection covers the roof covering, flashing and valleys, penetrations, drainage and the roof structure, and you get a written report with photos. We're dual-licensed (CCC-1331464 / CGC-1526236) and inspect homes across Broward and Palm Beach County. Call or request your free inspection online.",
+  "/roof-repair": "Roof repair fixes leaks and storm damage, such as cracked or slipped tiles, lifted shingles, failed flashing, worn pipe boots and soft decking, without replacing the whole roof. All Phase Construction USA (CCC-1331464 / CGC-1526236) repairs roofs across Broward and Palm Beach County. Every repair starts with a free inspection and a written price before any work begins."
+};
+function injectCoreAnswer(html, answer) {
+  const para = `<p class="atomic-answer" style="font-size: 1.15rem; line-height: 1.7; margin: 0 0 1.5rem;"><strong>Quick answer:</strong> ${answer}</p>`;
+  const i = html.indexOf('</h1>');
+  return i === -1 ? para + html : html.slice(0, i + 5) + '\n  ' + para + html.slice(i + 5);
+}
+
 // Paths to noindex in prerendered HTML (reversible — remove a slug to re-index). PR-167.
 const NOINDEX_PATHS = new Set([
   '/lp/roof-repair',
@@ -3137,6 +3154,7 @@ function createHTMLTemplate(title, description, canonical, content, jsonLdSchema
     '@type': 'RoofingContractor',
     '@id': 'https://allphaseconstructionfl.com/#organization',
     name: 'All Phase Construction USA',
+    foundingDate: '2005-12', // PR-288: same founding date as /about-us (no license start date)
     url: 'https://allphaseconstructionfl.com',
     telephone: '+17542275605',
     address: {
@@ -3671,8 +3689,18 @@ async function generateStaticFiles() {
       breadcrumbs: [
         { name: 'Home', url: 'https://allphaseconstructionfl.com/' },
         { name: 'Licensed Roofing Contractor', url: 'https://allphaseconstructionfl.com/licensed-roofing-contractor' }
-      ]
-    },
+      ],
+    extraSchemas: [
+      {
+        '@context': 'https://schema.org', '@type': 'Service',
+        name: 'Licensed Roofing Contractor Services', serviceType: 'Roofing Contractor',
+        description: 'Roof replacement, repair and inspection by a Florida Certified Roofing Contractor (CCC-1331464) that is also a Certified General Contractor (CGC-1526236) for structural roof work.',
+        provider: { '@id': 'https://allphaseconstructionfl.com/#organization' },
+        areaServed: { '@type': 'AdministrativeArea', name: 'Broward and Palm Beach County, Florida' },
+        url: 'https://allphaseconstructionfl.com/licensed-roofing-contractor'
+      }
+    ]
+  },
     '/team/chris-porosky': {
       directSchema: [
         {
@@ -3852,8 +3880,18 @@ async function generateStaticFiles() {
       breadcrumbs: [
         { name: 'Home', url: 'https://allphaseconstructionfl.com/' },
         { name: 'Roof Inspection', url: 'https://allphaseconstructionfl.com/roof-inspection' }
-      ]
-    },
+      ],
+    extraSchemas: [
+      {
+        '@context': 'https://schema.org', '@type': 'Service',
+        name: 'Roof Inspection', serviceType: 'Roof Inspection',
+        description: 'Free 21-point roof inspection with a written report and photos for homes in Broward and Palm Beach County.',
+        provider: { '@id': 'https://allphaseconstructionfl.com/#organization' },
+        areaServed: { '@type': 'AdministrativeArea', name: 'Broward and Palm Beach County, Florida' },
+        url: 'https://allphaseconstructionfl.com/roof-inspection'
+      }
+    ]
+  },
   '/roofing-services': {
     faqs: [
       { question: "What roofing services does All Phase Construction USA offer?", answer: "All Phase Construction USA offers tile, metal, shingle, flat, and commercial roofing, plus roof replacement, repair, and inspection services throughout Broward and Palm Beach Counties." },
@@ -3988,6 +4026,23 @@ async function generateStaticFiles() {
       { name: 'Roof Replacement Process', url: 'https://allphaseconstructionfl.com/roof-replacement-process' }
     ]
   },
+  '/roof-replacement-cost-florida': {
+    // PR-288: Breadcrumb + Service. FAQPage comes from the React page on load.
+    breadcrumbs: [
+      { name: 'Home', url: 'https://allphaseconstructionfl.com/' },
+      { name: 'Roof Replacement Cost in Florida', url: 'https://allphaseconstructionfl.com/roof-replacement-cost-florida' }
+    ],
+    extraSchemas: [
+      {
+        '@context': 'https://schema.org', '@type': 'Service',
+        name: 'Roof Replacement', serviceType: 'Roof Replacement',
+        description: 'Roof replacement pricing and free written estimates for homes in Broward and Palm Beach County: architectural shingle, concrete and clay tile, standing-seam metal and flat roofs (PVC first, then TPO).',
+        provider: { '@id': 'https://allphaseconstructionfl.com/#organization' },
+        areaServed: { '@type': 'AdministrativeArea', name: 'Broward and Palm Beach County, Florida' },
+        url: 'https://allphaseconstructionfl.com/roof-replacement-cost-florida'
+      }
+    ]
+  },
   '/roof-replacement': {
     breadcrumbs: [
       { name: 'Home', url: 'https://allphaseconstructionfl.com/' },
@@ -4020,7 +4075,7 @@ async function generateStaticFiles() {
       {
         '@context': 'https://schema.org', '@type': 'Service',
                 name: 'Roof Replacement', serviceType: 'Roof Replacement',
-                description: 'Full roof replacement for South Florida homes. Shingle, tile, and metal systems. HVHZ-certified, dual-licensed contractor.',
+                description: 'Full roof replacement for homes in Broward and Palm Beach County: tear-off, deck repair, new shingle, tile, metal or flat roof, permits and inspections, by a dual-licensed contractor (CCC-1331464 / CGC-1526236).',
                 provider: { '@id': 'https://allphaseconstructionfl.com/#organization' },
                 areaServed: { '@type': 'AdministrativeArea', name: 'Broward and Palm Beach County, Florida' },
                 url: 'https://allphaseconstructionfl.com/roof-replacement'
@@ -4281,6 +4336,9 @@ const CITY_PAGE_SCHEMAS = {
     } else {
       pageContent = defaultServicePageContent(title);
     }
+    // PR-288: 40–60 word answer block right under the H1 of the core pages
+    // that are served as static HTML (ad destinations are not SSR-injected).
+    if (CORE_PAGE_ANSWERS[pagePath]) pageContent = injectCoreAnswer(pageContent, CORE_PAGE_ANSWERS[pagePath]);
 
     let html = createHTMLTemplate(
       metadata.title || title,
@@ -4322,11 +4380,25 @@ const CITY_PAGE_SCHEMAS = {
 ${companyAuthorityFooter()}
 `.trim();
   // PR-239: /roof-replacement is an ad destination — fallback number in body
+  // PR-288: title/description from the shared SEO metadata (was hard-coded),
+  // the answer block under the H1, and Breadcrumb + Service JSON-LD. FAQPage
+  // is left to the React page, which renders it on load (avoids a duplicate).
+  const rrMeta = getSEOMetadata('/roof-replacement');
+  const rrCfg = SERVICE_PAGE_SCHEMAS['/roof-replacement'];
+  const rrSchema = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: rrCfg.breadcrumbs.map((crumb, index) => ({ '@type': 'ListItem', position: index + 1, name: crumb.name, item: crumb.url })),
+    },
+    ...(rrCfg.extraSchemas || []),
+  ];
   fs.writeFileSync(path.join(roofReplacementDir, 'index.html'), applyStaticFallbackPhone(createHTMLTemplate(
-    'Roof Replacement South Florida (2026 Cost) | All Phase',
-    'Roof replacement in South Florida. Broward & Palm Beach County. HVHZ-compliant. Tile, metal, shingle & flat. (754) 258-6135.',
+    rrMeta.title,
+    rrMeta.description,
     'https://allphaseconstructionfl.com/roof-replacement',
-    roofReplacementContent
+    injectCoreAnswer(roofReplacementContent, CORE_PAGE_ANSWERS['/roof-replacement']),
+    rrSchema
   )));
   console.log('✅ Prerendered: roof-replacement/index.html');
   totalPages++;
@@ -5285,6 +5357,17 @@ ${companyAuthorityFooter()}
             { '@type': 'ListItem', position: 2, name: 'Locations', item: 'https://allphaseconstructionfl.com/locations/deerfield-beach/service-area' },
             { '@type': 'ListItem', position: 3, name: 'Deerfield Beach', item: 'https://allphaseconstructionfl.com/locations/deerfield-beach' },
           ],
+        },
+        // PR-288: Service JSON-LD for the Deerfield Beach core page.
+        {
+          '@context': 'https://schema.org',
+          '@type': 'Service',
+          name: 'Roofing Services in Deerfield Beach',
+          serviceType: 'Roofing Contractor',
+          description: 'Roof replacement, repair and free inspections for Deerfield Beach homes and businesses from our 590 Goolsby Blvd headquarters, built to Broward County High-Velocity Hurricane Zone code. Licensed CCC-1331464 and CGC-1526236.',
+          provider: { '@id': 'https://allphaseconstructionfl.com/#organization' },
+          areaServed: { '@type': 'City', name: 'Deerfield Beach', containedInPlace: { '@type': 'AdministrativeArea', name: 'Broward County' } },
+          url: 'https://allphaseconstructionfl.com/locations/deerfield-beach',
         },
       ];
     } else if (CITY_UNIQUE_CONTENT[slug]) {

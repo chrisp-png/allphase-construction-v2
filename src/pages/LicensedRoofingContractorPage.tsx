@@ -38,8 +38,8 @@ export default function LicensedRoofingContractorPage() {
   return (
     <>
       <SEO
-        title="Licensed & Certified Roofing Contractor | Verify FL License"
-        description="Licensed & certified roofing contractor for Broward & Palm Beach (CCC-1331464, CGC-1526236). How to verify any Florida roofer's license, plus red flags."
+        title="Licensed & Certified Roofing Contractor, South Florida"
+        description="How to verify a Florida roofing license on DBPR, CCC vs CGC, and why dual licensing matters. All Phase holds CCC-1331464 and CGC-1526236."
         canonicalUrl="https://allphaseconstructionfl.com/licensed-roofing-contractor"
       />
       <Helmet>
@@ -66,7 +66,7 @@ export default function LicensedRoofingContractorPage() {
               {/* PR-72: AI Search Rail */}
               <div className="mt-6 mb-6">
                 <AISearchRail query="How do I verify a licensed roofing contractor in Florida, what licenses should they hold, and what red flags should I watch for?" />
-                <AtomicAnswer>A licensed roofing contractor in Florida must hold either a state Certified Roofing Contractor license (CCC) or a Registered Roofing Contractor license (RC). You can verify any contractor for free at the Florida DBPR license lookup. All Phase Construction USA holds CCC-1331464 (Certified Roofing) and CGC-1526236 (Certified General Contractor).</AtomicAnswer>
+                <AtomicAnswer>A licensed roofing contractor in Florida holds a state Certified Roofing Contractor license (CCC), which you can verify on the DBPR website at myfloridalicense.com. All Phase Construction USA holds CCC-1331464 and is also a Certified General Contractor (CGC-1526236), so structural problems found under a roof are handled by one company. We serve Broward and Palm Beach County.</AtomicAnswer>
               </div>
             <div className="inline-flex items-center gap-2 bg-zinc-900/80 border border-red-500/30 text-red-300 px-3 py-1.5 rounded-full text-sm font-semibold mb-6">
               <span className="w-2 h-2 bg-red-400 rounded-full"></span>

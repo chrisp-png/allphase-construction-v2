@@ -34,6 +34,7 @@ import RelatedBlogResources from '../components/RelatedBlogResources';
 import { generateBreadcrumbSchema } from '../utils/enhancedSchema';
 import { generateLocalBusinessSchema, generateServiceSchema } from '../utils/seoSchemas';
 import { useCtaPhone } from '../utils/ctaPhone';
+import AtomicAnswer from '../components/AtomicAnswer';
 
 export default function MetalRoofingPage() {
   const cta = useCtaPhone(); // PR-285: ad destination -> trackable paid number
@@ -42,7 +43,7 @@ export default function MetalRoofingPage() {
   }, []);
 
   const pageUrl = 'https://allphaseconstructionfl.com/metal-roofing';
-  const pageDescription = 'Hurricane-rated metal roof installation in Broward & Palm Beach County. Standing seam & exposed fastener. HOA-approved. HVHZ-certified. Free estimate.';
+  const pageDescription = "Standing-seam and 5V metal roofs in Broward & Palm Beach, built to Florida wind code. Free inspection from a dual-licensed roofer, founded 2005.";
 
   const localBusinessSchema = generateLocalBusinessSchema(pageUrl);
   const serviceSchema = generateServiceSchema(
@@ -62,7 +63,7 @@ export default function MetalRoofingPage() {
     <>
       {/* Schema is injected by prerender-static.mjs at build time — do NOT pass schema here */}
       <SEO
-        title="Metal Roofing Deerfield Beach & South Florida | All Phase"
+        title="Metal Roofing in Broward & Palm Beach | Standing Seam"
         description={pageDescription}
         canonical={pageUrl}
       />
@@ -85,6 +86,8 @@ export default function MetalRoofingPage() {
             </span>
             {' '}for South Florida Hurricanes
           </h1>
+          {/* PR-288: 40–60 word answer block (AI Overviews / ChatGPT lift target) */}
+          <AtomicAnswer>A metal roof in South Florida is usually standing-seam or 5V-crimp panels, attached to meet Florida Building Code wind requirements. For a 2,000 sq ft home in Broward or Palm Beach, standing-seam metal typically runs $20,000–$38,000 installed and lasts 40–70 years. All Phase Construction USA (CCC-1331464 / CGC-1526236) installs metal roofs across both counties. Start with a free inspection.</AtomicAnswer>
 
           {/* Subhead */}
           <p className="text-xl md:text-2xl text-zinc-300 mb-8 max-w-4xl leading-relaxed">

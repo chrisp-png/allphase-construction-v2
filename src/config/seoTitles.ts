@@ -306,8 +306,8 @@ export const SEO_TITLES: Record<string, SEOMetadata> = {
     canonical: 'https://allphaseconstructionfl.com/commercial-roofing'
   },
   '/roof-inspection': {
-    title: 'Free Roof Inspection South Florida | All Phase Construction',
-    description: 'Free 21-point roof inspections in South Florida. Storm damage, insurance docs & pre-purchase reports. Dual-licensed, HVHZ-certified.',
+    title: "Roof Inspection Broward & Palm Beach | Free 21-Point Report",
+    description: "Free 21-point roof inspection in Broward & Palm Beach County with a written report and photos. Dual-licensed roofer CCC-1331464 / CGC-1526236.",
     canonical: 'https://allphaseconstructionfl.com/roof-inspection'
   },
   '/roof-replacement-process': {
@@ -316,8 +316,8 @@ export const SEO_TITLES: Record<string, SEOMetadata> = {
     canonical: 'https://allphaseconstructionfl.com/roof-replacement-process'
   },
   '/roof-replacement': {
-    title: 'Roof Replacement South Florida | Free Estimate | All Phase',
-    description: 'South Florida dual-licensed, HVHZ-certified roof replacement. Free inspection + easy financing. Tile, metal, shingle & flat.',
+    title: "Roof Replacement in Broward & Palm Beach | All Phase USA",
+    description: "Roof replacement in Broward & Palm Beach: tile, metal, shingle and flat. Free inspection and written estimate from a dual-licensed roofer, founded 2005.",
     canonical: 'https://allphaseconstructionfl.com/roof-replacement'
   },
   '/roof-maintenance-programs': {
@@ -326,13 +326,13 @@ export const SEO_TITLES: Record<string, SEOMetadata> = {
     canonical: 'https://allphaseconstructionfl.com/roof-maintenance-programs'
   },
   '/tile-roofing': {
-    title: 'Concrete & Clay Tile Roofing South Florida (HVHZ-Certified)',
-    description: 'South Florida tile roofing — concrete & clay installation, repair, re-roof. HVHZ-compliant, 175+ mph wind ratings.',
+    title: "Tile Roofing in Broward & Palm Beach | Concrete & Clay",
+    description: "Concrete and clay tile roof replacement and repair in Broward & Palm Beach, installed to Florida wind code. Free inspection from a dual-licensed roofer.",
     canonical: 'https://allphaseconstructionfl.com/tile-roofing'
   },
   '/metal-roofing': {
-    title: 'Metal Roofing Deerfield Beach & South Florida | All Phase',
-    description: 'Hurricane-rated metal roof installation in Broward & Palm Beach County. Standing seam & exposed fastener. HOA-approved. HVHZ-certified. Free estimate.',
+    title: "Metal Roofing in Broward & Palm Beach | Standing Seam",
+    description: "Standing-seam and 5V metal roofs in Broward & Palm Beach, built to Florida wind code. Free inspection from a dual-licensed roofer, founded 2005.",
     canonical: 'https://allphaseconstructionfl.com/metal-roofing'
   },
   '/shingle-roofing': {
@@ -351,8 +351,8 @@ export const SEO_TITLES: Record<string, SEOMetadata> = {
     canonical: 'https://allphaseconstructionfl.com/community'
   },
     '/roof-repair': {
-    title: 'Roof Repair South Florida | Broward & Palm Beach',
-        description: 'Roof repair in Broward & Palm Beach County. A live person answers every call, scheduling guaranteed within 24 hours.',
+    title: "Roof Repair in Broward & Palm Beach | Free Inspection",
+        description: "Roof repair in Broward & Palm Beach for leaks and tile, shingle, flat and storm damage. Free inspection and a written price before any work.",
     canonical: 'https://allphaseconstructionfl.com/roof-repair'
   },
     '/hoa-condo-roof-financing': {
@@ -361,8 +361,8 @@ export const SEO_TITLES: Record<string, SEOMetadata> = {
     canonical: 'https://allphaseconstructionfl.com/hoa-condo-roof-financing'
   },
     '/licensed-roofing-contractor': {
-    title: 'Licensed & Certified Roofing Contractor | Verify FL License',
-    description: "Licensed & certified roofing contractor for Broward & Palm Beach (CCC-1331464, CGC-1526236). How to verify any Florida roofer's license, plus red flags.",
+    title: "Licensed & Certified Roofing Contractor, South Florida",
+    description: "How to verify a Florida roofing license on DBPR, CCC vs CGC, and why dual licensing matters. All Phase holds CCC-1331464 and CGC-1526236.",
     canonical: 'https://allphaseconstructionfl.com/licensed-roofing-contractor'
   },
     '/roofing-services': {
@@ -483,8 +483,8 @@ export const SEO_TITLES: Record<string, SEOMetadata> = {
     canonical: 'https://allphaseconstructionfl.com/locations/deerfield-beach/service-area'
   },
         '/locations/deerfield-beach': {
-    title: 'Deerfield Beach Roofing Contractor (HQ Since 2005)',
-    description: "Deerfield Beach local roofing HQ since 2005. 2,500+ roofs, dual-licensed (CCC + CGC), 160+ five-star Google reviews. Free inspection.",
+    title: "Roofing Company in Deerfield Beach, FL | All Phase USA",
+    description: "Roofing company headquartered in Deerfield Beach since 2005. Roof replacement and repair, free inspections, dual-licensed CCC-1331464 / CGC-1526236.",
     canonical: 'https://allphaseconstructionfl.com/locations/deerfield-beach'
   },
   '/how-to-hire-roofing-contractor': {
@@ -518,8 +518,8 @@ export const SEO_TITLES: Record<string, SEOMetadata> = {
     canonical: 'https://allphaseconstructionfl.com/broward-county-roof-replacement-guide'
   },
   '/roof-replacement-cost-florida': {
-    title: 'Florida Roof Replacement Cost 2026: $6,500–$38,000 Guide',
-    description: "Florida roof replacement cost 2026: shingle $6.5K–$16K, tile $12K–$38K, metal $15K–$45K. HVHZ premium 15-25%. Free quote.",
+    title: "Roof Replacement Cost in Florida 2026 | Broward & Palm Beach",
+    description: "2026 roof replacement costs in Broward & Palm Beach for shingle, tile, metal and flat roofs, and what drives your price. Free inspection and estimate.",
     canonical: 'https://allphaseconstructionfl.com/roof-replacement-cost-florida'
   },
   '/florida-roof-insurance-claims-guide': {

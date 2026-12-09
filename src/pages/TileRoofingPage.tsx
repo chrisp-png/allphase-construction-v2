@@ -31,6 +31,7 @@ import RelatedBlogResources from '../components/RelatedBlogResources';
 import { generateBreadcrumbSchema } from '../utils/enhancedSchema';
 import { generateLocalBusinessSchema, generateServiceSchema } from '../utils/seoSchemas';
 import { useCtaPhone } from '../utils/ctaPhone';
+import AtomicAnswer from '../components/AtomicAnswer';
 
 export default function TileRoofingPage() {
   const cta = useCtaPhone(); // PR-285: ad destination -> trackable paid number
@@ -39,7 +40,7 @@ export default function TileRoofingPage() {
   }, []);
 
   const pageUrl = 'https://allphaseconstructionfl.com/tile-roofing';
-  const pageDescription = 'Tile roof installation & repair in South Florida. Clay & concrete tile with proper flashings. Free inspection. Call (754) 227-5605.';
+  const pageDescription = "Concrete and clay tile roof replacement and repair in Broward & Palm Beach, installed to Florida wind code. Free inspection from a dual-licensed roofer.";
 
   // Local Business Schema with AggregateRating
   const localBusinessSchema = generateLocalBusinessSchema(pageUrl);
@@ -66,8 +67,8 @@ export default function TileRoofingPage() {
     <>
       {/* Schema is injected by prerender-static.mjs at build time — do NOT pass schema here */}
       <SEO
-        title="Tile Roofing Broward & Palm Beach | Free Inspection | All Phase"
-        description="Tile roof installation & repair in South Florida. Clay & concrete tile with proper flashings. Free inspection."
+        title="Tile Roofing in Broward & Palm Beach | Concrete & Clay"
+        description="Concrete and clay tile roof replacement and repair in Broward & Palm Beach, installed to Florida wind code. Free inspection from a dual-licensed roofer."
         canonical="https://allphaseconstructionfl.com/tile-roofing"
       />
       <div className="min-h-screen bg-zinc-950 text-white">
@@ -88,6 +89,8 @@ export default function TileRoofingPage() {
               Why Most Tile Roofs Fail Early
             </span>
           </h1>
+          {/* PR-288: 40–60 word answer block (AI Overviews / ChatGPT lift target) */}
+          <AtomicAnswer>Tile roofing in South Florida means concrete or clay tile installed over a sealed underlayment and attached to meet hurricane wind code. For a 2,000 sq ft home in Broward or Palm Beach, concrete tile typically runs $16,000–$30,000 and clay tile $22,000–$38,000 installed. All Phase Construction USA (CCC-1331464 / CGC-1526236) installs and repairs tile roofs. Start with a free inspection.</AtomicAnswer>
 
               {/* PR-72: AI Search Rail */}
               <div className="mt-6 mb-6">

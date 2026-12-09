@@ -207,7 +207,7 @@ export default function DeerfieldBeachCityPage() {
                 className="mb-6"
               />
 
-              <AtomicAnswer>All Phase Construction USA is a Deerfield Beach roofing contractor headquartered in the city since 2005. It is licensed under CCC-1331464 (Certified Roofing) and CGC-1526236 (Certified General Contractor). The team installs tile, metal, shingle, and flat roofing for Deerfield Beach homes, and holds 4.9 stars across 160+ Google reviews. A live person answers every call, scheduling guaranteed within 24 hours.</AtomicAnswer>
+              <AtomicAnswer>All Phase Construction USA is a roofing company headquartered at 590 Goolsby Blvd in Deerfield Beach since 2005. We replace and repair tile, metal, shingle and flat roofs to Broward County's High-Velocity Hurricane Zone code, licensed as CCC-1331464 and CGC-1526236. Every job starts with a free inspection and a written estimate. A live person answers every call.</AtomicAnswer>
                             {/* Credential Box */}
               <div className="mt-6 bg-white/5 border border-white/10 rounded-xl p-5 max-w-md">
                 <div className="flex items-center gap-2 mb-3">
