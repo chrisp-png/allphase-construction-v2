@@ -1,5 +1,6 @@
 import { Phone, CheckCircle2 } from 'lucide-react';
 import { interceptLeadSubmit } from '../utils/leadConversion';
+import { useCtaPhone } from '../utils/ctaPhone';
 
 /**
  * Above-the-fold lead capture for the /roof-repair/:city pages (PR-227).
@@ -20,6 +21,7 @@ import { interceptLeadSubmit } from '../utils/leadConversion';
 export const LAST_UPDATED = 'August 28, 2026';
 
 export default function CityRepairLeadForm({ city, citySlug }: { city: string; citySlug: string }) {
+  const cta = useCtaPhone(); // PR-296: (754) 258-6135 on the paid repair city pages
   return (
     <section id="city-lead-form" className="bg-zinc-950 border-y border-zinc-800 py-8 px-4">
       <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-8 items-center">
@@ -34,18 +36,18 @@ export default function CityRepairLeadForm({ city, citySlug }: { city: string; c
           </p>
           <div className="space-y-2 text-zinc-300">
             <p className="flex items-start gap-2"><CheckCircle2 className="w-5 h-5 text-red-500 shrink-0 mt-0.5" /> Licensed &amp; insured — CCC-1331464 &amp; CGC-1526236</p>
-            <p className="flex items-start gap-2"><CheckCircle2 className="w-5 h-5 text-red-500 shrink-0 mt-0.5" /> 4.9 stars across 160+ Google reviews</p>
+            <p className="flex items-start gap-2"><CheckCircle2 className="w-5 h-5 text-red-500 shrink-0 mt-0.5" /> 4.9 stars across 170 Google reviews</p>
             <p className="flex items-start gap-2"><CheckCircle2 className="w-5 h-5 text-red-500 shrink-0 mt-0.5" /> A live person answers every call, scheduling guaranteed within 24 hours.</p>
           </div>
-          <a href="tel:+17542275605" className="mt-5 inline-flex items-center gap-2 bg-red-600 text-white px-6 py-3 rounded-lg font-bold hover:bg-red-700 transition-all">
-            <Phone className="w-5 h-5" /> (754) 227-5605
+          <a href={cta.href} className="mt-5 inline-flex items-center gap-2 bg-red-600 text-white px-6 py-3 rounded-lg font-bold hover:bg-red-700 transition-all">
+            <Phone className="w-5 h-5" /> {cta.display}
           </a>
           <p className="text-zinc-500 text-xs mt-4">Last updated: {LAST_UPDATED}</p>
         </div>
 
         <div className="bg-zinc-900 border border-zinc-700 rounded-xl p-6">
           <p className="text-white font-bold text-lg mb-1">Prefer we call you?</p>
-          <p className="text-zinc-400 text-sm mb-4">30 seconds — we respond the same business day.</p>
+          <p className="text-zinc-400 text-sm mb-4">Takes about 30 seconds.</p>
           <form
             onSubmit={(e) => interceptLeadSubmit(e, `roof-repair-${citySlug}`, '/roof-calculator-thank-you.html', 'https://formspree.io/f/mojakkld')}
             method="POST"

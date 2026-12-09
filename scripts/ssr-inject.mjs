@@ -176,6 +176,8 @@ function addStaticCityLinks(file, url) {
   return true;
 }
 
+const PAID_REPAIR_RE = /^\/roof-repair\/(deerfield-beach|boca-raton|pompano-beach|fort-lauderdale|boynton-beach|wellington|parkland|coral-springs|coconut-creek|west-palm-beach|delray-beach)$/;
+
 async function main() {
   if (!fs.existsSync(BUNDLE)) {
     console.log('⚠️  ssr-inject: dist-ssr/entry-server.mjs not found — skipping (pages keep static prerender).');
@@ -197,7 +199,11 @@ async function main() {
     // per the agreement with the ads team. SSR markup comes from the React
     // components, which use the main number — injecting it would put
     // (754) 227-5605 back on ad destinations. Keep those pages static.
-    if (/258[-. ]?6135|7542586135/.test(html.slice(root.innerStart, root.innerEnd))) {
+    // PR-296: the 11 paid Leak & Repair city pages now render (754) 258-6135 in React
+    // too (src/utils/ctaPhone.ts + the page components), so they can be server-rendered
+    // safely. Guard below refuses injection if the SSR markup ever shows 227-5605.
+    const paidRepair = PAID_REPAIR_RE.test(url);
+    if (!paidRepair && /258[-. ]?6135|7542586135/.test(html.slice(root.innerStart, root.innerEnd))) {
       skipped.push([url, 'ad destination (static fallback number) — kept static']);
       continue;
     }
@@ -210,6 +216,13 @@ async function main() {
       continue;
     }
 
+    if (paidRepair) {
+      const visible = ssr.replace(/<script[\s\S]*?<\/script>/g, '');
+      if (/227[-. ]?5605|7542275605/.test(visible) || !/258[-. ]?6135|7542586135/.test(visible)) {
+        skipped.push([url, 'paid repair page: SSR phone is not (754) 258-6135 — kept static']);
+        continue;
+      }
+    }
     const h1s = (ssr.match(/<h1[\s>]/g) || []).length;
     const ssrWords = words(ssr);
     const oldWords = words(html.slice(root.innerStart, root.innerEnd));
