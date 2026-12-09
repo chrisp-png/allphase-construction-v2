@@ -1,4 +1,5 @@
 import { useEffect, useMemo } from 'react';
+import CoreProofStrip from '../components/CoreProofStrip';
 import ServicePageEnhancements from '../components/ServicePageEnhancements';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
@@ -116,7 +117,7 @@ export default function RoofRepairPage() {
       a: (
         <div className="space-y-4">
           <p>It depends on where you live and the scope of work. Florida Building Code Section 105.2.2 allows "ordinary minor repairs" without a permit — but it doesn't define a specific size or dollar amount. That's left to local building officials.</p>
-          <p>In Broward and Miami-Dade Counties, the rules are stricter. These are designated High Velocity Hurricane Zones (HVHZ), and <span className="text-white font-medium">Florida Building Code Section R4402.1.3</span> requires permits for "all work in connection with the application, repair, or maintenance of any roofing component." That means even small repairs technically require a permit.</p>
+          <p>In Broward County, the rules are stricter. Broward is in the High Velocity Hurricane Zone (HVHZ), and <span className="text-white font-medium">Florida Building Code Section R4402.1.3</span> requires permits for "all work in connection with the application, repair, or maintenance of any roofing component." That means even small repairs technically require a permit.</p>
           <p>We pull permits on every job — not just because it's the law, but because it protects you. Unpermitted work can void your insurance, create problems when you sell, and leave you with no recourse if something goes wrong.</p>
         </div>
       )
@@ -178,7 +179,7 @@ export default function RoofRepairPage() {
         <div className="space-y-4">
           <p>These are two separate things that often get confused.</p>
           <p><strong className="text-white">Contractor Licensing (Florida Statute 489.103(9)):</strong> Work under $2,500 can be performed without a contractor's license — but this doesn't apply to anyone who advertises as a contractor or if the work is part of a larger project.</p>
-          <p><strong className="text-white">Building Permits (Florida Building Code):</strong> There's no statewide dollar threshold that exempts roof work from permits. In the High Velocity Hurricane Zone (Broward and Miami-Dade), permits are required for virtually all roofing work regardless of cost.</p>
+          <p><strong className="text-white">Building Permits (Florida Building Code):</strong> There's no statewide dollar threshold that exempts roof work from permits. In the High Velocity Hurricane Zone (Broward County), permits are required for virtually all roofing work regardless of cost.</p>
           <p className="font-medium text-white">Bottom line: Just because someone can legally do a small job without a license doesn't mean it's exempt from permits. And in South Florida, roof repairs almost always require permits. If a contractor tells you otherwise, that's a red flag.</p>
         </div>
       )
@@ -961,6 +962,8 @@ export default function RoofRepairPage() {
 
       {/* Roof Cost Resources Section */}
       <RoofCostResourcesSection />
+
+      <CoreProofStrip page="/roof-repair" />
 
       {/* FAQ Section */}
       <section className="py-20 bg-zinc-950">

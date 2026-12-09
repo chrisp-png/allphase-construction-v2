@@ -1,0 +1,383 @@
+{
+  "_note": "PR-289: proof for the 8 core pages. Jobs are real All Phase projects already published on the site (CompanyCam-sourced photos); no prices, squares, addresses or homeowner names. Reviews are word-for-word excerpts from the All Phase Construction USA Google Business Profile, first name + last initial and the city the reviewer named. Used by src/components/CoreProofStrip.tsx and scripts/prerender-static.mjs.",
+  "jobs": {
+    "coral-springs-metal": {
+      "photo": "/projects/coral-springs-standing-seam-metal-roof-replacement-all-phase-usa.webp",
+      "alt": "Finished standing-seam metal roof on a single-story Coral Springs home",
+      "city": "Coral Springs",
+      "type": "Tile and flat roof to standing-seam metal and PVC",
+      "scope": "Removed the old tile roof and the flat section, replaced every soft or damaged deck sheet with new plywood, then installed standing-seam metal on the slopes and white PVC on the flat section.",
+      "link": "/blog/metal-roof-replacement-coral-springs-dry-season"
+    },
+    "delray-tile": {
+      "photo": "/projects/delray-beach-tile-roof-replacement-finished-all-phase-usa.webp",
+      "alt": "Finished red concrete tile roof on a Delray Beach home",
+      "city": "Delray Beach",
+      "type": "Concrete tile roof replacement",
+      "scope": "Residential concrete tile roof replacement."
+    },
+    "boca-metal": {
+      "photo": "/projects/boca-raton-metal-roof-replacement-finished-all-phase-usa.webp",
+      "alt": "Single-story Boca Raton home with its finished metal roof",
+      "city": "Boca Raton",
+      "type": "Metal roof replacement",
+      "scope": "Residential roof replacement with a new metal roof."
+    },
+    "wellington-pvc": {
+      "photo": "/projects/wellington-townhome-pvc-flat-roof-replacement-all-phase-usa.webp",
+      "alt": "Finished white PVC flat roof on a Wellington townhome",
+      "city": "Wellington",
+      "type": "PVC flat roof replacement (townhome)",
+      "scope": "Old flat roof removed and replaced with a white PVC membrane. Passed the Village of Wellington final inspection."
+    },
+    "deerfield-pvc": {
+      "photo": "/projects/deerfield-beach-pvc-flat-roof-next-to-standing-seam-metal-all-phase-usa.webp",
+      "alt": "Finished PVC flat roof section beside a standing-seam metal roof on a Deerfield Beach home",
+      "city": "Deerfield Beach",
+      "type": "PVC flat roof tied into standing-seam metal",
+      "scope": "Tore off the flat section, installed PVC, then flashed and sealed it where it meets the existing standing-seam metal roof. Passed final inspection."
+    },
+    "wpb-clay-valley": {
+      "photo": "/images/west-palm-clay-tile-repair-all-phase-usa.webp",
+      "alt": "Clay tile roof repair in progress in West Palm Beach",
+      "city": "West Palm Beach",
+      "type": "Clay tile valley and leak repair",
+      "scope": "The leak couldn't be traced from the attic, so we opened the roof at the suspect vent, replaced rotted decking, resealed the penetration and rebuilt the worn valley with new self-adhered underlayment.",
+      "link": "/projects/clay-tile-valley-repair-west-palm-beach"
+    },
+    "boca-flat-tile": {
+      "photo": "/images/tile-roof-repair-boca-raton-all-phase-usa.webp",
+      "alt": "Flat concrete tile roof repair in Boca Raton",
+      "city": "Boca Raton",
+      "type": "Flat concrete tile repair at penetrations",
+      "scope": "Leaks starting at the roof penetrations. We lifted and stacked the tile, reworked the waterproofing at each penetration and set the same tile back down. No replacement needed.",
+      "link": "/projects/flat-tile-roof-repair-boca-raton"
+    },
+    "lbts-shingle": {
+      "photo": "/images/lauderdale-by-the-sea-shingle-roof-repair-all-phase-usa.webp",
+      "alt": "Shingle roof inspected in Lauderdale-by-the-Sea, a block from the ocean",
+      "city": "Lauderdale-by-the-Sea",
+      "type": "Shingle roof inspection and repair",
+      "scope": "The inspection found two items: flashing that needed resealing and an attic with no real exhaust. We resealed the flashing and installed a solar attic fan in an existing vent opening, with no new hole cut.",
+      "link": "/projects/shingle-inspection-solar-fan-lauderdale-by-the-sea"
+    }
+  },
+  "reviews": {
+    "craig": {
+      "who": "Craig B.",
+      "city": "Coral Springs",
+      "quote": "All Phase Roofing did an amazing job installing my new metal roof on my home in Coral Springs. … They provided on-site management through my entire project."
+    },
+    "sarah": {
+      "who": "Sarah F.",
+      "city": "Boca Raton",
+      "quote": "All Phase Construction USA did an amazing job replacing my tile roof with a metal roof. The color looks great and they did a really good job cleaning up."
+    },
+    "alva": {
+      "who": "Alva E.",
+      "city": "Miramar",
+      "quote": "All Phase Construction installed a metal roof in Dark Bronze on my roof in Miramar. The also installed a PVC roof on my flat roof."
+    },
+    "richard": {
+      "who": "Richard R.",
+      "city": "Boca Raton",
+      "quote": "I had All Phase Construction complete my tile roof recently in Boca Raton, FL, and could not be happier with the roof and the company. Dillon was great and answered all of my questions throughout the process."
+    },
+    "ann": {
+      "who": "Ann H.",
+      "city": "Oakland Park",
+      "quote": "All Phase Construction installed a tile roof on my home in Oakland Park with double SWR. Karl and the team were very professional and would highly recommend them."
+    },
+    "nicole": {
+      "who": "Nicole L.",
+      "city": "Deerfield Beach",
+      "quote": "They also coated my concrete tile roof and it looks amazing. They went above and beyond with professional, courtesy and communication."
+    },
+    "john": {
+      "who": "John L.",
+      "city": "Lake Worth Beach",
+      "quote": "We live in Lake Worth Beach and our roof was old and started to leak. All Phase offered the best price for the highest rated materials and installation we recommend them to anyone."
+    },
+    "karajane": {
+      "who": "Kara-Jane W.",
+      "city": "Parkland",
+      "quote": "We did a repair on our tile roof in Parkland and had an amazing experience! Karl was very professional during the quote process"
+    },
+    "denise": {
+      "who": "Denise B.",
+      "city": "Davie",
+      "quote": "All Phase Construction Recently completed a repair on my tile roof in Davie. Karl and the team were very professional"
+    }
+  },
+  "pages": {
+    "/roof-replacement": {
+      "jobsHeading": "Recent roof replacements",
+      "jobs": [
+        "coral-springs-metal",
+        "delray-tile",
+        "boca-metal",
+        "wellington-pvc"
+      ],
+      "reviews": [
+        "craig",
+        "sarah",
+        "john"
+      ],
+      "cityHeading": "Roof replacement by city",
+      "cities": [
+        [
+          "/locations/deerfield-beach",
+          "Roof replacement in Deerfield Beach"
+        ],
+        [
+          "/locations/boca-raton",
+          "Roof replacement in Boca Raton"
+        ],
+        [
+          "/locations/fort-lauderdale",
+          "Roof replacement in Fort Lauderdale"
+        ],
+        [
+          "/locations/coral-springs",
+          "Roof replacement in Coral Springs"
+        ],
+        [
+          "/locations/delray-beach",
+          "Roof replacement in Delray Beach"
+        ]
+      ]
+    },
+    "/roof-repair": {
+      "jobsHeading": "Recent roof repairs",
+      "jobs": [
+        "wpb-clay-valley",
+        "boca-flat-tile",
+        "lbts-shingle"
+      ],
+      "reviews": [
+        "karajane",
+        "denise",
+        "nicole"
+      ],
+      "cityHeading": "Roof repair by city",
+      "cities": [
+        [
+          "/roof-repair/deerfield-beach",
+          "Roof repair in Deerfield Beach"
+        ],
+        [
+          "/roof-repair/boca-raton",
+          "Roof repair in Boca Raton"
+        ],
+        [
+          "/roof-repair/fort-lauderdale",
+          "Roof repair in Fort Lauderdale"
+        ],
+        [
+          "/roof-repair/coral-springs",
+          "Roof repair in Coral Springs"
+        ],
+        [
+          "/roof-repair/delray-beach",
+          "Roof repair in Delray Beach"
+        ]
+      ]
+    },
+    "/roof-inspection": {
+      "jobsHeading": "What recent inspections found",
+      "jobs": [
+        "lbts-shingle",
+        "wpb-clay-valley",
+        "boca-flat-tile"
+      ],
+      "reviews": [
+        "richard",
+        "karajane",
+        "denise"
+      ],
+      "cityHeading": "Roof inspection by city",
+      "cities": [
+        [
+          "/roof-inspection/deerfield-beach",
+          "Roof inspection in Deerfield Beach"
+        ],
+        [
+          "/roof-inspection/boca-raton",
+          "Roof inspection in Boca Raton"
+        ],
+        [
+          "/roof-inspection/fort-lauderdale",
+          "Roof inspection in Fort Lauderdale"
+        ],
+        [
+          "/roof-inspection/coral-springs",
+          "Roof inspection in Coral Springs"
+        ],
+        [
+          "/roof-inspection/delray-beach",
+          "Roof inspection in Delray Beach"
+        ]
+      ]
+    },
+    "/licensed-roofing-contractor": {
+      "jobsHeading": "Recent work under our CCC and CGC licenses",
+      "jobs": [
+        "coral-springs-metal",
+        "wpb-clay-valley",
+        "deerfield-pvc",
+        "delray-tile"
+      ],
+      "reviews": [
+        "ann",
+        "richard",
+        "craig"
+      ],
+      "cityHeading": "Licensed roofing contractor by city",
+      "cities": [
+        [
+          "/locations/deerfield-beach",
+          "Licensed roofer in Deerfield Beach"
+        ],
+        [
+          "/locations/boca-raton",
+          "Licensed roofer in Boca Raton"
+        ],
+        [
+          "/locations/fort-lauderdale",
+          "Licensed roofer in Fort Lauderdale"
+        ],
+        [
+          "/locations/coral-springs",
+          "Licensed roofer in Coral Springs"
+        ],
+        [
+          "/locations/delray-beach",
+          "Licensed roofer in Delray Beach"
+        ]
+      ]
+    },
+    "/locations/deerfield-beach": {
+      "jobsHeading": "Recent jobs near Deerfield Beach",
+      "jobs": [
+        "boca-metal",
+        "boca-flat-tile",
+        "lbts-shingle",
+        "coral-springs-metal"
+      ],
+      "reviews": [
+        "nicole",
+        "craig",
+        "richard"
+      ]
+    },
+    "/roof-replacement-cost-florida": {
+      "jobsHeading": "Recent replacements behind these ranges",
+      "jobs": [
+        "coral-springs-metal",
+        "delray-tile",
+        "boca-metal",
+        "wellington-pvc"
+      ],
+      "reviews": [
+        "sarah",
+        "craig",
+        "john"
+      ],
+      "cityHeading": "Roof replacement cost by city",
+      "cities": [
+        [
+          "/locations/deerfield-beach",
+          "New roof in Deerfield Beach"
+        ],
+        [
+          "/locations/boca-raton",
+          "New roof in Boca Raton"
+        ],
+        [
+          "/locations/fort-lauderdale",
+          "New roof in Fort Lauderdale"
+        ],
+        [
+          "/locations/coral-springs",
+          "New roof in Coral Springs"
+        ],
+        [
+          "/locations/delray-beach",
+          "New roof in Delray Beach"
+        ]
+      ]
+    },
+    "/tile-roofing": {
+      "jobsHeading": "Recent tile roof jobs",
+      "jobs": [
+        "delray-tile",
+        "wpb-clay-valley",
+        "boca-flat-tile"
+      ],
+      "reviews": [
+        "richard",
+        "ann",
+        "karajane"
+      ],
+      "cityHeading": "Tile roofing by city",
+      "cities": [
+        [
+          "/locations/deerfield-beach",
+          "Tile roofing in Deerfield Beach"
+        ],
+        [
+          "/locations/boca-raton",
+          "Tile roofing in Boca Raton"
+        ],
+        [
+          "/locations/fort-lauderdale",
+          "Tile roofing in Fort Lauderdale"
+        ],
+        [
+          "/locations/coral-springs",
+          "Tile roofing in Coral Springs"
+        ],
+        [
+          "/locations/delray-beach",
+          "Tile roofing in Delray Beach"
+        ]
+      ]
+    },
+    "/metal-roofing": {
+      "jobsHeading": "Recent metal roof jobs",
+      "jobs": [
+        "coral-springs-metal",
+        "boca-metal",
+        "deerfield-pvc"
+      ],
+      "reviews": [
+        "craig",
+        "sarah",
+        "alva"
+      ],
+      "cityHeading": "Metal roofing by city",
+      "cities": [
+        [
+          "/locations/deerfield-beach",
+          "Metal roofing in Deerfield Beach"
+        ],
+        [
+          "/locations/boca-raton",
+          "Metal roofing in Boca Raton"
+        ],
+        [
+          "/locations/fort-lauderdale",
+          "Metal roofing in Fort Lauderdale"
+        ],
+        [
+          "/locations/coral-springs",
+          "Metal roofing in Coral Springs"
+        ],
+        [
+          "/locations/delray-beach",
+          "Metal roofing in Delray Beach"
+        ]
+      ]
+    }
+  }
+}

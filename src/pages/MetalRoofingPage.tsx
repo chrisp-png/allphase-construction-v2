@@ -1,4 +1,6 @@
 import { useEffect } from 'react';
+import { getCoreContent, inline } from '../components/CoreContentSections';
+import CoreProofStrip from '../components/CoreProofStrip';
 import ServicePageEnhancements from '../components/ServicePageEnhancements';
 import { Link } from 'react-router-dom';
 import YouTubeEmbed from '../components/YouTubeEmbed';
@@ -1099,6 +1101,8 @@ export default function MetalRoofingPage() {
       {/* Roof Cost Resources Section */}
       <RoofCostResourcesSection />
 
+      <CoreProofStrip page="/metal-roofing" />
+
       {/* FAQ Section */}
       <section className="py-20 px-4">
         <div className="max-w-4xl mx-auto">
@@ -1107,56 +1111,7 @@ export default function MetalRoofingPage() {
           </h2>
 
           <div className="space-y-6">
-            {[
-              {
-                q: "What's the difference between standing seam and exposed fastener metal roofing?",
-                a: "Standing seam has raised seams where panels interlock, with all fasteners hidden underneath. Exposed fastener roofs (like 5V crimp) have screws driven directly through the panel surface. Standing seam is more weather-tight and requires less maintenance, but costs more. Exposed fastener systems are cheaper but the rubber washers eventually fail, creating potential leak points."
-              },
-              {
-                q: "Is mechanically seamed better than snap-lock for hurricanes?",
-                a: "Yes. Mechanically seamed panels are physically crimped together — they can't be pulled apart by wind. Snap-lock panels can unsnap under extreme uplift pressure. For South Florida's HVHZ, we strongly recommend mechanically seamed standing seam."
-              },
-              {
-                q: "What does \"clip spacing\" mean and why does it matter?",
-                a: "Clips are what attach standing seam panels to your roof deck. Closer spacing (like 18\" or 12\" on-center) means more attachment points and higher wind resistance. Wider spacing (36\") reduces wind resistance significantly. Many contractors space clips too far apart to save time and materials — which can lead to roof failure in a storm."
-              },
-              {
-                q: "What gauge or thickness metal should I choose?",
-                a: "For steel standing seam, 24-gauge is the industry standard for quality residential and commercial applications. For aluminum, .032\" thickness is standard residential, with .040\" used for commercial applications. Steel gauge and aluminum thickness both affect strength — thicker is better. Avoid 29-gauge steel for primary roofing applications — it's too thin for Florida's conditions."
-              },
-              {
-                q: "How does metal expand and contract in South Florida's heat?",
-                a: "Metal roofs can reach 150°F or higher on hot days, then cool significantly at night. This causes the metal to expand and contract daily. A properly designed standing seam roof with floating clips accommodates this movement. Exposed fastener roofs often develop leaks as screws work loose from repeated thermal cycling."
-              },
-              {
-                q: "Are metal roofs noisy during rain?",
-                a: "Not when properly installed. With adequate underlayment and insulation — which we always include — metal roofs are no noisier than other roofing types. The \"rain on a tin roof\" noise comes from bare metal over open structures, not from properly installed residential systems."
-              },
-              {
-                q: "How long does a metal roof last?",
-                a: "A quality standing seam metal roof can last 40-70 years with minimal maintenance. Exposed fastener roofs typically last 20-30 years before significant maintenance is needed. Lifespan depends heavily on material quality, gauge, and installation quality."
-              },
-              {
-                q: "Should I choose steel or aluminum for my metal roof?",
-                a: "For most applications, steel (typically Galvalume-coated) is the standard choice. If your property is within 3 miles of salt water, aluminum is worth considering for its superior corrosion resistance. Aluminum expands more than steel, so clip design becomes even more critical."
-              },
-              {
-                q: "Can a metal roof be installed over my existing roof?",
-                a: "Sometimes. Metal-over-metal retrofits are possible in certain situations. Metal over shingles or tile requires careful assessment. We'll evaluate your existing roof structure, ventilation, and condition to determine the best approach."
-              },
-              {
-                q: "Are metal roofs hurricane-proof?",
-                a: "No roof is truly \"hurricane-proof,\" but properly engineered metal roofs are among the most wind-resistant options available. Mechanically seamed standing seam with proper clip spacing can be rated for 180 mph winds or higher. The key is engineering and installation quality — not just the material."
-              },
-              {
-                q: "Do metal roofs attract lightning?",
-                a: "No. Metal roofs don't attract lightning any more than other roofing materials. Metal is conductive, so if lightning does strike, it disperses the energy safely. Metal roofs are also non-combustible, which is actually a safety advantage."
-              },
-              {
-                q: "How much does a metal roof cost in South Florida?",
-                a: "Quality mechanically seamed standing seam roofs typically range from $15-$25+ per square foot installed, depending on gauge, profile, and complexity. Snap-lock and exposed fastener systems cost less but perform differently. We provide detailed estimates so you understand exactly what you're getting. Use our free Roof Cost Calculator for a preliminary estimate."
-              }
-            ].map((faq, index) => (
+            {getCoreContent('/metal-roofing').faqs!.map((f) => ({ q: f.question, a: inline(f.answer) })).map((faq, index) => (
               <div key={index} className="bg-zinc-900 border border-zinc-800 rounded-xl p-6">
                 <h3 className="text-xl font-bold mb-3 text-white">{faq.q}</h3>
                 <p className="text-zinc-400">{faq.a}</p>
