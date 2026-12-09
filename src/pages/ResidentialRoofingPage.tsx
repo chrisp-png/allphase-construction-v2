@@ -121,7 +121,7 @@ export default function ResidentialRoofingPage() {
 
           {/* Subhead */}
           <p className="text-xl md:text-2xl text-zinc-300 mb-10 leading-relaxed max-w-4xl">
-            Most roofers just replace shingles. We engineer complete roofing systems that protect your home, lower your energy bills, and can reduce your insurance premiums.
+            Most roofers just replace shingles. We build complete roofing systems that protect your home, lower your energy bills, and can reduce your insurance premiums.
           </p>
 
           {/* CTAs */}
@@ -246,7 +246,7 @@ export default function ResidentialRoofingPage() {
               Most roofing companies show up, tear off the old roof, and nail on a new one. They ignore what's happening under the surface — the trapped heat, the failing ventilation, the thermal stress silently shortening your roof's lifespan.
             </p>
             <p>
-              We take a different approach. As a building envelope contractor, we look at how your roof works as part of your home's complete protective system — and we engineer solutions that last.
+              We take a different approach. As a building envelope contractor, we look at how your roof works as part of your home's complete protective system — and we build solutions that last.
             </p>
           </div>
 
@@ -537,7 +537,7 @@ export default function ResidentialRoofingPage() {
               </div>
               <h3 className="text-lg font-bold mb-3">Energy Rater Knowledge</h3>
               <p className="text-zinc-400 text-sm leading-relaxed">
-                Our owner's certification means we engineer ventilation that extends roof life and cuts energy bills.
+                Our owner's certification means we design ventilation that extends roof life and cuts energy bills.
               </p>
             </div>
 

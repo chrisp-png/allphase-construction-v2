@@ -24,7 +24,7 @@ export default function OurEdge() {
               Dual-Licensed (CCC & CGC)
             </h3>
             <p className="text-gray-300 leading-relaxed text-center">
-              We bring structural engineering oversight to every roof, ensuring your home is protected from the ground up. Our dual licensing means comprehensive expertise beyond what standard roofers can provide.
+              We look at the structure under every roof, not just the covering, so your home is protected from the ground up. Our dual licensing means comprehensive expertise beyond what standard roofers can provide.
             </p>
           </div>
 

@@ -859,7 +859,7 @@ export default function PompanoBeachRoofRepairPage() {
                 <CheckCircle2 className="w-6 h-6 text-red-600 flex-shrink-0 mt-1" />
                 <div>
                   <h4 className="font-semibold text-white text-lg mb-2">Comprehensive Warranties</h4>
-                  <p className="text-zinc-300">We provide both manufacturer warranties on materials and workmanship warranties on installation. Our workmanship warranty typically covers 1 to 10 years, while manufacturer warranties usually last 25–50 years covering defects in materials.</p>
+                  <p className="text-zinc-300">We provide both manufacturer warranties on materials and workmanship warranties on installation. Our lifetime workmanship warranty means the work was done to the manufacturer's instructions and to code; if we did something wrong, we fix it. It doesn't cover normal wear and tear or storm damage. Manufacturer warranties usually last 25–50 years and cover defects in materials.</p>
                 </div>
               </div>
 

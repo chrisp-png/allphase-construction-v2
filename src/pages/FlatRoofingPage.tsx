@@ -76,7 +76,7 @@ export default function FlatRoofingPage() {
     },
     {
       q: "How do you prevent ponding water on flat roofs?",
-      a: "We design drainage into every system — tapered insulation to create slope toward drains, properly sized primary drains, and secondary overflow scuppers as code requires. Florida Building Code defines positive drainage as water clearing within 48 hours. We engineer for complete drainage, not \"good enough.\""
+      a: "We design drainage into every system — tapered insulation to create slope toward drains, properly sized primary drains, and secondary overflow scuppers as code requires. Florida Building Code defines positive drainage as water clearing within 48 hours. We design for complete drainage, not \"good enough.\""
     },
     {
       q: "What is the High Velocity Hurricane Zone (HVHZ)?",
@@ -262,7 +262,7 @@ export default function FlatRoofingPage() {
           </h2>
 
           <p className="text-xl text-zinc-300 mb-12 max-w-4xl">
-            Whether you're a homeowner with a flat garage roof or an HOA board managing 200 units, we engineer flat roofing systems for South Florida's unique challenges.
+            Whether you're a homeowner with a flat garage roof or an HOA board managing 200 units, we design and install flat roofing systems for South Florida's unique challenges, with uplift calculations from a third-party engineer on every flat roof.
           </p>
 
           <div className="grid md:grid-cols-2 gap-8">
