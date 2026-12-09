@@ -1,5 +1,4 @@
 import { useEffect, useState } from 'react';
-import { CityCoreLinks } from '../components/CoreTopicLinks';
 import { Link } from 'react-router-dom';
 import { CheckCircle2, AlertTriangle, ChevronRight, Plus, Minus, Phone, MapPin, Clock, Award, Wrench, Home } from 'lucide-react';
 import Header from '../components/Header';
@@ -481,7 +480,6 @@ export default function DeerfieldBeachRoofRepairPage() {
           />
         )}
       </div>
-      <CityCoreLinks /> {/* PR-291: links up to the core pages */}
     </>
   );
 }

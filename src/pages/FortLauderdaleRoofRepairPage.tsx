@@ -1,5 +1,4 @@
 import { useEffect, useState } from 'react';
-import { CityCoreLinks } from '../components/CoreTopicLinks';
 import { Link } from 'react-router-dom';
 import { CheckCircle2, ChevronRight, Plus, Minus, Phone, Droplets, Wind, Home, Building2 } from 'lucide-react';
 import Header from '../components/Header';
@@ -280,7 +279,6 @@ export default function FortLauderdaleRoofRepairPage() {
           />
         )}
       </div>
-      <CityCoreLinks /> {/* PR-291: links up to the core pages */}
     </>
   );
 }
