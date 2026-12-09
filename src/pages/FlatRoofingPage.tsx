@@ -88,7 +88,7 @@ export default function FlatRoofingPage() {
     },
     {
       q: "How much does a commercial flat roof cost?",
-      a: "Commercial flat roofing typically ranges from $5-15 per square foot depending on system type, roof condition, accessibility, and project complexity. A 10,000 SF roof might range from $50,000-$150,000. Schedule a free assessment for an accurate quote based on your specific property."
+      a: "Commercial flat roofing typically ranges from about $6 per square foot for a single-ply overlay with no insulation to around $19 per square foot for a three-ply modified bitumen system, depending on system type, insulation, roof condition and access. Residential flat roofs (PVC first, then TPO) typically run $9-$16 per square foot with tear-off. Schedule a free assessment for an accurate quote based on your specific property."
     },
     {
       q: "Can you help with insurance claims for flat roof damage?",

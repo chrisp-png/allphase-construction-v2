@@ -89,7 +89,7 @@ export default function MetalRoofingPage() {
             {' '}for South Florida Hurricanes
           </h1>
           {/* PR-288: 40–60 word answer block (AI Overviews / ChatGPT lift target) */}
-          <AtomicAnswer>A metal roof in South Florida is usually standing-seam or 5V-crimp panels, attached to meet Florida Building Code wind requirements. For a 2,000 sq ft home in Broward or Palm Beach, standing-seam metal typically runs $20,000–$38,000 installed and lasts 40–70 years. All Phase Construction USA (CCC-1331464 / CGC-1526236) installs metal roofs across both counties. Start with a free inspection.</AtomicAnswer>
+          <AtomicAnswer>A metal roof in South Florida is usually standing-seam or 5V-crimp panels, attached to meet Florida Building Code wind requirements. In Broward and Palm Beach, standing-seam metal typically runs $11–$21 per sq ft installed with tear-off and lasts 40–70 years. All Phase Construction USA (CCC-1331464 / CGC-1526236) installs metal roofs across both counties. Start with a free inspection.</AtomicAnswer>
 
           {/* Subhead */}
           <p className="text-xl md:text-2xl text-zinc-300 mb-8 max-w-4xl leading-relaxed">

@@ -201,14 +201,14 @@ export default function LpRoofReplacementPage() {
         <section className="py-14 px-4 bg-[#09090b]">
           <div className="max-w-4xl mx-auto">
             <h2 className="text-3xl font-bold mb-4 text-center">Straight Numbers, Before You Call</h2>
-            <p className="text-zinc-300 text-lg text-center mb-8">Typical installed ranges for a South Florida single-family home, full HVHZ-spec:</p>
+            <p className="text-zinc-300 text-lg text-center mb-8">Typical installed ranges for a 2,000 sq ft roof in South Florida, tear-off included, built to HVHZ-level standards:</p>
             <div className="grid sm:grid-cols-2 gap-4 text-lg">
-              <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-5 flex justify-between items-center"><span className="font-semibold">Asphalt shingle</span><span className="text-zinc-300">$14,000 – $22,000</span></div>
-              <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-5 flex justify-between items-center"><span className="font-semibold">Concrete tile</span><span className="text-zinc-300">$28,000 – $45,000</span></div>
-              <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-5 flex justify-between items-center"><span className="font-semibold">Metal</span><span className="text-zinc-300">$16,000 – $50,000</span></div>
-              <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-5 flex justify-between items-center"><span className="font-semibold">Flat / low-slope</span><span className="text-zinc-300">$9 – $14 / sq ft</span></div>
+              <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-5 flex justify-between items-center"><span className="font-semibold">Asphalt shingle</span><span className="text-zinc-300">$13,000 – $22,000</span></div>
+              <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-5 flex justify-between items-center"><span className="font-semibold">Concrete tile</span><span className="text-zinc-300">$24,000 – $38,000</span></div>
+              <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-5 flex justify-between items-center"><span className="font-semibold">Standing-seam metal</span><span className="text-zinc-300">$22,000 – $42,000</span></div>
+              <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-5 flex justify-between items-center"><span className="font-semibold">Flat / low-slope</span><span className="text-zinc-300">$18,000 – $32,000</span></div>
             </div>
-            <p className="text-zinc-500 text-sm text-center mt-4">Ranges for a typical 2,000 sq ft home; your written estimate reflects your actual roof, pitch, and deck condition.</p>
+            <p className="text-zinc-500 text-sm text-center mt-4">Per square foot: shingle $6.50–$11, concrete tile $12–$19, clay tile $16–$26, standing-seam metal $11–$21, flat $9–$16. Rotted decking is extra ($3.50–$6.00 per sq ft). Your written estimate reflects your actual roof, pitch and deck condition.</p>
           </div>
         </section>
 

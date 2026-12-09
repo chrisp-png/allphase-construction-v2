@@ -192,76 +192,62 @@
     ]
   },
   "/roof-replacement-cost-florida": {
-    "intro": "In Broward and Palm Beach County, a full roof replacement on a 2,000 sq ft home typically costs $9,500–$16,000 for architectural shingle, $16,000–$30,000 for concrete tile, $22,000–$38,000 for clay tile and $20,000–$38,000 for standing-seam metal in 2026. Here is what goes into those numbers and what moves your price up or down.",
+    "intro": "In Broward and Palm Beach County, a full re-roof with tear-off costs roughly $6.50–$11 per square foot for architectural shingle, $12–$19 for concrete tile, $16–$26 for clay tile, $11–$21 for standing-seam metal and $9–$16 for flat roofs in 2026. On a 2,000 sq ft roof that's about $13,000–$22,000 for shingle and $22,000–$42,000 for standing-seam metal. Here is what goes into those numbers.",
     "sections": [
       {
         "id": "cost-by-material",
-        "h2": "Average roof replacement cost by material (2026)",
+        "h2": "Roof replacement cost by material (2026)",
         "paras": [
-          "Prices are for a complete replacement on a typical 2,000 sq ft single-family home, including materials, labor, tear-off, permits and inspections. Broward County is in the High-Velocity Hurricane Zone (HVHZ). Palm Beach County is not, but its wind code is very similar and we build to HVHZ-level standards in both, so both counties share one range."
+          "Installed prices per square foot of roof in Broward and Palm Beach County, including tear-off, disposal, permits and inspections. Totals are for a 2,000 sq ft roof. Broward County is in the High-Velocity Hurricane Zone (HVHZ); Palm Beach County is not, but its wind requirements are very similar and we build to HVHZ-level standards in both, so both counties share one range."
         ],
         "table": {
           "head": [
-            "Material",
-            "Other Florida markets",
-            "Broward & Palm Beach",
+            "Roof type",
+            "Installed per sq ft",
+            "2,000 sq ft roof",
             "Lifespan",
-            "Wind rating"
+            "What sets the price"
           ],
           "rows": [
             [
-              "3-tab shingles",
-              "$6,500 – $10,000",
-              "$8,000 – $12,000",
-              "10–18 years",
-              "Up to 60 mph"
-            ],
-            [
-              "Architectural shingles",
-              "$8,000 – $14,000",
-              "$9,500 – $16,000",
+              "Architectural shingle",
+              "$6.50 – $11",
+              "$13,000 – $22,000",
               "20–30 years",
-              "Up to 130 mph"
+              "Wind rating; how many layers come off"
             ],
             [
               "Concrete tile",
-              "$12,000 – $24,000",
-              "$16,000 – $30,000",
+              "$12 – $19",
+              "$24,000 – $38,000",
               "30–50 years",
-              "Up to 150 mph"
+              "The lower-cost end of tile"
             ],
             [
               "Clay tile",
-              "$16,000 – $30,000",
-              "$22,000 – $38,000",
+              "$16 – $26 (barrel/Spanish $18 – $30)",
+              "$32,000 – $52,000",
               "50–75 years",
-              "Up to 150 mph"
+              "Profile; barrel and Spanish profiles cost more"
             ],
             [
               "Standing-seam metal",
-              "$15,000 – $30,000",
-              "$20,000 – $38,000",
+              "$11 – $21",
+              "$22,000 – $42,000",
               "40–70 years",
-              "Up to 180 mph"
+              "Steel vs aluminum; panel gauge"
             ],
             [
-              "5V-crimp metal",
-              "$10,000 – $20,000",
-              "$13,000 – $25,000",
-              "25–40 years",
-              "Up to 140 mph"
-            ],
-            [
-              "Flat roof (PVC or TPO)",
-              "$8,000 – $18,000",
-              "$10,000 – $24,000",
+              "Flat / low-slope (PVC first, then TPO)",
+              "$9 – $16",
+              "$18,000 – $32,000",
               "15–25 years",
-              "Up to 120 mph"
+              "Membrane type; number of plies; insulation"
             ]
           ]
         },
         "after": [
-          "For flat roofs we install PVC first and TPO second. **Why Broward and Palm Beach cost more:** HVHZ-approved products (such as products with a Miami-Dade NOA), enhanced underlayment, engineered attachment and extra inspections add $2,000–$5,000+ compared with the same roof outside the HVHZ."
+          "**Not included:** rotted or soft decking found at tear-off is replaced at $3.50–$6.00 per square foot of deck replaced. Your written estimate lists that price up front so there are no surprises. **Coastal homes** choosing aluminum metal tend to land toward the top of the metal range."
         ]
       },
       {
@@ -320,7 +306,7 @@
           },
           {
             "h3": "Deck condition",
-            "p": "Damaged or rotted decking must be replaced before the new roof goes on. Plywood decking replacement runs $75–$150 per 4x8 sheet, and a typical home may need 5–20 sheets, adding $375–$3,000."
+            "p": "Damaged or rotted decking must be replaced before the new roof goes on. You can't see it until tear-off, so estimates price it separately: $3.50–$6.00 per square foot of deck replaced."
           },
           {
             "h3": "County code",
@@ -328,11 +314,11 @@
           },
           {
             "h3": "Permits and engineering",
-            "p": "Permit costs vary by city, typically $250–$800. Engineering for tile and metal roofs in the HVHZ adds $500–$1,500."
+            "p": "Permit and inspection fees vary by city and are included in our installed prices. Tile and metal roofs also need engineering (uplift calculations), which is included too."
           },
           {
             "h3": "Tear-off layers",
-            "p": "Older homes sometimes have two or three layers of old roofing. More layers mean more tear-off and disposal."
+            "p": "Tear-off and disposal are included in the ranges. Tile is the heaviest to remove, and homes with more than one old layer sit toward the top of the range."
           },
           {
             "h3": "HOA requirements",
@@ -342,41 +328,12 @@
       },
       {
         "id": "cost-by-county",
-        "h2": "Cost by county: Broward vs Palm Beach",
-        "table": {
-          "head": [
-            "County / area",
-            "Shingle",
-            "Tile",
-            "Metal",
-            "HVHZ?"
-          ],
-          "rows": [
-            [
-              "Broward County",
-              "$9,000 – $16,000",
-              "$16,000 – $30,000",
-              "$20,000 – $38,000",
-              "Yes (all)"
-            ],
-            [
-              "Palm Beach County (south)",
-              "$9,000 – $15,000",
-              "$15,000 – $28,000",
-              "$18,000 – $35,000",
-              "No"
-            ],
-            [
-              "Palm Beach County (north)",
-              "$8,000 – $14,000",
-              "$14,000 – $26,000",
-              "$17,000 – $32,000",
-              "No"
-            ]
-          ]
-        },
+        "h2": "Broward vs Palm Beach: does the county change the price?",
         "after": [
           "Homes near the coast also see faster wear on metal flashing and sealant from salt air, so material and fastener choices matter more within a few miles of the ocean."
+        ],
+        "paras": [
+          "Not much, in how we price. Broward County is in the HVHZ, with stricter product approval, attachment and inspection rules. Palm Beach County isn't, but its wind requirements are very similar and we build to HVHZ-level standards in both counties, so we use one set of ranges. What moves your price more is the roof itself: size, pitch, material, deck condition and HOA requirements."
         ]
       },
       {
@@ -403,7 +360,7 @@
         "items": [
           {
             "h3": "Choose the right material for how long you'll stay",
-            "p": "If you plan to stay 10+ years, tile or metal can pay off through longevity. If budget comes first, architectural shingles give good wind resistance at the lowest upfront cost. Per year, a $12,000 shingle roof lasting 20 years costs $600/year, while a $28,000 tile roof lasting 50 years costs $560/year."
+            "p": "If you plan to stay 10+ years, tile or metal can pay off through longevity. If budget comes first, architectural shingles give good wind resistance at the lowest up-front cost. On a 2,000 sq ft roof, shingle runs about $13,000–$22,000 for a 20–30 year roof, while standing-seam metal runs about $22,000–$42,000 for a 40–70 year roof."
           },
           {
             "h3": "Compare quotes line by line",
@@ -423,11 +380,11 @@
     "faqs": [
       {
         "question": "How much does a roof replacement cost in Florida in 2026?",
-        "answer": "For a 2,000 sq ft home in Broward or Palm Beach County, a full replacement typically costs $9,500–$16,000 for architectural shingle, $16,000–$30,000 for concrete tile, $22,000–$38,000 for clay tile, $20,000–$38,000 for standing-seam metal and $10,000–$24,000 for a flat roof (PVC or TPO). Your written estimate depends on size, pitch, deck condition and code."
+        "answer": "Installed, with tear-off: about $6.50–$11 per sq ft for architectural shingle, $12–$19 for concrete tile, $16–$26 for clay tile, $11–$21 for standing-seam metal and $9–$16 for flat roofs (PVC or TPO). On a 2,000 sq ft roof that's roughly $13,000–$22,000 shingle, $24,000–$38,000 concrete tile, $32,000–$52,000 clay tile, $22,000–$42,000 metal and $18,000–$32,000 flat. Rotted decking found at tear-off is extra at $3.50–$6.00 per sq ft."
       },
       {
         "question": "Why are roofing costs higher in Broward and Palm Beach?",
-        "answer": "Broward County is in the HVHZ, which requires HVHZ-approved products (such as those with a Miami-Dade NOA), engineered attachment, enhanced underlayment and additional inspections. Palm Beach County isn't in the HVHZ, but its wind code is very similar and we build to HVHZ-level standards there too. These requirements add $2,000–$5,000 or more compared with the same roof outside the HVHZ."
+        "answer": "Broward County is in the HVHZ, which requires HVHZ-approved products (such as those with a Miami-Dade NOA), engineered attachment, enhanced underlayment and additional inspections. Palm Beach County isn't in the HVHZ, but its wind requirements are very similar and we build to HVHZ-level standards there too, so both counties share one price range."
       },
       {
         "question": "What factors affect the cost of a roof replacement?",
@@ -439,11 +396,11 @@
       },
       {
         "question": "Is it cheaper to repair or replace a Florida roof?",
-        "answer": "Minor repairs on a younger roof are usually the better value ($300–$1,500 for typical repairs). If the roof is older, has several problems, or the repair would cover more than 25% of a roof section, replacement is often the better long-term decision. Florida's 25% rule doesn't force a full replacement on roofs built to the 2007 Florida Building Code or later."
+        "answer": "Repairs on a younger roof are usually the better value. If the roof is older, has several problems, or the repair would cover more than 25% of a roof section, replacement is often the better long-term decision. Florida's 25% rule doesn't force a full replacement on roofs built to the 2007 Florida Building Code or later."
       },
       {
         "question": "What is the cheapest roofing material in South Florida?",
-        "answer": "Architectural asphalt shingles, at $9,500–$16,000 for a typical 2,000 sq ft home in Broward or Palm Beach. They have the shortest lifespan (20–30 years) but good wind resistance when installed to code."
+        "answer": "Architectural asphalt shingles, at about $6.50–$11 per sq ft installed, or roughly $13,000–$22,000 for a 2,000 sq ft roof. They have the shortest lifespan (20–30 years) but good wind resistance when installed to code."
       },
       {
         "question": "How long does a new roof last in Florida?",
@@ -459,7 +416,7 @@
     "faqs": [
       {
         "question": "How much does roof replacement cost in Broward and Palm Beach?",
-        "answer": "For a 2,000 sq ft home, a full replacement typically costs $9,500–$16,000 for architectural shingle, $16,000–$30,000 for concrete tile, $22,000–$38,000 for clay tile, $20,000–$38,000 for standing-seam metal and $10,000–$24,000 for a flat roof (PVC or TPO). Size, pitch, deck condition and code set your price; see our roof replacement cost guide for the details."
+        "answer": "Installed, with tear-off, roughly $6.50–$11 per sq ft for architectural shingle, $12–$19 for concrete tile, $16–$26 for clay tile, $11–$21 for standing-seam metal and $9–$16 for flat roofs (PVC or TPO). On a 2,000 sq ft roof that's about $13,000–$22,000 shingle, $24,000–$38,000 concrete tile, $32,000–$52,000 clay tile, $22,000–$42,000 metal and $18,000–$32,000 flat. Rotted decking found at tear-off is extra; see our roof replacement cost guide for the details."
       },
       {
         "question": "How long does roof replacement take in South Florida?",
@@ -543,7 +500,7 @@
       },
       {
         "question": "How much does a tile roof cost in South Florida?",
-        "answer": "For a 2,000 sq ft home in Broward or Palm Beach County, concrete tile typically runs $16,000–$30,000 and clay tile $22,000–$38,000 installed. Size, tile profile, complexity and flashing detail work move the price. [See your price range in 60 seconds](/roof-cost-calculator), or schedule a free inspection for a written estimate."
+        "answer": "Installed with tear-off, concrete tile runs about $12–$19 per sq ft and clay tile $16–$26 (barrel and Spanish profiles $18–$30). On a 2,000 sq ft roof that's roughly $24,000–$38,000 for concrete and $32,000–$52,000 for clay. [See your price range in 60 seconds](/roof-cost-calculator), or schedule a free inspection for a written estimate."
       }
     ]
   },
@@ -595,7 +552,7 @@
       },
       {
         "question": "How much does a metal roof cost in South Florida?",
-        "answer": "For a 2,000 sq ft home in Broward or Palm Beach County, standing-seam metal typically runs $20,000–$38,000 installed and 5V-crimp metal $13,000–$25,000, depending on gauge, profile and complexity. We provide detailed written estimates so you understand exactly what you're getting. [See your price range in 60 seconds](/roof-cost-calculator)."
+        "answer": "Standing-seam metal runs about $11–$21 per sq ft installed with tear-off, or roughly $22,000–$42,000 for a 2,000 sq ft roof. Steel vs aluminum and the panel gauge set where you land; coastal homes choosing aluminum tend to land toward the top. [See your price range in 60 seconds](/roof-cost-calculator)."
       }
     ]
   },

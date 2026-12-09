@@ -32,7 +32,7 @@ export default function RoofReplacementPage() {
                 Roof Replacement Contractor in South Florida | All Phase Construction USA
               </h1>
               {/* PR-288: 40–60 word answer block (AI Overviews / ChatGPT lift target) */}
-              <AtomicAnswer>A roof replacement removes the old roof down to the deck, replaces damaged decking and installs a new code-approved roof with permits and inspections. For a 2,000 sq ft home in Broward or Palm Beach it typically costs $9,500–$16,000 for shingle and $16,000–$38,000 for tile or standing-seam metal. All Phase Construction USA (CCC-1331464 / CGC-1526236) starts with a free inspection.</AtomicAnswer>
+              <AtomicAnswer>A roof replacement removes the old roof down to the deck, replaces damaged decking and installs a new code-approved roof with permits and inspections. In Broward and Palm Beach it typically costs $6.50–$11 per sq ft installed for shingle and $11–$26 for metal or tile, tear-off included. All Phase Construction USA (CCC-1331464 / CGC-1526236) starts with a free inspection.</AtomicAnswer>
               <p className="text-xl text-gray-300 mb-8 leading-relaxed">
                 Expert roof replacement services for Broward and Palm Beach County. Dual-licensed CCC-1331464 &
                 CGC-1526236. Founded 2005.
@@ -103,13 +103,13 @@ export default function RoofReplacementPage() {
                   <p className="text-gray-700 mb-6 leading-relaxed">
                     Roof replacement costs in Broward and Palm Beach Counties vary significantly based on roof size,
                     material selection, structural complexity, and HVHZ compliance requirements. Here are realistic
-                    2026 price ranges for complete tear-off and replacement projects:
+                    2026 installed prices per square foot of roof, tear-off and disposal included (clay tile runs $16–$26; barrel and Spanish profiles $18–$30):
                   </p>
 
                   <div className="grid md:grid-cols-2 gap-6 mb-8">
                     <div className="bg-gray-50 border border-gray-200 rounded-lg p-6">
                       <h3 className="text-xl font-bold text-gray-900 mb-3">Asphalt Shingle Roofing</h3>
-                      <div className="text-3xl font-bold text-red-600 mb-2">$5-$8<span className="text-lg text-gray-600">/sq ft</span></div>
+                      <div className="text-3xl font-bold text-red-600 mb-2">$6.50-$11<span className="text-lg text-gray-600">/sq ft</span></div>
                       <p className="text-gray-600 text-sm mb-4">Installed with HVHZ fastening</p>
                       <ul className="space-y-2 text-sm text-gray-700">
                         <li className="flex items-start gap-2">
@@ -133,7 +133,7 @@ export default function RoofReplacementPage() {
 
                     <div className="bg-gray-50 border border-gray-200 rounded-lg p-6">
                       <h3 className="text-xl font-bold text-gray-900 mb-3">Concrete Tile Roofing</h3>
-                      <div className="text-3xl font-bold text-red-600 mb-2">$10-$18<span className="text-lg text-gray-600">/sq ft</span></div>
+                      <div className="text-3xl font-bold text-red-600 mb-2">$12-$19<span className="text-lg text-gray-600">/sq ft</span></div>
                       <p className="text-gray-600 text-sm mb-4">Foam-set HVHZ installation</p>
                       <ul className="space-y-2 text-sm text-gray-700">
                         <li className="flex items-start gap-2">
@@ -157,7 +157,7 @@ export default function RoofReplacementPage() {
 
                     <div className="bg-gray-50 border border-gray-200 rounded-lg p-6">
                       <h3 className="text-xl font-bold text-gray-900 mb-3">Metal Roofing Systems</h3>
-                      <div className="text-3xl font-bold text-red-600 mb-2">$12-$20<span className="text-lg text-gray-600">/sq ft</span></div>
+                      <div className="text-3xl font-bold text-red-600 mb-2">$11-$21<span className="text-lg text-gray-600">/sq ft</span></div>
                       <p className="text-gray-600 text-sm mb-4">Standing seam or R-panel</p>
                       <ul className="space-y-2 text-sm text-gray-700">
                         <li className="flex items-start gap-2">
@@ -181,7 +181,7 @@ export default function RoofReplacementPage() {
 
                     <div className="bg-gray-50 border border-gray-200 rounded-lg p-6">
                       <h3 className="text-xl font-bold text-gray-900 mb-3">Flat Roof Systems</h3>
-                      <div className="text-3xl font-bold text-red-600 mb-2">$8-$15<span className="text-lg text-gray-600">/sq ft</span></div>
+                      <div className="text-3xl font-bold text-red-600 mb-2">$9-$16<span className="text-lg text-gray-600">/sq ft</span></div>
                       <p className="text-gray-600 text-sm mb-4">PVC, TPO, or modified bitumen</p>
                       <ul className="space-y-2 text-sm text-gray-700">
                         <li className="flex items-start gap-2">
@@ -210,9 +210,9 @@ export default function RoofReplacementPage() {
                       Your final roof replacement investment includes more than material costs:
                     </p>
                     <ul className="space-y-1 text-sm text-gray-700">
-                      <li><strong>Tear-off and disposal:</strong> $1-$2 per square foot for complete removal of existing roofing</li>
-                      <li><strong>Decking repairs:</strong> $3-$6 per square foot for damaged plywood or OSB replacement</li>
-                      <li><strong>Permits and engineering:</strong> $500-$2,000 depending on jurisdiction and project complexity</li>
+                      <li><strong>Tear-off and disposal:</strong> included in the per-square-foot prices above</li>
+                      <li><strong>Decking repairs:</strong> $3.50-$6.00 per square foot for rotted plywood found at tear-off (extra, priced up front)</li>
+                      <li><strong>Permits and engineering:</strong> included in our installed prices</li>
                       <li><strong>HVHZ compliance:</strong> Enhanced fastening, secondary water barriers, and approved underlayment</li>
                       <li><strong>Flashing and penetrations:</strong> Proper detailing around chimneys, vents, skylights, and valleys</li>
                       <li><strong>Warranty registration:</strong> Manufacturer and workmanship warranty documentation</li>
