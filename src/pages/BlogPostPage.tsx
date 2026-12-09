@@ -1,6 +1,14 @@
 import { pvcFirst, HIDDEN_BLOG_SLUGS } from '../utils/blogDisplayFixes';
 import GetYourNumberCta, { COST_PAGE_BLOG_SLUGS } from '../components/GetYourNumberCta';
 import { BlogCoreLinks } from '../components/CoreTopicLinks';
+import blogOverrides from '../data/blogOverrides.json';
+
+// PR-295: a refreshed copy in src/data/blogOverrides.json wins over the database row.
+const BLOG_OVERRIDES = blogOverrides as unknown as Record<string, Partial<BlogPost>>;
+function withOverride<T extends BlogPost>(p: T): T {
+  const o = BLOG_OVERRIDES[p.slug];
+  return o ? { ...p, ...o } : p;
+}
 import { useEffect, useState } from 'react';
 import AISearchRail from '../components/AISearchRail';
 import { useParams, Link } from 'react-router-dom';
@@ -498,7 +506,7 @@ export default function BlogPostPage() {
         }
       }
 
-      setPost({ ...supabaseData, title: pvcFirst(supabaseData.title), content: pvcFirst(supabaseData.content), excerpt: pvcFirst(supabaseData.excerpt), meta_title: supabaseData.meta_title ? pvcFirst(supabaseData.meta_title) : supabaseData.meta_title, meta_description: supabaseData.meta_description ? pvcFirst(supabaseData.meta_description) : supabaseData.meta_description });
+      { const o = withOverride(supabaseData); setPost({ ...o, title: pvcFirst(o.title), content: pvcFirst(o.content), excerpt: pvcFirst(o.excerpt), meta_title: o.meta_title ? pvcFirst(o.meta_title) : o.meta_title, meta_description: o.meta_description ? pvcFirst(o.meta_description) : o.meta_description }); }
       if (supabaseData.related_post_ids && supabaseData.related_post_ids.length > 0) {
         fetchRelatedPosts(supabaseData.related_post_ids);
       } else {
@@ -515,7 +523,7 @@ export default function BlogPostPage() {
     // entries survive a Supabase outage with full content + FAQs + images.
     const cached = await tryLoadFromBuildCache(slug);
     if (cached) {
-      setPost({ ...cached, title: pvcFirst(cached.title), content: pvcFirst(cached.content), excerpt: pvcFirst(cached.excerpt), meta_title: cached.meta_title ? pvcFirst(cached.meta_title) : cached.meta_title, meta_description: cached.meta_description ? pvcFirst(cached.meta_description) : cached.meta_description });
+      { const o = withOverride(cached); setPost({ ...o, title: pvcFirst(o.title), content: pvcFirst(o.content), excerpt: pvcFirst(o.excerpt), meta_title: o.meta_title ? pvcFirst(o.meta_title) : o.meta_title, meta_description: o.meta_description ? pvcFirst(o.meta_description) : o.meta_description }); }
       if (cached.related_post_ids && cached.related_post_ids.length > 0) {
         fetchRelatedPosts(cached.related_post_ids);
       } else {
@@ -530,7 +538,7 @@ export default function BlogPostPage() {
     // Supabase and thus aren't in the build cache above).
     const synthesized = await trySynthesizeFromStaticContent(slug);
     if (synthesized) {
-      setPost({ ...synthesized, title: pvcFirst(synthesized.title), content: pvcFirst(synthesized.content), excerpt: pvcFirst(synthesized.excerpt), meta_title: synthesized.meta_title ? pvcFirst(synthesized.meta_title) : synthesized.meta_title, meta_description: synthesized.meta_description ? pvcFirst(synthesized.meta_description) : synthesized.meta_description });
+      { const o = withOverride(synthesized); setPost({ ...o, title: pvcFirst(o.title), content: pvcFirst(o.content), excerpt: pvcFirst(o.excerpt), meta_title: o.meta_title ? pvcFirst(o.meta_title) : o.meta_title, meta_description: o.meta_description ? pvcFirst(o.meta_description) : o.meta_description }); }
       fetchRelatedPostsByCategory(synthesized.categories);
       console.log(`Loaded static-only blog post: ${slug}`);
       setLoading(false);
