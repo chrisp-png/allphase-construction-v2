@@ -25,6 +25,20 @@ const CTA_FALLBACK_PATHS = new Set<string>([
   '/metal-roofing', '/shingle-roofing', '/easy-payments', '/projects',
   '/reviews', '/licensed-roofing-contractor', '/flat-roofing',
   '/roof-replacement-cost-florida', '/free-roof-estimate', '/roof-replacement',
+  // PR-296: the 11 paid Leak & Repair city pages (same list as AD_TARGET_REPAIR_SLUGS
+  // in scripts/prerender-static.mjs). Google Ads tracks calls on these through the
+  // (754) 258-6135 swap target, so header/footer/sticky buttons use it too.
+  '/roof-repair/deerfield-beach',
+  '/roof-repair/boca-raton',
+  '/roof-repair/pompano-beach',
+  '/roof-repair/fort-lauderdale',
+  '/roof-repair/boynton-beach',
+  '/roof-repair/wellington',
+  '/roof-repair/parkland',
+  '/roof-repair/coral-springs',
+  '/roof-repair/coconut-creek',
+  '/roof-repair/west-palm-beach',
+  '/roof-repair/delray-beach',
 ]);
 
 export interface CtaPhone {
