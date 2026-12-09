@@ -105,7 +105,7 @@ export default function BoyntonBeachMoneyPage() {
 
               <div className="flex flex-col sm:flex-row gap-4 mb-8">
                 <Link
-                  to="/roof-inspection/boynton-beach"
+                  to="/locations/boynton-beach"
                   className="inline-flex items-center justify-center gap-2 bg-red-600 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-red-700 transition-all"
                 >
                   <FileCheck className="w-6 h-6" />
@@ -307,7 +307,7 @@ export default function BoyntonBeachMoneyPage() {
                   <h3 className="text-2xl font-bold">Professional Inspections</h3>
                 </div>
                 <p className="text-zinc-300 leading-relaxed mb-4">
-                  Comprehensive 21-point roof inspections for {cityName} properties help maintain your roof's condition and prevent damage by identifying issues early. Regular roof inspections are critical to assess and address problems before they escalate, saving you money by extending your roof's lifespan and preventing costly repairs. Insurance documentation, pre-purchase evaluations, and maintenance assessments are included. Schedule your <Link to="/roof-inspection/boynton-beach" className="text-red-500 hover:text-red-400 underline">free inspection</Link> today.
+                  Comprehensive 21-point roof inspections for {cityName} properties help maintain your roof's condition and prevent damage by identifying issues early. Regular roof inspections are critical to assess and address problems before they escalate, saving you money by extending your roof's lifespan and preventing costly repairs. Insurance documentation, pre-purchase evaluations, and maintenance assessments are included. Schedule your <Link to="/locations/boynton-beach" className="text-red-500 hover:text-red-400 underline">free inspection</Link> today.
                 </p>
               </div>
 
@@ -348,7 +348,7 @@ export default function BoyntonBeachMoneyPage() {
               </p>
 
               <p>
-                When it's time for a roof replacement or repair, our team conducts a thorough <Link to="/roof-inspection/boynton-beach" className="text-red-500 hover:text-red-400 underline">roof inspection</Link> to assess the condition of your existing roof. We provide a detailed estimate outlining the scope, cost, and timeline of your project. We use only premium roofing materials and proven installation techniques, ensuring your new roof delivers superior performance and longevity.
+                When it's time for a roof replacement or repair, our team conducts a thorough <Link to="/locations/boynton-beach" className="text-red-500 hover:text-red-400 underline">roof inspection</Link> to assess the condition of your existing roof. We provide a detailed estimate outlining the scope, cost, and timeline of your project. We use only premium roofing materials and proven installation techniques, ensuring your new roof delivers superior performance and longevity.
               </p>
 
               <p>
@@ -516,7 +516,7 @@ export default function BoyntonBeachMoneyPage() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link
-                  to="/roof-inspection/boynton-beach"
+                  to="/locations/boynton-beach"
                   className="inline-flex items-center justify-center gap-2 bg-white text-red-600 px-8 py-4 rounded-lg text-lg font-bold hover:bg-zinc-100 transition-all"
                 >
                   <FileCheck className="w-6 h-6" />

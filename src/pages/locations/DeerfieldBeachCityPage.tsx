@@ -506,7 +506,7 @@ export default function DeerfieldBeachCityPage() {
                 Based at our Deerfield Beach headquarters, our roofing team serves residential and commercial properties throughout Broward and Palm Beach Counties with code-compliant systems built for long-term performance.
               </p>
               <p className="text-gray-400 text-lg leading-relaxed">
-                <Link to="/locations/deerfield-beach/best-roofers-deerfield-beach" className="text-red-500 hover:text-red-400 underline font-medium">
+                <Link to="/locations/deerfield-beach" className="text-red-500 hover:text-red-400 underline font-medium">
                   See our guide to the 5 best rated roofers in Deerfield Beach →
                 </Link>
               </p>
@@ -781,7 +781,7 @@ export default function DeerfieldBeachCityPage() {
                 Learn how to identify the most qualified roofing contractors in Deerfield Beach, what credentials matter, and what questions to ask before hiring.
               </p>
               <Link
-                to="/locations/deerfield-beach/best-roofers-deerfield-beach"
+                to="/locations/deerfield-beach"
                 className="inline-flex items-center gap-2 text-red-500 hover:text-red-400 font-semibold transition-colors"
               >
                 <span>Best Roofers in Deerfield Beach</span>

@@ -501,7 +501,7 @@ export const sheetSitemap: SitemapEntry[] = [
     {
     section: 'Roof Inspections',
     label: 'Roof Inspection in Hollywood',
-    path: '/roof-inspection/hollywood/',
+    path: '/roof-inspection',
     parent: '/roof-inspection/',
     indexable: true,
     priority: 0.8,
@@ -510,7 +510,7 @@ export const sheetSitemap: SitemapEntry[] = [
     {
       section: 'Roof Inspections',
       label: 'Roof Inspection in Davie',
-      path: '/roof-inspection/davie/',
+      path: '/locations/davie',
       parent: '/roof-inspection/',
       indexable: true,
       priority: 0.8,
@@ -519,7 +519,7 @@ export const sheetSitemap: SitemapEntry[] = [
     {
       section: 'Roof Inspections',
       label: 'Roof Inspection in Greenacres',
-      path: '/roof-inspection/greenacres/',
+      path: '/locations/greenacres',
       parent: '/roof-inspection/',
       indexable: true,
       priority: 0.8,
@@ -528,7 +528,7 @@ export const sheetSitemap: SitemapEntry[] = [
     {
       section: 'Roof Inspections',
       label: 'Roof Inspection in Miramar',
-      path: '/roof-inspection/miramar/',
+      path: '/roof-inspection',
       parent: '/roof-inspection/',
       indexable: true,
       priority: 0.8,
@@ -537,7 +537,7 @@ export const sheetSitemap: SitemapEntry[] = [
     {
       section: 'Roof Inspections',
       label: 'Roof Inspection in Pembroke Pines',
-      path: '/roof-inspection/pembroke-pines/',
+      path: '/roof-inspection',
       parent: '/roof-inspection/',
       indexable: true,
       priority: 0.8,
@@ -546,7 +546,7 @@ export const sheetSitemap: SitemapEntry[] = [
     {
       section: 'Roof Inspections',
       label: 'Roof Inspection in Plantation',
-      path: '/roof-inspection/plantation/',
+      path: '/roof-inspection',
       parent: '/roof-inspection/',
       indexable: true,
       priority: 0.8,
@@ -555,7 +555,7 @@ export const sheetSitemap: SitemapEntry[] = [
     {
       section: 'Roof Inspections',
       label: 'Roof Inspection in Sunrise',
-      path: '/roof-inspection/sunrise/',
+      path: '/roof-inspection',
       parent: '/roof-inspection/',
       indexable: true,
       priority: 0.8,
@@ -604,7 +604,7 @@ export const sheetSitemap: SitemapEntry[] = [
   {
     section: 'Best Roofers by City',
     label: 'Best Roofers in Deerfield Beach',
-    path: '/locations/deerfield-beach/best-roofers-deerfield-beach',
+    path: '/locations/deerfield-beach',
     parent: '/locations/deerfield-beach',
     indexable: true,
     priority: 0.8,
@@ -613,7 +613,7 @@ export const sheetSitemap: SitemapEntry[] = [
   {
     section: 'Best Roofers by City',
     label: 'Best Roofers in Fort Lauderdale',
-    path: '/locations/fort-lauderdale/best-roofers-fort-lauderdale',
+    path: '/locations/fort-lauderdale',
     parent: '/locations/fort-lauderdale',
     indexable: true,
     priority: 0.8,
@@ -622,7 +622,7 @@ export const sheetSitemap: SitemapEntry[] = [
   {
     section: 'Best Roofers by City',
     label: 'Best Roofers in Wellington',
-    path: '/locations/wellington/best-roofers-wellington',
+    path: '/locations/wellington',
     parent: '/locations/wellington',
     indexable: true,
     priority: 0.8,
@@ -631,7 +631,7 @@ export const sheetSitemap: SitemapEntry[] = [
   {
     section: 'Best Roofers by City',
     label: 'Best Roofers in West Palm Beach',
-    path: '/locations/west-palm-beach/best-roofers-west-palm-beach',
+    path: '/locations/west-palm-beach',
     parent: '/locations/west-palm-beach',
     indexable: true,
     priority: 0.8,
@@ -640,7 +640,7 @@ export const sheetSitemap: SitemapEntry[] = [
   {
     section: 'Best Roofers by City',
     label: 'Best Roofers in Boca Raton',
-    path: '/locations/boca-raton/best-roofers-boca-raton',
+    path: '/locations/boca-raton',
     parent: '/locations/boca-raton',
     indexable: true,
     priority: 0.8,
@@ -649,7 +649,7 @@ export const sheetSitemap: SitemapEntry[] = [
   {
     section: 'Best Roofers by City',
     label: 'Best Roofers in Coral Springs',
-    path: '/locations/coral-springs/best-roofers-coral-springs',
+    path: '/locations/coral-springs',
     parent: '/locations/coral-springs',
     indexable: true,
     priority: 0.8,
@@ -658,7 +658,7 @@ export const sheetSitemap: SitemapEntry[] = [
   {
     section: 'Best Roofers by City',
     label: 'Best Roofers in Pompano Beach',
-    path: '/locations/pompano-beach/best-roofers-pompano-beach',
+    path: '/locations/pompano-beach',
     parent: '/locations/pompano-beach',
     indexable: true,
     priority: 0.8,
@@ -667,7 +667,7 @@ export const sheetSitemap: SitemapEntry[] = [
   {
     section: 'Best Roofers by City',
     label: 'Best Roofers in Hollywood',
-    path: '/locations/hollywood/best-roofers-hollywood',
+    path: '/locations/hollywood',
     parent: '/locations/hollywood',
     indexable: true,
     priority: 0.8,
@@ -676,7 +676,7 @@ export const sheetSitemap: SitemapEntry[] = [
   {
     section: 'Best Roofers by City',
     label: 'Best Roofers in Sunrise',
-    path: '/locations/sunrise/best-roofers-sunrise',
+    path: '/locations/sunrise',
     parent: '/locations/sunrise',
     indexable: true,
     priority: 0.8,
@@ -685,7 +685,7 @@ export const sheetSitemap: SitemapEntry[] = [
   {
     section: 'Best Roofers by City',
     label: 'Best Roofers in Plantation',
-    path: '/locations/plantation/best-roofers-plantation',
+    path: '/locations/plantation',
     parent: '/locations/plantation',
     indexable: true,
     priority: 0.8,
@@ -694,7 +694,7 @@ export const sheetSitemap: SitemapEntry[] = [
   {
     section: 'Best Roofers by City',
     label: 'Best Roofers in Davie',
-    path: '/locations/davie/best-roofers-davie',
+    path: '/locations/davie',
     parent: '/locations/davie',
     indexable: true,
     priority: 0.8,
@@ -703,7 +703,7 @@ export const sheetSitemap: SitemapEntry[] = [
   {
     section: 'Best Roofers by City',
     label: 'Best Roofers in Miramar',
-    path: '/locations/miramar/best-roofers-miramar',
+    path: '/locations/miramar',
     parent: '/locations/miramar',
     indexable: true,
     priority: 0.8,
@@ -712,7 +712,7 @@ export const sheetSitemap: SitemapEntry[] = [
   {
     section: 'Best Roofers by City',
     label: 'Best Roofers in Pembroke Pines',
-    path: '/locations/pembroke-pines/best-roofers-pembroke-pines',
+    path: '/locations/pembroke-pines',
     parent: '/locations/pembroke-pines',
     indexable: true,
     priority: 0.8,
@@ -721,7 +721,7 @@ export const sheetSitemap: SitemapEntry[] = [
   {
     section: 'Best Roofers by City',
     label: 'Best Roofers in Delray Beach',
-    path: '/locations/delray-beach/best-roofers-delray-beach',
+    path: '/locations/delray-beach',
     parent: '/locations/delray-beach',
     indexable: true,
     priority: 0.8,
@@ -730,7 +730,7 @@ export const sheetSitemap: SitemapEntry[] = [
   {
     section: 'Best Roofers by City',
     label: 'Best Roofers in Boynton Beach',
-    path: '/locations/boynton-beach/best-roofers-boynton-beach',
+    path: '/locations/boynton-beach',
     parent: '/locations/boynton-beach',
     indexable: true,
     priority: 0.8,
@@ -739,7 +739,7 @@ export const sheetSitemap: SitemapEntry[] = [
   {
     section: 'Best Roofers by City',
     label: 'Best Roofers in Jupiter',
-    path: '/locations/jupiter/best-roofers-jupiter',
+    path: '/locations/jupiter',
     parent: '/locations/jupiter',
     indexable: true,
     priority: 0.8,
@@ -748,7 +748,7 @@ export const sheetSitemap: SitemapEntry[] = [
   {
     section: 'Best Roofers by City',
     label: 'Best Roofers in Palm Beach Gardens',
-    path: '/locations/palm-beach-gardens/best-roofers-palm-beach-gardens',
+    path: '/locations/palm-beach-gardens',
     parent: '/locations/palm-beach-gardens',
     indexable: true,
     priority: 0.8,
@@ -757,7 +757,7 @@ export const sheetSitemap: SitemapEntry[] = [
   {
     section: 'Best Roofers by City',
     label: 'Best Roofers in Royal Palm Beach',
-    path: '/locations/royal-palm-beach/best-roofers-royal-palm-beach',
+    path: '/locations/royal-palm-beach',
     parent: '/locations/royal-palm-beach',
     indexable: true,
     priority: 0.8,
@@ -766,7 +766,7 @@ export const sheetSitemap: SitemapEntry[] = [
   {
     section: 'Best Roofers by City',
     label: 'Best Roofers in Greenacres',
-    path: '/locations/greenacres/best-roofers-greenacres',
+    path: '/locations/greenacres',
     parent: '/locations/greenacres',
     indexable: true,
     priority: 0.8,
@@ -775,7 +775,7 @@ export const sheetSitemap: SitemapEntry[] = [
   {
     section: 'Best Roofers by City',
     label: 'Best Roofers in Lake Worth Beach',
-    path: '/locations/lake-worth-beach/best-roofers-lake-worth-beach',
+    path: '/locations/lake-worth-beach',
     parent: '/locations/lake-worth-beach',
     indexable: true,
     priority: 0.8,
@@ -784,7 +784,7 @@ export const sheetSitemap: SitemapEntry[] = [
   {
     section: 'Best Roofers by City',
     label: 'Best Roofers in Parkland',
-    path: '/locations/parkland/best-roofers-parkland',
+    path: '/locations/parkland',
     parent: '/locations/parkland',
     indexable: true,
     priority: 0.8,

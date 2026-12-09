@@ -62,6 +62,8 @@ const EXCLUDED_PATH_PATTERNS = [
   /^\/sitemap$/,                 // Avoid recursion — sitemap.html lives at /sitemap.html not /sitemap
   /-roof-insurance-claim$/,       // Insurance-claim pages: noindex'd via _headers, keep out of sitemap
   /^\/lp\/chatgpt-roof-replacement$/,          // PR-286: noindexed paid LP
+  /^\/locations\/[^/]+\/best-roofers-[^/]+$/,   // PR-293: 301'd to /locations/<city>
+  /^\/roof-inspection\/(?!(boca-raton|deerfield-beach|wellington|palm-beach-gardens)$)[^/]+$/, // PR-293: 301'd
   /^\/florida-roof-insurance-claims-guide$/,        // PR-282: noindex pending counsel review
   /^\/wind-damage-insurance-claim-boynton-beach$/,  // PR-282: noindex pending counsel review
 ];

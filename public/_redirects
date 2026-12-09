@@ -14,6 +14,137 @@ http://www.allphaseconstructionfl.com/* https://allphaseconstructionfl.com/:spla
 # roof replacement. Query strings (utm/oppref) are kept by Netlify.
 /lp/chatgpt-roof-pricing    /lp/chatgpt-roof-replacement    301!
 /lp/chatgpt-roof-pricing/   /lp/chatgpt-roof-replacement    301!
+
+# PR-293 (Chris, Dec 9 2026): consolidation after the cannibalization check.
+# best-roofers pages (named/ranked competitors) -> the city page; near-copy and
+# zero-impression /roof-inspection/<city> pages -> /roof-inspection or /locations/<city>.
+# Kept: /roof-inspection/{boca-raton,deerfield-beach,wellington,palm-beach-gardens}.
+/roof-inspection/boynton-beach    /locations/boynton-beach    301!
+/roof-inspection/boynton-beach/    /locations/boynton-beach    301!
+/roof-inspection/coconut-creek    /locations/coconut-creek    301!
+/roof-inspection/coconut-creek/    /locations/coconut-creek    301!
+/roof-inspection/cooper-city    /locations/cooper-city    301!
+/roof-inspection/cooper-city/    /locations/cooper-city    301!
+/roof-inspection/coral-springs    /locations/coral-springs    301!
+/roof-inspection/coral-springs/    /locations/coral-springs    301!
+/roof-inspection/dania-beach    /locations/dania-beach    301!
+/roof-inspection/dania-beach/    /locations/dania-beach    301!
+/roof-inspection/davie    /locations/davie    301!
+/roof-inspection/davie/    /locations/davie    301!
+/roof-inspection/delray-beach    /locations/delray-beach    301!
+/roof-inspection/delray-beach/    /locations/delray-beach    301!
+/roof-inspection/fort-lauderdale    /locations/fort-lauderdale    301!
+/roof-inspection/fort-lauderdale/    /locations/fort-lauderdale    301!
+/roof-inspection/greenacres    /locations/greenacres    301!
+/roof-inspection/greenacres/    /locations/greenacres    301!
+/roof-inspection/gulf-stream    /locations/gulf-stream    301!
+/roof-inspection/gulf-stream/    /locations/gulf-stream    301!
+/roof-inspection/hallandale-beach    /locations/hallandale-beach    301!
+/roof-inspection/hallandale-beach/    /locations/hallandale-beach    301!
+/roof-inspection/haverhill    /locations/haverhill    301!
+/roof-inspection/haverhill/    /locations/haverhill    301!
+/roof-inspection/highland-beach    /locations/highland-beach    301!
+/roof-inspection/highland-beach/    /locations/highland-beach    301!
+/roof-inspection/hillsboro-beach    /locations/hillsboro-beach    301!
+/roof-inspection/hillsboro-beach/    /locations/hillsboro-beach    301!
+/roof-inspection/hollywood    /roof-inspection    301!
+/roof-inspection/hollywood/    /roof-inspection    301!
+/roof-inspection/hypoluxo    /locations/hypoluxo    301!
+/roof-inspection/hypoluxo/    /locations/hypoluxo    301!
+/roof-inspection/jupiter    /locations/jupiter    301!
+/roof-inspection/jupiter/    /locations/jupiter    301!
+/roof-inspection/jupiter-inlet-colony    /locations/jupiter-inlet-colony    301!
+/roof-inspection/jupiter-inlet-colony/    /locations/jupiter-inlet-colony    301!
+/roof-inspection/lake-park    /locations/lake-park    301!
+/roof-inspection/lake-park/    /locations/lake-park    301!
+/roof-inspection/lake-worth-beach    /locations/lake-worth-beach    301!
+/roof-inspection/lake-worth-beach/    /locations/lake-worth-beach    301!
+/roof-inspection/lantana    /locations/lantana    301!
+/roof-inspection/lantana/    /locations/lantana    301!
+/roof-inspection/lauderdale-by-the-sea    /locations/lauderdale-by-the-sea    301!
+/roof-inspection/lauderdale-by-the-sea/    /locations/lauderdale-by-the-sea    301!
+/roof-inspection/lauderhill    /locations/lauderhill    301!
+/roof-inspection/lauderhill/    /locations/lauderhill    301!
+/roof-inspection/lighthouse-point    /locations/lighthouse-point    301!
+/roof-inspection/lighthouse-point/    /locations/lighthouse-point    301!
+/roof-inspection/margate    /locations/margate    301!
+/roof-inspection/margate/    /locations/margate    301!
+/roof-inspection/miramar    /roof-inspection    301!
+/roof-inspection/miramar/    /roof-inspection    301!
+/roof-inspection/north-lauderdale    /locations/north-lauderdale    301!
+/roof-inspection/north-lauderdale/    /locations/north-lauderdale    301!
+/roof-inspection/north-palm-beach    /locations/north-palm-beach    301!
+/roof-inspection/north-palm-beach/    /locations/north-palm-beach    301!
+/roof-inspection/oakland-park    /locations/oakland-park    301!
+/roof-inspection/oakland-park/    /locations/oakland-park    301!
+/roof-inspection/ocean-ridge    /locations/ocean-ridge    301!
+/roof-inspection/ocean-ridge/    /locations/ocean-ridge    301!
+/roof-inspection/palm-beach    /locations/palm-beach    301!
+/roof-inspection/palm-beach/    /locations/palm-beach    301!
+/roof-inspection/parkland    /locations/parkland    301!
+/roof-inspection/parkland/    /locations/parkland    301!
+/roof-inspection/pembroke-pines    /roof-inspection    301!
+/roof-inspection/pembroke-pines/    /roof-inspection    301!
+/roof-inspection/plantation    /roof-inspection    301!
+/roof-inspection/plantation/    /roof-inspection    301!
+/roof-inspection/pompano-beach    /locations/pompano-beach    301!
+/roof-inspection/pompano-beach/    /locations/pompano-beach    301!
+/roof-inspection/royal-palm-beach    /locations/royal-palm-beach    301!
+/roof-inspection/royal-palm-beach/    /locations/royal-palm-beach    301!
+/roof-inspection/sunrise    /roof-inspection    301!
+/roof-inspection/sunrise/    /roof-inspection    301!
+/roof-inspection/tamarac    /locations/tamarac    301!
+/roof-inspection/tamarac/    /locations/tamarac    301!
+/roof-inspection/west-palm-beach    /locations/west-palm-beach    301!
+/roof-inspection/west-palm-beach/    /locations/west-palm-beach    301!
+/roof-inspection/westlake    /locations/westlake    301!
+/roof-inspection/westlake/    /locations/westlake    301!
+/roof-inspection/weston    /locations/weston    301!
+/roof-inspection/weston/    /locations/weston    301!
+/roof-inspection/wilton-manors    /locations/wilton-manors    301!
+/roof-inspection/wilton-manors/    /locations/wilton-manors    301!
+/locations/boca-raton/best-roofers-boca-raton    /locations/boca-raton    301!
+/locations/boca-raton/best-roofers-boca-raton/    /locations/boca-raton    301!
+/locations/boynton-beach/best-roofers-boynton-beach    /locations/boynton-beach    301!
+/locations/boynton-beach/best-roofers-boynton-beach/    /locations/boynton-beach    301!
+/locations/coral-springs/best-roofers-coral-springs    /locations/coral-springs    301!
+/locations/coral-springs/best-roofers-coral-springs/    /locations/coral-springs    301!
+/locations/davie/best-roofers-davie    /locations/davie    301!
+/locations/davie/best-roofers-davie/    /locations/davie    301!
+/locations/deerfield-beach/best-roofers-deerfield-beach    /locations/deerfield-beach    301!
+/locations/deerfield-beach/best-roofers-deerfield-beach/    /locations/deerfield-beach    301!
+/locations/delray-beach/best-roofers-delray-beach    /locations/delray-beach    301!
+/locations/delray-beach/best-roofers-delray-beach/    /locations/delray-beach    301!
+/locations/fort-lauderdale/best-roofers-fort-lauderdale    /locations/fort-lauderdale    301!
+/locations/fort-lauderdale/best-roofers-fort-lauderdale/    /locations/fort-lauderdale    301!
+/locations/greenacres/best-roofers-greenacres    /locations/greenacres    301!
+/locations/greenacres/best-roofers-greenacres/    /locations/greenacres    301!
+/locations/hollywood/best-roofers-hollywood    /locations/hollywood    301!
+/locations/hollywood/best-roofers-hollywood/    /locations/hollywood    301!
+/locations/jupiter/best-roofers-jupiter    /locations/jupiter    301!
+/locations/jupiter/best-roofers-jupiter/    /locations/jupiter    301!
+/locations/lake-worth-beach/best-roofers-lake-worth-beach    /locations/lake-worth-beach    301!
+/locations/lake-worth-beach/best-roofers-lake-worth-beach/    /locations/lake-worth-beach    301!
+/locations/miramar/best-roofers-miramar    /locations/miramar    301!
+/locations/miramar/best-roofers-miramar/    /locations/miramar    301!
+/locations/palm-beach-gardens/best-roofers-palm-beach-gardens    /locations/palm-beach-gardens    301!
+/locations/palm-beach-gardens/best-roofers-palm-beach-gardens/    /locations/palm-beach-gardens    301!
+/locations/parkland/best-roofers-parkland    /locations/parkland    301!
+/locations/parkland/best-roofers-parkland/    /locations/parkland    301!
+/locations/pembroke-pines/best-roofers-pembroke-pines    /locations/pembroke-pines    301!
+/locations/pembroke-pines/best-roofers-pembroke-pines/    /locations/pembroke-pines    301!
+/locations/plantation/best-roofers-plantation    /locations/plantation    301!
+/locations/plantation/best-roofers-plantation/    /locations/plantation    301!
+/locations/pompano-beach/best-roofers-pompano-beach    /locations/pompano-beach    301!
+/locations/pompano-beach/best-roofers-pompano-beach/    /locations/pompano-beach    301!
+/locations/royal-palm-beach/best-roofers-royal-palm-beach    /locations/royal-palm-beach    301!
+/locations/royal-palm-beach/best-roofers-royal-palm-beach/    /locations/royal-palm-beach    301!
+/locations/sunrise/best-roofers-sunrise    /locations/sunrise    301!
+/locations/sunrise/best-roofers-sunrise/    /locations/sunrise    301!
+/locations/wellington/best-roofers-wellington    /locations/wellington    301!
+/locations/wellington/best-roofers-wellington/    /locations/wellington    301!
+/locations/west-palm-beach/best-roofers-west-palm-beach    /locations/west-palm-beach    301!
+/locations/west-palm-beach/best-roofers-west-palm-beach/    /locations/west-palm-beach    301!
 # ======================================================================
 # SUBDOMAIN REDIRECTS
 # Legacy subdomains -> main site canonical URLs.
@@ -163,10 +294,10 @@ http://quote.allphaseconstructionfl.com/* https://allphaseconstructionfl.com/con
 /roof-inspection/south-palm-beach /roof-inspection 301!
 /roof-inspection/surfside /roof-inspection 301!
 /roof-repair/light-house-point /roof-repair/lighthouse-point 301!
-/roof-inspection/light-house-point /roof-inspection/lighthouse-point 301!
+/roof-inspection/light-house-point /locations/lighthouse-point 301!
 /locations/lake-worth /locations/lake-worth-beach 301!
 /roof-repair/lake-worth /roof-repair/lake-worth-beach 301
-/roof-inspection/lake-worth /roof-inspection/lake-worth-beach 301!
+/roof-inspection/lake-worth /locations/lake-worth-beach 301!
 
 # ======================================================================
 # SPA FALLBACK + STATIC FILES
@@ -288,8 +419,8 @@ http://www.allphaseconstructionfl.com/* https://allphaseconstructionfl.com/:spla
 /locations/deerfield-beach/service-area/greenacres /locations/greenacres 301!
 /locations/deerfield-beach/service-area/palm-beach-county/top-5-roofer / 301!
 /locations/deerfield-beach/service-area/broward-county/top-5-roofer / 301!
-/locations/deerfield-beach/service-area/boca-raton/top-5-roofer /locations/boca-raton/best-roofers-boca-raton 301!
-/roof-inspection/light-house-point /roof-inspection/lighthouse-point 301!
+/locations/deerfield-beach/service-area/boca-raton/top-5-roofer /locations/boca-raton 301!
+/roof-inspection/light-house-point /locations/lighthouse-point 301!
 /roof-repair/light-house-point /roof-repair/lighthouse-point 301!
 /locations/light-house-point /locations/lighthouse-point 301!
 
@@ -521,21 +652,6 @@ http://www.allphaseconstructionfl.com/* https://allphaseconstructionfl.com/:spla
 # These force-rewrites serve prerendered HTML at clean URLs.
 # React Router has matching routes to prevent the SPA 404 component.
 # ======================================================================
-/locations/pompano-beach/best-roofers-pompano-beach /locations/pompano-beach/best-roofers-pompano-beach/index.html 200!
-/locations/hollywood/best-roofers-hollywood /locations/hollywood/best-roofers-hollywood/index.html 200!
-/locations/sunrise/best-roofers-sunrise /locations/sunrise/best-roofers-sunrise/index.html 200!
-/locations/plantation/best-roofers-plantation /locations/plantation/best-roofers-plantation/index.html 200!
-/locations/davie/best-roofers-davie /locations/davie/best-roofers-davie/index.html 200!
-/locations/miramar/best-roofers-miramar /locations/miramar/best-roofers-miramar/index.html 200!
-/locations/pembroke-pines/best-roofers-pembroke-pines /locations/pembroke-pines/best-roofers-pembroke-pines/index.html 200!
-/locations/delray-beach/best-roofers-delray-beach /locations/delray-beach/best-roofers-delray-beach/index.html 200!
-/locations/boynton-beach/best-roofers-boynton-beach /locations/boynton-beach/best-roofers-boynton-beach/index.html 200!
-/locations/jupiter/best-roofers-jupiter /locations/jupiter/best-roofers-jupiter/index.html 200!
-/locations/palm-beach-gardens/best-roofers-palm-beach-gardens /locations/palm-beach-gardens/best-roofers-palm-beach-gardens/index.html 200!
-/locations/royal-palm-beach/best-roofers-royal-palm-beach /locations/royal-palm-beach/best-roofers-royal-palm-beach/index.html 200!
-/locations/greenacres/best-roofers-greenacres /locations/greenacres/best-roofers-greenacres/index.html 200!
-/locations/lake-worth-beach/best-roofers-lake-worth-beach /locations/lake-worth-beach/best-roofers-lake-worth-beach/index.html 200!
-/locations/parkland/best-roofers-parkland /locations/parkland/best-roofers-parkland/index.html 200!
 
 # ======================================================================
 # GEO-RELEVANCE & PRIORITY PAGE REWRITES

@@ -179,7 +179,7 @@ export default function JupiterRoofRepairPage() {
         <h2 className="text-3xl font-bold mb-6">Related Jupiter Roofing Services</h2>
         <div className="flex flex-col sm:flex-row gap-4">
           <Link to="/locations/jupiter" className="text-red-400 hover:text-red-300 font-semibold">Jupiter Roofing Contractor</Link>
-          <Link to="/roof-inspection/jupiter" className="text-red-400 hover:text-red-300 font-semibold">Jupiter Roof Inspection</Link>
+          <Link to="/locations/jupiter" className="text-red-400 hover:text-red-300 font-semibold">Jupiter Roof Inspection</Link>
         </div>
       </section>
 
