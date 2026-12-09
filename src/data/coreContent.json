@@ -113,7 +113,7 @@
           "The Florida Homeowners' Construction Recovery Fund notice, which Florida requires in residential contracts.",
           "The building permit, posted at the job, and the results of each inspection through final.",
           "A Notice of Commencement on larger jobs, and lien releases from the contractor when you make final payment.",
-          "Manufacturer warranty registration for the roofing system and the contractor's workmanship warranty in writing."
+          "Manufacturer warranty registration for the roofing system and the contractor's workmanship warranty in writing, including what it does and doesn't cover."
         ]
       },
       {
@@ -282,7 +282,7 @@
           },
           {
             "h3": "4. Permit and engineering",
-            "p": "We submit the permit with the product approvals. Tile roofs also need an engineer's uplift test."
+            "p": "We submit the permit with the product approvals. Tile roofs need an engineer's uplift test, and every flat roof gets uplift calculations from a third-party engineer."
           },
           {
             "h3": "5. Tear-off to the deck",
@@ -394,7 +394,7 @@
           "A written, line-item estimate before any work starts, with the materials by name.",
           "A contract with our license numbers (CCC-1331464 / CGC-1526236), the payment schedule and the warranty terms.",
           "The building permit and the result of every inspection through final.",
-          "Manufacturer warranty registration and our workmanship warranty in writing."
+          "Manufacturer warranty registration and our lifetime workmanship warranty in writing. It means the roof was installed to the manufacturer's instructions and to code, and if we installed something wrong, we fix it."
         ]
       },
       {
@@ -483,7 +483,11 @@
       },
       {
         "question": "What do I get in writing?",
-        "answer": "A written, line-item estimate before work starts, a contract with our license numbers and warranty terms, the permit and inspection results through final, and manufacturer warranty registration."
+        "answer": "A written, line-item estimate before work starts, a contract with our license numbers and warranty terms, the permit and inspection results through final, manufacturer warranty registration and our lifetime workmanship warranty."
+      },
+      {
+        "question": "What does your lifetime workmanship warranty cover?",
+        "answer": "Our lifetime workmanship warranty means your roof was installed to the manufacturer's instructions and to code. If we installed something wrong, we fix it. It doesn't cover normal wear and tear, leaks from expansion and contraction over time, or damage from storms or falling trees."
       },
       {
         "question": "Do you offer financing for roof replacement?",

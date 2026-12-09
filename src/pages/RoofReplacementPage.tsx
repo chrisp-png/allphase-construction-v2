@@ -492,7 +492,7 @@ export default function RoofReplacementPage() {
                       <h3 className="text-xl font-bold text-gray-900 mb-3">Dual-Licensed Authority</h3>
                       <p className="text-gray-700 text-sm">
                         State Certified Roofing Contractor (CCC-1331464) AND Certified General Contractor (CGC-1526236)
-                        licenses provide structural engineering insight and legal authority that standard roofing companies lack.
+                        licenses give us the legal authority to repair the structure under the roof as well as the roof itself.
                         This means proper decking repairs, load calculations, and code-compliant installation.
                       </p>
                     </div>
@@ -539,9 +539,9 @@ export default function RoofReplacementPage() {
                       </div>
                       <h3 className="text-xl font-bold text-gray-900 mb-3">Lifetime Workmanship Warranty</h3>
                       <p className="text-gray-700 text-sm">
-                        Our lifetime workmanship warranty covers installation defects for as long as you own the property—not
-                        just 2-5 years like most contractors. Combined with manufacturer material warranties up to 50 years,
-                        your investment is comprehensively protected.
+                        Your roof is installed to the manufacturer's instructions and to code. If we installed something wrong, we fix it.
+                        It doesn't cover normal wear and tear, expansion and contraction over time, or storm and tree damage.
+                        Manufacturer material warranties of up to 50 years sit on top of it.
                       </p>
                     </div>
 

@@ -140,7 +140,7 @@ function companyAuthorityFooter(county = null) {
 
   <h3 style="font-size: 1.25rem; font-weight: bold; color: #111827; margin-bottom: 0.75rem;">Our Dual-Licensed Advantage</h3>
   <p style="color: #374151; line-height: 1.75; margin-bottom: 1rem;">
-    As a Dual-Licensed Roofing Specialist, we bring structural engineering oversight to every roofing project. Our dual licensing means we understand not only roofing systems, materials, and installation techniques (CCC license), but also structural assessment, load-bearing calculations, and building code compliance (CGC license). This combination ensures your roof is engineered as an integral part of your home's hurricane protection system.
+    As a Dual-Licensed Roofing Specialist, we look at the structure under every roof, not just the roof covering. Our dual licensing means we understand not only roofing systems, materials, and installation techniques (CCC license), but also structural assessment, load-bearing calculations, and building code compliance (CGC license). This combination means your roof is built as an integral part of your home's hurricane protection system.
   </p>
 
   <h3 style="font-size: 1.25rem; font-weight: bold; color: #111827; margin-bottom: 0.75rem;">${complianceHeading}</h3>
@@ -197,7 +197,7 @@ function generateDeerfieldBeachHQContent() {
   <p>What sets us apart from standard roofing contractors operating in Deerfield Beach:</p>
 
   <ul style="line-height: 1.75; margin-bottom: 1.5rem;">
-    <li><strong>Dual-Licensed Roofing Authority:</strong> We hold both State Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236) licenses. This dual-licensing provides structural engineering oversight that standard CCC-only contractors cannot match. Our CGC license means we understand building structure, load-bearing requirements, and comprehensive building code compliance — not just roofing materials and installation.</li>
+    <li><strong>Dual-Licensed Roofing Authority:</strong> We hold both State Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236) licenses. With both licenses, we can repair the structure under the roof as well as the roof itself. Our CGC license means we understand building structure, load-bearing requirements, and comprehensive building code compliance — not just roofing materials and installation.</li>
     <li><strong>HVHZ Certified & Hurricane Compliant:</strong> Every Deerfield Beach installation meets High Velocity Hurricane Zone (HVHZ) compliance with 175+ mph wind ratings, enhanced fastening schedules, and reinforced roof-to-wall connections. We specialize in hurricane-resistant roofing systems engineered to protect your property during severe weather events.</li>
     <li><strong>Local Deerfield Beach Presence:</strong> Operating from our Deerfield Beach headquarters at 590 Goolsby Blvd enables inspection scheduling within 24 hours and direct contractor oversight on every project. We're not a remote franchise — we're your local roofing experts.</li>
     <li><strong>Owner-Operator Accountability:</strong> Direct contractor involvement on every Deerfield Beach project ensures quality control, transparent communication, and accountability that large franchise operations and lead-generation companies cannot provide.</li>
@@ -743,7 +743,7 @@ const CITY_UNIQUE_CONTENT = {
     localContext: `Palm Beach is one of South Florida's most prestigious communities, with landmark estates and historic Mediterranean Revival architecture lining Ocean Boulevard. Properties here face unique roofing challenges: direct oceanfront salt air exposure accelerates corrosion on metal components, the island's coastal wind exposure demands premium wind-rated systems, and historic preservation guidelines may require specific tile profiles and colors to maintain architectural consistency. Many Palm Beach homes feature barrel tile roofs that require specialized reinstallation techniques after storm damage.`,
     buildingNotes: `Palm Beach's strict architectural review process means roofing materials, colors, and profiles must meet community aesthetic standards in addition to Florida Building Code requirements. Our team coordinates with architectural review boards to ensure compliance while maintaining the highest structural integrity. As a barrier island, Palm Beach properties face heightened hurricane exposure &mdash; our HVHZ-certified installations are engineered specifically for direct coastal wind loads.`,
     popularServices: 'barrel tile restoration, historic property reroofing, copper flashing and gutter systems, and salt-resistant metal roof installations',
-    localFact: 'With over 2,000 historic and estate-class properties, Palm Beach requires roofing contractors who understand both structural engineering and architectural preservation requirements.'
+    localFact: 'With over 2,000 historic and estate-class properties, Palm Beach requires roofing contractors who understand both structural requirements and architectural preservation.'
   },
   'wellington': {
     county: 'Palm Beach County',
@@ -870,7 +870,7 @@ const CITY_UNIQUE_CONTENT = {
     county: 'Palm Beach County',
     neighborhoods: 'The Cascades, Canyon Lakes, Hunters Run, and Valencia Lakes',
     localContext: `Boynton Beach combines oceanfront living with established inland communities across Palm Beach County. Oceanfront Park at 6415 N. Ocean Blvd with its boardwalk and beach access marks the eastern coastal zone where roofing demands are most extreme. The Cascades and Valencia Lakes &mdash; active 55+ communities &mdash; represent concentrated aging roof replacement needs as original systems reach 20-25 years. Canyon Lakes and Hunters Run feature upscale gated homes with complex tile roof systems requiring specialized installation expertise.`,
-    buildingNotes: `Boynton Beach properties fall under Palm Beach County wind-code requirements. The I-95 and Boynton Beach Boulevard interchange serves as the commercial artery where residential neighborhoods transition to retail districts including Boynton Beach Mall. Mangrove Nature Park's observation deck overlooks neighborhoods where many 1990s-era homes now need roof assessment. The Boynton Beach Boulevard and Congress Avenue intersection anchors the commercial district generating flat roof demand. Our dual licensing provides the structural engineering expertise needed for Hunters Run's complex multi-level tile roof systems and Canyon Lakes' estate homes.`,
+    buildingNotes: `Boynton Beach properties fall under Palm Beach County wind-code requirements. The I-95 and Boynton Beach Boulevard interchange serves as the commercial artery where residential neighborhoods transition to retail districts including Boynton Beach Mall. Mangrove Nature Park's observation deck overlooks neighborhoods where many 1990s-era homes now need roof assessment. The Boynton Beach Boulevard and Congress Avenue intersection anchors the commercial district generating flat roof demand. Our dual licensing covers the structural work needed for Hunters Run's complex multi-level tile roof systems and Canyon Lakes' estate homes.`,
     popularServices: 'coordinated 55+ community reroofing in The Cascades and Valencia Lakes, premium tile replacement in Canyon Lakes, golf course community roofing in Hunters Run, and commercial flat roof systems near Congress Avenue',
     localFact: 'Boynton Beach buildings face approximately a 41% chance of experiencing significant flooding over 30 years, with 61 of 70 census tracts having substantial storm surge and flooding risk &mdash; making weather-resistant roofing systems a critical investment.'
   },
@@ -939,7 +939,7 @@ function generateEnhancedServiceHubContent(cityName, citySlug, location = null) 
 <section id="seo-static-content">
   <h1>Roof Replacement in ${cityName}, FL | All Phase USA</h1>
 
-  <p><strong>All Phase Construction USA</strong> provides professional roofing services throughout ${cityName}, ${data.county}, Florida. Dual-licensed as both a State Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236), we bring structural engineering expertise and ${complianceLabel} installation quality to every ${cityName} roofing project — from leak and storm-damage repairs to complete roof replacements.</p>
+  <p><strong>All Phase Construction USA</strong> provides professional roofing services throughout ${cityName}, ${data.county}, Florida. Dual-licensed as both a State Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236), we handle both the roof and the structure under it, with ${complianceLabel} installation quality, to every ${cityName} roofing project — from leak and storm-damage repairs to complete roof replacements.</p>
 
   <div style="background: #fef2f2; border-left: 4px solid #dc2626; padding: 1.5rem; margin: 2rem 0;">
     <h3 style="font-size: 1.25rem; font-weight: bold; color: #991b1b; margin-bottom: 0.75rem;">Need Roofing Help in ${cityName}?</h3>
@@ -1101,7 +1101,7 @@ function generateServiceHubContent(cityName, citySlug, location = null) {
   <p>We're not just another roofing company serving ${cityName}. Here's what sets us apart:</p>
 
   <ul style="line-height: 1.75; margin-bottom: 1.5rem;">
-    <li><strong>Dual-Licensed Authority:</strong> We hold both State Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236) licenses. This means we bring structural engineering expertise that standard roofers cannot match.</li>
+    <li><strong>Dual-Licensed Authority:</strong> We hold both State Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236) licenses. This means we can repair the structure under the roof as well as the roof itself.</li>
     <li><strong>${isBroward ? 'HVHZ Certified' : 'Wind-Code Compliant'}:</strong> ${complianceSentence}</li>
     <li><strong>Local Deerfield Beach Headquarters:</strong> Our central South Florida location enables inspection scheduling within 24 hours throughout ${cityName}.</li>
     <li><strong>Owner-Operator Accountability:</strong> Direct contractor involvement on every ${cityName} project ensures precision and quality that large franchise operations cannot match.</li>
@@ -1396,7 +1396,7 @@ function generateRoofInspectionContent(cityName, citySlug) {
 
   <ul style="line-height: 1.75; margin-bottom: 1.5rem;">
     <li><strong>21-Point Comprehensive Assessment:</strong> We inspect every critical roof component from underlayment to ventilation systems.</li>
-    <li><strong>Dual-Licensed Expertise:</strong> Our CCC and CGC licenses provide structural engineering insight that standard roofing inspectors cannot offer.</li>
+    <li><strong>Dual-Licensed Expertise:</strong> With CCC and CGC licenses, our inspections cover the deck and framing under the roof, not just the roof covering.</li>
     <li><strong>Detailed Photo Documentation:</strong> Every ${cityName} inspection includes comprehensive photo documentation suitable for insurance submissions and real estate transactions.</li>
     <li><strong>Written Professional Reports:</strong> We provide clear, detailed written reports with findings, recommendations, and cost estimates.</li>
     <li><strong>Wind-Code Compliance:</strong> We verify your ${cityName} roof against the applicable wind standard &mdash; Broward County's HVHZ or Palm Beach County's wind code &mdash; for maximum storm protection.</li>
@@ -1548,7 +1548,7 @@ function defaultServicePageContent(pageTitle) {
   <h2>Why Choose All Phase Construction USA</h2>
   <p>Here's what makes us different:</p>
   <ul>
-    <li><strong>Dual-Licensed (CCC & CGC):</strong> We hold both State Certified Roofing Contractor and Certified General Contractor licenses, providing structural engineering oversight that standard roofers cannot match.</li>
+    <li><strong>Dual-Licensed (CCC & CGC):</strong> We hold both State Certified Roofing Contractor and Certified General Contractor licenses, so we can repair the structure under the roof as well as the roof itself.</li>
     <li><strong>HVHZ-Spec Construction:</strong> We build to High Velocity Hurricane Zone standards in Broward County and to Palm Beach County wind-code requirements — enhanced fastening and impact-rated materials on every roof.</li>
     <li><strong>Owner-Operator Lead:</strong> Direct contractor involvement on every project ensures accountability and precision standard roofers can't match.</li>
     <li><strong>Local Deerfield Beach Headquarters:</strong> Serving South Florida from 590 Goolsby Blvd with consistent, reliable service and local expertise.</li>
@@ -2708,7 +2708,7 @@ function homepageContent() {
   <h2>Our Edge</h2>
   <p>Here's what makes us different from other roofers:</p>
   <ul>
-    <li><strong>Dual-Licensed Authority:</strong> Both State Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236) licenses provide structural engineering expertise standard roofers lack.</li>
+    <li><strong>Dual-Licensed Authority:</strong> Both State Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236) licenses cover both the roof and the structure under it.</li>
     <li><strong>HVHZ Specialist:</strong> Every South Florida installation meets High Velocity Hurricane Zone compliance with 175+ mph wind ratings.</li>
     <li><strong>Owner-Operator Accountability:</strong> Direct contractor involvement on every project ensures precision and quality franchise operations cannot match.</li>
     <li><strong>Deerfield Beach Headquarters:</strong> Central location enables inspection scheduling within 24 hours throughout Broward and Palm Beach Counties.</li>
@@ -3865,7 +3865,7 @@ async function generateStaticFiles() {
         { question: "How long does a flat roof last in Florida?", answer: "With proper installation and materials, PVC and TPO systems last 20-30 years, and modified bitumen 15-20 years. Poor installation or drainage problems can cut that lifespan in half. The key factors are seam quality, drainage design, and proper HVHZ-compliant installation." },
         { question: "What causes flat roof leaks?", answer: "The most common causes are seam failures from improper heat welding, flashing failures around penetrations such as HVAC units, vents, and pipes, and ponding water that breaks down the membrane over time. In Florida, UV exposure and thermal cycling also accelerate wear if the system is not designed for our climate." },
         { question: "What's the real difference between TPO and PVC?", answer: "When TPO is heat-welded, the seam bonds through adhesion and can be separated with enough force. TPO also requires chalk fillers for fire ratings, which bleed to the surface over time making repairs harder. When PVC is heat-welded, the material molecularly fuses into one continuous piece \u2014 the seam becomes the strongest part of the roof. PVC is naturally Class A fire rated with no fillers, so repairs decades later weld just as cleanly as day one." },
-        { question: "How do you prevent ponding water on flat roofs?", answer: "We design drainage into every system \u2014 tapered insulation to create slope toward drains, properly sized primary drains, and secondary overflow scuppers as code requires. Florida Building Code defines positive drainage as water clearing within 48 hours. We engineer for complete drainage, not good enough." },
+        { question: "How do you prevent ponding water on flat roofs?", answer: "We design drainage into every system \u2014 tapered insulation to create slope toward drains, properly sized primary drains, and secondary overflow scuppers as code requires. Florida Building Code defines positive drainage as water clearing within 48 hours. We design for complete drainage, not good enough." },
         { question: "Why does seam welding matter so much on flat roofs?", answer: "Because the seams are the weak point. A properly heat-welded seam is actually stronger than the membrane itself. But if the welder runs too hot, it destroys the stabilizers in the material. Too cold, and the bond fails over time. Our crews calibrate daily, test welds, and document everything \u2014 because this is where most flat roofs fail." }
       ],
       breadcrumbs: [
@@ -4682,7 +4682,7 @@ ${companyAuthorityFooter()}
     </div>
 
     <p style="color: #374151; font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.5rem;">
-      At All Phase Construction USA, we bring decades of roofing expertise to South Florida homeowners and businesses. As a dual-licensed contractor (CCC-1331464 & CGC-1526236), we understand both roofing systems and structural engineering, ensuring every project meets the highest standards of quality and hurricane compliance.
+      At All Phase Construction USA, we bring decades of roofing expertise to South Florida homeowners and businesses. As a dual-licensed contractor (CCC-1331464 & CGC-1526236), we handle both roofing systems and structural repairs, ensuring every project meets the highest standards of quality and hurricane compliance.
     </p>
 
     <h2 style="color: #111827; font-size: 1.75rem; font-weight: 600; margin: 2rem 0 1rem;">Professional Roofing Services</h2>
@@ -5081,7 +5081,7 @@ ${companyAuthorityFooter()}
       </p>
     </div>
     <p style="color: #374151; font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.5rem;">
-      At All Phase Construction USA, we bring decades of roofing expertise to South Florida homeowners and businesses. As a dual-licensed contractor (CCC-1331464 &amp; CGC-1526236), we understand both roofing systems and structural engineering, ensuring every project meets the highest standards of quality and hurricane compliance.
+      At All Phase Construction USA, we bring decades of roofing expertise to South Florida homeowners and businesses. As a dual-licensed contractor (CCC-1331464 &amp; CGC-1526236), we handle both roofing systems and structural repairs, ensuring every project meets the highest standards of quality and hurricane compliance.
     </p>
     <h2 style="color: #111827; font-size: 1.75rem; font-weight: 600; margin: 2rem 0 1rem;">Professional Roofing Services</h2>
     <p style="color: #374151; font-size: 1.05rem; line-height: 1.75; margin-bottom: 1.5rem;">

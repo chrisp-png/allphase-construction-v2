@@ -491,7 +491,7 @@ export default function InsuranceRoofInspectionPage() {
                 <ul className="space-y-2 text-slate-700">
                   <li className="flex gap-2">
                     <span className="text-slate-400">•</span>
-                    <span>Comprehensive structural engineering analysis</span>
+                    <span>Structural assessment of the deck and framing</span>
                   </li>
                   <li className="flex gap-2">
                     <span className="text-slate-400">•</span>

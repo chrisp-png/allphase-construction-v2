@@ -116,7 +116,7 @@ export default function RoofReplacementProcessPage() {
     },
     {
       question: 'What warranties come with a new roof?',
-      answer: 'Every roof replacement includes multiple warranty layers: manufacturer material warranties (25-50 years depending on product), our workmanship warranty (10 years on installation), enhanced manufacturer warranties when we install full systems, permit-backed work guaranteed by the building department, and annual inspection eligibility for our maintenance program customers. We provide all warranty documentation at project completion and register products on your behalf. <Link to="/blog/understanding-your-roofing-warranty-whats-covered-and-whats-not" className="text-zinc-500 hover:text-red-500 underline transition-colors">Learn more about roofing warranties</Link>.'
+      answer: 'Every roof replacement includes multiple warranty layers: manufacturer material warranties (25-50 years depending on product), our lifetime workmanship warranty, and enhanced manufacturer warranties when we install full systems. The workmanship warranty means the roof was installed to the manufacturer\'s instructions and to code; if we installed something wrong, we fix it. It doesn\'t cover normal wear and tear, expansion and contraction over time, or storm and tree damage. We provide all warranty documentation at project completion and register products on your behalf. <Link to="/blog/understanding-your-roofing-warranty-whats-covered-and-whats-not" className="text-zinc-500 hover:text-red-500 underline transition-colors">Learn more about roofing warranties</Link>.'
     },
     {
       question: 'How do I know if I need roof replacement vs. repair?',
@@ -620,7 +620,7 @@ export default function RoofReplacementProcessPage() {
                       </li>
                       <li className="flex items-start gap-2">
                         <CheckCircle2 className="w-5 h-5 text-red-500 mt-0.5 flex-shrink-0" />
-                        <span>Structural engineering calculations for wind loads</span>
+                        <span>Wind uplift calculations from a third-party engineer where required (always on flat roofs)</span>
                       </li>
                       <li className="flex items-start gap-2">
                         <CheckCircle2 className="w-5 h-5 text-red-500 mt-0.5 flex-shrink-0" />
@@ -1702,7 +1702,7 @@ export default function RoofReplacementProcessPage() {
                   </li>
                   <li className="flex items-start gap-3">
                     <CheckCircle2 className="w-5 h-5 text-red-500 mt-0.5 flex-shrink-0" />
-                    <span className="leading-relaxed"><strong className="text-white">All Phase 10-Year Workmanship Warranty</strong> covering installation</span>
+                    <span className="leading-relaxed"><strong className="text-white">All Phase Lifetime Workmanship Warranty</strong>: installed to the manufacturer's instructions and to code, and if we installed something wrong, we fix it</span>
                   </li>
                   <li className="flex items-start gap-3">
                     <CheckCircle2 className="w-5 h-5 text-red-500 mt-0.5 flex-shrink-0" />
