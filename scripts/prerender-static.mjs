@@ -2316,6 +2316,26 @@ function generateLpRoofCalculatorContent() {
 }
 
 // PR-286: ChatGPT Ads roof-replacement LP — noindexed, paid traffic only.
+// PR-298: /lp/roof-help, the PMax landing-page test page (repair + replacement).
+// noindexed, paid traffic only. Static copy mirrors the React page.
+function generateLpRoofHelpContent() {
+  return `
+  <h1>Roof leak, damage or an old roof? Get an honest answer.</h1>
+  <p>Free inspection in Broward and Palm Beach. We tell you whether a repair will do the job or it&#39;s time to replace, and put the price in writing before any work. Dual-licensed CCC-1331464 / CGC-1526236 · Founded 2005 · 4.9 on Google (170 reviews). A live person answers every call, scheduling guaranteed within 24 hours. Call (754) 258-6135 for a free inspection.</p>
+  <h2>If it&#39;s a repair</h2>
+  <p>We trace the leak to its source, photograph what we find and give you a written price before any work. If a repair will solve it, that&#39;s what we recommend.</p>
+  <h2>If it&#39;s time to replace: 2026 price ranges</h2>
+  <p>Installed price in Broward or Palm Beach County, tear-off, permits and inspections included. Rotted decking found at tear-off is extra ($3.50–$6.00 per sq ft).</p>
+  <ul style="line-height: 1.75; margin-bottom: 1.5rem;">
+    <li><strong>Architectural shingle</strong> — $6.50–$11 per sq ft ($13,000 to $22,000 for a 2,000 sq ft roof)</li>
+    <li><strong>Concrete tile</strong> — $12–$19 per sq ft ($24,000 to $38,000)</li>
+    <li><strong>Clay tile</strong> — $16–$26 per sq ft ($32,000 to $52,000)</li>
+    <li><strong>Standing-seam metal</strong> — $11–$21 per sq ft ($22,000 to $42,000)</li>
+    <li><strong>Flat roof (PVC first, then TPO)</strong> — $9–$16 per sq ft ($18,000 to $32,000)</li>
+  </ul>
+`;
+}
+
 // Price ranges only (published 2026 table); built to get a call.
 function generateLpChatgptRoofReplacementContent() {
   return `
@@ -3071,6 +3091,7 @@ const NOINDEX_PATHS = new Set([
   '/lp/roof-repair',
   '/lp/roof-cost-calculator',
   '/lp/chatgpt-roof-replacement',
+  '/lp/roof-help',
   '/lp/roof-replacement',
   '/lp/roofing-company',
   '/palm-beach-county-roof-insurance-claim',
@@ -4233,6 +4254,7 @@ const CITY_PAGE_SCHEMAS = {
     { path: '/lp/roof-repair', title: 'Roofer Near You — Leak Repair & Free Inspections' },
     { path: '/lp/roof-cost-calculator', title: 'South Florida Roof Cost Estimate' },
     { path: '/lp/chatgpt-roof-replacement', title: 'Roof Replacement in Broward & Palm Beach' },
+    { path: '/lp/roof-help', title: 'Roof Repair or Replacement in Broward & Palm Beach' },
     { path: '/lp/roof-replacement', title: 'Roof Replacement — Broward & Palm Beach' },
     { path: '/lp/roofing-company', title: 'Top-Rated Roofing Company — Broward & Palm Beach' },
     { path: '/hoa-condo-roof-financing', title: 'Condo & HOA Roof Financing' },
@@ -4349,6 +4371,8 @@ const CITY_PAGE_SCHEMAS = {
       pageContent = generateLpRoofCalculatorContent();
     } else if (pagePath === '/lp/chatgpt-roof-replacement') {
       pageContent = generateLpChatgptRoofReplacementContent();
+    } else if (pagePath === '/lp/roof-help') {
+      pageContent = generateLpRoofHelpContent();
     } else if (pagePath === '/lp/roof-replacement') {
       pageContent = generateLpRoofReplacementContent();
     } else if (pagePath === '/lp/roofing-company') {
