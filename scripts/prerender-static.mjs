@@ -2348,28 +2348,6 @@ function generateLpRoofCalculatorContent() {
 `;
 }
 
-// PR-284: ChatGPT Ads pricing LP — noindexed, paid traffic only. Figures are
-// the published 2026 ranges from /roof-replacement-cost-florida.
-function generateLpChatgptRoofPricingContent() {
-  return `
-  <h1>What a new roof costs in Broward &amp; Palm Beach (2026)</h1>
-  <p>Dual-licensed CCC-1331464 / CGC-1526236 · Founded 2005 · 4.9 on Google (170 reviews). A live person answers every call, scheduling guaranteed within 24 hours.</p>
-  <h2>2026 price ranges by roof type</h2>
-  <p>Typical installed range for a 2,000 sq ft home in Broward or Palm Beach County, including tear-off, permits and inspections.</p>
-  <ul style="line-height: 1.75; margin-bottom: 1.5rem;">
-    <li><strong>Architectural shingle</strong> — $9,500 to $16,000</li>
-    <li><strong>Concrete tile</strong> — $16,000 to $30,000</li>
-    <li><strong>Clay tile</strong> — $22,000 to $38,000</li>
-    <li><strong>Standing-seam metal</strong> — $20,000 to $38,000</li>
-    <li><strong>Flat roof (PVC first, then TPO)</strong> — $10,000 to $24,000</li>
-  </ul>
-  <h2 id="compare">Tile vs metal vs shingle in South Florida</h2>
-  <p>Architectural shingle: 20–30 years, up to 130 mph. Concrete tile: 30–50 years, up to 150 mph. Clay tile: 50–75 years, up to 150 mph. Standing-seam metal: 40–70 years, up to 180 mph.</p>
-  <h2 id="payments">Paying for your roof</h2>
-  <p>Monthly payment options are available. <a href="/easy-payments">See monthly payment options</a>.</p>
-`;
-}
-
 // PR-286: ChatGPT Ads roof-replacement LP — noindexed, paid traffic only.
 // Price ranges only (published 2026 table); built to get a call.
 function generateLpChatgptRoofReplacementContent() {
@@ -3051,7 +3029,6 @@ function blogPostingSchema({ slug, title, description, image, published, modifie
 const NOINDEX_PATHS = new Set([
   '/lp/roof-repair',
   '/lp/roof-cost-calculator',
-  '/lp/chatgpt-roof-pricing',
   '/lp/chatgpt-roof-replacement',
   '/lp/roof-replacement',
   '/lp/roofing-company',
@@ -4167,7 +4144,6 @@ const CITY_PAGE_SCHEMAS = {
     { path: '/free-roof-estimate', title: 'Free Roof Estimate' },
     { path: '/lp/roof-repair', title: 'Roofer Near You — Leak Repair & Free Inspections' },
     { path: '/lp/roof-cost-calculator', title: 'South Florida Roof Cost Estimate' },
-    { path: '/lp/chatgpt-roof-pricing', title: 'New Roof Cost in Broward & Palm Beach' },
     { path: '/lp/chatgpt-roof-replacement', title: 'Roof Replacement in Broward & Palm Beach' },
     { path: '/lp/roof-replacement', title: 'Roof Replacement — Broward & Palm Beach' },
     { path: '/lp/roofing-company', title: 'Top-Rated Roofing Company — Broward & Palm Beach' },
@@ -4280,8 +4256,6 @@ const CITY_PAGE_SCHEMAS = {
       pageContent = generateLpRoofRepairContent();
     } else if (pagePath === '/lp/roof-cost-calculator') {
       pageContent = generateLpRoofCalculatorContent();
-    } else if (pagePath === '/lp/chatgpt-roof-pricing') {
-      pageContent = generateLpChatgptRoofPricingContent();
     } else if (pagePath === '/lp/chatgpt-roof-replacement') {
       pageContent = generateLpChatgptRoofReplacementContent();
     } else if (pagePath === '/lp/roof-replacement') {
