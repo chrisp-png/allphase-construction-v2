@@ -4977,6 +4977,26 @@ ${companyAuthorityFooter()}
       console.warn('  → Falling back to hardcoded slug list with boilerplate HTML.');
     }
 
+    // PR-295: refreshed posts in src/data/blogOverrides.json win over the database row,
+    // in the static HTML and in the client build cache (same file BlogPostPage.tsx reads).
+    try {
+      const BLOG_OVERRIDES = JSON.parse(fs.readFileSync(path.join(__dirname, '../src/data/blogOverrides.json'), 'utf8'));
+      for (const [oslug, o] of Object.entries(BLOG_OVERRIDES)) {
+        if (oslug.startsWith('_')) continue;
+        const pm = postMetadata[oslug] || (postMetadata[oslug] = {});
+        if (o.title) pm.title = o.title;
+        if (o.meta_title) pm.metaTitle = o.meta_title;
+        if (o.meta_description) pm.metaDescription = o.meta_description;
+        if (o.excerpt) pm.excerpt = o.excerpt;
+        if (o.content) pm.content = o.content;
+        if (o.updated_at) pm.updatedAt = o.updated_at;
+        if (supabaseCacheRows[oslug]) Object.assign(supabaseCacheRows[oslug], o);
+      }
+      console.log(`  ✓ Applied ${Object.keys(BLOG_OVERRIDES).filter((k) => !k.startsWith('_')).length} blog overrides (src/data/blogOverrides.json)`);
+    } catch (e) {
+      console.warn(`  ⚠️ Could not apply blog overrides: ${e.message}`);
+    }
+
     // Write the build-time cache to dist/blog-supabase-cache.json regardless of
     // whether Supabase was reachable. When Supabase is down we ship an empty
     // object — the client falls through to blog-content.json synthesis and the
