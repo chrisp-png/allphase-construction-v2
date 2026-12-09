@@ -7,7 +7,8 @@
  * This page focuses on Deerfield Beach itself, not the service areas directory.
  */
 
-import { useEffect, useState, type ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
+import CoreProofStrip from '../../components/CoreProofStrip';
 import { interceptLeadSubmit } from '../../utils/leadConversion';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
@@ -150,28 +151,8 @@ export default function DeerfieldBeachCityPage() {
     setLightboxIndex((prev) => (prev - 1 + recentProjects.length) % recentProjects.length);
   };
 
-  // Add FAQ Schema JSON-LD for rich results
-  useEffect(() => {
-    const faqSchema = document.createElement('script');
-    faqSchema.type = 'application/ld+json';
-    faqSchema.text = JSON.stringify({
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": faqItems.map(item => ({
-        "@type": "Question",
-        "name": item.question,
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": item.answer
-        }
-      }))
-    });
-    document.head.appendChild(faqSchema);
-
-    return () => {
-      document.head.removeChild(faqSchema);
-    };
-  }, []);
+  // PR-289: FAQPage JSON-LD now ships in the static/SSR HTML (prerender, from
+  // src/data/coreContent.json); the client-side injection was removed to avoid a duplicate.
 
   // Fallback if location not found
   if (!seo) {
@@ -1110,6 +1091,8 @@ export default function DeerfieldBeachCityPage() {
               When planning a roofing project, understanding the <Link to="/blog/understanding-your-roofing-warranty-whats-covered-and-whats-not" className="underline hover:text-white">warranty</Link> and guarantee offered by your contractor is essential. A reputable contractor will provide a clear, comprehensive warranty that covers both materials and labor, giving you peace of mind throughout the life of your roof. This warranty ensures that if any issues arise, your investment is protected and the contractor will address problems promptly. Always review the warranty details before work begins, and don't hesitate to ask for clarification on what is and isn't covered. A strong warranty is a sign of a contractor's confidence in their work and their commitment to quality - make it a priority when selecting your roofing partner.
             </p>
           </div>
+
+          <CoreProofStrip page="/locations/deerfield-beach" />
 
           {/* FAQs Section */}
           <div className="mb-16">

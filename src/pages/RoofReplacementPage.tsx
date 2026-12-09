@@ -1,4 +1,5 @@
-import { Helmet } from 'react-helmet-async';
+import CoreProofStrip from '../components/CoreProofStrip';
+import { CoreFaqList } from '../components/CoreContentSections';
 import ServicePageEnhancements from '../components/ServicePageEnhancements';
 import { Link } from 'react-router-dom';
 import { Phone, CheckCircle2, Clock, DollarSign, Shield, FileText, Users, Award } from 'lucide-react';
@@ -10,105 +11,8 @@ import AtomicAnswer from '../components/AtomicAnswer';
 
 export default function RoofReplacementPage() {
   const cta = useCtaPhone(); // PR-285: ad destination -> trackable paid number
-  const schema = {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "RoofingContractor",
-        "@id": "https://allphaseconstructionfl.com/#roofingcontractor",
-        "name": "All Phase Construction USA",
-        "url": "https://allphaseconstructionfl.com",
-        "telephone": "+1-754-227-5605",
-        "priceRange": "$$-$$$",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "590 Goolsby Blvd",
-          "addressLocality": "Deerfield Beach",
-          "addressRegion": "FL",
-          "postalCode": "33442",
-          "addressCountry": "US"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": "26.3184",
-          "longitude": "-80.0998"
-        },
-        "areaServed": [
-          {
-            "@type": "State",
-            "name": "Florida"
-          },
-          {
-            "@type": "AdministrativeArea",
-            "name": "Broward County"
-          },
-          {
-            "@type": "AdministrativeArea",
-            "name": "Palm Beach County"
-          }
-        ],
-        "license": "CCC-1331464, CGC-1526236",
-        "hasCredential": [
-          {
-            "@type": "EducationalOccupationalCredential",
-            "credentialCategory": "State Certified Roofing Contractor",
-            "identifier": "CCC-1331464"
-          },
-          {
-            "@type": "EducationalOccupationalCredential",
-            "credentialCategory": "Certified General Contractor",
-            "identifier": "CGC-1526236"
-          }
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How much does roof replacement cost in South Florida?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Roof replacement costs in South Florida typically range from $8,000 to $45,000+ depending on roof size, material choice, and complexity. Asphalt shingle roofs cost $5-$8 per square foot installed, concrete tile roofs run $10-$18 per square foot, metal roofing costs $12-$20 per square foot, and flat roof systems range $8-$15 per square foot. These prices include materials, labor, permits, and HVHZ-compliant installation in Broward and Palm Beach Counties."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How long does roof replacement take in South Florida?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The hands-on work usually takes 3-7 working days: asphalt shingle roofs typically take 2-4 days, tile roofs 4-7 days, metal roofs 3-5 days, and flat roofs 3-6 days. The waiting around the work is what stretches the timeline. If you have an HOA, its approval comes first and can take anywhere from 2 weeks to 60 days, and the permit can't be submitted until it comes back. Lately most building departments issue permits in about 30 days, longer around the holidays. Tile roofs also need an engineer's uplift test, which adds about a week, and material delivery and inspection scheduling can add time as well."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is HVHZ certification and why does it matter for roof replacement?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "HVHZ (High Velocity Hurricane Zone) certification means roofing systems are engineered and tested to withstand 175+ mph wind speeds. Roof replacements in Broward County must meet HVHZ standards, including enhanced fastening schedules, secondary water barriers, and approved materials. Palm Beach County is outside the HVHZ, but its wind code requirements are very similar. Only licensed contractors like All Phase Construction USA (CCC-1331464) can pull permits and install HVHZ-compliant roof systems that protect your home during hurricanes and maintain insurance eligibility."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do I need a permit for roof replacement in Broward or Palm Beach County?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes, all roof replacements in Broward and Palm Beach Counties require building permits. The permitting process includes engineering drawings, product approvals, NOA (Notice of Acceptance) documentation for HVHZ compliance, and multiple inspections. Licensed contractors handle all permit applications, engineering coordination, and inspection scheduling. Permit costs typically range $500-$2,000 depending on project scope and jurisdiction."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What is the best roofing material for South Florida?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The best roofing material for South Florida depends on your budget, architectural style, and priorities. Concrete tile offers 50+ year lifespan and superior hurricane performance. Metal roofing provides excellent wind resistance, 40-50 year durability, and energy efficiency. Architectural shingles are most affordable with 25-30 year warranties. All materials must be HVHZ-rated for Broward County, and we use HVHZ-level standards in Palm Beach County voluntarily. All Phase Construction USA installs all major roofing systems with manufacturer-backed warranties and proper HVHZ certification."
-            }
-          }
-        ]
-      }
-    ]
-  };
-
+  // PR-289: FAQPage JSON-LD is in the static HTML (prerender, from src/data/coreContent.json).
+  // The unused inline schema object (old per-sq-ft prices, "HVHZ certification") was removed.
   return (
     <>
       
@@ -130,8 +34,8 @@ export default function RoofReplacementPage() {
               {/* PR-288: 40–60 word answer block (AI Overviews / ChatGPT lift target) */}
               <AtomicAnswer>A roof replacement removes the old roof down to the deck, replaces damaged decking and installs a new code-approved roof with permits and inspections. For a 2,000 sq ft home in Broward or Palm Beach it typically costs $9,500–$16,000 for shingle and $16,000–$38,000 for tile or standing-seam metal. All Phase Construction USA (CCC-1331464 / CGC-1526236) starts with a free inspection.</AtomicAnswer>
               <p className="text-xl text-gray-300 mb-8 leading-relaxed">
-                Expert roof replacement services for Broward and Palm Beach County. HVHZ-certified installation,
-                licensed CCC-1331464 & CGC-1526236, and protecting South Florida homes since 2005.
+                Expert roof replacement services for Broward and Palm Beach County. Dual-licensed CCC-1331464 &
+                CGC-1526236. Founded 2005.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <a
@@ -723,7 +627,7 @@ export default function RoofReplacementPage() {
                         <CheckCircle2 className="w-5 h-5 text-green-600 flex-shrink-0 mt-0.5" />
                         <div>
                           <div className="font-semibold text-gray-900">4.9/5 Average Rating</div>
-                          <div className="text-gray-600">160+ verified customer reviews</div>
+                          <div className="text-gray-600">170 Google reviews</div>
                         </div>
                       </div>
                       <div className="flex items-start gap-3">
@@ -780,74 +684,16 @@ export default function RoofReplacementPage() {
           </div>
         </section>
 
+        <CoreProofStrip page="/roof-replacement" />
+
         {/* FAQ Section */}
         <section className="py-16 bg-gray-50">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center">
               Frequently Asked Questions About Roof Replacement
             </h2>
-            <div className="space-y-6">
-              <div className="bg-white border border-gray-200 rounded-lg p-6">
-                <h3 className="text-lg font-bold text-gray-900 mb-3">
-                  How much does roof replacement cost in South Florida?
-                </h3>
-                <p className="text-gray-700 text-sm leading-relaxed">
-                  Roof replacement costs in South Florida typically range from $8,000 to $45,000+ depending on roof size,
-                  material choice, and complexity. Asphalt shingle roofs cost $5-$8 per square foot installed, concrete tile
-                  roofs run $10-$18 per square foot, metal roofing costs $12-$20 per square foot, and flat roof systems range
-                  $8-$15 per square foot. These prices include materials, labor, permits, and HVHZ-compliant installation in
-                  Broward and Palm Beach Counties.
-                </p>
-              </div>
-
-              <div className="bg-white border border-gray-200 rounded-lg p-6">
-                <h3 className="text-lg font-bold text-gray-900 mb-3">
-                  How long does roof replacement take in South Florida?
-                </h3>
-                <p className="text-gray-700 text-sm leading-relaxed">
-                  The hands-on work usually takes 3-7 working days: asphalt shingle roofs typically take 2-4 days, tile roofs 4-7 days, metal roofs 3-5 days, and flat roofs 3-6 days. The waiting around the work is what stretches the timeline. If you have an HOA, its approval comes first and can take anywhere from 2 weeks to 60 days, and the permit can't be submitted until it comes back. Lately most building departments issue permits in about 30 days, longer around the holidays. Tile roofs also need an engineer's uplift test, which adds about a week, and material delivery and inspection scheduling can add time as well.
-                </p>
-              </div>
-
-              <div className="bg-white border border-gray-200 rounded-lg p-6">
-                <h3 className="text-lg font-bold text-gray-900 mb-3">
-                  What is HVHZ certification and why does it matter for roof replacement?
-                </h3>
-                <p className="text-gray-700 text-sm leading-relaxed">
-                  HVHZ (High Velocity Hurricane Zone) certification means roofing systems are engineered and tested to withstand
-                  175+ mph wind speeds. Roof replacements in Broward County must meet HVHZ standards,
-                  including enhanced fastening schedules, secondary water barriers, and approved materials. Palm Beach County
-                  is outside the HVHZ, but its wind code requirements are very similar. Only licensed
-                  contractors like All Phase Construction USA (CCC-1331464) can pull permits and install HVHZ-compliant roof
-                  systems that protect your home during hurricanes and maintain insurance eligibility.
-                </p>
-              </div>
-
-              <div className="bg-white border border-gray-200 rounded-lg p-6">
-                <h3 className="text-lg font-bold text-gray-900 mb-3">
-                  Do I need a permit for roof replacement in Broward or Palm Beach County?
-                </h3>
-                <p className="text-gray-700 text-sm leading-relaxed">
-                  Yes, all roof replacements in Broward and Palm Beach Counties require building permits. The permitting process
-                  includes engineering drawings, product approvals, NOA (Notice of Acceptance) documentation for HVHZ compliance,
-                  and multiple inspections. Licensed contractors handle all permit applications, engineering coordination, and
-                  inspection scheduling. Permit costs typically range $500-$2,000 depending on project scope and jurisdiction.
-                </p>
-              </div>
-
-              <div className="bg-white border border-gray-200 rounded-lg p-6">
-                <h3 className="text-lg font-bold text-gray-900 mb-3">
-                  What is the best roofing material for South Florida?
-                </h3>
-                <p className="text-gray-700 text-sm leading-relaxed">
-                  The best roofing material for South Florida depends on your budget, architectural style, and priorities.
-                  Concrete tile offers 50+ year lifespan and superior hurricane performance. Metal roofing provides excellent
-                  wind resistance, 40-50 year durability, and energy efficiency. Architectural shingles are most affordable with
-                  25-30 year warranties. All materials must be HVHZ-rated for Broward County, and we use HVHZ-level standards in Palm Beach County voluntarily. All Phase
-                  Construction USA installs all major roofing systems with manufacturer-backed warranties and proper HVHZ certification.
-                </p>
-              </div>
-            </div>
+            {/* PR-289: same text as the FAQPage JSON-LD (src/data/coreContent.json) */}
+            <CoreFaqList page="/roof-replacement" dark={false} />
           </div>
         </section>
 

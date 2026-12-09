@@ -2209,51 +2209,22 @@ function generateTileRoofingHubContent() {
  * NOTE: NO insurance language (CLAUDE.md rule #1). Cost/material/code focus only.
  */
 function generateRoofReplacementCostFloridaContent() {
+  // PR-289: rebuilt from src/data/coreContent.json (same copy and ranges as the React page).
+  const c = CORE_CONTENT['/roof-replacement-cost-florida'];
   return `
 <section id="seo-static-content">
-  <h1>Roof Replacement Cost in Florida (2026)</h1>
+  <h1>Roof Replacement Cost in Florida (2026 Price Guide)</h1>
 
-  <p><strong>A full roof replacement in Florida runs roughly $6,500 to $45,000 in 2026</strong>, depending on the material you choose, the size and pitch of your roof, and whether your home sits inside the High-Velocity Hurricane Zone (HVHZ). All Phase Construction USA is a dual-licensed roofing contractor (CCC-1331464 & CGC-1526236) serving Broward County and Palm Beach County from our Deerfield Beach headquarters, and we quote every roof line-by-line so you can see exactly what drives the number.</p>
+  <p>${mdInline(c.intro)}</p>
 
   <p style="background:#fef2f2;border:1px solid #dc2626;border-radius:8px;padding:1rem 1.25rem;margin:1.5rem 0;"><strong>Want your number, not an average?</strong> Our free calculator gives a price range for your home's size and the roof you want. <a href="/roof-cost-calculator" style="color:#dc2626;font-weight:700;text-decoration:underline;">Get your number</a></p>
 
-  <h2>2026 Roof Replacement Cost by Material</h2>
-  <p>Ranges below are for a typical 2,000-square-foot single-family roof, installed to South Florida code:</p>
-  <table style="width:100%;border-collapse:collapse;margin:1rem 0;">
-    <thead><tr style="background:#f3f4f6;"><th style="text-align:left;padding:8px;border:1px solid #e5e7eb;">Material</th><th style="text-align:left;padding:8px;border:1px solid #e5e7eb;">Cost per sq ft</th><th style="text-align:left;padding:8px;border:1px solid #e5e7eb;">Typical total</th><th style="text-align:left;padding:8px;border:1px solid #e5e7eb;">Lifespan</th></tr></thead>
-    <tbody>
-      <tr><td style="padding:8px;border:1px solid #e5e7eb;">Asphalt shingle</td><td style="padding:8px;border:1px solid #e5e7eb;">$4.50–$9.00</td><td style="padding:8px;border:1px solid #e5e7eb;">$6,500–$16,000</td><td style="padding:8px;border:1px solid #e5e7eb;">15–25 years</td></tr>
-      <tr><td style="padding:8px;border:1px solid #e5e7eb;">Concrete / clay tile</td><td style="padding:8px;border:1px solid #e5e7eb;">$8.00–$21.00</td><td style="padding:8px;border:1px solid #e5e7eb;">$12,000–$38,000</td><td style="padding:8px;border:1px solid #e5e7eb;">40–75+ years</td></tr>
-      <tr><td style="padding:8px;border:1px solid #e5e7eb;">Metal (standing seam / exposed fastener)</td><td style="padding:8px;border:1px solid #e5e7eb;">$7.00–$23.00</td><td style="padding:8px;border:1px solid #e5e7eb;">$15,000–$45,000</td><td style="padding:8px;border:1px solid #e5e7eb;">40–70 years</td></tr>
-      <tr><td style="padding:8px;border:1px solid #e5e7eb;">Flat / low-slope (PVC, TPO)</td><td style="padding:8px;border:1px solid #e5e7eb;">$4.00–$10.00</td><td style="padding:8px;border:1px solid #e5e7eb;">$8,000–$20,000</td><td style="padding:8px;border:1px solid #e5e7eb;">20–30 years</td></tr>
-    </tbody>
-  </table>
-  <p>These totals include tear-off of the old roof, new underlayment, code-required components, labor, and permits. They do not include structural repairs that only become visible once the old roof is removed — more on that below.</p>
+${renderCoreSectionsHtml('/roof-replacement-cost-florida')}
 
-  <h2>What Actually Drives Your Price</h2>
-  <ul style="line-height:1.75;margin-bottom:1.5rem;">
-    <li><strong>Roof size (squares).</strong> Roofing is priced per 100-square-foot "square." A larger footprint or a steep, cut-up roof with many valleys, hips, and penetrations costs more per square to install.</li>
-    <li><strong>Material and profile.</strong> Shingle is the entry point; tile and metal cost more up front but last far longer. Clay tile and standing-seam aluminum sit at the top of the range.</li>
-    <li><strong>Tear-off and disposal.</strong> Florida's heat and moisture rarely allow a "roof-over," so budget for full removal and haul-off — typically $1–$3 per square foot.</li>
-    <li><strong>Decking condition.</strong> Rotted or delaminated plywood/board decking is common on older roofs and can't be assessed until tear-off. Replacement typically runs $2–$5 per square foot for the affected area.</li>
-    <li><strong>Permits and inspections.</strong> Every re-roof in Broward and Palm Beach requires a permit and multiple inspections; fees generally run $200–$500.</li>
-  </ul>
-
-  <h2>The HVHZ Cost Premium (15–25%)</h2>
-  <p>Broward County is a legal High-Velocity Hurricane Zone. Palm Beach County is not, though we voluntarily build Palm Beach roofs to the same specification. HVHZ code adds roughly <strong>15–25%</strong> to a comparable roof because it mandates:</p>
-  <ul style="line-height:1.75;margin-bottom:1.5rem;">
-    <li><strong>Full-coverage secondary water barrier</strong> — a self-adhering peel-and-stick membrane bonded across the entire deck.</li>
-    <li><strong>Enhanced fastening</strong> — ring-shank nails, tighter nailing patterns, and six nails per shingle versus four in non-HVHZ areas.</li>
-    <li><strong>Tested, approved assemblies</strong> — every material must carry a Miami-Dade Notice of Acceptance (NOA) or Florida Product Approval rated for our wind zone.</li>
-    <li><strong>Stricter plan review and inspection</strong> — dry-in, in-progress, and final inspections on every job.</li>
-  </ul>
-  <p>The upside: an HVHZ-spec roof is engineered for 175–180 mph design winds and is far more resilient in a major storm.</p>
-
-  <h2>Why a Dual-Licensed Contractor Saves You Money</h2>
-  <p>A standard roofing license (CCC) only covers the roof covering. When tear-off reveals damaged trusses, failed roof-to-wall connections, or rotted fascia, a roofing-only contractor has to bring in a separate general contractor — adding cost and delay. Because we hold both the roofing (CCC-1331464) and general contractor (CGC-1526236) licenses, we handle the structural work and the roof under one contract, one crew, and one warranty. No change-order surprises from a second trade.</p>
+${renderCoreFaqsHtml('/roof-replacement-cost-florida', 'Frequently Asked Questions About Florida Roof Costs')}
 
   <h2>Get Your Number</h2>
-  <p>Every roof is different. Use our <a href="/roof-cost-calculator" style="color:#dc2626;text-decoration:underline;">free Roof Cost Calculator</a> for an instant ballpark, or book a <a href="/free-roof-estimate" style="color:#dc2626;text-decoration:underline;">free roof estimate</a> for a free in-person measurement and a written, line-item quote. Call <strong>(754) 227-5605</strong>. Prefer to read first? See our <a href="/broward-county-roof-replacement-guide" style="color:#dc2626;text-decoration:underline;">Broward County</a> and <a href="/palm-beach-county-roof-replacement-guide" style="color:#dc2626;text-decoration:underline;">Palm Beach County</a> replacement guides, or our <a href="/blog/tile-roof-cost-florida-2026" style="color:#dc2626;text-decoration:underline;">2026 tile roof cost guide</a>. Weighing a repair against a replacement? Our <a href="/blog/what-is-25-percent-rule-roofing-florida" style="color:#dc2626;text-decoration:underline;">guide to Florida's 25% roof rule</a> explains when a partial repair triggers full code compliance.</p>
+  <p>Every roof is different. <a href="/roof-cost-calculator" style="color:#dc2626;text-decoration:underline;">See your price range in 60 seconds</a> with our free calculator, or book a <a href="/free-roof-estimate" style="color:#dc2626;text-decoration:underline;">free roof estimate</a> for a written, line-item price.</p>
 
   ${companyAuthorityFooter()}
 </section>
@@ -2427,44 +2398,20 @@ function generateFreeRoofEstimateContent() {
 }
 
 function generateLicensedRoofingContractorContent() {
+  // PR-289: authority page, rebuilt from src/data/coreContent.json (same copy as the React page).
+  const c = CORE_CONTENT['/licensed-roofing-contractor'];
   return `
 <section id="seo-static-content">
   <h1>Licensed &amp; Certified Roofing Contractor in South Florida</h1>
 
-  <p><strong>All Phase Construction USA is a Florida State Certified Roofing Contractor (CCC-1331464) and Certified General Contractor (CGC-1526236)</strong> serving Broward County and Palm Beach County from Deerfield Beach. The company was founded in 2005. This page explains what a roofing license actually covers, how to verify any Florida roofer&rsquo;s license in under two minutes, and the red flags that separate a certified roofing contractor from an unlicensed operator.</p>
+  <p>${mdInline(c.intro)}</p>
 
-  <h2>How to Verify a Florida Roofing Contractor&rsquo;s License</h2>
-  <ul style="line-height:1.75;margin-bottom:1.5rem;">
-    <li><strong>1. Go to the state database.</strong> The Florida DBPR license search at <a href="https://www.myfloridalicense.com/wl11.asp" target="_blank" rel="noopener" style="color:#dc2626;text-decoration:underline;">MyFloridaLicense.com</a> is the only authoritative source.</li>
-    <li><strong>2. Search the company name or license number.</strong> Confirm the license is <strong>Active</strong> &mdash; not expired, suspended, or revoked &mdash; and check for disciplinary history.</li>
-    <li><strong>3. Match the name on the license to the name on your proposal.</strong> The license must belong to the company you are contracting with &mdash; not a salesperson, and not a different entity "pulling the permit."</li>
-    <li><strong>4. Ask for proof of insurance.</strong> A legitimate contractor carries general liability coverage and workers&rsquo; compensation, and will provide certificates on request.</li>
-  </ul>
-  <p>Our own licenses are verifiable right now: <strong>CCC-1331464</strong> (Certified Roofing Contractor) and <strong>CGC-1526236</strong> (Certified General Contractor).</p>
+${renderCoreSectionsHtml('/licensed-roofing-contractor')}
 
-  <h2>CCC vs. CGC: What Each License Covers</h2>
-  <p>A <strong>CCC (Certified Roofing Contractor)</strong> license authorizes roof work — installation, repair, and replacement of the roof covering system. A <strong>CGC (Certified General Contractor)</strong> license authorizes structural work: framing, trusses, decking, and load-bearing components. Most roofers hold only the CCC. That matters because tear-offs in South Florida routinely uncover rotted decking or failed roof-to-wall connections — and a roofing-only contractor must legally stop and bring in a separate general contractor to touch them. Because All Phase holds <strong>both licenses</strong>, we repair the structure and the roof under one contract, one crew, and one warranty.</p>
-
-  <h2>Why Licensing Matters in the HVHZ</h2>
-  <p>Broward County is a legal High-Velocity Hurricane Zone &mdash; the strictest roofing code in the country &mdash; and we voluntarily build Palm Beach County roofs to the same specification. Licensed contractors must pull permits, use products with Florida approvals rated for our wind zone, and pass municipal inspections at every stage. In Florida, roofing without a license is illegal for any job over $1,000: no permit, no inspections, no enforceable warranty, and potential homeowner liability if a worker is hurt on your property.</p>
-
-  <h2>Red Flags to Watch For</h2>
-  <ul style="line-height:1.75;margin-bottom:1.5rem;">
-    <li>Asks you to skip the permit or "doesn&rsquo;t need one."</li>
-    <li>License number missing from the proposal, contract, or truck.</li>
-    <li>Wants large cash payments up front.</li>
-    <li>The license belongs to someone other than the company on your contract.</li>
-    <li>No verifiable local address or history &mdash; common with storm chasers who leave town after hurricane season.</li>
-  </ul>
-
-  <h2>Frequently Asked Questions</h2>
-  <p><strong>What is the difference between a licensed and unlicensed roofer in Florida?</strong><br>A licensed roofer holds a state-issued CCC license, passed the state exam, carries required coverage, and answers to the Construction Industry Licensing Board. Unlicensed operators work illegally on any job over $1,000 &mdash; no permit, no inspection, and no warranty enforcement.</p>
-  <p><strong>How do I verify a roofing license?</strong><br>Search the company at MyFloridaLicense.com and confirm an Active status. Ours are CCC-1331464 and CGC-1526236.</p>
-  <p><strong>Is a certified roofing contractor different from a registered one?</strong><br>Yes. A <em>certified</em> contractor (license starts with "C," like CCC or CGC) passed the state exam and can work anywhere in Florida. A <em>registered</em> contractor is limited to specific local jurisdictions. All Phase holds state <em>certified</em> licenses in both roofing and general contracting.</p>
-  <p><strong>Does every roof job need a permit?</strong><br>Yes &mdash; Florida law requires permits for roofing work, with inspections at key stages. A contractor who suggests skipping the permit is cutting corners.</p>
+${renderCoreFaqsHtml('/licensed-roofing-contractor', 'Frequently Asked Questions About Licensed Roofers')}
 
   <h2>Work With a Dual-Licensed, Certified Contractor</h2>
-  <p>If you want the license verified before we ever climb a ladder, we encourage it &mdash; look us up, then call <strong>(754) 227-5605</strong>. Learn <a href="/how-to-hire-roofing-contractor" style="color:#dc2626;text-decoration:underline;">how to hire a roofing contractor</a>, schedule a <a href="/roof-inspection" style="color:#dc2626;text-decoration:underline;">free roof inspection</a>, or ballpark your project with the <a href="/roof-cost-calculator" style="color:#dc2626;text-decoration:underline;">roof cost calculator</a>.</p>
+  <p>If you want the license verified before we ever climb a ladder, we encourage it &mdash; look us up, then call <strong>(754) 227-5605</strong>. Learn <a href="/how-to-hire-roofing-contractor" style="color:#dc2626;text-decoration:underline;">how to hire a roofing contractor</a> or book a <a href="/roof-inspection" style="color:#dc2626;text-decoration:underline;">free roof inspection</a>.</p>
 
   ${companyAuthorityFooter()}
 </section>
@@ -3040,6 +2987,76 @@ function injectCoreAnswer(html, answer) {
   const para = `<p class="atomic-answer" style="font-size: 1.15rem; line-height: 1.7; margin: 0 0 1.5rem;"><strong>Quick answer:</strong> ${answer}</p>`;
   const i = html.indexOf('</h1>');
   return i === -1 ? para + html : html.slice(0, i + 5) + '\n  ' + para + html.slice(i + 5);
+}
+
+// PR-289: recent jobs + Google review excerpts for the core pages' static HTML
+// (same data as the React <CoreProofStrip>, from src/data/coreProof.json).
+const CORE_PROOF = JSON.parse(fs.readFileSync(path.join(__dirname, '../src/data/coreProof.json'), 'utf8'));
+function escHtml(t) {
+  return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+function renderCoreProofHtml(pagePath) {
+  const cfg = CORE_PROOF.pages[pagePath];
+  if (!cfg) return '';
+  const jobs = cfg.jobs.map((k) => CORE_PROOF.jobs[k]).filter(Boolean);
+  const reviews = cfg.reviews.map((k) => CORE_PROOF.reviews[k]).filter(Boolean);
+  const jobHtml = jobs.map((j) => `<figure style="margin:0 0 1.5rem;"><img src="${j.photo}" alt="${escHtml(j.alt)}" loading="lazy" width="800" height="600" style="width:100%;max-width:480px;height:auto;border-radius:8px;" /><figcaption><p><strong>${escHtml(j.city)}: ${escHtml(j.type)}.</strong> ${escHtml(j.scope)}${j.link ? ` <a href="${j.link}">Read about this job</a>` : ''}</p></figcaption></figure>`).join('\n    ');
+  const revHtml = reviews.map((r) => `<blockquote style="margin:0 0 1rem;"><p>"${escHtml(r.quote)}"</p><footer>${escHtml(r.who)}, ${escHtml(r.city)} · Google review</footer></blockquote>`).join('\n    ');
+  const cityHtml = cfg.cities && cfg.cities.length
+    ? `<h2>${escHtml(cfg.cityHeading)}</h2>\n    <ul>${cfg.cities.map(([u, n]) => `<li><a href="${u}">${escHtml(n)}</a></li>`).join('')}</ul>`
+    : '';
+  return `<section class="core-proof" data-marker="core-proof">
+    <h2>${escHtml(cfg.jobsHeading)}</h2>
+    ${jobHtml}
+    <h2>What homeowners said on Google</h2>
+    ${revHtml}
+    <p>Excerpts from our Google Business Profile. <a href="/reviews">Read more reviews</a></p>
+    ${cityHtml}
+  </section>`;
+}
+// PR-289: shared core-page copy (src/data/coreContent.json), same text the React
+// <CoreContentSections>/<CoreFaqList> render. FAQPage JSON-LD is built from the same faqs.
+const CORE_CONTENT = JSON.parse(fs.readFileSync(path.join(__dirname, '../src/data/coreContent.json'), 'utf8'));
+function mdInline(t) {
+  return escHtml(t)
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\[(.+?)\]\((.+?)\)/g, (m, a, u) => u.startsWith('/')
+      ? `<a href="${u}" style="color:#dc2626;text-decoration:underline;">${a}</a>`
+      : `<a href="${u}" target="_blank" rel="noopener" style="color:#dc2626;text-decoration:underline;">${a}</a>`);
+}
+function renderCoreSectionsHtml(pagePath) {
+  const sections = (CORE_CONTENT[pagePath] && CORE_CONTENT[pagePath].sections) || [];
+  const td = 'style="padding:8px;border:1px solid #e5e7eb;text-align:left;vertical-align:top;"';
+  return sections.map((s) => {
+    let h = `  <h2 id="${s.id}">${escHtml(s.h2)}</h2>\n`;
+    (s.paras || []).forEach((x) => { h += `  <p>${mdInline(x)}</p>\n`; });
+    if (s.table) {
+      h += `  <table style="width:100%;border-collapse:collapse;margin:1rem 0;"><thead><tr>${s.table.head.map((x) => `<th ${td}>${escHtml(x)}</th>`).join('')}</tr></thead><tbody>${s.table.rows.map((r) => `<tr>${r.map((c) => `<td ${td}>${mdInline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>\n`;
+    }
+    (s.items || []).forEach((it) => { h += `  <h3>${escHtml(it.h3)}</h3>\n  <p>${mdInline(it.p)}</p>\n`; });
+    if (s.list) h += `  <ul style="line-height:1.75;margin-bottom:1.5rem;">${s.list.map((li) => `<li>${mdInline(li)}</li>`).join('')}</ul>\n`;
+    (s.after || []).forEach((x) => { h += `  <p>${mdInline(x)}</p>\n`; });
+    return h;
+  }).join('\n');
+}
+function renderCoreFaqsHtml(pagePath, heading = 'Frequently Asked Questions') {
+  const faqs = (CORE_CONTENT[pagePath] && CORE_CONTENT[pagePath].faqs) || [];
+  if (!faqs.length) return '';
+  return `  <h2>${escHtml(heading)}</h2>\n` + faqs.map((f) => `  <h3>${escHtml(f.question)}</h3>\n  <p>${mdInline(f.answer)}</p>`).join('\n');
+}
+function coreFaqPageSchema(pagePath) {
+  const faqs = (CORE_CONTENT[pagePath] && CORE_CONTENT[pagePath].faqs) || [];
+  return {
+    '@context': 'https://schema.org', '@type': 'FAQPage',
+    mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer.replace(/\*\*(.+?)\*\*/g, '$1').replace(/\[(.+?)\]\((.+?)\)/g, '$1') } })),
+  };
+}
+
+function injectCoreProof(html, pagePath) {
+  const block = renderCoreProofHtml(pagePath);
+  if (!block) return html;
+  const m = html.search(/<h2[^>]*>[^<]*(Frequently Asked|FAQ)/i);
+  return m === -1 ? html + '\n' + block : html.slice(0, m) + block + '\n' + html.slice(m);
 }
 
 // Paths to noindex in prerendered HTML (reversible — remove a slug to re-index). PR-167.
@@ -4027,7 +4044,7 @@ async function generateStaticFiles() {
     ]
   },
   '/roof-replacement-cost-florida': {
-    // PR-288: Breadcrumb + Service. FAQPage comes from the React page on load.
+    // PR-288: Breadcrumb + Service. PR-289: FAQPage from src/data/coreContent.json (matches the visible FAQs).
     breadcrumbs: [
       { name: 'Home', url: 'https://allphaseconstructionfl.com/' },
       { name: 'Roof Replacement Cost in Florida', url: 'https://allphaseconstructionfl.com/roof-replacement-cost-florida' }
@@ -4222,7 +4239,10 @@ const CITY_PAGE_SCHEMAS = {
         jsonLdSchema = schemaConfig.directSchema;
       } else {
       const schemaItems = [];
-      if (schemaConfig.faqs) {
+      // PR-289: pages whose FAQs live in src/data/coreContent.json use those (visible = schema).
+      if (CORE_CONTENT[pagePath] && CORE_CONTENT[pagePath].faqs) {
+        schemaItems.push(coreFaqPageSchema(pagePath));
+      } else if (schemaConfig.faqs) {
         schemaItems.push({
           '@context': 'https://schema.org',
           '@type': 'FAQPage',
@@ -4339,6 +4359,8 @@ const CITY_PAGE_SCHEMAS = {
     // PR-288: 40–60 word answer block right under the H1 of the core pages
     // that are served as static HTML (ad destinations are not SSR-injected).
     if (CORE_PAGE_ANSWERS[pagePath]) pageContent = injectCoreAnswer(pageContent, CORE_PAGE_ANSWERS[pagePath]);
+    // PR-289: recent jobs + review excerpts.
+    pageContent = injectCoreProof(pageContent, pagePath);
 
     let html = createHTMLTemplate(
       metadata.title || title,
@@ -4375,7 +4397,9 @@ const CITY_PAGE_SCHEMAS = {
   const roofReplacementContent = `
 <h1>Roof Replacement Contractor in South Florida | All Phase USA</h1>
 <p>All Phase Construction USA is a licensed roof replacement contractor serving Broward County and Palm Beach County. We specialize in HVHZ-compliant tile, metal, shingle, and flat roof replacement systems engineered for South Florida hurricane conditions.</p>
-<p>As a dual-licensed contractor (CCC-1331464 & CGC-1526236), we provide structural engineering oversight on every roof replacement project. Call (754) 227-5605 for a free estimate.</p>
+<p>As a dual-licensed contractor (CCC-1331464 & CGC-1526236), we handle the roof and any structural repairs found under it. Call (754) 227-5605 for a free estimate.</p>
+
+${renderCoreFaqsHtml('/roof-replacement', 'Frequently Asked Questions About Roof Replacement')}
 
 ${companyAuthorityFooter()}
 `.trim();
@@ -4392,12 +4416,13 @@ ${companyAuthorityFooter()}
       itemListElement: rrCfg.breadcrumbs.map((crumb, index) => ({ '@type': 'ListItem', position: index + 1, name: crumb.name, item: crumb.url })),
     },
     ...(rrCfg.extraSchemas || []),
+    coreFaqPageSchema('/roof-replacement'), // PR-289: matches the visible FAQs
   ];
   fs.writeFileSync(path.join(roofReplacementDir, 'index.html'), applyStaticFallbackPhone(createHTMLTemplate(
     rrMeta.title,
     rrMeta.description,
     'https://allphaseconstructionfl.com/roof-replacement',
-    injectCoreAnswer(roofReplacementContent, CORE_PAGE_ANSWERS['/roof-replacement']),
+    injectCoreProof(injectCoreAnswer(roofReplacementContent, CORE_PAGE_ANSWERS['/roof-replacement']), '/roof-replacement'),
     rrSchema
   )));
   console.log('✅ Prerendered: roof-replacement/index.html');
@@ -5369,6 +5394,9 @@ ${companyAuthorityFooter()}
           areaServed: { '@type': 'City', name: 'Deerfield Beach', containedInPlace: { '@type': 'AdministrativeArea', name: 'Broward County' } },
           url: 'https://allphaseconstructionfl.com/locations/deerfield-beach',
         },
+        // PR-289: FAQPage from the visible FAQs (src/data/coreContent.json); the
+        // React page no longer injects its own copy client-side.
+        coreFaqPageSchema('/locations/deerfield-beach'),
       ];
     } else if (CITY_UNIQUE_CONTENT[slug]) {
       hubContent = generateEnhancedServiceHubContent(city, slug, location);

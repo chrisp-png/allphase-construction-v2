@@ -1,0 +1,672 @@
+{
+  "_note": "PR-289: shared copy for the core pages. React renders it via src/components/CoreContentSections.tsx; scripts/prerender-static.mjs renders the same text into the static HTML and builds FAQPage JSON-LD from the same faqs, so visible FAQs and schema always match. Prices are only the ranges already published on the site. [text](url) = link, **text** = bold.",
+  "/licensed-roofing-contractor": {
+    "intro": "Florida requires anyone who contracts for roofing work to hold a state roofing license. In Broward County, which is in the High-Velocity Hurricane Zone (HVHZ), and in Palm Beach County, whose wind code is very similar, an unlicensed or unqualified roofer puts your home, your warranty and your permit record at risk. This page explains the licenses, how to check them in five minutes, and what a licensed contractor should put in writing.",
+    "sections": [
+      {
+        "id": "who-needs-a-license",
+        "h2": "Who needs a license to roof in Florida",
+        "paras": [
+          "Roofing contractors in Florida are licensed by the Construction Industry Licensing Board, part of the Department of Business and Professional Regulation (DBPR). There are two ways to hold a roofing license:"
+        ],
+        "list": [
+          "**Certified Roofing Contractor (CCC).** Passed the state exam and can work anywhere in Florida. License numbers start with CCC.",
+          "**Registered Roofing Contractor (RC).** Holds a local certificate of competency and can work only in the cities or counties where it's registered."
+        ],
+        "after": [
+          "Either way, the license has to belong to the company on your contract, and that company pulls the permit. A homeowner can pull an owner-builder permit for their own home, but then the homeowner takes on the contractor's legal responsibilities, including for anyone working on the roof. Don't treat \"it's a small job\" as a reason to skip the license check."
+        ]
+      },
+      {
+        "id": "ccc-vs-cgc",
+        "h2": "CCC vs CGC: what each license covers",
+        "paras": [
+          "Florida issues separate licenses for roofing and for general construction. Here is how they compare for roof work:"
+        ],
+        "table": {
+          "head": [
+            "",
+            "CCC (Certified Roofing Contractor)",
+            "CGC (Certified General Contractor)"
+          ],
+          "rows": [
+            [
+              "Covers",
+              "The roof system: roof coverings, underlayment, flashing and roof-related sheet metal, plus repair or replacement of wood roof sheathing and fascia found during the job",
+              "Structural work: framing, rafters, trusses, beams, load-bearing walls and the connections that hold the roof to the walls"
+            ],
+            [
+              "Exam",
+              "State roofing exam",
+              "State general contractor exam"
+            ],
+            [
+              "Where it's valid",
+              "Anywhere in Florida",
+              "Anywhere in Florida"
+            ],
+            [
+              "All Phase license",
+              "CCC-1331464",
+              "CGC-1526236"
+            ]
+          ]
+        },
+        "after": [
+          "Both are state certifications, and both show up on the DBPR license search with their status and any discipline."
+        ]
+      },
+      {
+        "id": "why-dual-licensing",
+        "h2": "Why dual licensing matters for structural roof work",
+        "paras": [
+          "You only see the structure under a roof once the old roof is off. On South Florida homes we regularly find soft or rotted deck sheets, rotted fascia and rafter tails, and sometimes damaged trusses or framing around old leaks. Sheathing and fascia are part of normal roofing work. Repairing rafters, trusses, beams or load-bearing framing is structural work.",
+          "A roofing-only company that finds structural damage has to bring in a general contractor, which can mean a second contract, a second schedule and two companies pointing at each other if something goes wrong. Because All Phase holds both licenses, the roof and the structure under it are handled by one company, under one contract, with one team working with the building department.",
+          "Dual licensing also matters when the work changes the structure itself, for example reframing a flat section so it can take a sloped roof, or adding or removing roof framing. That is general contractor work, and we can do it ourselves."
+        ]
+      },
+      {
+        "id": "verify-on-dbpr",
+        "h2": "How to verify a roofing license on DBPR, step by step",
+        "items": [
+          {
+            "h3": "1. Open the state license search",
+            "p": "Go to [myfloridalicense.com](https://www.myfloridalicense.com/wl11.asp) and choose \"Verify a License.\" This is the only authoritative source. Don't rely on a business card, a truck decal or a printed license."
+          },
+          {
+            "h3": "2. Search by name or license number",
+            "p": "Search the company name or the license number on your proposal. For us, search CCC-1331464 or CGC-1526236."
+          },
+          {
+            "h3": "3. Check the status",
+            "p": "You want to see \"Current, Active.\" Expired, delinquent, suspended or revoked means the contractor can't legally contract for the work."
+          },
+          {
+            "h3": "4. Match the names",
+            "p": "The licensed name or business on DBPR should match the company on your contract. Be careful when a salesperson works for one company and the permit is pulled by another."
+          },
+          {
+            "h3": "5. Look for discipline",
+            "p": "The license detail page shows public complaints that led to discipline. A long, clean record is a good sign."
+          },
+          {
+            "h3": "6. Check insurance",
+            "p": "Ask for a certificate of insurance showing general liability and workers' compensation, and confirm workers' comp coverage or exemptions on the Florida Division of Workers' Compensation proof-of-coverage search."
+          }
+        ]
+      },
+      {
+        "id": "hvhz-vs-palm-beach",
+        "h2": "Broward HVHZ vs Palm Beach County code",
+        "paras": [
+          "Broward County is in the High-Velocity Hurricane Zone under the Florida Building Code (8th Edition, 2023). In the HVHZ, roofing products must carry an HVHZ product approval, such as a Miami-Dade Notice of Acceptance (NOA), and installation follows the stricter HVHZ attachment and underlayment rules, with inspections during and after the job.",
+          "Palm Beach County is not in the HVHZ, but its wind requirements are very similar. We build to HVHZ-level standards in both counties, so the roof you get in Boca Raton or Wellington is built the same way as one in Fort Lauderdale or Coral Springs.",
+          "Ask any contractor which county rules apply to your home and how the job will be inspected. A licensed local contractor should answer that without hesitating."
+        ]
+      },
+      {
+        "id": "in-writing",
+        "h2": "What a licensed contractor should give you in writing",
+        "list": [
+          "A written estimate with the scope, the materials by name and the price, before any work starts.",
+          "A contract with the company name and license number, the payment schedule and the warranty terms.",
+          "The Florida Homeowners' Construction Recovery Fund notice, which Florida requires in residential contracts.",
+          "The building permit, posted at the job, and the results of each inspection through final.",
+          "A Notice of Commencement on larger jobs, and lien releases from the contractor when you make final payment.",
+          "Manufacturer warranty registration for the roofing system and the contractor's workmanship warranty in writing."
+        ]
+      },
+      {
+        "id": "red-flags",
+        "h2": "Red flags: signs of an unlicensed or unqualified roofer",
+        "items": [
+          {
+            "h3": "Door-to-door after a storm",
+            "p": "Storm chasers knock on doors after hurricanes and leave town when the work dries up. Check the license and a local address before you sign anything."
+          },
+          {
+            "h3": "Suggests skipping the permit",
+            "p": "No permit means no inspection, possible code violations and problems when you sell or insure the home."
+          },
+          {
+            "h3": "Asks for a large deposit in cash",
+            "p": "Under Florida law, a contractor who takes more than 10% of the contract price up front must apply for the permit within 30 days and start work within 90 days of getting it. Pay by check or card, and tie payments to milestones."
+          },
+          {
+            "h3": "No written contract or a vague scope",
+            "p": "If the materials, the price and the warranty aren't on paper, you can't hold anyone to them."
+          },
+          {
+            "h3": "Can't or won't give a license number",
+            "p": "A licensed contractor gives you the number right away. \"Working under someone else's license\" is a reason to walk away."
+          },
+          {
+            "h3": "A price far below every other bid",
+            "p": "A much lower bid usually means something is missing: permits, code-required components, insurance or the full tear-off. Compare bids line by line."
+          }
+        ]
+      },
+      {
+        "id": "our-credentials",
+        "h2": "All Phase Construction USA: our credentials",
+        "list": [
+          "**Certified Roofing Contractor:** CCC-1331464 (State of Florida, verifiable on DBPR)",
+          "**Certified General Contractor:** CGC-1526236 (structural work on the whole building)",
+          "**Founded:** December 2005, based in Deerfield Beach",
+          "**Insurance:** general liability and workers' compensation, documentation on request",
+          "**Manufacturer certifications:** Owens Corning Platinum, CertainTeed Master, Tamko Pro Platinum",
+          "**FRSA member:** Florida Roofing & Sheet Metal Contractors Association",
+          "**Family owned and operated,** serving Broward and Palm Beach County"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between a licensed and an unlicensed roofer in Florida?",
+        "answer": "A licensed roofer holds a state roofing license (a certified CCC license or a local registered RC license) from the Florida DBPR, passed the required exam, carries the required insurance and answers to the Construction Industry Licensing Board. An unlicensed roofer can't legally contract for roofing work or pull the permit, which usually means no inspection and a warranty you can't enforce."
+      },
+      {
+        "question": "How do I verify a Florida roofing contractor's license?",
+        "answer": "Go to myfloridalicense.com, choose Verify a License and search the company name or license number. Confirm the status is Current, Active, that the name matches the company on your contract, and check for discipline. All Phase Construction USA holds CCC-1331464 (roofing) and CGC-1526236 (general contractor)."
+      },
+      {
+        "question": "What is a CCC license vs a CGC license in Florida?",
+        "answer": "A CCC (Certified Roofing Contractor) license covers the roof system: coverings, underlayment, flashing and the repair or replacement of wood roof sheathing and fascia found during the job. A CGC (Certified General Contractor) license covers structural work such as framing, rafters, trusses, beams and load-bearing walls. All Phase holds both."
+      },
+      {
+        "question": "Is a certified roofing contractor different from a registered one?",
+        "answer": "Yes. A certified contractor passed the state exam and can work anywhere in Florida; certified roofing licenses start with CCC. A registered contractor (RC) holds a local certificate of competency and can work only where that registration is valid."
+      },
+      {
+        "question": "Does a roof job need a permit in Broward or Palm Beach County?",
+        "answer": "A roof replacement always needs a permit, and most roof repairs do too; each building department sets its own rules for small repairs. The licensed contractor pulls the permit and schedules the inspections. A contractor who suggests skipping the permit is a red flag."
+      },
+      {
+        "question": "What insurance should a licensed roofer carry in Florida?",
+        "answer": "General liability insurance and workers' compensation coverage (or a valid exemption). Ask for a certificate of insurance and confirm workers' comp on the Florida Division of Workers' Compensation proof-of-coverage search. All Phase provides insurance documentation on request."
+      },
+      {
+        "question": "Why does dual licensing matter on a roof replacement?",
+        "answer": "Structural damage under a roof, such as rotted rafter tails or damaged trusses, only shows up once the old roof is off. Sheathing and fascia are roofing work, but framing repairs are general contractor work. With both a CCC and a CGC license, All Phase handles the roof and the structure under one contract instead of bringing in a second company."
+      }
+    ]
+  },
+  "/roof-replacement-cost-florida": {
+    "intro": "In Broward and Palm Beach County, a full roof replacement on a 2,000 sq ft home typically costs $9,500–$16,000 for architectural shingle, $16,000–$30,000 for concrete tile, $22,000–$38,000 for clay tile and $20,000–$38,000 for standing-seam metal in 2026. Here is what goes into those numbers and what moves your price up or down.",
+    "sections": [
+      {
+        "id": "cost-by-material",
+        "h2": "Average roof replacement cost by material (2026)",
+        "paras": [
+          "Prices are for a complete replacement on a typical 2,000 sq ft single-family home, including materials, labor, tear-off, permits and inspections. Broward County is in the High-Velocity Hurricane Zone (HVHZ). Palm Beach County is not, but its wind code is very similar and we build to HVHZ-level standards in both, so both counties share one range."
+        ],
+        "table": {
+          "head": [
+            "Material",
+            "Other Florida markets",
+            "Broward & Palm Beach",
+            "Lifespan",
+            "Wind rating"
+          ],
+          "rows": [
+            [
+              "3-tab shingles",
+              "$6,500 – $10,000",
+              "$8,000 – $12,000",
+              "10–18 years",
+              "Up to 60 mph"
+            ],
+            [
+              "Architectural shingles",
+              "$8,000 – $14,000",
+              "$9,500 – $16,000",
+              "20–30 years",
+              "Up to 130 mph"
+            ],
+            [
+              "Concrete tile",
+              "$12,000 – $24,000",
+              "$16,000 – $30,000",
+              "30–50 years",
+              "Up to 150 mph"
+            ],
+            [
+              "Clay tile",
+              "$16,000 – $30,000",
+              "$22,000 – $38,000",
+              "50–75 years",
+              "Up to 150 mph"
+            ],
+            [
+              "Standing-seam metal",
+              "$15,000 – $30,000",
+              "$20,000 – $38,000",
+              "40–70 years",
+              "Up to 180 mph"
+            ],
+            [
+              "5V-crimp metal",
+              "$10,000 – $20,000",
+              "$13,000 – $25,000",
+              "25–40 years",
+              "Up to 140 mph"
+            ],
+            [
+              "Flat roof (PVC or TPO)",
+              "$8,000 – $18,000",
+              "$10,000 – $24,000",
+              "15–25 years",
+              "Up to 120 mph"
+            ]
+          ]
+        },
+        "after": [
+          "For flat roofs we install PVC first and TPO second. **Why Broward and Palm Beach cost more:** HVHZ-approved products (such as products with a Miami-Dade NOA), enhanced underlayment, engineered attachment and extra inspections add $2,000–$5,000+ compared with the same roof outside the HVHZ."
+        ]
+      },
+      {
+        "id": "whats-included",
+        "h2": "What's included in a roof replacement, step by step",
+        "items": [
+          {
+            "h3": "1. Free inspection and measurements",
+            "p": "We inspect the roof and attic, photograph what we find and measure the roof in squares (one square is 100 sq ft)."
+          },
+          {
+            "h3": "2. Written estimate",
+            "p": "You get a line-item estimate with the materials by name, tear-off, permits and code components broken out."
+          },
+          {
+            "h3": "3. HOA approval, if you have one",
+            "p": "Many gated communities require architectural approval of the roof type and color before the permit can be submitted."
+          },
+          {
+            "h3": "4. Permit and engineering",
+            "p": "We submit the permit with the product approvals. Tile roofs also need an engineer's uplift test."
+          },
+          {
+            "h3": "5. Tear-off to the deck",
+            "p": "The old roof comes off completely so the deck can be inspected."
+          },
+          {
+            "h3": "6. Deck repair",
+            "p": "Soft or rotted sheathing and fascia are replaced and the deck is fastened to code."
+          },
+          {
+            "h3": "7. Underlayment and dry-in",
+            "p": "A code-approved underlayment or secondary water barrier goes down, then the in-progress inspection."
+          },
+          {
+            "h3": "8. Flashing, metal and the new roof",
+            "p": "New drip edge, valleys and flashing, then the shingle, tile, metal or PVC/TPO system."
+          },
+          {
+            "h3": "9. Final inspection and cleanup",
+            "p": "The building department signs off, the site is cleaned and swept for nails, and the warranty is registered."
+          }
+        ]
+      },
+      {
+        "id": "price-drivers",
+        "h2": "What drives roof replacement cost in Florida",
+        "items": [
+          {
+            "h3": "Roof size and complexity",
+            "p": "Roofing is priced per square (100 sq ft). A simple gable roof costs less per square than a hip roof with multiple valleys, dormers and penetrations. Multi-story homes cost more because of access and safety equipment."
+          },
+          {
+            "h3": "Roof pitch",
+            "p": "Steeper roofs take longer and need more safety equipment. A roof with a 7:12 pitch or higher typically costs 15–25% more in labor than a low-pitch roof."
+          },
+          {
+            "h3": "Deck condition",
+            "p": "Damaged or rotted decking must be replaced before the new roof goes on. Plywood decking replacement runs $75–$150 per 4x8 sheet, and a typical home may need 5–20 sheets, adding $375–$3,000."
+          },
+          {
+            "h3": "County code",
+            "p": "Broward County is in the HVHZ and has the strictest requirements. Palm Beach County follows the Florida Building Code outside the HVHZ, but its wind requirements are very similar, and we build to HVHZ-level standards there too."
+          },
+          {
+            "h3": "Permits and engineering",
+            "p": "Permit costs vary by city, typically $250–$800. Engineering for tile and metal roofs in the HVHZ adds $500–$1,500."
+          },
+          {
+            "h3": "Tear-off layers",
+            "p": "Older homes sometimes have two or three layers of old roofing. More layers mean more tear-off and disposal."
+          },
+          {
+            "h3": "HOA requirements",
+            "p": "Some HOAs require a specific tile profile, color or metal finish, which can narrow your material choices and change the price."
+          }
+        ]
+      },
+      {
+        "id": "cost-by-county",
+        "h2": "Cost by county: Broward vs Palm Beach",
+        "table": {
+          "head": [
+            "County / area",
+            "Shingle",
+            "Tile",
+            "Metal",
+            "HVHZ?"
+          ],
+          "rows": [
+            [
+              "Broward County",
+              "$9,000 – $16,000",
+              "$16,000 – $30,000",
+              "$20,000 – $38,000",
+              "Yes (all)"
+            ],
+            [
+              "Palm Beach County (south)",
+              "$9,000 – $15,000",
+              "$15,000 – $28,000",
+              "$18,000 – $35,000",
+              "No"
+            ],
+            [
+              "Palm Beach County (north)",
+              "$8,000 – $14,000",
+              "$14,000 – $26,000",
+              "$17,000 – $32,000",
+              "No"
+            ]
+          ]
+        },
+        "after": [
+          "Homes near the coast also see faster wear on metal flashing and sealant from salt air, so material and fastener choices matter more within a few miles of the ocean."
+        ]
+      },
+      {
+        "id": "how-long",
+        "h2": "How long a roof replacement takes",
+        "paras": [
+          "The hands-on work usually takes 3–7 working days: asphalt shingle roofs typically take 2–4 days, tile roofs 4–7 days, metal roofs 3–5 days and flat roofs 3–6 days.",
+          "The waiting around the work is what stretches the timeline. If you have an HOA, its approval comes first and can take anywhere from 2 weeks to 60 days, and the permit can't be submitted until it comes back. Lately most building departments issue permits in about 30 days, longer around the holidays. Tile roofs also need an engineer's uplift test, which adds about a week."
+        ]
+      },
+      {
+        "id": "in-writing",
+        "h2": "What you get in writing",
+        "list": [
+          "A written, line-item estimate before any work starts, with the materials by name.",
+          "A contract with our license numbers (CCC-1331464 / CGC-1526236), the payment schedule and the warranty terms.",
+          "The building permit and the result of every inspection through final.",
+          "Manufacturer warranty registration and our workmanship warranty in writing."
+        ]
+      },
+      {
+        "id": "save-money",
+        "h2": "How to save money on your Florida roof replacement",
+        "items": [
+          {
+            "h3": "Choose the right material for how long you'll stay",
+            "p": "If you plan to stay 10+ years, tile or metal can pay off through longevity. If budget comes first, architectural shingles give good wind resistance at the lowest upfront cost. Per year, a $12,000 shingle roof lasting 20 years costs $600/year, while a $28,000 tile roof lasting 50 years costs $560/year."
+          },
+          {
+            "h3": "Compare quotes line by line",
+            "p": "Get 2–3 quotes from licensed contractors and make sure each includes the same scope: full tear-off, underlayment type, product specifications, permits, engineering and all inspections."
+          },
+          {
+            "h3": "Get a wind mitigation inspection",
+            "p": "A new, code-compliant roof often qualifies for lower windstorm premiums. After the roof is finished, a wind mitigation inspection documents its features for your insurer."
+          },
+          {
+            "h3": "Spread the cost",
+            "p": "If you'd rather pay monthly, see our [payment options](/easy-payments)."
+          }
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much does a roof replacement cost in Florida in 2026?",
+        "answer": "For a 2,000 sq ft home in Broward or Palm Beach County, a full replacement typically costs $9,500–$16,000 for architectural shingle, $16,000–$30,000 for concrete tile, $22,000–$38,000 for clay tile, $20,000–$38,000 for standing-seam metal and $10,000–$24,000 for a flat roof (PVC or TPO). Your written estimate depends on size, pitch, deck condition and code."
+      },
+      {
+        "question": "Why are roofing costs higher in Broward and Palm Beach?",
+        "answer": "Broward County is in the HVHZ, which requires HVHZ-approved products (such as those with a Miami-Dade NOA), engineered attachment, enhanced underlayment and additional inspections. Palm Beach County isn't in the HVHZ, but its wind code is very similar and we build to HVHZ-level standards there too. These requirements add $2,000–$5,000 or more compared with the same roof outside the HVHZ."
+      },
+      {
+        "question": "What factors affect the cost of a roof replacement?",
+        "answer": "Roof size in squares (1 square = 100 sq ft), the material, the pitch and complexity (slopes, valleys, penetrations), county code, deck condition, permit and engineering fees, tear-off layers and HOA requirements."
+      },
+      {
+        "question": "How long does a roof replacement take?",
+        "answer": "The hands-on work usually takes 3–7 working days, depending on the roof type. HOA approval (2 weeks to 60 days), permits (lately about 30 days) and the uplift test on tile roofs (about a week) add time before work starts."
+      },
+      {
+        "question": "Is it cheaper to repair or replace a Florida roof?",
+        "answer": "Minor repairs on a younger roof are usually the better value ($300–$1,500 for typical repairs). If the roof is older, has several problems, or the repair would cover more than 25% of a roof section, replacement is often the better long-term decision. Florida's 25% rule doesn't force a full replacement on roofs built to the 2007 Florida Building Code or later."
+      },
+      {
+        "question": "What is the cheapest roofing material in South Florida?",
+        "answer": "Architectural asphalt shingles, at $9,500–$16,000 for a typical 2,000 sq ft home in Broward or Palm Beach. They have the shortest lifespan (20–30 years) but good wind resistance when installed to code."
+      },
+      {
+        "question": "How long does a new roof last in Florida?",
+        "answer": "Roughly 20–30 years for architectural shingles, 30–50 years for concrete tile, 50–75 years for clay tile and 40–70 years for standing-seam metal. UV, salt air near the coast and hurricanes can shorten that, so installation and maintenance matter."
+      },
+      {
+        "question": "Can I pay for a new roof monthly?",
+        "answer": "Yes. We offer monthly payment options for qualified homeowners. See the payment options page or ask during your free estimate."
+      }
+    ]
+  },
+  "/roof-replacement": {
+    "faqs": [
+      {
+        "question": "How much does roof replacement cost in Broward and Palm Beach?",
+        "answer": "For a 2,000 sq ft home, a full replacement typically costs $9,500–$16,000 for architectural shingle, $16,000–$30,000 for concrete tile, $22,000–$38,000 for clay tile, $20,000–$38,000 for standing-seam metal and $10,000–$24,000 for a flat roof (PVC or TPO). Size, pitch, deck condition and code set your price; see our roof replacement cost guide for the details."
+      },
+      {
+        "question": "How long does roof replacement take in South Florida?",
+        "answer": "The hands-on work usually takes 3-7 working days: asphalt shingle roofs typically take 2-4 days, tile roofs 4-7 days, metal roofs 3-5 days, and flat roofs 3-6 days. The waiting around the work is what stretches the timeline. If you have an HOA, its approval comes first and can take anywhere from 2 weeks to 60 days, and the permit can't be submitted until it comes back. Lately most building departments issue permits in about 30 days, longer around the holidays. Tile roofs also need an engineer's uplift test, which adds about a week, and material delivery and inspection scheduling can add time as well."
+      },
+      {
+        "question": "What's different about roof replacement in Broward vs Palm Beach County?",
+        "answer": "Broward County is in the High-Velocity Hurricane Zone (HVHZ), so roofing products need HVHZ approval (such as a Miami-Dade NOA) and installation follows the stricter HVHZ rules, with inspections during and after the job. Palm Beach County isn't in the HVHZ, but its wind code is very similar, and we build to HVHZ-level standards in both counties."
+      },
+      {
+        "question": "Do I need a permit for roof replacement?",
+        "answer": "Yes. Every roof replacement in Broward and Palm Beach County needs a building permit with product approvals and inspections. As a licensed contractor (CCC-1331464), All Phase Construction USA pulls the permit and schedules every inspection."
+      },
+      {
+        "question": "How do I know if I need a replacement instead of a repair?",
+        "answer": "If the roof is near the end of its life, has widespread damage, keeps leaking in new places or has significant deck rot, replacement is usually more cost-effective than repeated repairs. If a repair will solve the problem, we'll tell you. Every assessment starts with a free inspection."
+      },
+      {
+        "question": "What is the best roofing material for South Florida?",
+        "answer": "It depends on your budget, how long you'll stay and your HOA. Concrete and clay tile and standing-seam metal last the longest and perform well in high winds; architectural shingles cost the least up front. For flat sections we install PVC first and TPO second."
+      },
+      {
+        "question": "What do I get in writing?",
+        "answer": "A written, line-item estimate before work starts, a contract with our license numbers and warranty terms, the permit and inspection results through final, and manufacturer warranty registration."
+      },
+      {
+        "question": "Do you offer financing for roof replacement?",
+        "answer": "Yes. We offer monthly payment options for qualified homeowners. Ask during your free estimate or see our payment options page."
+      }
+    ]
+  },
+  "/tile-roofing": {
+    "faqs": [
+      {
+        "question": "How long does a tile roof last in Florida?",
+        "answer": "Tile itself can last 50-100 years (clay) or 30-50 years (concrete). However, the underlayment typically needs replacement every 20-25 years — and roofs installed without proper flashings often fail much earlier. With proper flashings, correct foam application, and quality installation, your tile roof should last 50+ years before needing major work."
+      },
+      {
+        "question": "Why do so many tile roofs in Florida leak within 10-15 years?",
+        "answer": "The vast majority of tile roofs in Florida are installed without adequate flashings. Roofers rely on underlayment alone to keep water out, but that was never its intended purpose. Without flashings directing water away from vulnerable areas, the underlayment breaks down prematurely."
+      },
+      {
+        "question": "What is foam adhesive and why does it matter?",
+        "answer": "Foam adhesive (polyurethane foam) is used to attach tiles to the roof. The size of each foam patty and the application pattern directly determine your roof's wind rating. The same tile can be rated for 100 mph or 225 mph depending on how much foam is used. Many contractors — especially those using subcontractors — cut corners on foam to save money."
+      },
+      {
+        "question": "How do I know if my roofer used the correct foam adhesive?",
+        "answer": "Ask for photos of the foam application during installation, and request to see the physical permit which specifies the required foam patty size. If your roofer won't provide documentation, that's a red flag. City inspectors are typically on-site for only about five minutes — they can't catch everything. We go further: our project managers physically break installed tiles to verify foam patty size and curing."
+      },
+      {
+        "question": "What's the difference between concrete and clay tile?",
+        "answer": "Clay tiles are more expensive but last longer (50-100 years vs. 30-50), retain color better, and absorb less water. Concrete tiles are more affordable and come in more profile options. Both require the same attention to flashings, foam adhesive, and installation quality."
+      },
+      {
+        "question": "Can you add flashings to an existing tile roof?",
+        "answer": "Often, yes. If your roof was installed without proper flashings but the underlayment is still in decent condition, we can add flashings to extend the roof's life. This is significantly less expensive than full replacement."
+      },
+      {
+        "question": "What is a \"tile reset\" or underlayment replacement?",
+        "answer": "When your tiles are still in good condition but your underlayment has failed, we can remove the tiles, install new underlayment and flashings, and reset your existing tiles. This costs less than a full replacement with new tiles."
+      },
+      {
+        "question": "Why do you need a general contractor license for tile roofing?",
+        "answer": "Properly flashing a tile roof often requires work on the stucco walls — cutting back stucco, installing through-wall flashing, and repairing the finish. That's not roofing work; it's general contracting. Our dual license means we can do it all without subcontractors."
+      },
+      {
+        "question": "What's different about tile roofing in the HVHZ (High Velocity Hurricane Zone)?",
+        "answer": "Broward County is in the High-Velocity Hurricane Zone (HVHZ), which has some of the strictest roofing rules in Florida: tile attachment methods, foam specifications, product approvals, underlayment standards and inspections are all more demanding. Palm Beach County isn't in the HVHZ, but its wind requirements are very similar, and we install tile to HVHZ-level standards in both counties under the [Florida Building Code](https://www.floridabuilding.org/)."
+      },
+      {
+        "question": "How do I know if my tile roof has proper flashings?",
+        "answer": "Look at the detail areas: where roof meets walls, around pipes and vents, in valleys, around chimneys. If you see cement, caulk, or gaps instead of metal flashings, your roof likely has a problem. We offer free inspections to assess your roof's flashing situation."
+      },
+      {
+        "question": "Is it worth paying more for proper flashings and foam adhesive?",
+        "answer": "Absolutely. Proper installation can double your roof's lifespan — from 25 years to 50+ — and dramatically increase your wind rating. The additional upfront cost is a fraction of what you'd spend on early replacement or water damage repairs."
+      },
+      {
+        "question": "How much does a tile roof cost in South Florida?",
+        "answer": "For a 2,000 sq ft home in Broward or Palm Beach County, concrete tile typically runs $16,000–$30,000 and clay tile $22,000–$38,000 installed. Size, tile profile, complexity and flashing detail work move the price. [See your price range in 60 seconds](/roof-cost-calculator), or schedule a free inspection for a written estimate."
+      }
+    ]
+  },
+  "/metal-roofing": {
+    "faqs": [
+      {
+        "question": "What's the difference between standing seam and exposed fastener metal roofing?",
+        "answer": "Standing seam has raised seams where panels interlock, with all fasteners hidden underneath. Exposed fastener roofs (like 5V crimp) have screws driven directly through the panel surface. Standing seam is more weather-tight and requires less maintenance, but costs more. Exposed fastener systems are cheaper but the rubber washers eventually fail, creating potential leak points."
+      },
+      {
+        "question": "Is mechanically seamed better than snap-lock for hurricanes?",
+        "answer": "Yes. Mechanically seamed panels are physically crimped together — they can't be pulled apart by wind. Snap-lock panels can unsnap under extreme uplift pressure. For South Florida's HVHZ, we strongly recommend mechanically seamed standing seam."
+      },
+      {
+        "question": "What does \"clip spacing\" mean and why does it matter?",
+        "answer": "Clips are what attach standing seam panels to your roof deck. Closer spacing (like 18\" or 12\" on-center) means more attachment points and higher wind resistance. Wider spacing (36\") reduces wind resistance significantly. Many contractors space clips too far apart to save time and materials — which can lead to roof failure in a storm."
+      },
+      {
+        "question": "What gauge or thickness metal should I choose?",
+        "answer": "For steel standing seam, 24-gauge is the industry standard for quality residential and commercial applications. For aluminum, .032\" thickness is standard residential, with .040\" used for commercial applications. Steel gauge and aluminum thickness both affect strength — thicker is better. Avoid 29-gauge steel for primary roofing applications — it's too thin for Florida's conditions."
+      },
+      {
+        "question": "How does metal expand and contract in South Florida's heat?",
+        "answer": "Metal roofs can reach 150°F or higher on hot days, then cool significantly at night. This causes the metal to expand and contract daily. A properly designed standing seam roof with floating clips accommodates this movement. Exposed fastener roofs often develop leaks as screws work loose from repeated thermal cycling."
+      },
+      {
+        "question": "Are metal roofs noisy during rain?",
+        "answer": "Not when properly installed. With adequate underlayment and insulation — which we always include — metal roofs are no noisier than other roofing types. The \"rain on a tin roof\" noise comes from bare metal over open structures, not from properly installed residential systems."
+      },
+      {
+        "question": "How long does a metal roof last?",
+        "answer": "A quality standing seam metal roof can last 40-70 years with minimal maintenance. Exposed fastener roofs typically last 20-30 years before significant maintenance is needed. Lifespan depends heavily on material quality, gauge, and installation quality."
+      },
+      {
+        "question": "Should I choose steel or aluminum for my metal roof?",
+        "answer": "For most applications, steel (typically Galvalume-coated) is the standard choice. If your property is within 3 miles of salt water, aluminum is worth considering for its superior corrosion resistance. Aluminum expands more than steel, so clip design becomes even more critical."
+      },
+      {
+        "question": "Can a metal roof be installed over my existing roof?",
+        "answer": "Sometimes. Metal-over-metal retrofits are possible in certain situations. Metal over shingles or tile requires careful assessment. We'll evaluate your existing roof structure, ventilation, and condition to determine the best approach."
+      },
+      {
+        "question": "Are metal roofs hurricane-proof?",
+        "answer": "No roof is truly \"hurricane-proof,\" but properly engineered metal roofs are among the most wind-resistant options available. Mechanically seamed standing seam with proper clip spacing can be rated for 180 mph winds or higher. The key is engineering and installation quality — not just the material."
+      },
+      {
+        "question": "Do metal roofs attract lightning?",
+        "answer": "No. Metal roofs don't attract lightning any more than other roofing materials. Metal is conductive, so if lightning does strike, it disperses the energy safely. Metal roofs are also non-combustible, which is actually a safety advantage."
+      },
+      {
+        "question": "How much does a metal roof cost in South Florida?",
+        "answer": "For a 2,000 sq ft home in Broward or Palm Beach County, standing-seam metal typically runs $20,000–$38,000 installed and 5V-crimp metal $13,000–$25,000, depending on gauge, profile and complexity. We provide detailed written estimates so you understand exactly what you're getting. [See your price range in 60 seconds](/roof-cost-calculator)."
+      }
+    ]
+  },
+  "/roof-repair": {
+    "_schemaOnly": "Visible FAQs are JSX in RoofRepairPage.tsx; these are plain-text versions of the same answers for FAQPage JSON-LD. Keep in sync.",
+    "faqs": [
+      {
+        "question": "How much does roof repair cost?",
+        "answer": "It depends on the scope. A minor repair might be a few hundred dollars. A comprehensive restoration of an entire slope could be several thousand. We provide detailed quotes after our free inspection — no surprises."
+      },
+      {
+        "question": "What's the difference between roof repair and roof restoration?",
+        "answer": "Repair fixes one specific problem — a leak, a missing shingle, a damaged vent. Restoration addresses an entire section or system comprehensively — replacing all vulnerable components so you're not calling back in six months with another issue."
+      },
+      {
+        "question": "How do I know if my roof needs repair or replacement?",
+        "answer": "Age, extent of damage, and overall condition all factor in. If damage is localized and the roof is relatively young, repair or restoration makes sense. If there's widespread failure or the roof is 20+ years old, replacement is usually the smarter investment. Our free inspection gives you a clear answer."
+      },
+      {
+        "question": "Will you give me an honest opinion if I need a new roof instead of repair?",
+        "answer": "Absolutely. We don't make money selling you repairs that won't last. If replacement makes more sense, we'll tell you — and explain why."
+      },
+      {
+        "question": "How long does a roof repair take?",
+        "answer": "Most repairs are completed in one day. Larger restoration projects may take 2-3 days depending on scope. We'll give you a clear timeline before we start."
+      },
+      {
+        "question": "Do I need a permit for roof repair in Florida?",
+        "answer": "It depends on where you live and the scope of work. Florida Building Code Section 105.2.2 allows \"ordinary minor repairs\" without a permit, but leaves the size to local building officials. Broward County is in the High Velocity Hurricane Zone (HVHZ), where Florida Building Code Section R4402.1.3 requires permits for all work on any roofing component, so even small repairs technically need one. We pull permits on every job."
+      },
+      {
+        "question": "What is Florida's 25% roof rule?",
+        "answer": "Florida Building Code historically required that if you repair, replace, or recover more than 25% of a roof section in a 12-month period, the entire roof must be brought up to current code. However, Florida Statute 553.844(5) changed this in 2022. Now, if your roof was permitted after March 1, 2009 (under the 2007 Florida Building Code or later), only the repaired portion needs to meet current code — not the entire roof."
+      },
+      {
+        "question": "What is the 5-year roof certification letter in Florida?",
+        "answer": "Under Florida Statute 627.7011(5), insurance companies cannot drop your coverage solely because of your roof's age — if a licensed contractor certifies the roof has at least 5 years of remaining useful life. We provide this certification letter when a roof qualifies."
+      }
+    ]
+  },
+  "/locations/deerfield-beach": {
+    "_schemaOnly": "Visible FAQs are faqItems in DeerfieldBeachCityPage.tsx (answer = plain text). Copied here for the static FAQPage JSON-LD. Keep in sync.",
+    "faqs": [
+      {
+        "question": "How do I know if I need roof repair or a full roof replacement?",
+        "answer": "Look for signs such as persistent leaks, missing or damaged shingles, sagging areas, or visible water damage inside your home. A professional roof inspection by a certified contractor can assess the condition of your roof and recommend whether repair or replacement is the best option."
+      },
+      {
+        "question": "What factors affect the cost of a roofing project in Deerfield Beach?",
+        "answer": "The cost typically depends on the size of your roof, the materials selected (shingles, tile, metal, etc.), the complexity of the installation, and the extent of any damage. Location, permit requirements, and the contractor's experience can also influence the final price. Use our Roof Cost Calculator for a preliminary estimate."
+      },
+      {
+        "question": "How long does it take to install a new roof?",
+        "answer": "Most residential roofing projects in Deerfield Beach can be completed in a few days, depending on the size of the house and weather conditions. Your contractor will provide a clear timeline before work begins."
+      },
+      {
+        "question": "What should I look for when hiring a roofing contractor?",
+        "answer": "Choose a contractor who is licensed, insured, and experienced with local building codes. Look for clear communication, positive reviews, and a willingness to provide references and a detailed quote. A great contractor will offer a strong warranty and prioritize quality workmanship."
+      },
+      {
+        "question": "Is financing available for roof repair or replacement?",
+        "answer": "Many contractors offer financing options to help make roof repair or replacement more affordable. Ask your contractor about available plans and how to apply."
+      },
+      {
+        "question": "How often should I schedule a roof inspection?",
+        "answer": "It's recommended to have your roof inspected at least once a year, and after any major storm event. Regular inspections help catch problems early and keep your roof in optimal condition."
+      },
+      {
+        "question": "What is underlayment, and why is it important?",
+        "answer": "Underlayment is a protective layer installed beneath your roofing material. It acts as a secondary barrier against water intrusion, helping to prevent leaks and extend the life of your roof."
+      },
+      {
+        "question": "Do I need a permit for roof work in Deerfield Beach?",
+        "answer": "Yes, most roofing projects require permits and inspections to ensure compliance with local and state building codes. Your contractor should handle the permitting process and provide all necessary documentation."
+      }
+    ]
+  }
+}

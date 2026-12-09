@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import CoreProofStrip from '../components/CoreProofStrip';
 import { Link } from 'react-router-dom';
 import YouTubeEmbed from '../components/YouTubeEmbed';
 import { VIDEOS } from '../data/videos';
@@ -1395,6 +1396,8 @@ export default function RoofInspectionPage() {
           </div>
         </div>
       </section>
+
+      <CoreProofStrip page="/roof-inspection" />
 
       {/* Roof Inspection FAQs */}
       <section className="py-20 bg-zinc-950">

@@ -1,4 +1,6 @@
 import { useEffect } from 'react';
+import { getCoreContent, inline } from '../components/CoreContentSections';
+import CoreProofStrip from '../components/CoreProofStrip';
 import ServicePageEnhancements from '../components/ServicePageEnhancements';
 import { Link } from 'react-router-dom';
 import MidPageCTA from '../components/MidPageCTA';
@@ -1064,6 +1066,8 @@ export default function TileRoofingPage() {
       {/* Roof Cost Resources Section */}
       <RoofCostResourcesSection />
 
+      <CoreProofStrip page="/tile-roofing" />
+
       {/* FAQ Section */}
       <section className="py-20 px-4 bg-zinc-900">
         <div className="max-w-4xl mx-auto">
@@ -1072,56 +1076,7 @@ export default function TileRoofingPage() {
           </h2>
 
           <div className="space-y-6">
-            {[
-              {
-                q: "How long does a tile roof last in Florida?",
-                a: "Tile itself can last 50-100 years (clay) or 30-50 years (concrete). However, the underlayment typically needs replacement every 20-25 years — and roofs installed without proper flashings often fail much earlier. With proper flashings, correct foam application, and quality installation, your tile roof should last 50+ years before needing major work."
-              },
-              {
-                q: "Why do so many tile roofs in Florida leak within 10-15 years?",
-                a: "The vast majority of tile roofs in Florida are installed without adequate flashings. Roofers rely on underlayment alone to keep water out, but that was never its intended purpose. Without flashings directing water away from vulnerable areas, the underlayment breaks down prematurely."
-              },
-              {
-                q: "What is foam adhesive and why does it matter?",
-                a: "Foam adhesive (polyurethane foam) is used to attach tiles to the roof. The size of each foam patty and the application pattern directly determine your roof's wind rating. The same tile can be rated for 100 mph or 225 mph depending on how much foam is used. Many contractors — especially those using subcontractors — cut corners on foam to save money."
-              },
-              {
-                q: "How do I know if my roofer used the correct foam adhesive?",
-                a: "Ask for photos of the foam application during installation, and request to see the physical permit which specifies the required foam patty size. If your roofer won't provide documentation, that's a red flag. City inspectors are typically on-site for only about five minutes — they can't catch everything. We go further: our project managers physically break installed tiles to verify foam patty size and curing."
-              },
-              {
-                q: "What's the difference between concrete and clay tile?",
-                a: "Clay tiles are more expensive but last longer (50-100 years vs. 30-50), retain color better, and absorb less water. Concrete tiles are more affordable and come in more profile options. Both require the same attention to flashings, foam adhesive, and installation quality."
-              },
-              {
-                q: "Can you add flashings to an existing tile roof?",
-                a: "Often, yes. If your roof was installed without proper flashings but the underlayment is still in decent condition, we can add flashings to extend the roof's life. This is significantly less expensive than full replacement."
-              },
-              {
-                q: "What is a \"tile reset\" or underlayment replacement?",
-                a: "When your tiles are still in good condition but your underlayment has failed, we can remove the tiles, install new underlayment and flashings, and reset your existing tiles. This costs less than a full replacement with new tiles."
-              },
-              {
-                q: "Why do you need a general contractor license for tile roofing?",
-                a: "Properly flashing a tile roof often requires work on the stucco walls — cutting back stucco, installing through-wall flashing, and repairing the finish. That's not roofing work; it's general contracting. Our dual license means we can do it all without subcontractors."
-              },
-              {
-                q: "What's different about tile roofing in the HVHZ (High Velocity Hurricane Zone)?",
-                a: "Broward and Miami-Dade counties have the strictest roofing codes in America. Tile attachment methods, foam specifications, product approvals, underlayment standards, and inspection requirements are all more demanding than the rest of Florida. We install all tile roofs to <a href=\"https://www.floridabuilding.org/\" target=\"_blank\" rel=\"noopener noreferrer\" className=\"text-red-500 hover:text-red-400 underline transition-colors\">Florida Building Code</a> standards. A roof that passes inspection elsewhere may fail here."
-              },
-              {
-                q: "How do I know if my tile roof has proper flashings?",
-                a: "Look at the detail areas: where roof meets walls, around pipes and vents, in valleys, around chimneys. If you see cement, caulk, or gaps instead of metal flashings, your roof likely has a problem. We offer free inspections to assess your roof's flashing situation."
-              },
-              {
-                q: "Is it worth paying more for proper flashings and foam adhesive?",
-                a: "Absolutely. Proper installation can double your roof's lifespan — from 25 years to 50+ — and dramatically increase your wind rating. The additional upfront cost is a fraction of what you'd spend on early replacement, water damage repairs, or storm damage claims."
-              },
-              {
-                q: "How much does a tile roof cost in South Florida?",
-                a: "Tile roofs typically range from $15,000 to $50,000+ depending on size, tile type, complexity, and detail work required. Roofs with proper flashings and documented foam application cost more initially but last significantly longer and perform better in storms. Use our free Roof Cost Calculator for an estimate, or schedule an inspection for accurate pricing."
-              }
-            ].map((faq, index) => (
+            {getCoreContent('/tile-roofing').faqs!.map((f) => ({ q: f.question, a: inline(f.answer) })).map((faq, index) => (
               <div key={index} className="bg-zinc-950 border border-zinc-800 rounded-xl p-6">
                 <h3 className="text-xl font-bold mb-3 text-white">{faq.q}</h3>
                 <p className="text-zinc-400">{faq.a}</p>
