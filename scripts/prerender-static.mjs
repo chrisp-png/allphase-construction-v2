@@ -1695,12 +1695,12 @@ function generatePricingGuideHubContent() {
   <h2>Material price ranges (2026, HVHZ-spec install)</h2>
   <p>For a typical 2,000-square-foot single-family home in Broward County or Palm Beach County, with full HVHZ-spec install (SBS peel-and-stick underlayment, NOA-documented system, code-current fastening):</p>
   <ul style="line-height: 1.75; margin-bottom: 1.5rem;">
-    <li><strong>Asphalt shingle</strong> — roughly $14,000 to $22,000.</li>
-    <li><strong>Concrete tile (full replacement)</strong> — roughly $28,000 to $45,000.</li>
+    <li><strong>Asphalt shingle</strong> — roughly $13,000 to $22,000 ($6.50–$11 per sq ft).</li>
+    <li><strong>Concrete tile (full replacement)</strong> — roughly $24,000 to $38,000 ($12–$19 per sq ft).</li>
     <li><strong>Concrete tile (lift-and-relay, reusing original tile)</strong> — typically meaningfully less than full replacement.</li>
-    <li><strong>Clay tile</strong> — roughly $40,000 to $70,000+.</li>
-    <li><strong>Standing-seam metal</strong> — roughly $30,000 to $55,000.</li>
-    <li><strong>Flat roof recover (PVC/TPO)</strong> — roughly $9 to $14 per square foot of flat area.</li>
+    <li><strong>Clay tile</strong> — roughly $32,000 to $52,000 ($16–$26 per sq ft; barrel and Spanish profiles $18–$30).</li>
+    <li><strong>Standing-seam metal</strong> — roughly $22,000 to $42,000 ($11–$21 per sq ft).</li>
+    <li><strong>Flat roof recover (PVC/TPO)</strong> — roughly $9 to $16 per square foot of flat area.</li>
   </ul>
 
   <h2>The four cost drivers that actually move the number</h2>
@@ -1962,7 +1962,7 @@ function generateFAQHubContent() {
   </details>
   <details style="border-bottom: 1px solid #e5e7eb; padding: 0.85rem 0;">
     <summary style="font-weight: bold; font-size: 1.05rem; color: #111827; cursor: pointer; line-height: 1.45;">What does a roof replacement actually cost in Boca Raton or Fort Lauderdale in 2026?</summary>
-    <p style="margin-top: 0.6rem; color: #374151; line-height: 1.7;">In 2026, a typical 2,000-square-foot single-family asphalt shingle replacement in Boca Raton, Fort Lauderdale, Boynton Beach, or Pompano Beach runs roughly $14,000 to $22,000 for a full HVHZ-spec install. Concrete tile replacements on the same footprint generally land between $28,000 and $45,000, and clay tile systems typically run $40,000 to $70,000+. The biggest cost drivers are roof pitch, tear-off layers, underlayment system, and whether the deck or hurricane-strap connectors need work once the old roof is off. Always insist on a written, line-item proposal — not a single round number.</p>
+    <p style="margin-top: 0.6rem; color: #374151; line-height: 1.7;">In 2026, a typical 2,000-square-foot single-family asphalt shingle replacement in Boca Raton, Fort Lauderdale, Boynton Beach, or Pompano Beach runs roughly $13,000 to $22,000 installed with tear-off. Concrete tile replacements on the same footprint generally land between $24,000 and $38,000, and clay tile systems typically run $32,000 to $52,000 (barrel and Spanish profiles more). The biggest cost drivers are roof pitch, tear-off layers, underlayment system, and whether the deck or hurricane-strap connectors need work once the old roof is off. Always insist on a written, line-item proposal — not a single round number.</p>
   </details>
   <details style="border-bottom: 1px solid #e5e7eb; padding: 0.85rem 0;">
     <summary style="font-weight: bold; font-size: 1.05rem; color: #111827; cursor: pointer; line-height: 1.45;">How do I decide between roof repair and full roof replacement?</summary>
@@ -2097,7 +2097,7 @@ function generateCalculatorHubContent() {
   <p><strong>Use the calculator to get a preliminary roof replacement cost for any home in Broward or Palm Beach County.</strong> The estimate is based on the inputs you provide and 2026 South Florida material and labor rates. It is not a proposal — every real proposal is written line-item after an in-person inspection — but it gives you a defensible budget number before you call anyone.</p>
 
   <h2>Metal Roof Cost in South Florida (2026)</h2>
-  <p>Searching for a straight answer on metal roof cost? Here it is. Metal roofing in Broward and Palm Beach County runs <strong>$8 to $25 per square foot installed</strong>, depending on the system: snap-lock steel panels at roughly <strong>$8–$13/sq ft</strong>, mechanically seamed steel or aluminum with a Kynar finish at roughly <strong>$12–$19/sq ft</strong>, and premium mechanically seamed aluminum at roughly <strong>$18–$25/sq ft</strong>. For most South Florida homes that puts a complete metal roof between <strong>$15,000 and $45,000 installed</strong> — larger homes and premium aluminum systems run higher. Near the coast, aluminum is worth the step up: it will not rust in salt air the way steel can. The calculator below prices metal side-by-side with shingle, tile, and flat systems for your actual roof size, and our <a href="/metal-roofing" style="color: #dc2626; text-decoration: underline;">metal roofing guide</a> covers the engineering — seam types, clip spacing, gauge, and HVHZ requirements — behind those numbers.</p>
+  <p>Searching for a straight answer on metal roof cost? Here it is. Standing-seam metal in Broward and Palm Beach County runs <strong>$11 to $21 per square foot installed</strong>, tear-off included. Steel vs aluminum and the panel gauge set where you land, and coastal jobs tend to land toward the top. On a 2,000 sq ft roof that puts a complete standing-seam roof at roughly <strong>$22,000 to $42,000 installed</strong>. Near the coast, aluminum is worth the step up: it will not rust in salt air the way steel can. The calculator below prices metal side-by-side with shingle, tile, and flat systems for your actual roof size, and our <a href="/metal-roofing" style="color: #dc2626; text-decoration: underline;">metal roofing guide</a> covers the engineering — seam types, clip spacing, gauge, and HVHZ requirements — behind those numbers.</p>
 
   <h2>What the Calculator Asks For</h2>
   <ul style="line-height: 1.75; margin-bottom: 1.5rem;">
@@ -2111,11 +2111,11 @@ function generateCalculatorHubContent() {
   <h2>2026 Cost Ranges by Material</h2>
   <p>For a typical 2,000-square-foot single-family home in Broward or Palm Beach County, with a full HVHZ-spec install (SBS peel-and-stick underlayment, NOA-documented system, code-current fastening):</p>
   <ul style="line-height: 1.75; margin-bottom: 1.5rem;">
-    <li><strong>Asphalt shingle</strong> — roughly $14,000 to $22,000.</li>
-    <li><strong>Concrete tile</strong> — roughly $28,000 to $45,000 (full replacement). A <a href="/tile-roofing" style="color: #dc2626; text-decoration: underline;">tile lift-and-relay</a> that reuses the existing tile typically lands meaningfully lower.</li>
-    <li><strong>Clay tile</strong> — roughly $40,000 to $70,000+.</li>
+    <li><strong>Asphalt shingle</strong> — roughly $13,000 to $22,000 ($6.50–$11 per sq ft).</li>
+    <li><strong>Concrete tile</strong> — roughly $24,000 to $38,000 (full replacement). A <a href="/tile-roofing" style="color: #dc2626; text-decoration: underline;">tile lift-and-relay</a> that reuses the existing tile typically lands meaningfully lower.</li>
+    <li><strong>Clay tile</strong> — roughly $32,000 to $52,000 ($16–$26 per sq ft; barrel and Spanish profiles $18–$30).</li>
     <li><strong>Metal</strong> — roughly $16,000 to $50,000, from snap-lock steel at the entry level to mechanically seamed premium aluminum at the top.</li>
-    <li><strong>Flat roof recover (PVC/TPO)</strong> — roughly $9 to $14 per square foot of flat area.</li>
+    <li><strong>Flat roof recover (PVC/TPO)</strong> — roughly $9 to $16 per square foot of flat area.</li>
   </ul>
 
   <h2>What Actually Moves the Number</h2>
@@ -2182,8 +2182,8 @@ function generateTileRoofingHubContent() {
   <h2>2026 Tile Roofing Cost Ranges</h2>
   <p>For a typical 2,000-square-foot single-family home with HVHZ-spec install:</p>
   <ul style="line-height: 1.75; margin-bottom: 1.5rem;">
-    <li><strong>Concrete tile replacement</strong> — roughly $28,000 to $45,000.</li>
-    <li><strong>Clay tile replacement</strong> — roughly $40,000 to $70,000+.</li>
+    <li><strong>Concrete tile replacement</strong> — roughly $24,000 to $38,000 ($12–$19 per sq ft).</li>
+    <li><strong>Clay tile replacement</strong> — roughly $32,000 to $52,000 ($16–$26 per sq ft).</li>
     <li><strong>Tile lift-and-relay</strong> — typically meaningfully less than full replacement; we provide a project-specific quote after inspection.</li>
   </ul>
 
@@ -2289,10 +2289,10 @@ function generateLpRoofReplacementContent() {
   <p>Complete tear-off and roof replacement — tile, metal, shingle and flat systems — built to South Florida&#39;s hurricane wind code by All Phase Construction USA, a dual-licensed roofing contractor (CCC-1331464 &amp; CGC-1526236). Free inspection with photo documentation and a written, line-item estimate. Over 2,500 roofs since 2005, 4.9 stars across 160+ Google reviews.</p>
   <h2>Typical Installed Ranges (2026, HVHZ-spec)</h2>
   <ul style="line-height: 1.75; margin-bottom: 1.5rem;">
-    <li><strong>Asphalt shingle</strong> — roughly $14,000 to $22,000.</li>
-    <li><strong>Concrete tile</strong> — roughly $28,000 to $45,000.</li>
-    <li><strong>Metal</strong> — roughly $16,000 to $50,000.</li>
-    <li><strong>Flat / low-slope</strong> — roughly $9 to $14 per square foot.</li>
+    <li><strong>Asphalt shingle</strong> — roughly $13,000 to $22,000 ($6.50–$11 per sq ft).</li>
+    <li><strong>Concrete tile</strong> — roughly $24,000 to $38,000.</li>
+    <li><strong>Standing-seam metal</strong> — roughly $22,000 to $42,000.</li>
+    <li><strong>Flat / low-slope (PVC first, then TPO)</strong> — roughly $9 to $16 per square foot.</li>
   </ul>
   <p>Call <strong>(754) 227-5605</strong> — a live person answers every call, scheduling guaranteed within 24 hours.</p>
 `;
@@ -2306,10 +2306,10 @@ function generateLpRoofCalculatorContent() {
   <p>Answer two quick questions — roof size and material — and see the real 2026 price range for your roof in Broward or Palm Beach County, built from actual All Phase Construction USA jobs and priced to High-Velocity Hurricane Zone code. Then request your exact line-item estimate and a team member will confirm it against your actual roof.</p>
   <h2>2026 Installed Ranges We Price Against</h2>
   <ul style="line-height: 1.75; margin-bottom: 1.5rem;">
-    <li><strong>Asphalt shingle</strong> — roughly $4.50 to $14 per square foot installed.</li>
-    <li><strong>Concrete &amp; clay tile</strong> — roughly $12 to $30 per square foot installed.</li>
-    <li><strong>Metal (snap-lock to premium aluminum)</strong> — roughly $8 to $25 per square foot installed.</li>
-    <li><strong>Flat / low-slope systems</strong> — roughly $5 to $18 per square foot installed.</li>
+    <li><strong>Architectural shingle</strong> — roughly $6.50 to $11 per square foot installed.</li>
+    <li><strong>Concrete &amp; clay tile</strong> — roughly $12 to $26 per square foot installed (barrel and Spanish clay up to $30).</li>
+    <li><strong>Standing-seam metal (steel to aluminum)</strong> — roughly $11 to $21 per square foot installed.</li>
+    <li><strong>Flat / low-slope systems (PVC first, then TPO)</strong> — roughly $9 to $16 per square foot installed.</li>
   </ul>
   <p>All Phase Construction USA is dual-licensed (CCC-1331464 roofing &amp; CGC-1526236 general contractor) and has served Broward and Palm Beach County from Deerfield Beach since its founding in 2005 — 4.9 stars across 160+ Google reviews. Call <strong>(754) 227-5605</strong> — a live person answers every call, scheduling guaranteed within 24 hours.</p>
 `;
@@ -2324,11 +2324,11 @@ function generateLpChatgptRoofReplacementContent() {
   <h2>Typical 2026 price ranges</h2>
   <p>Installed range for a 2,000 sq ft home in Broward or Palm Beach County, including tear-off, permits and inspections.</p>
   <ul style="line-height: 1.75; margin-bottom: 1.5rem;">
-    <li><strong>Architectural shingle</strong> — $9,500 to $16,000</li>
-    <li><strong>Concrete tile</strong> — $16,000 to $30,000</li>
-    <li><strong>Clay tile</strong> — $22,000 to $38,000</li>
-    <li><strong>Standing-seam metal</strong> — $20,000 to $38,000</li>
-    <li><strong>Flat roof (PVC first, then TPO)</strong> — $10,000 to $24,000</li>
+    <li><strong>Architectural shingle</strong> — $13,000 to $22,000 ($6.50–$11 per sq ft)</li>
+    <li><strong>Concrete tile</strong> — $24,000 to $38,000 ($12–$19 per sq ft)</li>
+    <li><strong>Clay tile</strong> — $32,000 to $52,000 ($16–$26 per sq ft)</li>
+    <li><strong>Standing-seam metal</strong> — $22,000 to $42,000 ($11–$21 per sq ft)</li>
+    <li><strong>Flat roof (PVC first, then TPO)</strong> — $18,000 to $32,000 ($9–$16 per sq ft)</li>
   </ul>
   <h2>Why your exact price needs a free inspection</h2>
   <p>Roof size in squares, pitch and shape, deck condition, Broward HVHZ versus Palm Beach County code, permits and inspections, and HOA approval all change the price. You get a written, line-item estimate; if a repair will do the job, we tell you.</p>
@@ -2440,9 +2440,7 @@ function generateMetalRoofingContent() {
   <h2>2026 Metal Roofing Cost</h2>
   <p>For a typical 2,000-square-foot home, installed to HVHZ spec:</p>
   <ul style="line-height:1.75;margin-bottom:1.5rem;">
-    <li><strong>Exposed-fastener steel</strong> — roughly $14,000 to $24,000.</li>
-    <li><strong>Standing-seam steel</strong> — roughly $20,000 to $30,000.</li>
-    <li><strong>Standing-seam aluminum (coastal)</strong> — roughly $24,000 to $45,000.</li>
+    <li><strong>Standing-seam metal</strong> — roughly $11 to $21 per square foot installed with tear-off, or about $22,000 to $42,000 for a 2,000 sq ft roof. Steel sits toward the lower end; aluminum, the coastal choice, toward the top.</li>
   </ul>
   <p>Final pricing depends on roof size, pitch, panel gauge, and the number of penetrations and transitions.</p>
 
@@ -2533,7 +2531,7 @@ function generateFlatRoofingContent() {
     <li><strong>Tapered insulation</strong> — we build slope into a dead-flat deck so water drains instead of ponding.</li>
   </ul>
   <h2>2026 Flat Roof Cost</h2>
-  <p>For a typical residential flat section, single-ply runs about <strong>$4.00 to $10.00 per square foot</strong> installed ($8,000–$20,000 for a 2,000 sq ft roof), depending on membrane, insulation, and the number of penetrations and parapet walls. Most single-ply systems carry a 20–30 year service life.</p>
+  <p>For a typical residential flat section, single-ply runs about <strong>$9 to $16 per square foot</strong> installed with tear-off ($18,000–$32,000 for a 2,000 sq ft roof), depending on membrane, insulation, and the number of penetrations and parapet walls. Most single-ply systems carry a 20–30 year service life.</p>
   <h2>Built for South Florida Wind</h2>
   <p>Broward County is a legal High-Velocity Hurricane Zone, so flat roofs there use Miami-Dade NOA-approved assemblies with enhanced edge-metal detailing and fastening. Palm Beach County is not legally HVHZ, but we build to the county's wind code — and to HVHZ spec on request — with product-approved membranes on every job.</p>
   <h2>Schedule a Flat Roof Evaluation</h2>
@@ -2551,14 +2549,14 @@ function generatePalmBeachCountyGuideContent() {
   return `
 <section id="seo-static-content">
   <h1>Palm Beach County Roof Replacement Guide (2026)</h1>
-  <p><strong>A roof replacement in Palm Beach County runs roughly $9,000 to $45,000 in 2026</strong>, depending on material, roof size, and pitch. Palm Beach County is <em>not</em> a legal High-Velocity Hurricane Zone (only Broward and Miami-Dade are), but it enforces a strong coastal wind code — and All Phase Construction USA voluntarily builds every roof to HVHZ specification for maximum resilience.</p>
+  <p><strong>A roof replacement in Palm Beach County runs roughly $13,000 to $52,000 for a 2,000 sq ft roof in 2026</strong>, depending on material, roof size, and pitch. Palm Beach County is <em>not</em> a legal High-Velocity Hurricane Zone (only Broward and Miami-Dade are), but it enforces a strong coastal wind code — and All Phase Construction USA voluntarily builds every roof to HVHZ specification for maximum resilience.</p>
   <h2>2026 Cost by Material</h2>
   <table style="width:100%;border-collapse:collapse;margin:1rem 0;">
     <thead><tr style="background:#f3f4f6;"><th style="text-align:left;padding:8px;border:1px solid #e5e7eb;">Material</th><th style="text-align:left;padding:8px;border:1px solid #e5e7eb;">Typical total (2,000 sq ft)</th><th style="text-align:left;padding:8px;border:1px solid #e5e7eb;">Lifespan</th></tr></thead>
     <tbody>
-      <tr><td style="padding:8px;border:1px solid #e5e7eb;">Architectural shingle</td><td style="padding:8px;border:1px solid #e5e7eb;">$9,000–$17,000</td><td style="padding:8px;border:1px solid #e5e7eb;">15–25 yrs</td></tr>
-      <tr><td style="padding:8px;border:1px solid #e5e7eb;">Concrete / clay tile</td><td style="padding:8px;border:1px solid #e5e7eb;">$18,000–$45,000</td><td style="padding:8px;border:1px solid #e5e7eb;">40–75+ yrs</td></tr>
-      <tr><td style="padding:8px;border:1px solid #e5e7eb;">Standing-seam metal</td><td style="padding:8px;border:1px solid #e5e7eb;">$20,000–$45,000</td><td style="padding:8px;border:1px solid #e5e7eb;">40–70 yrs</td></tr>
+      <tr><td style="padding:8px;border:1px solid #e5e7eb;">Architectural shingle</td><td style="padding:8px;border:1px solid #e5e7eb;">$13,000–$22,000</td><td style="padding:8px;border:1px solid #e5e7eb;">20–30 yrs</td></tr>
+      <tr><td style="padding:8px;border:1px solid #e5e7eb;">Concrete / clay tile</td><td style="padding:8px;border:1px solid #e5e7eb;">$24,000–$52,000</td><td style="padding:8px;border:1px solid #e5e7eb;">30–75 yrs</td></tr>
+      <tr><td style="padding:8px;border:1px solid #e5e7eb;">Standing-seam metal</td><td style="padding:8px;border:1px solid #e5e7eb;">$22,000–$42,000</td><td style="padding:8px;border:1px solid #e5e7eb;">40–70 yrs</td></tr>
     </tbody>
   </table>
   <h2>Palm Beach County Wind Code &amp; Product Approval</h2>
@@ -2566,7 +2564,7 @@ function generatePalmBeachCountyGuideContent() {
   <h2>Permits &amp; Inspections</h2>
   <p>Every re-roof needs a permit; Palm Beach County processing typically runs 2–4 weeks, with sheathing, dry-in, and final inspections. We pull the permit under our own license and coordinate each inspection — homeowners should never pull their own roofing permit.</p>
   <h2>What Drives Your Price</h2>
-  <p>Roof size and pitch, material choice, tear-off and disposal, decking replacement (only visible after tear-off, $2–$5/sq ft), and HOA architectural requirements common in Palm Beach communities. As a dual-licensed roofing contractor (CCC-1331464 &amp; CGC-1526236), we handle structural repairs and the roof under one contract.</p>
+  <p>Roof size and pitch, material choice, tear-off and disposal, decking replacement (only visible after tear-off, $3.50–$6.00 per sq ft), and HOA architectural requirements common in Palm Beach communities. As a dual-licensed roofing contractor (CCC-1331464 &amp; CGC-1526236), we handle structural repairs and the roof under one contract.</p>
   <h2>Get a Palm Beach County Quote</h2>
   <p>Call <strong>(754) 227-5605</strong> or try our <a href="/roof-cost-calculator" style="color:#dc2626;text-decoration:underline;">Roof Cost Calculator</a>. See also our city pages for <a href="/locations/west-palm-beach" style="color:#dc2626;text-decoration:underline;">West Palm Beach</a>, <a href="/locations/boca-raton" style="color:#dc2626;text-decoration:underline;">Boca Raton</a>, and <a href="/locations/wellington" style="color:#dc2626;text-decoration:underline;">Wellington</a>.</p>
   ${companyAuthorityFooter()}
@@ -2971,11 +2969,11 @@ function blogPostingSchema({ slug, title, description, image, published, modifie
 
 // PR-288: answer blocks for the core pages' static HTML (same copy as the React <AtomicAnswer>).
 const CORE_PAGE_ANSWERS = {
-  "/roof-replacement": "A roof replacement removes the old roof down to the deck, replaces damaged decking and installs a new code-approved roof with permits and inspections. For a 2,000 sq ft home in Broward or Palm Beach it typically costs $9,500–$16,000 for shingle and $16,000–$38,000 for tile or standing-seam metal. All Phase Construction USA (CCC-1331464 / CGC-1526236) starts with a free inspection.",
+  "/roof-replacement": "A roof replacement removes the old roof down to the deck, replaces damaged decking and installs a new code-approved roof with permits and inspections. In Broward and Palm Beach it typically costs $6.50–$11 per sq ft installed for shingle and $11–$26 for metal or tile, tear-off included. All Phase Construction USA (CCC-1331464 / CGC-1526236) starts with a free inspection.",
   "/licensed-roofing-contractor": "A licensed roofing contractor in Florida holds a state Certified Roofing Contractor license (CCC), which you can verify on the DBPR website at myfloridalicense.com. All Phase Construction USA holds CCC-1331464 and is also a Certified General Contractor (CGC-1526236), so structural problems found under a roof are handled by one company. We serve Broward and Palm Beach County.",
-  "/roof-replacement-cost-florida": "In Broward and Palm Beach County, replacing the roof on a 2,000 sq ft home typically costs $9,500–$16,000 for architectural shingle, $16,000–$30,000 for concrete tile, $22,000–$38,000 for clay tile and $20,000–$38,000 for standing-seam metal. Size, pitch, deck condition and county code set your price. All Phase Construction USA (CCC-1331464 / CGC-1526236) gives free inspections and written estimates.",
-  "/tile-roofing": "Tile roofing in South Florida means concrete or clay tile installed over a sealed underlayment and attached to meet hurricane wind code. For a 2,000 sq ft home in Broward or Palm Beach, concrete tile typically runs $16,000–$30,000 and clay tile $22,000–$38,000 installed. All Phase Construction USA (CCC-1331464 / CGC-1526236) installs and repairs tile roofs. Start with a free inspection.",
-  "/metal-roofing": "A metal roof in South Florida is usually standing-seam or 5V-crimp panels, attached to meet Florida Building Code wind requirements. For a 2,000 sq ft home in Broward or Palm Beach, standing-seam metal typically runs $20,000–$38,000 installed and lasts 40–70 years. All Phase Construction USA (CCC-1331464 / CGC-1526236) installs metal roofs across both counties. Start with a free inspection.",
+  "/roof-replacement-cost-florida": "In Broward and Palm Beach County, a re-roof with tear-off typically costs $6.50–$11 per sq ft for architectural shingle, $12–$19 for concrete tile, $16–$26 for clay tile and $11–$21 for standing-seam metal. On a 2,000 sq ft roof that's about $13,000–$22,000 for shingle. All Phase Construction USA (CCC-1331464 / CGC-1526236) gives free inspections and written estimates.",
+  "/tile-roofing": "Tile roofing in South Florida means concrete or clay tile installed over a sealed underlayment and attached to meet hurricane wind code. In Broward and Palm Beach, concrete tile typically runs $12–$19 per sq ft installed and clay tile $16–$26, tear-off included. All Phase Construction USA (CCC-1331464 / CGC-1526236) installs and repairs tile roofs. Start with a free inspection.",
+  "/metal-roofing": "A metal roof in South Florida is usually standing-seam or 5V-crimp panels, attached to meet Florida Building Code wind requirements. In Broward and Palm Beach, standing-seam metal typically runs $11–$21 per sq ft installed with tear-off and lasts 40–70 years. All Phase Construction USA (CCC-1331464 / CGC-1526236) installs metal roofs across both counties. Start with a free inspection.",
   "/roof-inspection": "A roof inspection from All Phase Construction USA is free. Our 21-point inspection covers the roof covering, flashing and valleys, penetrations, drainage and the roof structure, and you get a written report with photos. We're dual-licensed (CCC-1331464 / CGC-1526236) and inspect homes across Broward and Palm Beach County. Call or request your free inspection online.",
   "/roof-repair": "Roof repair fixes leaks and storm damage, such as cracked or slipped tiles, lifted shingles, failed flashing, worn pipe boots and soft decking, without replacing the whole roof. All Phase Construction USA (CCC-1331464 / CGC-1526236) repairs roofs across Broward and Palm Beach County. Every repair starts with a free inspection and a written price before any work begins."
 };
@@ -3817,7 +3815,7 @@ async function generateStaticFiles() {
         { question: 'Are roofs in Westlake, Florida built to HVHZ standards?', answer: 'Westlake is the newest incorporated city in Palm Beach County (incorporated in 2016) and is not legally in the HVHZ. However, almost every home in Westlake was built after 2017, when the prevailing Palm Beach County standard already specified HVHZ-equivalent fastening, NOA-approved underlayments, and engineered connectors. In practice that means a Westlake roof replacement is performed to the same spec a Broward HVHZ roof would use, even though the legal classification is different. All Phase treats Westlake new-build replacements as HVHZ-spec by default.' },
         { question: 'How long does a concrete or clay tile roof last in coastal South Florida?', answer: 'A properly installed concrete tile roof in South Florida typically lasts 30 to 50 years, and a clay tile roof often runs 50+ years before tile replacement is needed. The tiles themselves usually outlast the underlayment beneath them — which carries the actual waterproofing load — so the practical service life is governed by the underlayment system, normally 20 to 30 years on a peel-and-stick install. A “tile lift and relay” replaces the underlayment while reusing the original tiles, and is often the right intermediate step before a full tile replacement on coastal Boca Raton, Boynton Beach, and Fort Lauderdale homes.' },
         { question: 'What is a Florida Notice of Acceptance (NOA) and why does my roofer need one?', answer: 'A Florida Notice of Acceptance is the document issued by Miami-Dade County Product Control (and recognized statewide) that certifies a specific roofing product has passed HVHZ wind, impact, and water-intrusion testing. In Broward and Miami-Dade, every product on the roof — underlayment, fasteners, drip edge, tile, shingle — must have a current NOA on file, and the permit package must reference each NOA number. A reputable contractor can produce the exact NOA for every component used on your specific job. If a contractor cannot produce NOAs, the roof is not permittable in HVHZ.' },
-        { question: 'What does a roof replacement actually cost in Boca Raton or Fort Lauderdale in 2026?', answer: 'In 2026, a typical 2,000-square-foot single-family asphalt shingle replacement in Boca Raton, Fort Lauderdale, Boynton Beach, or Pompano Beach runs roughly $14,000 to $22,000 for a full HVHZ-spec install. Concrete tile replacements on the same footprint generally land between $28,000 and $45,000, and clay tile systems typically run $40,000 to $70,000+. The biggest cost drivers are roof pitch, tear-off layers, underlayment system, and whether the deck or hurricane-strap connectors need work once the old roof is off. Always insist on a written, line-item proposal — not a single round number.' },
+        { question: 'What does a roof replacement actually cost in Boca Raton or Fort Lauderdale in 2026?', answer: 'In 2026, a typical 2,000-square-foot single-family asphalt shingle replacement in Boca Raton, Fort Lauderdale, Boynton Beach, or Pompano Beach runs roughly $13,000 to $22,000 installed with tear-off. Concrete tile replacements on the same footprint generally land between $24,000 and $38,000, and clay tile systems typically run $32,000 to $52,000 (barrel and Spanish profiles more). The biggest cost drivers are roof pitch, tear-off layers, underlayment system, and whether the deck or hurricane-strap connectors need work once the old roof is off. Always insist on a written, line-item proposal — not a single round number.' },
         { question: 'How do I decide between roof repair and full roof replacement?', answer: 'A repair is usually the right call when the roof is under about 15 years old, the affected area is localized to a single slope or penetration, and the underlying decking is dry and sound. A full replacement is generally the right call when the roof is over 18 to 20 years old (asphalt shingle), when underlayment failure is producing leaks across multiple slopes, or when the deck shows widespread soft spots. A trustworthy contractor will offer both options on the same inspection report with the trade-offs spelled out, rather than steering you to replacement on the first visit. All Phase provides written repair-vs-replace recommendations with photos.' },
         { question: 'How do I verify that a Florida roofing contractor\'s license is active and in good standing?', answer: 'Go to MyFloridaLicense.com, click “Verify a License,” and search either by license number or by the company name. The result will show license type (CCC for certified roofing, CGC for certified general), status, expiration date, and any disciplinary actions on file. For All Phase Construction USA, the active licenses are CCC-1331464 (certified roofing) and CGC-1526236 (certified general). Always confirm the contractor’s license matches the legal name of the company on the proposal — not just a salesperson — before signing.' },
       ],
@@ -3847,7 +3845,7 @@ async function generateStaticFiles() {
                   provider: { '@id': 'https://allphaseconstructionfl.com/#organization' },
                   areaServed: { '@type': 'AdministrativeArea', name: 'Broward and Palm Beach County, Florida' },
                   url: 'https://allphaseconstructionfl.com/shingle-roofing',
-                  offers: { '@type': 'Offer', priceCurrency: 'USD', priceRange: '$8-$12 per sq ft', availability: 'https://schema.org/InStock' }
+                  offers: { '@type': 'Offer', priceCurrency: 'USD', priceRange: '$6.50-$11 per sq ft', availability: 'https://schema.org/InStock' }
         }
       ]
     },
@@ -3872,7 +3870,7 @@ async function generateStaticFiles() {
                   provider: { '@id': 'https://allphaseconstructionfl.com/#organization' },
                   areaServed: { '@type': 'AdministrativeArea', name: 'Broward and Palm Beach County, Florida' },
                   url: 'https://allphaseconstructionfl.com/metal-roofing',
-                  offers: { '@type': 'Offer', priceCurrency: 'USD', priceRange: '$12-$20 per sq ft', availability: 'https://schema.org/InStock' }
+                  offers: { '@type': 'Offer', priceCurrency: 'USD', priceRange: '$11-$21 per sq ft', availability: 'https://schema.org/InStock' }
         }
       ]
     },
@@ -3897,7 +3895,7 @@ async function generateStaticFiles() {
                   provider: { '@id': 'https://allphaseconstructionfl.com/#organization' },
                   areaServed: { '@type': 'AdministrativeArea', name: 'Broward and Palm Beach County, Florida' },
                   url: 'https://allphaseconstructionfl.com/flat-roofing',
-                  offers: { '@type': 'Offer', priceCurrency: 'USD', priceRange: '$8-$14 per sq ft', availability: 'https://schema.org/InStock' }
+                  offers: { '@type': 'Offer', priceCurrency: 'USD', priceRange: '$9-$16 per sq ft', availability: 'https://schema.org/InStock' }
         }
       ]
     },
@@ -3973,7 +3971,7 @@ async function generateStaticFiles() {
       { question: 'How long does tile roofing last in South Florida?', answer: 'Concrete and clay tile roofs typically last 40-50 years in South Florida when properly maintained. Their mass and profile provide excellent wind resistance in HVHZ conditions.' },
       { question: 'Can broken roof tiles be replaced individually?', answer: 'Yes. Individual tiles can be replaced without disturbing the full roof, making repairs cost-effective. We stock a wide range of profiles and colors to match existing installations.' },
       { question: 'Are tile roofs approved in HVHZ areas like Broward County?', answer: 'Yes. Concrete and clay tile systems with compliant underlayments and fastening patterns meet Broward and Palm Beach County 146 mph wind load requirements.' },
-      { question: 'How much does tile roofing cost in South Florida?', answer: 'Tile roofing typically runs $10-$18 per square foot installed, depending on profile and material. Concrete tile is generally less expensive than clay while offering comparable durability.' }
+      { question: 'How much does tile roofing cost in South Florida?', answer: 'Tile roofing typically runs $12-$19 per square foot installed for concrete and $16-$26 for clay, tear-off included, depending on profile and material. Concrete tile is generally less expensive than clay while offering comparable durability.' }
     ],
     breadcrumbs: [
       { name: 'Home', url: 'https://allphaseconstructionfl.com' },
@@ -3989,7 +3987,7 @@ async function generateStaticFiles() {
                 provider: { '@id': 'https://allphaseconstructionfl.com/#organization' },
                 areaServed: { '@type': 'AdministrativeArea', name: 'Broward and Palm Beach County, Florida' },
                 url: 'https://allphaseconstructionfl.com/tile-roofing',
-                offers: { '@type': 'Offer', priceCurrency: 'USD', priceRange: '$10-$18 per sq ft', availability: 'https://schema.org/InStock' }
+                offers: { '@type': 'Offer', priceCurrency: 'USD', priceRange: '$12-$26 per sq ft', availability: 'https://schema.org/InStock' }
       }
     ]
   },
@@ -4148,7 +4146,7 @@ async function generateStaticFiles() {
           offers: {
             '@type': 'Offer',
             priceCurrency: 'USD',
-            priceRange: '$8,500 - $70,000',
+            priceRange: '$13,000 - $52,000',
             availability: 'https://schema.org/InStock',
             description: 'Roof replacement cost estimate range across all materials and roof sizes typical for South Florida residential properties.',
             eligibleRegion: [

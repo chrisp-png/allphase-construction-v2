@@ -28,7 +28,7 @@ export default function CalculatorPage() {
           "name": "How much does a new roof cost in South Florida?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "New roof costs in Broward and Palm Beach Counties typically range from $9,000 to $70,000+ depending on roof size, material type, and system complexity. Shingle roofs ($4.50–$16/sq ft) are the most cost-effective, while tile roofs ($12–$35/sq ft) and metal roofs ($8–$28/sq ft) offer greater longevity. A 2,000 sq ft shingle roof averages $14,000–$22,000 installed. Tile roofs of the same size typically cost $24,000–$48,000. Final pricing depends on roof pitch, layers to remove, HVHZ fastening requirements, and code compliance upgrades."
+            "text": "New roof costs in Broward and Palm Beach County depend mostly on material and roof size. Installed with tear-off in 2026: architectural shingle about $6.50–$11 per sq ft, concrete tile $12–$19, clay tile $16–$26 (barrel/Spanish $18–$30), standing-seam metal $11–$21 and flat roofs $9–$16. A 2,000 sq ft shingle roof runs about $13,000–$22,000; concrete tile about $24,000–$38,000. Rotted decking found at tear-off is extra at $3.50–$6.00 per sq ft."
           }
         },
         {
@@ -68,7 +68,7 @@ export default function CalculatorPage() {
           "name": "Do tile roofs cost more than shingles?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Tile roofs cost 2–3 times more than asphalt shingle roofs due to material weight, installation complexity, and enhanced underlayment requirements. Concrete tile systems cost $12–$24 per square foot installed, while premium clay tile can reach $22–$35 per square foot. Shingle roofs range from $4.50–$16 per square foot. However, tile roofs typically last 40–50+ years compared to 20–30 years for shingles, offering better long-term value despite higher upfront cost."
+            "text": "Yes. Tile costs more than shingle because of material weight, installation and underlayment requirements. Installed with tear-off, concrete tile runs about $12–$19 per sq ft and clay tile $16–$26, compared with $6.50–$11 for architectural shingle. Tile typically lasts 30–75 years depending on concrete or clay, compared with 20–30 years for shingles, which is why it often wins on long-term value."
           }
         },
         {
@@ -92,7 +92,7 @@ export default function CalculatorPage() {
           "name": "What is the average cost per square foot for a new roof in Broward County?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Broward County roof replacement costs average $8–$20 per square foot installed, depending on material type and HVHZ compliance requirements. Shingle roofs cost $7–$14/sq ft, concrete tile $14–$22/sq ft, metal roofs $12–$24/sq ft, and flat membrane systems $8–$16/sq ft. Broward County properties require HVHZ-compliant fastening, which adds $1–$3 per square foot compared to non-HVHZ installations. These ranges include tear-off, disposal, new underlayment, installation, and all required flashings."
+            "text": "Installed with tear-off in Broward County in 2026: architectural shingle about $6.50–$11 per sq ft, concrete tile $12–$19, clay tile $16–$26, standing-seam metal $11–$21 and flat roofs (PVC first, then TPO) $9–$16. Broward is in the High-Velocity Hurricane Zone, so products need HVHZ approval and attachment follows the HVHZ rules. Palm Beach County is not HVHZ but its wind requirements are very similar, and we price both counties the same. Rotted decking is extra at $3.50–$6.00 per sq ft."
           }
         },
         {
@@ -168,7 +168,7 @@ export default function CalculatorPage() {
           {/* PR-72: AI Search Rail */}
           <div className="mb-4">
             <AISearchRail query="How much does a new roof cost in South Florida and how should I estimate the cost for my home?" />
-            <AtomicAnswer>A new roof in Florida costs $6,500 to $45,000 in 2026 depending on system. Shingle roofs run $6,500–$16,000, tile roofs $12,000–$38,000, standing-seam metal $15,000–$45,000, and flat roofs $9,000–$22,000. HVHZ areas (Broward County) run 15-25% higher. Final pricing depends on home size, deck condition, and code upgrades.</AtomicAnswer>
+            <AtomicAnswer>In Broward and Palm Beach County, a re-roof with tear-off costs about $6.50–$11 per sq ft for architectural shingle, $12–$19 for concrete tile, $16–$26 for clay tile, $11–$21 for standing-seam metal and $9–$16 for flat roofs in 2026. On a 2,000 sq ft roof that's about $13,000–$22,000 for shingle. Use the calculator below for your size.</AtomicAnswer>
           </div>
           <p className="text-zinc-300 leading-relaxed mb-4">
             This free South Florida roof cost calculator gives you a real roof replacement estimate based on 2026 Florida pricing across Broward County and Palm Beach County — the two markets we've worked in since 2005. Unlike generic national roofing calculators, every number is built from actual South Florida jobs and priced against the High Velocity Hurricane Zone code requirements your roof will be inspected under.
@@ -179,7 +179,7 @@ export default function CalculatorPage() {
           {/* PR-223: hydrated mirror of the prerendered metal cost section (PR-215) */}
           <h2 className="text-2xl font-bold text-white mb-4">Metal Roof Cost in South Florida (2026)</h2>
           <p className="text-zinc-300 leading-relaxed mb-6">
-            Searching for a straight answer on metal roof cost? Here it is. Metal roofing in Broward and Palm Beach County runs <strong className="text-white">$8 to $25 per square foot installed</strong>, depending on the system: snap-lock steel panels at roughly <strong className="text-white">$8–$13/sq ft</strong>, mechanically seamed steel or aluminum with a Kynar finish at roughly <strong className="text-white">$12–$19/sq ft</strong>, and premium mechanically seamed aluminum at roughly <strong className="text-white">$18–$25/sq ft</strong>. For most South Florida homes that puts a complete metal roof between <strong className="text-white">$15,000 and $45,000 installed</strong> — larger homes and premium aluminum systems run higher. Near the coast, aluminum is worth the step up: it will not rust in salt air the way steel can. The calculator below prices metal side-by-side with shingle, tile, and flat systems for your actual roof size, and our <Link to="/metal-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">metal roofing guide</Link> covers the engineering — seam types, clip spacing, gauge, and HVHZ requirements — behind those numbers.
+            Searching for a straight answer on metal roof cost? Here it is. Standing-seam metal in Broward and Palm Beach County runs <strong className="text-white">$11 to $21 per square foot installed</strong>, tear-off included. Steel vs aluminum and the panel gauge set where you land, and coastal jobs tend to land toward the top of the range. On a 2,000 sq ft roof that puts a complete standing-seam roof at roughly <strong className="text-white">$22,000 to $42,000 installed</strong>. Near the coast, aluminum is worth the step up: it will not rust in salt air the way steel can. The calculator below prices metal side-by-side with shingle, tile, and flat systems for your actual roof size, and our <Link to="/metal-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">metal roofing guide</Link> covers the engineering — seam types, clip spacing, gauge, and HVHZ requirements — behind those numbers.
           </p>
           <h2 className="text-2xl font-bold text-white mb-4">Understanding Your Roof Replacement Cost</h2>
           <p className="text-zinc-300 leading-relaxed mb-6">
@@ -194,7 +194,7 @@ export default function CalculatorPage() {
                   <strong className="text-white">Calculator results are estimates only.</strong> Final pricing requires a professional roof inspection to evaluate roof condition, decking integrity, <span className="text-amber-400 font-semibold">code compliance requirements</span>, and site-specific installation factors.
                 </p>
                 <p className="text-zinc-300 leading-relaxed">
-                  Broward County properties are located in the <HVHZText variant="south-florida" className="text-amber-400" />, which requires enhanced fastening patterns, approved underlayment systems, and <span className="text-amber-400 font-semibold">Florida Building Code compliance</span>. <HVHZText variant="acronym" showIcon={false} className="text-amber-400" /> requirements typically add $1–$3 per square foot to installation costs compared to standard installations.
+                  Broward County properties are located in the <HVHZText variant="south-florida" className="text-amber-400" />, which requires enhanced fastening patterns, approved underlayment systems, and <span className="text-amber-400 font-semibold">Florida Building Code compliance</span>. Palm Beach County is not in the HVHZ, but its wind requirements are very similar, and we build to <HVHZText variant="acronym" showIcon={false} className="text-amber-400" />-level standards in both counties, so both share one price range.
                 </p>
               </div>
             </div>
@@ -208,7 +208,7 @@ export default function CalculatorPage() {
                 <thead>
                   <tr className="border-b-2 border-zinc-600">
                     <th className="py-3 px-4 text-white font-semibold">Roof Type</th>
-                    <th className="py-3 px-4 text-white font-semibold">Avg Cost per Sq Ft (South Florida HVHZ)</th>
+                    <th className="py-3 px-4 text-white font-semibold">Installed per Sq Ft (tear-off included)</th>
                     <th className="py-3 px-4 text-white font-semibold">Typical Lifespan</th>
                     <th className="py-3 px-4 text-white font-semibold">Best Use Case</th>
                   </tr>
@@ -218,15 +218,15 @@ export default function CalculatorPage() {
                     <td className="py-3 px-4 text-zinc-300">
                       <Link to="/shingle-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">Asphalt Shingle</Link>
                     </td>
-                    <td className="py-3 px-4 text-white font-bold">$8–$12</td>
-                    <td className="py-3 px-4 text-zinc-300">15–25 years</td>
+                    <td className="py-3 px-4 text-white font-bold">$6.50–$11</td>
+                    <td className="py-3 px-4 text-zinc-300">20–30 years</td>
                     <td className="py-3 px-4 text-zinc-300">Code-compliant residential replacements</td>
                   </tr>
                   <tr className="border-b border-zinc-700">
                     <td className="py-3 px-4 text-zinc-300">
                       <Link to="/tile-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">Tile (Concrete / Clay)</Link>
                     </td>
-                    <td className="py-3 px-4 text-white font-bold">$10–$18</td>
+                    <td className="py-3 px-4 text-white font-bold">$12–$19 concrete · $16–$26 clay</td>
                     <td className="py-3 px-4 text-zinc-300">30–50 years</td>
                     <td className="py-3 px-4 text-zinc-300">Long-term durability, HOA & coastal homes</td>
                   </tr>
@@ -234,7 +234,7 @@ export default function CalculatorPage() {
                     <td className="py-3 px-4 text-zinc-300">
                       <Link to="/metal-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">Metal (Standing Seam)</Link>
                     </td>
-                    <td className="py-3 px-4 text-white font-bold">$12–$20</td>
+                    <td className="py-3 px-4 text-white font-bold">$11–$21</td>
                     <td className="py-3 px-4 text-zinc-300">40–70 years</td>
                     <td className="py-3 px-4 text-zinc-300">Wind resistance, solar-ready systems</td>
                   </tr>
@@ -242,7 +242,7 @@ export default function CalculatorPage() {
                     <td className="py-3 px-4 text-zinc-300">
                       <Link to="/flat-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">Flat / Low-Slope</Link>
                     </td>
-                    <td className="py-3 px-4 text-white font-bold">$10–$16</td>
+                    <td className="py-3 px-4 text-white font-bold">$9–$16</td>
                     <td className="py-3 px-4 text-zinc-300">20–30 years</td>
                     <td className="py-3 px-4 text-zinc-300">Commercial & modern residential roofs</td>
                   </tr>
@@ -254,22 +254,22 @@ export default function CalculatorPage() {
           {/* Regional Cost Context */}
           <div className="bg-zinc-900 border border-zinc-800 rounded-lg p-6 mb-8">
             <h2 className="text-xl font-bold text-white mb-3">What Does a Typical Roof Cost in South Florida?</h2>
-            <p className="text-zinc-300 text-sm leading-relaxed mb-4">For a standard 2,000 sq ft home in Broward or Palm Beach County, here's what most homeowners pay in 2026:</p>
+            <p className="text-zinc-300 text-sm leading-relaxed mb-4">For a 2,000 sq ft roof in Broward or Palm Beach County, installed with tear-off, here's what most homeowners pay in 2026:</p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
               <div className="bg-zinc-800/50 border border-zinc-700/50 rounded-lg p-4 text-center">
                 <p className="text-zinc-400 text-xs uppercase tracking-wider mb-1">Shingle Roof</p>
-                <p className="text-white text-xl font-bold">$16,000 – $26,000</p>
+                <p className="text-white text-xl font-bold">$13,000 – $22,000</p>
                 <p className="text-zinc-400 text-xs mt-1">Most common residential choice</p>
               </div>
               <div className="bg-zinc-800/50 border border-zinc-700/50 rounded-lg p-4 text-center">
                 <p className="text-zinc-400 text-xs uppercase tracking-wider mb-1">Tile Roof</p>
-                <p className="text-white text-xl font-bold">$20,000 – $38,000</p>
-                <p className="text-zinc-400 text-xs mt-1">Concrete or clay tile systems</p>
+                <p className="text-white text-xl font-bold">$24,000 – $38,000</p>
+                <p className="text-zinc-400 text-xs mt-1">Concrete tile (clay $32,000 – $52,000)</p>
               </div>
               <div className="bg-zinc-800/50 border border-zinc-700/50 rounded-lg p-4 text-center">
                 <p className="text-zinc-400 text-xs uppercase tracking-wider mb-1">Metal Roof</p>
-                <p className="text-white text-xl font-bold">$24,000 – $44,000</p>
-                <p className="text-zinc-400 text-xs mt-1">Standing seam &amp; stone-coated</p>
+                <p className="text-white text-xl font-bold">$22,000 – $42,000</p>
+                <p className="text-zinc-400 text-xs mt-1">Standing seam, steel or aluminum</p>
               </div>
             </div>
             <p className="text-zinc-400 text-sm leading-relaxed">Pricing is consistent across most cities in our service area. The real cost drivers are roof size, pitch, decking condition, and the material system you choose — not your zip code. <Link to="/contact" className="text-red-500 hover:text-red-400">Request a free inspection</Link> for a quote based on your actual roof.</p>
@@ -593,7 +593,7 @@ export default function CalculatorPage() {
               {openFaqIndex === 0 && (
                 <div className="px-6 pb-6">
                   <p className="text-zinc-300 leading-relaxed">
-                    New roof costs in Broward and Palm Beach Counties typically range from $9,000 to $70,000+ depending on roof size, material type, and system complexity. <Link to="/shingle-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">Shingle roofs</Link> ($4.50–$16/sq ft) are the most cost-effective, while <Link to="/tile-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">tile roofs</Link> ($12–$35/sq ft) and <Link to="/metal-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">metal roofs</Link> ($8–$28/sq ft) offer greater longevity. A 2,000 sq ft shingle roof averages $14,000–$22,000 installed. Tile roofs of the same size typically cost $24,000–$48,000. Final pricing depends on roof pitch, layers to remove, <span className="text-amber-400 font-semibold">HVHZ fastening requirements</span>, and <span className="text-amber-400 font-semibold">code compliance upgrades</span>.
+                    New roof costs in Broward and Palm Beach County depend mostly on material and roof size. Installed with tear-off in 2026: <Link to="/shingle-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">architectural shingle</Link> about $6.50–$11 per sq ft, <Link to="/tile-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">concrete tile</Link> $12–$19, clay tile $16–$26 (barrel/Spanish $18–$30), <Link to="/metal-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">standing-seam metal</Link> $11–$21 and flat roofs $9–$16. A 2,000 sq ft shingle roof runs about $13,000–$22,000; concrete tile about $24,000–$38,000. Rotted decking found at tear-off is extra at $3.50–$6.00 per sq ft.
                   </p>
                 </div>
               )}
@@ -715,7 +715,7 @@ export default function CalculatorPage() {
               {openFaqIndex === 5 && (
                 <div className="px-6 pb-6">
                   <p className="text-zinc-300 leading-relaxed">
-                    Yes. <Link to="/tile-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">Tile roofs</Link> cost 2–3 times more than <Link to="/shingle-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">asphalt shingle roofs</Link> due to material weight, installation complexity, and enhanced underlayment requirements. Concrete tile systems cost $12–$24 per square foot installed, while premium clay tile can reach $22–$35 per square foot. Shingle roofs range from $4.50–$16 per square foot. However, tile roofs typically last 40–50+ years compared to 20–30 years for shingles, offering better long-term value despite higher upfront cost.
+                    Yes. <Link to="/tile-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">Tile</Link> costs more than <Link to="/shingle-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">shingle</Link> because of material weight, installation and underlayment requirements. Installed with tear-off, concrete tile runs about $12–$19 per sq ft and clay tile $16–$26, compared with $6.50–$11 for architectural shingle. Tile typically lasts 30–75 years depending on concrete or clay, compared with 20–30 years for shingles, which is why it often wins on long-term value.
                   </p>
                 </div>
               )}
@@ -778,7 +778,7 @@ export default function CalculatorPage() {
               {openFaqIndex === 8 && (
                 <div className="px-6 pb-6">
                   <p className="text-zinc-300 leading-relaxed">
-                    Broward County roof replacement costs average $8–$20 per square foot installed, depending on material type and <span className="text-amber-400 font-semibold">HVHZ compliance requirements</span>. <Link to="/shingle-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">Shingle roofs</Link> cost $7–$14/sq ft, <Link to="/tile-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">concrete tile</Link> $14–$22/sq ft, <Link to="/metal-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">metal roofs</Link> $12–$24/sq ft, and <Link to="/flat-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">flat membrane systems</Link> $8–$16/sq ft. Broward County properties require <span className="text-amber-400 font-semibold">HVHZ-compliant fastening</span>, which adds $1–$3 per square foot compared to non-HVHZ installations. These ranges include tear-off, disposal, new underlayment, installation, and all required flashings.
+                    Installed with tear-off in Broward County in 2026: architectural shingle about $6.50–$11 per sq ft, concrete tile $12–$19, clay tile $16–$26, standing-seam metal $11–$21 and flat roofs (PVC first, then TPO) $9–$16. Broward is in the High-Velocity Hurricane Zone, so products need HVHZ approval and attachment follows the HVHZ rules. Palm Beach County is not HVHZ but its wind requirements are very similar, and we price both counties the same. Rotted decking is extra at $3.50–$6.00 per sq ft.
                   </p>
                 </div>
               )}

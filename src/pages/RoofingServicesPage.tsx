@@ -138,7 +138,7 @@ const faqData = [
   },
   {
     question: 'How much does a new roof cost in South Florida in 2026?',
-    answer: 'Roof replacement costs in South Florida depend on material, roof size, and code requirements. Typical ranges per square foot: asphalt shingles $5-$8, concrete tile $10-$18, metal standing seam $12-$20, and flat roof systems $8-$15. A standard 2,000 sq ft home usually falls between $12,000 and $35,000 depending on the material chosen. Use our free online roof cost calculator for a quick estimate, or call (754) 227-5605 for a no-obligation assessment.'
+    answer: 'Roof replacement costs in South Florida depend on material, roof size, and code requirements. Typical installed ranges per square foot, tear-off included: architectural shingles $6.50-$11, concrete tile $12-$19, clay tile $16-$26, standing-seam metal $11-$21, and flat roof systems $9-$16. A 2,000 sq ft roof usually falls between $13,000 and $42,000 depending on the material chosen. Use our free online roof cost calculator for a quick estimate, or call (754) 227-5605 for a no-obligation assessment.'
   },
   {
     question: 'Is All Phase Construction licensed for hurricane zone roofing?',

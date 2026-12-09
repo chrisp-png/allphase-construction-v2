@@ -27,11 +27,11 @@ const FORMSPREE_ENDPOINT = 'https://formspree.io/f/mzdpvrre';
 const FORM_ID = 'lp-chatgpt-roof-replacement';
 
 const PRICE_ROWS: Array<[string, string]> = [
-  ['Architectural shingle', '$9,500 – $16,000'],
-  ['Concrete tile', '$16,000 – $30,000'],
-  ['Clay tile', '$22,000 – $38,000'],
-  ['Standing-seam metal', '$20,000 – $38,000'],
-  ['Flat roof (PVC first, then TPO)', '$10,000 – $24,000'],
+  ['Architectural shingle', '$13,000 – $22,000 ($6.50–$11/sq ft)'],
+  ['Concrete tile', '$24,000 – $38,000 ($12–$19/sq ft)'],
+  ['Clay tile', '$32,000 – $52,000 ($16–$26/sq ft)'],
+  ['Standing-seam metal', '$22,000 – $42,000 ($11–$21/sq ft)'],
+  ['Flat roof (PVC first, then TPO)', '$18,000 – $32,000 ($9–$16/sq ft)'],
 ];
 
 const WHY = [
@@ -130,7 +130,7 @@ export default function LpChatgptRoofReplacementPage() {
         <section className="py-10 px-4">
           <div className="max-w-3xl mx-auto">
             <h2 className="text-2xl md:text-3xl font-bold mb-2">Typical 2026 price ranges</h2>
-            <p className="text-zinc-400 mb-5">Installed range for a 2,000 sq ft home in Broward or Palm Beach County, including tear-off, permits and inspections.</p>
+            <p className="text-zinc-400 mb-5">Installed range for a 2,000 sq ft roof in Broward or Palm Beach County, including tear-off, permits and inspections. Rotted decking found at tear-off is extra ($3.50–$6.00 per sq ft).</p>
             <div className="overflow-x-auto rounded-xl border border-zinc-800">
               <table className="w-full text-left">
                 <thead className="bg-zinc-900 text-zinc-300 text-sm uppercase tracking-wide">

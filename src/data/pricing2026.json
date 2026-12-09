@@ -1,0 +1,13 @@
+{
+  "_note": "PR-297: Chris's 2026 installed ranges (Dec 9, 2026). Per square foot of ROOF, installed, tear-off and disposal included. Rotted decking found at tear-off is extra ($3.50–$6.00 per sq ft replaced). Totals are for a 2,000 sq ft roof. Single source for the calculators; copy elsewhere quotes these same numbers.",
+  "perSqFt": {
+    "shingle": [6.5, 11],
+    "concreteTile": [12, 19],
+    "clayTile": [16, 26],
+    "clayBarrel": [18, 30],
+    "standingSeam": [11, 21],
+    "flat": [9, 16]
+  },
+  "decking": [3.5, 6],
+  "exampleRoofSqFt": 2000
+}
