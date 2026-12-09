@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { CityCoreLinks } from '../components/CoreTopicLinks';
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { Phone, CheckCircle2, ChevronDown, ChevronUp } from 'lucide-react';
@@ -430,6 +431,7 @@ export default function WellingtonPage() {
       {/* PR-73: Real city project photos */}
       <CityProjectGallery slug="wellington" />
       </div>
+      <CityCoreLinks /> {/* PR-291: links up to the core pages */}
     </>
   );
 }

@@ -128,7 +128,7 @@ function companyAuthorityFooter(county = null) {
     ? `We specialize in High Velocity Hurricane Zone (HVHZ) compliance throughout Broward County. Every installation meets or exceeds the strictest wind rating requirements, with enhanced fastening schedules, impact-rated materials, and roof-to-wall connections engineered to withstand 175+ mph wind speeds. Our HVHZ expertise ensures your roof passes building department inspections and protects your property during severe weather.`
     : isPalmBeach
       ? `We install every Palm Beach County roof to the county's wind-code requirements, with enhanced fastening schedules, impact-rated materials, and roof-to-wall connections engineered for 170+ mph design wind speeds. Our licensed team voluntarily builds to HVHZ specification where it strengthens the assembly, ensuring your new roof passes Palm Beach County building department inspections and performs through severe weather.`
-      : `We build to High Velocity Hurricane Zone (HVHZ) standards in Broward County and to Palm Beach County wind-code requirements throughout Palm Beach County. Every installation meets or exceeds the strictest applicable wind rating, with enhanced fastening schedules, impact-rated materials, and roof-to-wall connections engineered for South Florida's severe weather.`;
+      : `We build to High Velocity Hurricane Zone (HVHZ) standards in Broward County and to Palm Beach County wind-code requirements throughout Palm Beach County. Every installation meets or exceeds the strictest applicable wind rating, with enhanced fastening schedules, impact-rated materials, and roof-to-wall connections built for South Florida's severe weather.`;
 
   return `
 <section id="company-authority-footer" style="margin-top: 3rem; padding: 2rem; background: #f9fafb; border-top: 2px solid #e5e7eb;">
@@ -140,7 +140,7 @@ function companyAuthorityFooter(county = null) {
 
   <h3 style="font-size: 1.25rem; font-weight: bold; color: #111827; margin-bottom: 0.75rem;">Our Dual-Licensed Advantage</h3>
   <p style="color: #374151; line-height: 1.75; margin-bottom: 1rem;">
-    As a Dual-Licensed Roofing Specialist, we look at the structure under every roof, not just the roof covering. Our dual licensing means we understand not only roofing systems, materials, and installation techniques (CCC license), but also structural assessment, load-bearing calculations, and building code compliance (CGC license). This combination means your roof is built as an integral part of your home's hurricane protection system.
+    As a Dual-Licensed Roofing Specialist, we look at the structure under every roof, not just the roof covering. Our dual licensing means we understand not only roofing systems, materials, and installation techniques (CCC license), but also structural assessment, structural repairs, and building code compliance (CGC license). This combination means your roof is built as an integral part of your home's hurricane protection system.
   </p>
 
   <h3 style="font-size: 1.25rem; font-weight: bold; color: #111827; margin-bottom: 0.75rem;">${complianceHeading}</h3>
@@ -3052,6 +3052,17 @@ function coreFaqPageSchema(pagePath) {
   };
 }
 
+// PR-291: "Related guides" links from blog posts up to the core pages, built from the
+// topics the post mentions. Same rules/data as src/components/CoreTopicLinks.tsx.
+const CORE_TOPIC_LINKS = JSON.parse(fs.readFileSync(path.join(__dirname, '../src/data/coreTopicLinks.json'), 'utf8'));
+function coreTopicLinksHtml(text) {
+  const t = String(text || '').replace(/<[^>]+>/g, ' ').toLowerCase();
+  const picks = CORE_TOPIC_LINKS.rules.filter((r) => new RegExp(r.pattern, 'i').test(t)).slice(0, CORE_TOPIC_LINKS.max);
+  if (!picks.length) return '';
+  const a = (href, txt) => `<a href="${href}" style="color: #dc2626; text-decoration: underline;">${txt}</a>`;
+  return `<p data-marker="core-topic-links" style="color: #374151; line-height: 1.75; margin-top: 2rem;"><strong>Related guides:</strong> ${picks.map((r) => a(r.href, r.anchor)).join(' · ')}. ${a('/roof-cost-calculator', 'See your price range in 60 seconds')}.</p>`;
+}
+
 function injectCoreProof(html, pagePath) {
   const block = renderCoreProofHtml(pagePath);
   if (!block) return html;
@@ -4724,6 +4735,7 @@ ${companyAuthorityFooter()}
     ${getYourNumberHtml(slug, 'top')}
     <div style="color: #374151; font-size: 1.05rem; line-height: 1.75;">${mdBody}</div>
     ${getYourNumberHtml(slug, 'end')}
+    ${coreTopicLinksHtml(mdBody)}
     <div style="background: #111827; color: white; padding: 2rem; border-radius: 8px; margin: 2rem 0;">
       <h3 style="color: white; font-size: 1.5rem; font-weight: 600; margin-bottom: 1rem;">Need Professional Roofing Service?</h3>
       <p style="color: #e5e7eb; margin-bottom: 1.5rem;">Contact All Phase Construction USA for expert roofing services in Broward and Palm Beach County.</p>
@@ -5055,6 +5067,7 @@ ${companyAuthorityFooter()}
     ${getYourNumberHtml(slug, 'top')}
     <div style="color: #374151; font-size: 1.05rem; line-height: 1.75;">${supabaseContent}</div>
     ${getYourNumberHtml(slug, 'end')}
+    ${coreTopicLinksHtml(supabaseContent)}
     <div style="background: #111827; color: white; padding: 2rem; border-radius: 8px; margin: 2rem 0;">
       <h3 style="color: white; font-size: 1.5rem; font-weight: 600; margin-bottom: 1rem;">Need Professional Roofing Service?</h3>
       <p style="color: #e5e7eb; margin-bottom: 1.5rem;">Contact All Phase Construction USA for expert roofing services in Broward and Palm Beach County.</p>

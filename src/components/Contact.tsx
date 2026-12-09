@@ -3,6 +3,7 @@ import { appendClickIds } from '../utils/clickId';
 import { trackLeadConversion, extractLeadUserData } from '../utils/leadConversion';
 import { Mail, Phone, MapPin, Send, CheckCircle } from 'lucide-react';
 import { useCtaPhone } from '../utils/ctaPhone';
+import { CityCoreLinks } from './CoreTopicLinks';
 
 export default function Contact() {
   const cta = useCtaPhone(); // PR-285: paid number on ad destinations
@@ -46,6 +47,9 @@ export default function Contact() {
   };
 
   return (
+    <>
+    {/* PR-291: links up to the core pages on city pages only (renders nothing elsewhere). Form below is unchanged. */}
+    <CityCoreLinks />
     <section id="contact" className="py-24 bg-slate-900 text-white pb-32 lg:pb-24" style={{ scrollMarginTop: '100px' }}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
@@ -306,5 +310,6 @@ export default function Contact() {
         </div>
       </div>
     </section>
+    </>
   );
 }

@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { CityCoreLinks } from '../components/CoreTopicLinks';
 import { Link } from 'react-router-dom';
 import { Phone, Mail, MapPin, ChevronRight } from 'lucide-react';
 import SEO from '../components/SEO';
@@ -453,6 +454,7 @@ export default function CoralSpringsRoofRepairPage() {
             </div>
           </section>
       </main>
+      <CityCoreLinks /> {/* PR-291: links up to the core pages */}
     </>
   );
 }

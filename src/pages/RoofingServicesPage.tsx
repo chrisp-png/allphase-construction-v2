@@ -115,7 +115,7 @@ const whyChooseUs = [
   },
   {
     title: 'Manufacturer Certified',
-    description: 'Owens Corning Platinum, CertainTeed Master, Tamko Pro Platinum certified contractor.'
+    description: 'Tamko Pro Platinum, Owens Corning Platinum and CertainTeed Master certified contractor.'
   },
   {
     title: 'Founded 2005',

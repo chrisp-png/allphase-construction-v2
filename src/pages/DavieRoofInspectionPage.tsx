@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { CityCoreLinks } from '../components/CoreTopicLinks';
 import { Link } from 'react-router-dom';
 import { CheckCircle2, ChevronRight, Plus, Minus, Phone, Home } from 'lucide-react';
 
@@ -413,6 +414,7 @@ export default function DavieRoofInspectionPage() {
         </div>
       </section>
 
+      <CityCoreLinks /> {/* PR-291: links up to the core pages */}
     </div>
   );
 }

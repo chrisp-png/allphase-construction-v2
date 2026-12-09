@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { CityCoreLinks } from '../components/CoreTopicLinks';
 import { Link } from 'react-router-dom';
 import {
   Phone,
@@ -687,6 +688,7 @@ export default function HighlandBeachRoofRepairPage() {
           </div>
         </div>
       </section>
+      <CityCoreLinks /> {/* PR-291: links up to the core pages */}
     </div>
   );
 }

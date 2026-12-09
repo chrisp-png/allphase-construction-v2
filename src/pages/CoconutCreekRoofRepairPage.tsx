@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { CityCoreLinks } from '../components/CoreTopicLinks';
 import { Link } from 'react-router-dom';
 import { CheckCircle2, AlertTriangle, ChevronRight, Plus, Minus } from 'lucide-react';
 import Header from '../components/Header';
@@ -578,6 +579,7 @@ export default function CoconutCreekRoofRepairPage() {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
         />
+        <CityCoreLinks /> {/* PR-291: links up to the core pages */}
       </div>
   );
 }

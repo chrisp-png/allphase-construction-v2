@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import { CityCoreLinks } from '../../components/CoreTopicLinks';
 import { Link } from 'react-router-dom';
 import { EXTERNAL_LINKS } from '../../config/links';
 
@@ -199,6 +200,7 @@ export default function JupiterRoofRepairPage() {
         <p className="mt-6 text-xs text-gray-500">🔒 Fully Licensed | Insured | Family Owned | Serving Jupiter and Palm Beach County</p>
       </section>
 
+      <CityCoreLinks /> {/* PR-291: links up to the core pages */}
     </div>
   );
 }
