@@ -7,6 +7,7 @@ import SEO from '../components/SEO';
 import { generateLocalBusinessSchema, generateServiceSchema, generateBreadcrumbSchema } from '../utils/seoSchemas';
 import StickyConversionBar from '../components/StickyConversionBar';
 import RelatedBlogResources from '../components/RelatedBlogResources';
+import AtomicAnswer from '../components/AtomicAnswer';
 import {
   Phone,
   CheckCircle2,
@@ -120,7 +121,7 @@ export default function RoofInspectionPage() {
   ];
 
   const pageUrl = 'https://allphaseconstructionfl.com/roof-inspection';
-  const pageDescription = 'Professional roof inspections in Broward & Palm Beach County by a dual-licensed roofing contractor. Insurance-ready reports. Free inspections available.';
+  const pageDescription = "Free 21-point roof inspection in Broward & Palm Beach County with a written report and photos. Dual-licensed roofer CCC-1331464 / CGC-1526236.";
 
   const localBusinessSchema = generateLocalBusinessSchema(pageUrl);
   const serviceSchema = generateServiceSchema(
@@ -158,6 +159,8 @@ export default function RoofInspectionPage() {
               Broward & Palm Beach County
             </span>
           </h1>
+          {/* PR-288: 40–60 word answer block (AI Overviews / ChatGPT lift target) */}
+          <AtomicAnswer>A roof inspection from All Phase Construction USA is free. Our 21-point inspection covers the roof covering, flashing and valleys, penetrations, drainage and the roof structure, and you get a written report with photos. We're dual-licensed (CCC-1331464 / CGC-1526236) and inspect homes across Broward and Palm Beach County. Call or request your free inspection online.</AtomicAnswer>
 
           {/* Direct-Answer Opening for AI Extraction */}
           <p className="text-xl text-zinc-300 leading-relaxed mb-6 max-w-4xl">

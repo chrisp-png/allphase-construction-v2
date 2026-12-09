@@ -75,8 +75,8 @@ export default function RoofReplacementCostFloridaPage() {
   return (
     <>
       <SEO
-            title="Florida Roof Replacement Cost 2026: $6,500–$38,000 Guide"
-            description="Florida roof replacement cost 2026: shingle $6.5K–$16K, tile $12K–$38K, metal $15K–$45K. HVHZ premium 15-25%. Free quote."
+            title="Roof Replacement Cost in Florida 2026 | Broward & Palm Beach"
+            description="2026 roof replacement costs in Broward & Palm Beach for shingle, tile, metal and flat roofs, and what drives your price. Free inspection and estimate."
             canonicalPath="/roof-replacement-cost-florida"
           />
           <InlineSchema schemas={[pageSchema1, pageSchema2, pageSchema3]} />
@@ -98,7 +98,7 @@ export default function RoofReplacementCostFloridaPage() {
                 <AISearchRail query="What does a roof replacement cost in Florida in 2026 and what should homeowners budget for HVHZ requirements?" />
               </div>
               {/* PR-79: AI Overview atomic answer */}
-              <AtomicAnswer>A new roof in Florida costs $6,500 to $38,000 in 2026 depending on system and home size. 3-tab shingles run $6,500–$10,000, architectural shingles $8,000–$16,000, concrete tile $12,000–$30,000, clay tile $16,000–$38,000, and standing-seam metal $15,000–$45,000. HVHZ areas such as Broward County run 15-25% higher.</AtomicAnswer>
+              <AtomicAnswer>In Broward and Palm Beach County, replacing the roof on a 2,000 sq ft home typically costs $9,500–$16,000 for architectural shingle, $16,000–$30,000 for concrete tile, $22,000–$38,000 for clay tile and $20,000–$38,000 for standing-seam metal. Size, pitch, deck condition and county code set your price. All Phase Construction USA (CCC-1331464 / CGC-1526236) gives free inspections and written estimates.</AtomicAnswer>
             <p className="text-xl text-zinc-300 mb-4 leading-relaxed">
               Florida homeowners pay $6,500 to $38,000 for a complete roof replacement in 2026, with HVHZ areas such as Broward County running 15-25% higher. Full breakdown below by material, county, and home size.
             </p>

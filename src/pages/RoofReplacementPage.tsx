@@ -6,6 +6,7 @@ import Header from '../components/Header';
 import Footer from '../components/Footer';
 import Contact from '../components/Contact';
 import { useCtaPhone } from '../utils/ctaPhone';
+import AtomicAnswer from '../components/AtomicAnswer';
 
 export default function RoofReplacementPage() {
   const cta = useCtaPhone(); // PR-285: ad destination -> trackable paid number
@@ -126,6 +127,8 @@ export default function RoofReplacementPage() {
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
                 Roof Replacement Contractor in South Florida | All Phase Construction USA
               </h1>
+              {/* PR-288: 40–60 word answer block (AI Overviews / ChatGPT lift target) */}
+              <AtomicAnswer>A roof replacement removes the old roof down to the deck, replaces damaged decking and installs a new code-approved roof with permits and inspections. For a 2,000 sq ft home in Broward or Palm Beach it typically costs $9,500–$16,000 for shingle and $16,000–$38,000 for tile or standing-seam metal. All Phase Construction USA (CCC-1331464 / CGC-1526236) starts with a free inspection.</AtomicAnswer>
               <p className="text-xl text-gray-300 mb-8 leading-relaxed">
                 Expert roof replacement services for Broward and Palm Beach County. HVHZ-certified installation,
                 licensed CCC-1331464 & CGC-1526236, and protecting South Florida homes since 2005.
