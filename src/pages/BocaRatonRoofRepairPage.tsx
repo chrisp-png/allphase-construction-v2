@@ -1,5 +1,4 @@
 import { useEffect, useState } from 'react';
-import { CityCoreLinks } from '../components/CoreTopicLinks';
 import { Link } from 'react-router-dom';
 import { CheckCircle2, AlertTriangle, ChevronRight, Plus, Minus } from 'lucide-react';
 import Header from '../components/Header';
@@ -544,7 +543,6 @@ export default function BocaRatonRoofRepairPage() {
         {/* Contact Form */}
         <Contact />
       </div>
-      <CityCoreLinks /> {/* PR-291: links up to the core pages */}
     </>
   );
 }
