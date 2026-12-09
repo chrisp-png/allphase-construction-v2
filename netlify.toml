@@ -3,7 +3,9 @@ publish = "dist"
 # SSR (PR: real React markup in initial HTML). The server bundle build is
 # non-fatal: if it fails, ssr-inject finds no bundle and every page ships its
 # static prerender exactly as before. ssr-inject itself always exits 0.
-command = "npx vite build && (npx vite build --config vite.config.ssr.ts || echo 'SSR bundle build failed - shipping static prerender only') && node scripts/prerender-static.mjs && node scripts/ssr-inject.mjs && node scripts/submit-indexnow.mjs"
+# PR-294: sitemap.xml is regenerated from the real dist/ on every deploy (it used
+# to ship the committed public/sitemap.xml, which went stale between local builds).
+command = "npx vite build && (npx vite build --config vite.config.ssr.ts || echo 'SSR bundle build failed - shipping static prerender only') && node scripts/prerender-static.mjs && node scripts/ssr-inject.mjs && (node scripts/generate-sitemap.mjs || echo 'sitemap generation failed - shipping the committed public/sitemap.xml') && node scripts/submit-indexnow.mjs"
 
 [build.environment]
 NODE_VERSION = "20"
