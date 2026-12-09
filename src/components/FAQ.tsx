@@ -10,7 +10,7 @@ const faqs: FAQItem[] = [
   {
     question: 'How much does a new roof cost in South Florida?',
     answer: [
-      'Roof replacement costs in South Florida typically range from $10,000 to $45,000+ depending on roof size, material (shingle, tile, metal, or flat systems), and code requirements. HVHZ compliance may require additional underlayment, fasteners, and inspections.',
+      'Roof replacement in Broward and Palm Beach County typically runs $13,000 to $52,000 for a 2,000 sq ft roof, with tear-off included, depending on roof size, material (shingle, tile, metal, or flat systems), and code requirements. HVHZ compliance may require additional underlayment, fasteners, and inspections.',
       'Standard payment terms usually require a deposit of 10–30% upfront, with the balance due after project completion.',
       'We provide free, detailed written estimates so you know exactly what you\'re paying for—no hidden fees, no surprises.'
     ],

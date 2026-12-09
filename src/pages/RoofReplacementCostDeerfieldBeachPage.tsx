@@ -6,16 +6,15 @@ import { Link } from 'react-router-dom';
 
 export default function RoofReplacementCostDeerfieldBeachPage() {
   const materials = [
-    { mat: '3-Tab Asphalt Shingle', sq: '$500 – $625', total: '$11,000 – $13,750' },
-    { mat: 'Architectural Shingle', sq: '$650 – $1,000', total: '$14,300 – $22,000' },
-    { mat: 'Premium / Designer Shingle', sq: '$725 – $925', total: '$16,000 – $20,000' },
-    { mat: 'Standing-Seam Metal', sq: '$1,000 – $1,450', total: '$22,000 – $32,000' },
-    { mat: 'Concrete Tile', sq: '$1,100 – $1,600', total: '$24,000 – $35,000' },
-    { mat: 'Clay Tile', sq: '$1,400 – $1,950', total: '$30,000 – $42,000' },
+    { mat: 'Architectural Shingle', sq: '$650 – $1,100', total: '$13,000 – $22,000' },
+    { mat: 'Standing-Seam Metal', sq: '$1,100 – $2,100', total: '$22,000 – $42,000' },
+    { mat: 'Concrete Tile', sq: '$1,200 – $1,900', total: '$24,000 – $38,000' },
+    { mat: 'Clay Tile', sq: '$1,600 – $2,600', total: '$32,000 – $52,000' },
+    { mat: 'Flat / Low-Slope (PVC or TPO)', sq: '$900 – $1,600', total: '$18,000 – $32,000' },
   ];
   const lineItems = [
-    'Tear-off and disposal of all existing layers, including dumpster delivery and dump fees ($800 – $1,800).',
-    'Deck inspection and replacement of any rotten plywood ($65 – $90 per sheet, factored as needed).',
+    'Tear-off and disposal of all existing layers, including dumpster delivery and dump fees (included in the price).',
+    'Deck inspection and replacement of any rotten plywood (extra, at $3.50 – $6.00 per sq ft replaced, only where needed).',
     'Re-nailing the existing deck to current Florida HVHZ code using 8d ring-shank nails.',
     'Peel-and-stick secondary water barrier (HVHZ-required underlayment).',
     'New drip edge, valley metal, and pipe boots.',
@@ -28,8 +27,8 @@ export default function RoofReplacementCostDeerfieldBeachPage() {
     'Manufacturer warranty registration and workmanship warranty.',
   ];
   const faqs = [
-    { q: 'What is the average cost of a new roof in Deerfield Beach?', a: 'A typical asphalt shingle roof replacement in Deerfield Beach runs $14,000 to $22,000, while concrete tile and standing-seam metal roofs land between $25,000 and $42,000 depending on square footage, deck condition, and HVHZ permit fees.' },
-    { q: 'Why are shingle roofs more expensive in Deerfield Beach than central Florida?', a: 'Deerfield Beach sits inside the High Velocity Hurricane Zone (HVHZ). Broward County requires upgraded peel-and-stick underlayment, NOA-approved fastening patterns that nearly double the nail count, and shingles rated for 170+ mph wind uplift. These code requirements add roughly $1,500 to $3,500 to a typical shingle replacement.' },
+    { q: 'What is the average cost of a new roof in Deerfield Beach?', a: 'On a 2,000 sq ft roof in Deerfield Beach, an architectural shingle replacement runs $13,000 to $22,000, concrete tile $24,000 to $38,000 and standing-seam metal $22,000 to $42,000, depending on roof size, pitch and deck condition. Rotted decking found at tear-off is extra, at $3.50 to $6.00 per sq ft replaced.' },
+    { q: 'Why are shingle roofs more expensive in Deerfield Beach than central Florida?', a: 'Deerfield Beach sits inside the High Velocity Hurricane Zone (HVHZ). Broward County requires upgraded peel-and-stick underlayment, NOA-approved fastening patterns that nearly double the nail count, and shingles rated for 170+ mph wind uplift.' },
     { q: 'Does insurance cover a roof replacement in Deerfield Beach?', a: 'If the roof has storm, hail, or wind damage and is less than 25 years old, most carriers will issue an actual cash value payment up front and a recoverable depreciation payment after the work is complete. Out-of-pocket replacements are common when a roof has reached end-of-life or when an insurance carrier issues a non-renewal letter due to roof age.' },
     { q: 'How long does a Deerfield Beach roof replacement take?', a: 'Most shingle roof replacements are completed in 2 to 4 working days once the permit is issued, while concrete tile homes typically take 5 to 7 days. The full timeline from contract to final inspection runs 2 to 6 weeks.' },
   ];
@@ -77,19 +76,19 @@ export default function RoofReplacementCostDeerfieldBeachPage() {
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Quick Answer</h2>
-            <p className="text-lg text-zinc-300">A typical asphalt shingle roof replacement in Deerfield Beach runs $14,000 to $22,000, while concrete tile and standing-seam metal roofs land between $25,000 and $42,000 depending on square footage, deck condition, and HVHZ permit fees. All Phase Construction USA gives you a fixed, all-inclusive quote after a free roof inspection. Below is the full line-by-line breakdown so you know exactly where every dollar goes before you sign a contract.</p>
+            <p className="text-lg text-zinc-300">On a 2,000 sq ft roof in Deerfield Beach, an architectural shingle replacement runs $13,000 to $22,000, concrete tile $24,000 to $38,000 and standing-seam metal $22,000 to $42,000, depending on roof size, pitch and deck condition. Rotted decking found at tear-off is extra, at $3.50 to $6.00 per sq ft replaced. All Phase Construction USA gives you a fixed, all-inclusive quote after a free roof inspection. Below is the full line-by-line breakdown so you know exactly where every dollar goes before you sign a contract.</p>
           </section>
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Average Deerfield Beach Roof Replacement Cost by Material</h2>
-            <p className="text-lg text-zinc-300 mb-6">Pricing in Deerfield Beach is typically calculated per roofing square (100 square feet of roof surface). Most single-family homes in Broward County have a roof between 18 and 30 squares. The ranges below are realistic 2026 installed prices for an average 22-square home, including tear-off, dump fees, permit, and HVHZ-compliant materials. Shingle pricing is higher in Deerfield Beach than in non-HVHZ parts of Florida because Broward County requires upgraded peel-and-stick underlayment, NOA-approved fastening patterns, and shingle types specifically rated for 170+ mph wind uplift.</p>
+            <p className="text-lg text-zinc-300 mb-6">Pricing in Deerfield Beach is typically calculated per roofing square (100 square feet of roof surface). Most single-family homes in Broward County have a roof between 18 and 30 squares. The ranges below are our 2026 installed prices for a 20-square (2,000 sq ft) roof, including tear-off, dump fees, permit, and HVHZ-compliant materials. Designer shingles sit at the top of the shingle range. Shingle pricing is higher in Deerfield Beach than in non-HVHZ parts of Florida because Broward County requires upgraded peel-and-stick underlayment, NOA-approved fastening patterns, and shingle types specifically rated for 170+ mph wind uplift.</p>
             <div className="overflow-x-auto mb-6">
               <table className="w-full border-collapse bg-zinc-900 rounded-xl shadow-lg border border-zinc-800 overflow-hidden text-zinc-200">
                 <thead>
                   <tr className="bg-zinc-900 text-white">
                     <th className="px-6 py-3 text-left">Material</th>
                     <th className="px-6 py-3 text-center">Per Square (Installed)</th>
-                    <th className="px-6 py-3 text-center">22-Square Home (Total)</th>
+                    <th className="px-6 py-3 text-center">2,000 sq ft Roof (Total)</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -117,7 +116,7 @@ export default function RoofReplacementCostDeerfieldBeachPage() {
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">How HVHZ Code Changes the Price in Broward County</h2>
-            <p className="text-lg text-zinc-300">Deerfield Beach sits inside Florida's High Velocity Hurricane Zone (HVHZ). Roofs here must be engineered to resist 170+ mph wind uplift, which adds real cost compared to a roof of the same size in central Florida. The biggest HVHZ price drivers are the peel-and-stick underlayment (roughly $1,200 – $2,400 more than synthetic felt on a typical home), the secondary water barrier requirement, NOA-approved fastening patterns that nearly double the nail count, and engineered tile attachment systems for tile roofs. These code requirements are non-negotiable, but they are also what keeps your home standing through a major storm — and what insurance carriers reward with lower premiums.</p>
+            <p className="text-lg text-zinc-300">Deerfield Beach sits inside Florida's High Velocity Hurricane Zone (HVHZ). Roofs here must be engineered to resist 170+ mph wind uplift, which adds real cost compared to a roof of the same size in central Florida. The biggest HVHZ price drivers are the peel-and-stick underlayment, the secondary water barrier requirement, NOA-approved fastening patterns that nearly double the nail count, and engineered tile attachment systems for tile roofs. These code requirements are non-negotiable, but they are also what keeps your home standing through a major storm — and what insurance carriers reward with lower premiums.</p>
           </section>
 
           <section className="mb-16">

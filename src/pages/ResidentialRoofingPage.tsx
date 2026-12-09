@@ -56,7 +56,7 @@ export default function ResidentialRoofingPage() {
     },
     {
       question: "How much does a new roof cost in South Florida?",
-      answer: "Residential roofs typically range from $15,000 to $50,000+, depending on size, material, pitch, and complexity. Use our free Roof Cost Calculator for a quick estimate, or schedule an inspection for an accurate quote. We'll also identify any potential insurance savings that could offset your investment."
+      answer: "A residential roof replacement typically runs $13,000 to $52,000 for a 2,000 sq ft roof, with tear-off included, depending on size, material, pitch, and complexity. Use our free Roof Cost Calculator for a quick estimate, or schedule an inspection for an accurate quote. We'll also identify any potential insurance savings that could offset your investment."
     },
     {
       question: "What areas do you serve?",

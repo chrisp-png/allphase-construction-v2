@@ -119,7 +119,7 @@ export default function PompanoBeachRoofRepairPage() {
 
             <div className="text-lg text-zinc-300 leading-relaxed space-y-6 mb-10">
               <p>
-                The average cost to replace a roof is around $9,500, but it can range from $5,800 to $46,000 depending on several factors. The actual cost of <Link to="/roof-replacement" className="text-red-600 hover:text-red-500 underline transition-colors">roof replacement</Link> includes labor, materials, removal and disposal of old materials, permits, and your geographic location. Labor costs typically account for more than half of the total cost, and permits can range from $100 to $1,400 depending on the city. Removing and disposing of old roofing materials usually adds $0.40 to $2.00 per square foot to the price.
+                In Broward and Palm Beach County, a full replacement runs about $13,000 to $52,000 for a 2,000 sq ft roof, depending on several factors. The actual cost of <Link to="/roof-replacement" className="text-red-600 hover:text-red-500 underline transition-colors">roof replacement</Link> includes labor, materials, removal and disposal of old materials, permits, and your geographic location. Labor costs typically account for more than half of the total cost, and permits can range from $100 to $1,400 depending on the city. Tear-off and disposal of the old roofing are included in our price; rotted decking found at tear-off is extra, at $3.50 to $6.00 per sq ft replaced.
               </p>
 
               <p>

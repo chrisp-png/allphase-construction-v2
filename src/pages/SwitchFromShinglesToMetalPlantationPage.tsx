@@ -7,9 +7,9 @@ import RelatedBlogResources from '../components/RelatedBlogResources';
 
 export default function SwitchFromShinglesToMetalPlantationPage() {
   const compare = [
-    { f: 'Upfront Cost (22-square Plantation home)', shingle: '$14,300 – $22,000', metal: '$22,000 – $34,000' },
+    { f: 'Upfront Cost (2,000 sq ft roof)', shingle: '$13,000 – $22,000', metal: '$22,000 – $42,000' },
     { f: 'Lifespan in HVHZ', shingle: '18 – 22 years', metal: '40 – 50+ years' },
-    { f: 'Insurance Premium Impact', shingle: 'Baseline', metal: '$400 – $1,400 / yr in credits' },
+    { f: 'Insurance Premium Impact', shingle: 'Baseline', metal: 'Credits depend on your wind mitigation form and insurer' },
     { f: 'Energy Reflectivity', shingle: '0.20 – 0.30', metal: '0.65 – 0.85 (Kynar)' },
     { f: 'Hurricane Resilience', shingle: 'Good (with HVHZ shingle + 8d nail pattern)', metal: 'Excellent (NOA clip + seamed panel)' },
     { f: 'Maintenance', shingle: 'Replace lifted shingles after each storm', metal: 'Inspect fasteners and sealants every 5 yrs' },
@@ -17,8 +17,8 @@ export default function SwitchFromShinglesToMetalPlantationPage() {
     { f: 'Resale Value Impact', shingle: 'Neutral', metal: '+1 – 6% on coastal and modern homes' },
   ];
   const faqs = [
-    { q: 'Should I replace my Plantation shingle roof with metal?', a: 'If your current shingle roof is at or near end-of-life, switching to metal in Plantation usually pays for itself within 12 to 15 years through insurance credits, lower energy bills, and avoiding one full shingle replacement at year 18 to 22. The upfront cost is $6,000 to $14,000 higher, but the 40-year total cost of ownership is almost always lower.' },
-    { q: 'How much more does metal cost than shingles in Plantation in 2026?', a: 'On a typical 22-square Plantation home, expect $14,300 to $22,000 for an HVHZ-compliant architectural shingle roof and $22,000 to $34,000 for a quality metal roof in 2026. The $6,000 to $14,000 premium is the price of buying 25 to 30 extra years of service life and the maximum wind-mitigation insurance credits.' },
+    { q: 'Should I replace my Plantation shingle roof with metal?', a: 'If your current shingle roof is at or near end-of-life, switching to metal in Plantation usually pays for itself within 12 to 15 years through insurance credits, lower energy bills, and avoiding one full shingle replacement at year 18 to 22. The upfront cost is roughly $9,000 to $20,000 higher, but the 40-year total cost of ownership is almost always lower.' },
+    { q: 'How much more does metal cost than shingles in Plantation in 2026?', a: 'On a 2,000 sq ft Plantation roof, expect $13,000 to $22,000 for an HVHZ-compliant architectural shingle roof and $22,000 to $42,000 for standing-seam metal in 2026, with tear-off included. The roughly $9,000 to $20,000 premium is the price of buying 25 to 30 extra years of service life and the maximum wind-mitigation insurance credits.' },
     { q: 'Will my Plantation HOA let me put metal on my roof?', a: 'Most Plantation HOAs allow metal roofs, but many require Architectural Review Board approval of the panel profile and color. Standing seam in earth tones, charcoal, or matte black is approved in almost every Plantation community. Bright colors, exposed-fastener R-panel, and corrugated profiles are sometimes restricted. All Phase handles the ARB submission as part of every Plantation metal roof project.' },
     { q: 'Is metal noisier than shingles in a Plantation rainstorm?', a: 'No. The noise myth comes from old barns where panels were attached directly to wood purlins with no underlayment or insulation. A modern Plantation residential metal roof installed over a fully decked attic with peel-and-stick underlayment is no louder than a shingle roof during rain — most homeowners cannot tell the difference from inside the house.' },
   ];
@@ -59,7 +59,7 @@ export default function SwitchFromShinglesToMetalPlantationPage() {
             <div className="mt-6 mb-6">
               <AISearchRail query="Should I switch from a shingle roof to metal in Plantation Florida?" />
             </div>
-            <AtomicAnswer>Switching from shingle to metal in Plantation makes sense when the shingle roof is 15-plus years old, the HOA permits the change, and the homeowner plans to stay 10-plus years. Standing-seam metal runs $22,000-$35,000 vs $14,000-$18,000 for shingle re-roof. All Phase Construction USA handles the structural load review required for the conversion.</AtomicAnswer>
+            <AtomicAnswer>Switching from shingle to metal in Plantation makes sense when the shingle roof is 15-plus years old, the HOA permits the change, and the homeowner plans to stay 10-plus years. Standing-seam metal runs $22,000-$42,000 vs $13,000-$22,000 for a shingle re-roof on a 2,000 sq ft roof. All Phase Construction USA handles the structural load review required for the conversion.</AtomicAnswer>
           </div>
         </div>
       </div>
@@ -68,7 +68,7 @@ export default function SwitchFromShinglesToMetalPlantationPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Quick Answer</h2>
-            <p className="text-lg text-zinc-300">If your current Plantation shingle roof is at or near end-of-life, switching to metal usually pays for itself within 12 to 15 years through insurance credits, lower cooling bills, and avoiding one full shingle replacement at year 18 to 22. The upfront cost is $6,000 to $14,000 higher than another shingle roof, but the 40-year total cost of ownership is almost always lower in HVHZ. The decision really comes down to how long you plan to stay in the home and whether your HOA allows the panel profile you want.</p>
+            <p className="text-lg text-zinc-300">If your current Plantation shingle roof is at or near end-of-life, switching to metal usually pays for itself within 12 to 15 years through insurance credits, lower cooling bills, and avoiding one full shingle replacement at year 18 to 22. The upfront cost is roughly $9,000 to $20,000 higher than another shingle roof, but the 40-year total cost of ownership is almost always lower in HVHZ. The decision really comes down to how long you plan to stay in the home and whether your HOA allows the panel profile you want.</p>
           </section>
 
           <section className="mb-16">
@@ -97,7 +97,7 @@ export default function SwitchFromShinglesToMetalPlantationPage() {
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">The 40-Year Math</h2>
-            <p className="text-lg text-zinc-300">Take a typical Plantation 22-square home. An architectural shingle roof costs roughly $18,000 in 2026 and lasts 20 years on average. Over 40 years that is two replacements — call it $42,000 in nominal dollars after accounting for inflation. A metal roof costs roughly $28,000 today and lasts 40 to 50 years — one replacement total. The metal roof also generates roughly $700 a year in wind-mitigation insurance credits and saves 8% to 12% on summer cooling. Over 40 years that is $28,000 in insurance savings and $5,000 to $9,000 in energy savings. Net 40-year cost of ownership: roughly $42,000 for shingles versus roughly negative $5,000 to negative $9,000 for metal once credits and energy savings are subtracted.</p>
+            <p className="text-lg text-zinc-300">Take a typical Plantation home with a 2,000 sq ft roof. An architectural shingle roof costs $13,000 to $22,000 in 2026 and lasts about 20 years. Over 40 years that is two shingle roofs: $26,000 to $44,000 at today's prices, before future price increases. A standing-seam metal roof costs $22,000 to $42,000 today and lasts 40 to 50 years, so it's one roof for the same 40 years. Any wind-mitigation insurance credits and cooling savings come on top of that; credits differ by insurer, so ask your agent how yours credits each item.</p>
           </section>
 
           <section className="mb-16">

@@ -1123,7 +1123,7 @@ export default function ShingleRoofingPage() {
               },
               {
                 q: "How much does a shingle roof cost in South Florida?",
-                a: "Quality architectural shingle roofs typically range from $8,000 to $20,000+ depending on size, complexity, materials, and upgrades. Premium options like Titan XT with enhanced underlayment and ventilation upgrades cost more but provide better performance and insurance benefits. Use our free Roof Cost Calculator for a preliminary estimate, or schedule a consultation for accurate pricing."
+                a: "Architectural shingle roofs run $6.50 to $11 per square foot installed with tear-off, or $13,000 to $22,000 for a 2,000 sq ft roof, depending on size, complexity, materials, and upgrades. Premium options like Titan XT with enhanced underlayment and ventilation upgrades cost more but provide better performance and insurance benefits. Use our free Roof Cost Calculator for a preliminary estimate, or schedule a consultation for accurate pricing."
               }
             ].map((faq, index) => (
               <div key={index} className="bg-zinc-900 border border-zinc-800 rounded-xl p-6">

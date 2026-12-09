@@ -2114,7 +2114,7 @@ function generateCalculatorHubContent() {
     <li><strong>Asphalt shingle</strong> — roughly $13,000 to $22,000 ($6.50–$11 per sq ft).</li>
     <li><strong>Concrete tile</strong> — roughly $24,000 to $38,000 (full replacement). A <a href="/tile-roofing" style="color: #dc2626; text-decoration: underline;">tile lift-and-relay</a> that reuses the existing tile typically lands meaningfully lower.</li>
     <li><strong>Clay tile</strong> — roughly $32,000 to $52,000 ($16–$26 per sq ft; barrel and Spanish profiles $18–$30).</li>
-    <li><strong>Metal</strong> — roughly $16,000 to $50,000, from snap-lock steel at the entry level to mechanically seamed premium aluminum at the top.</li>
+    <li><strong>Standing-seam metal</strong> — roughly $22,000 to $42,000 ($11–$21 per sq ft), from snap-lock steel at the entry level to mechanically seamed premium aluminum at the top.</li>
     <li><strong>Flat roof recover (PVC/TPO)</strong> — roughly $9 to $16 per square foot of flat area.</li>
   </ul>
 
@@ -7809,7 +7809,7 @@ ${companyAuthorityFooter()}
     {
       slug: 'boynton-beach-roof-replacement-guide',
       title: 'Boynton Beach Roof Replacement Cost (2026) | All Phase',
-      description: 'Boynton Beach FL roof replacement cost guide (2026): $13K–$22K shingle, $22K–$40K tile, full permit + HOA timeline.',
+      description: 'Boynton Beach FL roof replacement cost guide (2026): $13K–$22K shingle, $24K–$52K tile, full permit + HOA timeline.',
       h1: 'Boynton Beach Roof Replacement Cost Guide (2026)',
       intro: `Boynton Beach has one of Palm Beach County's most concentrated 55+ community markets, and it shows up in every roof project we quote here. Over half the residential re-roofs we book in Boynton are in HOA-managed communities — Aberdeen, Hunters Run, Indian Spring, Valencia Reserve, Valencia Bay, Canyon Lakes, Palm Isles, Cascade Lakes, Coral Lakes — where the association board drives the timing, the approved-material list, and the work-hour windows. Outside the gates, Boynton's 1980s and early-2000s single-family housing wave has roofs hitting end-of-life right now. This guide explains what a Boynton roof replacement actually looks like in 2026: cost, materials, permit timeline, and the HOA reality every Boynton homeowner navigates.`,
       sections: `
@@ -7829,9 +7829,9 @@ ${companyAuthorityFooter()}
   <p>For a 2,000 sq ft Boynton single-family home in 2026, current pricing runs:</p>
   <ul style="line-height: 1.75;">
     <li><strong>Architectural asphalt shingle:</strong> $13,000–$22,000 installed, including tear-off, new underlayment, deck re-nailing, and disposal.</li>
-    <li><strong>Concrete tile re-roof (reusing existing tile):</strong> $25,000–$42,000 installed.</li>
-    <li><strong>Clay tile re-roof:</strong> $30,000–$55,000 installed.</li>
-    <li><strong>Standing-seam metal:</strong> $22,000–$40,000 installed.</li>
+    <li><strong>Concrete tile:</strong> $24,000–$38,000 installed.</li>
+    <li><strong>Clay tile:</strong> $32,000–$52,000 installed.</li>
+    <li><strong>Standing-seam metal:</strong> $22,000–$42,000 installed.</li>
   </ul>
   <p>Pricing varies based on roof pitch, complexity (number of valleys, hips, dormers, penetrations), condition of the deck once the existing covering is removed, and any structural reinforcement needed. Boynton's 55+ communities often have specific underlayment or attachment requirements above the PBC code baseline; those add 3–8% to the base material cost. Our quote shows each line item separately so the homeowner can see exactly what is being paid for.</p>
 

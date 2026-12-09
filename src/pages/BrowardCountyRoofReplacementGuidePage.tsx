@@ -7,7 +7,7 @@ export default function BrowardCountyRoofReplacementGuidePage() {
   const faqs = [
     {
       q: 'How much does a roof replacement cost in Broward County?',
-      a: 'A full roof replacement in Broward County typically costs $9,000–$16,000 for asphalt shingles, $16,000–$30,000 for concrete tile, and $20,000–$38,000 for standing seam metal on a standard single-family home. Costs are higher than the state average because all of Broward County is in the High Velocity Hurricane Zone (HVHZ), which requires Miami-Dade NOA-approved materials, engineered installation, and additional inspections.'
+      a: 'A full roof replacement in Broward County typically costs $13,000–$22,000 for architectural shingles, $24,000–$38,000 for concrete tile, $32,000–$52,000 for clay tile and $22,000–$42,000 for standing seam metal on a 2,000 sq ft roof, with tear-off included. Rotted decking found at tear-off is extra, at $3.50–$6.00 per sq ft replaced. Costs are higher than the state average because all of Broward County is in the High Velocity Hurricane Zone (HVHZ), which requires Miami-Dade NOA-approved materials, stricter attachment and underlayment rules, and additional inspections.'
     },
     {
       q: 'What is the 25% rule for roofing in Broward County?',
@@ -39,7 +39,7 @@ export default function BrowardCountyRoofReplacementGuidePage() {
     },
     {
       q: 'What does a roof replacement cost in Deerfield Beach in 2026?',
-      a: 'A typical asphalt shingle roof replacement in Deerfield Beach runs $14,000 to $22,000, while concrete tile and standing-seam metal roofs land between $25,000 and $42,000 depending on square footage, deck condition, and HVHZ permit fees. Shingle pricing is higher than non-HVHZ Florida because Broward County requires upgraded peel-and-stick underlayment, NOA-approved fastening patterns, and shingles rated for 170+ mph wind uplift.',
+      a: 'On a 2,000 sq ft roof in Deerfield Beach, an architectural shingle replacement runs $13,000 to $22,000, concrete tile $24,000 to $38,000 and standing-seam metal $22,000 to $42,000, depending on roof size, pitch and deck condition. Shingle pricing is higher than non-HVHZ Florida because Broward County requires upgraded peel-and-stick underlayment, NOA-approved fastening patterns, and shingles rated for 170+ mph wind uplift.',
       linkPath: '/roof-replacement-cost-deerfield-beach',
       linkLabel: 'See the complete Deerfield Beach roof replacement cost breakdown →'
     },
@@ -107,7 +107,7 @@ export default function BrowardCountyRoofReplacementGuidePage() {
               Broward County Roof Replacement Guide <span className="text-yellow-400">(2026)</span>
             </h1>
             <div className="mt-6 mb-6">
-              <AtomicAnswer>Broward County roof replacement typically averages $11,500 to $32,000 depending on system, with permits taking 5 to 14 business days through the Broward Building Division. All Phase Construction USA, headquartered in Deerfield Beach, is dual-licensed (CCC-1331464 and CGC-1526236) and has completed 2,500+ Broward roofs since 2005.</AtomicAnswer>
+              <AtomicAnswer>A Broward County roof replacement typically runs $13,000 to $52,000 for a 2,000 sq ft roof, from architectural shingle at the low end to clay tile at the top, with permits taking 5 to 14 business days through the Broward Building Division. All Phase Construction USA, headquartered in Deerfield Beach, is dual-licensed (CCC-1331464 and CGC-1526236) and has completed 2,500+ Broward roofs since 2005.</AtomicAnswer>
             </div>
             <div className="inline-flex items-center gap-2 bg-zinc-900 border border-yellow-500/30 text-yellow-300 px-3 py-1.5 rounded-full text-sm font-semibold mb-6">
               <span className="w-2 h-2 bg-yellow-400 rounded-full"></span>
@@ -186,7 +186,7 @@ export default function BrowardCountyRoofReplacementGuidePage() {
         <section className="mb-16">
           <h2 className="text-3xl font-bold text-white mb-6">Roof Replacement Costs in Broward County (2026)</h2>
           <p className="text-lg text-zinc-300 mb-6">
-            Broward County roofing costs are among the highest in Florida due to HVHZ requirements. These prices include material, labor, permitting, engineering (where required), and all inspections for a standard 2,000 sq ft single-family home:
+            Broward County roofing costs are among the highest in Florida due to HVHZ requirements. These prices include material, labor, permitting, engineering (where required), and all inspections for a 2,000 sq ft roof, with tear-off included. Rotted decking found at tear-off is extra, at $3.50–$6.00 per sq ft replaced:
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="w-full border-collapse bg-zinc-900 rounded-xl shadow-lg border border-zinc-800 overflow-hidden text-zinc-200">
@@ -201,31 +201,31 @@ export default function BrowardCountyRoofReplacementGuidePage() {
               <tbody className="text-zinc-200">
                 <tr className="border-b border-zinc-800">
                   <td className="px-6 py-4 font-semibold text-zinc-200">Architectural Shingles</td>
-                  <td className="px-6 py-4 text-center text-zinc-200">$9,000 - $16,000</td>
+                  <td className="px-6 py-4 text-center text-zinc-200">$13,000 - $22,000</td>
                   <td className="px-6 py-4 text-center text-zinc-200">15-25 years</td>
                   <td className="px-6 py-4 text-center text-zinc-200">130 mph</td>
                 </tr>
                 <tr className="border-b border-zinc-800 bg-zinc-900/50">
                   <td className="px-6 py-4 font-semibold text-zinc-200">Concrete Tile</td>
-                  <td className="px-6 py-4 text-center text-zinc-200">$16,000 - $30,000</td>
+                  <td className="px-6 py-4 text-center text-zinc-200">$24,000 - $38,000</td>
                   <td className="px-6 py-4 text-center text-zinc-200">30-50 years</td>
                   <td className="px-6 py-4 text-center text-zinc-200">150 mph</td>
                 </tr>
                 <tr className="border-b border-zinc-800">
-                  <td className="px-6 py-4 font-semibold text-zinc-200">Clay Tile (Barrel or Flat)</td>
-                  <td className="px-6 py-4 text-center text-zinc-200">$22,000 - $38,000</td>
+                  <td className="px-6 py-4 font-semibold text-zinc-200">Clay Tile (barrel and Spanish profiles $36,000 - $60,000)</td>
+                  <td className="px-6 py-4 text-center text-zinc-200">$32,000 - $52,000</td>
                   <td className="px-6 py-4 text-center text-zinc-200">50-75 years</td>
                   <td className="px-6 py-4 text-center text-zinc-200">150 mph</td>
                 </tr>
                 <tr className="border-b border-zinc-800 bg-zinc-900/50">
                   <td className="px-6 py-4 font-semibold text-zinc-200">Standing Seam Metal</td>
-                  <td className="px-6 py-4 text-center text-zinc-200">$20,000 - $38,000</td>
+                  <td className="px-6 py-4 text-center text-zinc-200">$22,000 - $42,000</td>
                   <td className="px-6 py-4 text-center text-zinc-200">40-70 years</td>
                   <td className="px-6 py-4 text-center text-zinc-200">180 mph</td>
                 </tr>
                 <tr>
-                  <td className="px-6 py-4 font-semibold text-zinc-200">TPO / Modified Bitumen (Flat Roof)</td>
-                  <td className="px-6 py-4 text-center text-zinc-200">$10,000 - $24,000</td>
+                  <td className="px-6 py-4 font-semibold text-zinc-200">PVC or TPO (Flat Roof)</td>
+                  <td className="px-6 py-4 text-center text-zinc-200">$18,000 - $32,000</td>
                   <td className="px-6 py-4 text-center text-zinc-200">15-25 years</td>
                   <td className="px-6 py-4 text-center text-zinc-200">120 mph</td>
                 </tr>

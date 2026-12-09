@@ -10,7 +10,7 @@ export default function PalmBeachCountyRoofReplacementGuidePage() {
     },
     {
       q: 'How much does a roof replacement cost in Palm Beach County?',
-      a: 'Costs vary based on location within the county. Average ranges: asphalt shingles $8,500–$16,000, concrete tile $15,000–$30,000, clay tile $20,000–$38,000, and standing seam metal $18,000–$36,000 for a standard 2,000 sq ft home.'
+      a: 'For a 2,000 sq ft roof with tear-off included: architectural shingles $13,000–$22,000, concrete tile $24,000–$38,000, clay tile $32,000–$52,000, standing seam metal $22,000–$42,000 and flat roofs (PVC or TPO) $18,000–$32,000. The same ranges apply across the county; roof size, pitch, material and deck condition move the price, not the city. Rotted decking found at tear-off is extra, at $3.50–$6.00 per sq ft replaced.'
     },
     {
       q: 'Is Palm Beach County in the HVHZ?',
@@ -97,63 +97,44 @@ export default function PalmBeachCountyRoofReplacementGuidePage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
 
         <section className="mb-16">
-          <h2 className="text-3xl font-bold text-white mb-6">Roof Replacement Costs by City in Palm Beach County</h2>
+          <h2 className="text-3xl font-bold text-white mb-6">Roof Replacement Costs in Palm Beach County (2026)</h2>
           <p className="text-lg text-zinc-300 mb-6">
-            Costs vary across Palm Beach County based on municipal permit fees and local market conditions. Here is a breakdown for a standard 2,000 sq ft home:
+            One set of prices applies across Palm Beach County (and Broward). What moves your price is roof size, pitch, material and deck condition, not the city. Prices are for a 2,000 sq ft roof, installed, with tear-off included. Rotted decking found at tear-off is extra, at $3.50–$6.00 per sq ft replaced.
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="w-full border-collapse bg-zinc-900 rounded-xl shadow-lg border border-zinc-800 overflow-hidden text-zinc-200">
               <thead>
                 <tr className="bg-zinc-900 text-white">
-                  <th className="px-5 py-3 text-left">City</th>
-                  <th className="px-5 py-3 text-center">Shingles</th>
-                  <th className="px-5 py-3 text-center">Tile</th>
-                  <th className="px-5 py-3 text-center">Metal</th>
-                  <th className="px-5 py-3 text-center">HVHZ?</th>
+                  <th className="px-6 py-3 text-left">Material</th>
+                  <th className="px-6 py-3 text-center">2,000 sq ft Roof</th>
+                  <th className="px-6 py-3 text-center">Lifespan</th>
                 </tr>
               </thead>
               <tbody className="text-zinc-200">
-                <tr className="border-b border-zinc-800 bg-zinc-900">
-                  <td className="px-5 py-4 font-semibold text-zinc-200">Boca Raton</td>
-                  <td className="px-5 py-4 text-center text-zinc-200">$9,000 - $16,000</td>
-                  <td className="px-5 py-4 text-center text-zinc-200">$16,000 - $30,000</td>
-                  <td className="px-5 py-4 text-center text-zinc-200">$20,000 - $38,000</td>
-                  <td className="px-5 py-4 text-center text-zinc-300">No</td>
-                </tr>
                 <tr className="border-b border-zinc-800">
-                  <td className="px-5 py-4 font-semibold text-zinc-200">Delray Beach</td>
-                  <td className="px-5 py-4 text-center text-zinc-200">$8,500 - $15,000</td>
-                  <td className="px-5 py-4 text-center text-zinc-200">$15,000 - $28,000</td>
-                  <td className="px-5 py-4 text-center text-zinc-200">$18,000 - $35,000</td>
-                  <td className="px-5 py-4 text-center text-zinc-300">No</td>
+                  <td className="px-6 py-4 font-semibold text-zinc-200">Architectural Shingles</td>
+                  <td className="px-6 py-4 text-center text-zinc-200">$13,000 - $22,000</td>
+                  <td className="px-6 py-4 text-center text-zinc-200">20-30 years</td>
                 </tr>
                 <tr className="border-b border-zinc-800 bg-zinc-900/50">
-                  <td className="px-5 py-4 font-semibold text-zinc-200">Boynton Beach</td>
-                  <td className="px-5 py-4 text-center text-zinc-200">$8,500 - $15,000</td>
-                  <td className="px-5 py-4 text-center text-zinc-200">$15,000 - $28,000</td>
-                  <td className="px-5 py-4 text-center text-zinc-200">$18,000 - $35,000</td>
-                  <td className="px-5 py-4 text-center text-zinc-300">No</td>
+                  <td className="px-6 py-4 font-semibold text-zinc-200">Concrete Tile</td>
+                  <td className="px-6 py-4 text-center text-zinc-200">$24,000 - $38,000</td>
+                  <td className="px-6 py-4 text-center text-zinc-200">30-50 years</td>
                 </tr>
                 <tr className="border-b border-zinc-800">
-                  <td className="px-5 py-4 font-semibold text-zinc-200">West Palm Beach</td>
-                  <td className="px-5 py-4 text-center text-zinc-200">$8,000 - $14,000</td>
-                  <td className="px-5 py-4 text-center text-zinc-200">$14,000 - $26,000</td>
-                  <td className="px-5 py-4 text-center text-zinc-200">$17,000 - $32,000</td>
-                  <td className="px-5 py-4 text-center text-zinc-300">No</td>
+                  <td className="px-6 py-4 font-semibold text-zinc-200">Clay Tile</td>
+                  <td className="px-6 py-4 text-center text-zinc-200">$32,000 - $52,000</td>
+                  <td className="px-6 py-4 text-center text-zinc-200">50-75 years</td>
                 </tr>
                 <tr className="border-b border-zinc-800 bg-zinc-900/50">
-                  <td className="px-5 py-4 font-semibold text-zinc-200">Wellington</td>
-                  <td className="px-5 py-4 text-center text-zinc-200">$8,000 - $14,000</td>
-                  <td className="px-5 py-4 text-center text-zinc-200">$14,000 - $26,000</td>
-                  <td className="px-5 py-4 text-center text-zinc-200">$17,000 - $32,000</td>
-                  <td className="px-5 py-4 text-center text-zinc-300">No</td>
+                  <td className="px-6 py-4 font-semibold text-zinc-200">Standing Seam Metal</td>
+                  <td className="px-6 py-4 text-center text-zinc-200">$22,000 - $42,000</td>
+                  <td className="px-6 py-4 text-center text-zinc-200">40-70 years</td>
                 </tr>
-                <tr>
-                  <td className="px-5 py-4 font-semibold text-zinc-200">Jupiter / Palm Beach Gardens</td>
-                  <td className="px-5 py-4 text-center text-zinc-200">$8,000 - $13,500</td>
-                  <td className="px-5 py-4 text-center text-zinc-200">$13,500 - $25,000</td>
-                  <td className="px-5 py-4 text-center text-zinc-200">$16,000 - $30,000</td>
-                  <td className="px-5 py-4 text-center text-zinc-300">No</td>
+                <tr className="border-b border-zinc-800">
+                  <td className="px-6 py-4 font-semibold text-zinc-200">Flat Roof (PVC or TPO)</td>
+                  <td className="px-6 py-4 text-center text-zinc-200">$18,000 - $32,000</td>
+                  <td className="px-6 py-4 text-center text-zinc-200">15-25 years</td>
                 </tr>
               </tbody>
             </table>
