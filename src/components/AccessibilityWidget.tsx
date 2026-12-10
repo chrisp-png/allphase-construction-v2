@@ -67,14 +67,14 @@ export default function AccessibilityWidget() {
     <>
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="fixed bottom-6 left-6 z-50 w-14 h-14 bg-blue-600 hover:bg-blue-700 text-white rounded-full shadow-lg flex items-center justify-center transition-all duration-300 focus:outline-none focus:ring-4 focus:ring-blue-300"
+        className="fixed bottom-24 lg:bottom-6 left-6 z-50 w-14 h-14 bg-blue-600 hover:bg-blue-700 text-white rounded-full shadow-lg flex items-center justify-center transition-all duration-300 focus:outline-none focus:ring-4 focus:ring-blue-300"
         aria-label="Open accessibility menu"
       >
         <Accessibility className="w-7 h-7" />
       </button>
 
       {isOpen && (
-        <div className="fixed bottom-24 left-6 z-50 w-80 bg-neutral-900 border border-neutral-700 rounded-lg shadow-2xl p-6 text-white">
+        <div className="fixed bottom-40 lg:bottom-24 left-6 z-50 w-80 bg-neutral-900 border border-neutral-700 rounded-lg shadow-2xl p-6 text-white">
           <div className="flex items-center justify-between mb-6">
             <h3 className="text-lg font-bold flex items-center gap-2">
               <Accessibility className="w-5 h-5" />

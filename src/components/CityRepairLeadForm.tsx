@@ -18,7 +18,7 @@ import { useCtaPhone } from '../utils/ctaPhone';
  *   quarterly content refresh.
  */
 
-export const LAST_UPDATED = 'August 28, 2026';
+export const LAST_UPDATED = 'December 10, 2026';
 
 export default function CityRepairLeadForm({ city, citySlug }: { city: string; citySlug: string }) {
   const cta = useCtaPhone(); // PR-296: (754) 258-6135 on the paid repair city pages
