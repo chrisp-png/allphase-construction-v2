@@ -845,7 +845,7 @@ Let me explain exactly why pulling your own roofing permit in South Florida is o
 - Insurance premium increase: $200-500/year
 - Voided manufacturer warranty value: $5,000-15,000
 - Legal fees if you sue contractor: $5,000-20,000
-- New roof when this one fails prematurely: $15,000-40,000
+- New roof when this one fails prematurely: $13,000-52,000 (2,000 sq ft roof)
 
 **Potential catastrophic costs:**
 
@@ -1074,7 +1074,7 @@ Let me explain exactly why pulling your own roofing permit in South Florida is o
 
 **Option 3: Start over with complete tear-off**
 
-- Cost: Full roof replacement ($15,000-40,000)
+- Cost: Full roof replacement ($13,000-52,000 for a 2,000 sq ft roof)
 - Timeline: 3-6 weeks
 - Outcome: Clean slate with properly licensed work
 

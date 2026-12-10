@@ -1,0 +1,165 @@
+{
+  "_note": "PR-310: targeted text fixes applied to blog posts whose source of record is the blog database (Supabase). Each entry is [find, replace], applied in order to the post content, on the page (BlogPostPage.tsx) and in the static HTML/build cache (prerender-static.mjs). Used for 2026 pricing (Chris, Dec 9) without replacing the whole post. Misses are logged at build time.",
+  "tile-roof-cost-florida-2026": [
+    [
+      "costs roughly <strong>$18,000 to $50,000</strong> in 2026 for a typical 2,000-square-foot home",
+      "costs roughly <strong>$24,000 to $52,000</strong> in 2026 for a 2,000-square-foot roof, with tear-off included"
+    ],
+    [
+      "Concrete tile runs about <strong>$9&ndash;$18 per square foot ($18,000&ndash;$36,000)</strong>",
+      "Concrete tile runs about <strong>$12&ndash;$19 per square foot ($24,000&ndash;$38,000)</strong>"
+    ],
+    [
+      "barrel tile run <strong>$12&ndash;$25 per square foot ($24,000&ndash;$50,000)</strong>",
+      "barrel tile run <strong>$16&ndash;$26 per square foot ($32,000&ndash;$52,000)</strong>, with barrel and Spanish profiles at $18&ndash;$30"
+    ],
+    [
+      "reuses the original tile for roughly <strong>$9,000&ndash;$18,000</strong>",
+      "reuses the original tile (priced on inspection)"
+    ],
+    [
+      ">$9&ndash;$18</td>",
+      ">$12&ndash;$19</td>"
+    ],
+    [
+      ">$18,000&ndash;$36,000</td>",
+      ">$24,000&ndash;$38,000</td>"
+    ],
+    [
+      ">$12&ndash;$25</td>",
+      ">$16&ndash;$26 (barrel/Spanish $18&ndash;$30)</td>"
+    ],
+    [
+      ">$24,000&ndash;$50,000</td>",
+      ">$32,000&ndash;$52,000</td>"
+    ],
+    [
+      ">$4.50&ndash;$9</td>",
+      ">Priced on inspection</td>"
+    ],
+    [
+      ">$9,000&ndash;$18,000</td>",
+      ">Priced on inspection</td>"
+    ],
+    [
+      "Removing and hauling it off typically adds $1.50&ndash;$3.50 per square foot.",
+      "Removing and hauling it off is included in our installed prices."
+    ],
+    [
+      "Replacement runs about $2&ndash;$5 per square foot for the affected area",
+      "Replacement runs $3.50&ndash;$6.00 per square foot for the affected area"
+    ],
+    [
+      "&mdash; typically $9,000&ndash;$18,000 versus $18,000&ndash;$50,000.",
+      "&mdash; versus $24,000&ndash;$52,000 for a full tile replacement on a 2,000 sq ft roof."
+    ],
+    [
+      "Roughly $18,000 to $50,000 for a typical 2,000-square-foot home &mdash; concrete tile $18,000&ndash;$36,000 and clay tile $24,000&ndash;$50,000.",
+      "Roughly $24,000 to $52,000 for a 2,000-square-foot roof &mdash; concrete tile $24,000&ndash;$38,000 and clay tile $32,000&ndash;$52,000, with tear-off included."
+    ],
+    [
+      "a lift-and-relay (roughly $9,000&ndash;$18,000) reuses",
+      "a lift-and-relay (priced on inspection) reuses"
+    ]
+  ],
+  "clay-vs-concrete-tile-roofs-south-florida-2026": [
+    [
+      "on a typical 2,000 sq ft home, installed to",
+      "on a 2,000 sq ft roof, with tear-off included, installed to"
+    ],
+    [
+      "<td>$35,000 – $50,000</td>",
+      "<td>$24,000 – $38,000</td>"
+    ],
+    [
+      "<td>$45,000 – $75,000+</td>",
+      "<td>$32,000 – $52,000 (barrel/Spanish $36,000 – $60,000)</td>"
+    ]
+  ],
+  "roof-pricing-financing-guide": [
+    [
+      "A basic architectural shingle roof for your home runs $10,000–$14,000",
+      "An architectural shingle roof on a 2,000 sq ft roof runs $13,000–$22,000"
+    ],
+    [
+      "Upgrading to metal would cost $22,000–$30,000",
+      "Upgrading to standing-seam metal would cost $22,000–$42,000"
+    ],
+    [
+      "A roof replacement can run $10,000–$30,000 or more.",
+      "A roof replacement on a 2,000 sq ft roof runs about $13,000–$52,000, depending on material."
+    ]
+  ],
+  "complete-roof-replacement-process-10-steps": [
+    [
+      "$9,000-$18,000 for typical homes",
+      "$13,000-$22,000 for a 2,000 sq ft roof"
+    ],
+    [
+      "Tile roofs: $20,000-$42,000",
+      "Tile roofs: $24,000-$52,000"
+    ],
+    [
+      "Metal roofs: $14,000-$46,000",
+      "Standing-seam metal roofs: $22,000-$42,000"
+    ],
+    [
+      "Flat roofs: $8,000-$20,000",
+      "Flat roofs (PVC or TPO): $18,000-$32,000"
+    ]
+  ],
+  "choosing-between-roof-repair-and-full-replacement": [
+    [
+      "<td>$8,000 – $15,000</td>",
+      "<td>$13,000 – $22,000</td>"
+    ],
+    [
+      "<td>$12,000 – $25,000</td>",
+      "<td>$24,000 – $52,000</td>"
+    ],
+    [
+      "<td>$20,000 – $35,000</td>",
+      "<td>$22,000 – $42,000</td>"
+    ],
+    [
+      "A $12,000 replacement lasting 18+ years costs roughly $666 per year",
+      "A $15,000 replacement lasting 20+ years costs roughly $750 per year"
+    ]
+  ],
+  "what-south-florida-homeowners-get-wrong-about-roof-replacement": [
+    [
+      "an average of $2,000 to $3,000 per year in premium savings",
+      "as much as half off the premium for some of our customers"
+    ],
+    [
+      "Even at $2,000 a year over 25 years",
+      "Even at a fraction of that, over 25 years"
+    ],
+    [
+      "$50,000 in savings",
+      "real money in savings"
+    ]
+  ],
+  "the-pros-and-cons-of-architectural-shingles-vs-three-tab-shingles": [
+    [
+      "$2.50-$4.00 per sq ft installed",
+      "lower cost, but we rarely recommend it in South Florida"
+    ],
+    [
+      "$4.00-$6.00 per sq ft installed",
+      "$6.50-$11 per sq ft installed, tear-off included"
+    ]
+  ],
+  "why-palm-beach-and-broward-county-building-codes-differ-a-south-florida-guide-by-all-phase-construction-usa": [
+    [
+      "This single item can add $2–$4 per square foot in material and labor.",
+      "This single item adds real material and labor cost."
+    ]
+  ],
+  "what-makes-a-roof-hurricane-resistant": [
+    [
+      "A secondary water barrier typically adds $2–$4 per square foot but generates",
+      "A secondary water barrier adds cost but generates"
+    ]
+  ]
+}

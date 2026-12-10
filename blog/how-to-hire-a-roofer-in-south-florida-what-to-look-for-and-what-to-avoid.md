@@ -13,7 +13,7 @@
 
 ---
 
-Your roof is the most important component of your home. In South Florida, where we face hurricanes, intense sun, and torrential rain, it's also one of your biggest investments — often $20,000 to $40,000 or more.
+Your roof is the most important component of your home. In South Florida, where we face hurricanes, intense sun, and torrential rain, it's also one of your biggest investments — about $13,000 to $52,000 for a 2,000 sq ft roof in 2026.
 
 Yet every year, thousands of homeowners get burned by unlicensed contractors, storm chasers, and outright scams.
 

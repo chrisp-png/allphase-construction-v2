@@ -5019,6 +5019,27 @@ ${companyAuthorityFooter()}
       console.warn(`  ⚠️ Could not apply blog overrides: ${e.message}`);
     }
 
+    // PR-310: targeted [find, replace] fixes (src/data/blogPatches.json) for database posts.
+    try {
+      const BLOG_PATCHES = JSON.parse(fs.readFileSync(path.join(__dirname, '../src/data/blogPatches.json'), 'utf8'));
+      for (const [pslug, patches] of Object.entries(BLOG_PATCHES)) {
+        if (pslug.startsWith('_') || !Array.isArray(patches)) continue;
+        const targets = [postMetadata[pslug], supabaseCacheRows[pslug]].filter((x) => x && typeof x.content === 'string');
+        if (!targets.length) { console.warn(`  ⚠️ blogPatches: no content for ${pslug}`); continue; }
+        let hits = 0;
+        for (const [find, replace] of patches) {
+          let found = false;
+          for (const tgt of targets) {
+            if (tgt.content.includes(find)) { found = true; tgt.content = tgt.content.split(find).join(replace); }
+          }
+          if (found) hits++; else console.warn(`  ⚠️ blogPatches miss in ${pslug}: ${find.slice(0, 70)}`);
+        }
+        console.log(`  ✓ blogPatches ${pslug}: ${hits}/${patches.length} applied`);
+      }
+    } catch (e) {
+      console.warn(`  ⚠️ Could not apply blog patches: ${e.message}`);
+    }
+
     // Write the build-time cache to dist/blog-supabase-cache.json regardless of
     // whether Supabase was reachable. When Supabase is down we ship an empty
     // object — the client falls through to blog-content.json synthesis and the
