@@ -1356,7 +1356,7 @@ function generateRoofInspectionHubContent() {
   <h2>Roof Inspection Resources</h2>
   <p>Learn more about roof inspections and maintenance:</p>
   <ul style="line-height: 1.75; margin-bottom: 1.5rem;">
-    <li><a href="/blog/professional-roof-inspection-south-florida" style="color: #dc2626; text-decoration: underline;">What a Professional Roof Inspection Looks Like</a></li>
+    <li><a href="/blog/professional-roof-inspection-south-florida" style="color: #dc2626; text-decoration: underline;">What a Free Roof Inspection Actually Checks</a></li>
     <li><a href="/blog/how-to-hire-a-roofer-in-south-florida" style="color: #dc2626; text-decoration: underline;">How to Hire a Roofer in South Florida</a></li>
     <li><a href="/blog/the-cost-of-waiting-why-delaying-roof-replacement-in-south-florida-hurts-your-wallet" style="color: #dc2626; text-decoration: underline;">How Often Should I Replace My Roof?</a></li>
     <li><a href="/roof-cost-calculator" style="color: #dc2626; text-decoration: underline;">Free Roof Cost Calculator</a></li>
@@ -1469,7 +1469,7 @@ function generateRoofInspectionContent(cityName, citySlug) {
 
   <div style="margin-top: 1.5rem; padding: 1.5rem; background: #f3f4f6; border-radius: 0.5rem;">
     <p><strong>Explore More Services:</strong> <a href="/locations/${citySlug}" style="color: #dc2626; text-decoration: underline;">Complete ${cityName} roofing services</a> | <a href="/roof-repair/${citySlug}" style="color: #dc2626; text-decoration: underline;">${cityName} roof repairs</a> | <a href="/roof-cost-calculator" style="color: #dc2626; text-decoration: underline;">Free Roof Cost Calculator</a></p>
-    <p style="margin-top: 0.75rem;"><strong>Related Articles:</strong> <a href="/blog/professional-roof-inspection-south-florida" style="color: #dc2626; text-decoration: underline;">What a Roof Inspection Looks Like</a> | <a href="/blog/how-to-hire-a-roofer-in-south-florida" style="color: #dc2626; text-decoration: underline;">How to Hire a Roofer</a></p>
+    <p style="margin-top: 0.75rem;"><strong>Related Articles:</strong> <a href="/blog/professional-roof-inspection-south-florida" style="color: #dc2626; text-decoration: underline;">What a Free Roof Inspection Actually Checks</a> | <a href="/blog/how-to-hire-a-roofer-in-south-florida" style="color: #dc2626; text-decoration: underline;">How to Hire a Roofer</a></p>
   </div>
 
 <div class="seo-service-links">
