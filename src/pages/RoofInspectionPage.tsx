@@ -1723,9 +1723,9 @@ export default function RoofInspectionPage() {
         sectionIntro="Understand what happens during a professional roof inspection and when you need one."
         blogPosts={[
           {
-            title: "Professional Roof Inspection in South Florida",
+            title: "What a Free Roof Inspection Actually Checks",
             url: "/blog/professional-roof-inspection-south-florida",
-            excerpt: "Learn what a comprehensive professional roof inspection includes and why it's critical for South Florida properties."
+            excerpt: "What we check on every free inspection, in plain language, and the photos and written report you get afterward."
           },
           {
             title: "Do I Need a Roof Inspection After a Storm?",

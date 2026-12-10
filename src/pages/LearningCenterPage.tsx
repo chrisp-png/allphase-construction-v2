@@ -63,7 +63,7 @@ const roofReplacementRepair = [
 
 const maintenanceInspections = [
   { title: 'Pompano Beach Roof Inspection: 9 Signs You Need a New Roof', href: '/pompano-beach-roof-inspection' },
-  { title: 'Professional Roof Inspection in South Florida', href: '/blog/professional-roof-inspection-south-florida' },
+  { title: 'What a Free Roof Inspection Actually Checks', href: '/blog/professional-roof-inspection-south-florida' },
   { title: 'How to Spot Early Signs of Roof Damage Before It Gets Expensive', href: '/blog/how-to-spot-early-signs-of-roof-damage-before-it-gets-expensive' },
   { title: 'The Importance of Proper Flashing Installation', href: '/blog/the-importance-of-proper-flashing-installation-to-prevent-roof-leaks' },
   { title: 'How to Protect Roof Decking from Moisture Damage', href: '/blog/how-to-protect-roof-decking-from-moisture-damage-during-construction' },
