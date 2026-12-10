@@ -1022,7 +1022,7 @@ export default function RoofInspectionPage() {
               Material-specific expertise also matters. Each roofing system has characteristic failure modes that experienced contractors recognize immediately. Concrete tile roofs commonly experience underlayment degradation before tile failure. Asphalt shingles exhibit predictable patterns of granule loss and seal failure. Metal roofing systems develop fastener backup and panel distortion. Single-ply membranes fail at seams and terminations. Identifying these patterns requires hands-on installation experience with the specific material type.
             </p>
             <p>
-              Florida Statute 627.7011(5) authorizes specific license classifications to certify remaining roof life for insurance purposes. Licensed roofing contractors (CCC), general contractors (CGC), building contractors (CBC), and residential contractors (CRC) all qualify under the statute. Home inspectors and unlicensed individuals do not. Insurance carriers typically require certification from statutorily authorized inspectors.
+              Florida Statute 627.7011(5) lists who can perform the roof inspection an insurer must allow before requiring a roof replacement: licensed home inspectors, certified building code inspectors, licensed general, building or residential contractors and roofing contractors, licensed engineers and architects, or others the insurer recognizes as qualified. The inspector must also be approved by the insurer. Unlicensed individuals do not qualify.
             </p>
             <p>
               All Phase Construction USA holds both Roofing Contractor (CCC-1331464) and General Contractor (CGC-1526236) licenses. Our inspections are performed by personnel with direct installation experience across all common roofing systems used in South Florida, familiarity with HVHZ requirements, and the statutory authorization to provide insurance certification letters when conditions warrant.
@@ -1032,12 +1032,12 @@ export default function RoofInspectionPage() {
           <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-8">
             <h3 className="text-2xl font-bold mb-6 text-white">Florida Statute 627.7011(5) — Roof Certification Authority</h3>
             <p className="text-zinc-300 leading-relaxed mb-4">
-              Under Florida law, insurance companies cannot non-renew a policy solely based on roof age if an authorized inspector certifies the roof has at least 5 years of remaining useful life. Authorized inspectors include:
+              Under Florida law, an insurer can't refuse to issue or renew a homeowners policy solely because a roof is under 15 years old. For a roof 15 years or older, it can't refuse solely because of roof age if an authorized inspector finds the roof has at least 5 years of remaining useful life. Authorized inspectors, approved by the insurer, include:
             </p>
             <ul className="space-y-2 text-zinc-300 list-disc pl-6 mb-6">
               <li>Licensed home inspectors under Chapter 468</li>
               <li>Certified building code inspectors</li>
-              <li>Licensed general contractors, building contractors, or residential contractors</li>
+              <li>Licensed general contractors, building contractors, or residential contractors, and roofing contractors</li>
               <li>Licensed professional engineers</li>
               <li>Licensed architects</li>
             </ul>
