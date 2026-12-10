@@ -401,7 +401,7 @@ export default function GreenacresRoofRepairPage() {
                   Flat and Low-Slope Systems
                 </h3>
                 <p className="text-zinc-300 mb-3">
-                  Membrane repairs, seam correction, and drainage improvements for modified bitumen, TPO, and other flat and low-slope systems on patios, additions, and covered areas. Repair techniques address both surface symptoms and underlying causal factors including drainage restrictions.
+                  Membrane repairs, seam correction, and drainage improvements for PVC, TPO, modified bitumen and other flat and low-slope systems on patios, additions, and covered areas. Repair techniques address both surface symptoms and underlying causal factors including drainage restrictions.
                 </p>
                 <p className="text-sm text-zinc-400 italic">
                   Flat roof repairs require proper drainage correction and substrate preparation to achieve long-term performance.
