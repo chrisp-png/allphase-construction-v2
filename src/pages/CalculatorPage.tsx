@@ -116,7 +116,7 @@ export default function CalculatorPage() {
           "name": "Should I add wind mitigation upgrades during my reroof?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Absolutely. Most wind mitigation upgrades can only be done during a reroof. The insurance savings alone ($2,000-$3,000+ per year) typically pay for the upgrades within 1-2 years. Over 20 years, that's $40,000-$60,000 in savings."
+            "text": "Yes. Most wind mitigation upgrades can only be done during a reroof, while the deck is exposed. Some of our customers have cut their homeowners insurance premium by as much as half after a new roof and an updated wind mitigation inspection. Results vary by home, policy and insurer, so ask your agent how your carrier credits each feature."
           }
         },
         {
@@ -140,7 +140,7 @@ export default function CalculatorPage() {
           "name": "Is it worth financing extra roof upgrades?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "In most cases, yes. Financing an additional $5,000 for wind mitigation and ventilation typically pays for itself within 2 years through insurance and energy savings, with pure savings for the remaining 18 years of your roof's life."
+            "text": "Often, yes. Wind mitigation and ventilation upgrades are only affordable while the roof is open, and the insurance credits they earn can help cover the extra monthly payment. Savings vary by home and insurer."
           }
         }
       ]
@@ -335,7 +335,7 @@ export default function CalculatorPage() {
                   Properly installed roofing systems in South Florida may qualify for <strong className="text-white">wind mitigation credits</strong> that can reduce homeowners insurance premiums. Features such as <span className="text-amber-400 font-semibold">enhanced roof decking attachment</span>, <span className="text-amber-400 font-semibold">secondary water barriers</span>, <span className="text-amber-400 font-semibold">impact-rated materials</span>, and <span className="text-amber-400 font-semibold">code-compliant fastening patterns</span> are evaluated during wind mitigation inspections.
                 </p>
                 <p className="text-zinc-300 leading-relaxed mb-4">
-                  Investing slightly more during roof replacement to meet enhanced wind resistance standards may result in lower insurance costs over the life of the roof. Annual premium savings can offset incremental installation costs within 3–7 years for many South Florida properties.
+                  Investing slightly more during roof replacement to meet enhanced wind resistance standards may result in lower insurance costs over the life of the roof. Some of our customers have cut their homeowners insurance premium by as much as half after a new roof and an updated wind mitigation inspection. Results vary by home, policy and insurer.
                 </p>
                 <Link
                   to="/roof-inspection/"
@@ -431,34 +431,18 @@ export default function CalculatorPage() {
             Take secondary water barriers, for example. These cannot be installed after the fact — they go on during the re-roofing process when the decking is exposed. Roof-to-wall connections are technically possible to add later, but it becomes extremely expensive because you'd be opening up a new roof, cutting through soffit, and causing significant damage in the process. The practical, cost-effective window to do these upgrades is when the roof covering is already off and the plywood is exposed.
           </p>
 
-          {/* Insurance Savings Table */}
-          <div className="bg-zinc-900 border border-zinc-800 rounded-lg p-6 mb-6">
-            <h3 className="text-lg font-bold text-white mb-4">Wind Mitigation Insurance Savings Over Time</h3>
-            <div className="overflow-x-auto">
-              <table className="w-full text-left border-collapse">
-                <thead>
-                  <tr className="border-b-2 border-zinc-600">
-                    <th className="py-3 px-4 text-white font-semibold">Insurance Savings</th>
-                    <th className="py-3 px-4 text-white font-semibold">Over 10 Years</th>
-                    <th className="py-3 px-4 text-white font-semibold">Over 20 Years (Roof Life)</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr className="border-b border-zinc-700">
-                    <td className="py-3 px-4 text-white font-bold">$2,500/year premium reduction</td>
-                    <td className="py-3 px-4 text-amber-400 font-bold">$25,000 saved</td>
-                    <td className="py-3 px-4 text-amber-400 font-bold">$50,000 saved</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
+          {/* Insurance savings callout (PR-300: real customer results, no invented dollar table) */}
+          <div className="bg-zinc-900 border border-zinc-800 border-l-4 border-l-amber-500 rounded-lg p-6 mb-6">
+            <p className="text-3xl font-bold text-amber-400 mb-2">Up to 50% lower premiums</p>
+            <p className="text-zinc-300 leading-relaxed">
+              Some of our customers have cut their homeowners insurance premium by as much as half after a new roof and an updated wind mitigation inspection. Results vary by home, policy and insurer; your agent can tell you exactly what your carrier credits.
+            </p>
           </div>
-
           <p className="text-zinc-300 leading-relaxed mb-4">
             Insurance companies very rarely lower their prices — they only go up. The same is true for utility companies. So the savings you lock in today only become more valuable over time.
           </p>
           <p className="text-zinc-300 leading-relaxed mb-8">
-            This is where financing plays a critical role. Even if you were prepared to pay $20,000 for a standard roof replacement, it often makes sense to finance an additional $5,000 for all the wind mitigation and energy upgrades. You'll make that money back within two years through insurance and utility savings alone. After that, it's pure savings for the remaining 18 years of your roof's life.
+            This is where financing plays a critical role. Even if you could pay cash for a standard roof, it often makes sense to finance the wind mitigation and energy upgrades too, so the premium and utility savings help cover the payment. Those upgrades can only be added affordably while the roof is open.
           </p>
 
           {/* Section 4: Material Insights */}
@@ -509,7 +493,7 @@ export default function CalculatorPage() {
 
           {/* Budget vs Upgraded Comparison Table */}
           <div className="bg-zinc-900 border border-zinc-800 rounded-lg p-6 mb-6">
-            <h3 className="text-lg font-bold text-white mb-4">Budget Roof vs. Upgraded Roof: 20-Year Cost Comparison</h3>
+            <h3 className="text-lg font-bold text-white mb-4">Budget Roof vs. Upgraded Roof</h3>
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse text-sm">
                 <thead>
@@ -522,25 +506,25 @@ export default function CalculatorPage() {
                 <tbody>
                   <tr className="border-b border-zinc-700">
                     <td className="py-3 px-4 text-white font-bold">Upfront Cost</td>
-                    <td className="py-3 px-4 text-zinc-300">$18,000</td>
-                    <td className="py-3 px-4 text-zinc-300">$23,000</td>
+                    <td className="py-3 px-4 text-zinc-300">Lower</td>
+                    <td className="py-3 px-4 text-amber-400 font-semibold">Higher</td>
                   </tr>
                   <tr className="border-b border-zinc-700 bg-zinc-800/30">
-                    <td className="py-3 px-4 text-white font-bold">Annual Insurance Savings</td>
-                    <td className="py-3 px-4 text-zinc-300">$500/year</td>
-                    <td className="py-3 px-4 text-amber-400 font-semibold">$2,500/year</td>
+                    <td className="py-3 px-4 text-white font-bold">Wind Mitigation Credits</td>
+                    <td className="py-3 px-4 text-zinc-300">Few or none</td>
+                    <td className="py-3 px-4 text-amber-400 font-semibold">Documented on the wind mitigation form</td>
                   </tr>
                   <tr className="border-b border-zinc-700">
-                    <td className="py-3 px-4 text-white font-bold">Annual Energy Savings</td>
-                    <td className="py-3 px-4 text-zinc-300">Minimal</td>
-                    <td className="py-3 px-4 text-amber-400 font-semibold">$400–$800/year</td>
+                    <td className="py-3 px-4 text-white font-bold">Insurance Premium</td>
+                    <td className="py-3 px-4 text-zinc-300">Baseline</td>
+                    <td className="py-3 px-4 text-amber-400 font-semibold">Some customers have cut theirs by as much as half</td>
                   </tr>
                   <tr className="border-b border-zinc-700 bg-zinc-800/30">
-                    <td className="py-3 px-4 text-white font-bold">20-Year Net Cost</td>
-                    <td className="py-3 px-4 text-zinc-300">$8,000 ($18K − $10K savings)</td>
-                    <td className="py-3 px-4 text-amber-400 font-bold">−$43,000 ($23K − $66K savings)</td>
+                    <td className="py-3 px-4 text-white font-bold">Energy Use</td>
+                    <td className="py-3 px-4 text-zinc-300">Minimal change</td>
+                    <td className="py-3 px-4 text-amber-400 font-semibold">Lower attic heat with upgraded ventilation</td>
                   </tr>
-                  <tr>
+                  <tr className="">
                     <td className="py-3 px-4 text-white font-bold">Risk of Early Failure</td>
                     <td className="py-3 px-4 text-zinc-300">Higher</td>
                     <td className="py-3 px-4 text-amber-400 font-semibold">Significantly lower</td>
@@ -549,11 +533,9 @@ export default function CalculatorPage() {
               </table>
             </div>
           </div>
-
           <p className="text-zinc-300 leading-relaxed mb-8">
-            The numbers are clear: spending $5,000 more upfront can save you $50,000+ over the life of your roof. That's not a cost — it's the smartest investment you can make in your home.
+            Spending a little more up front, on the parts of the roof you can only upgrade while it's open, is usually the smartest money you'll put into your home.
           </p>
-
           {/* CTA After Expert Content */}
           <div className="bg-red-900/20 border border-red-800/40 rounded-lg p-6 text-center">
             <p className="text-xl font-bold text-white mb-3">Get Your Roof & Attic Documented — For Free</p>

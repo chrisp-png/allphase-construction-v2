@@ -119,7 +119,7 @@ export default function StandingSeamMetalRoofJupiterPage() {
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Hurricane Resilience and Insurance Credits</h2>
-            <p className="text-lg text-zinc-300">A code-compliant standing seam aluminum roof in Jupiter typically earns the maximum roof-cover credit, the maximum roof-deck attachment credit, and a secondary water resistance credit on a wind-mitigation inspection. Credits differ by insurer, so we don't quote savings figures; ask your agent how your carrier credits each item. On top of any credits, a 50-year metal roof avoids the cost of two full shingle replacements.</p>
+            <p className="text-lg text-zinc-300">A code-compliant standing seam aluminum roof in Jupiter typically earns the maximum roof-cover credit, the maximum roof-deck attachment credit, and a secondary water resistance credit on a wind-mitigation inspection. Some of our customers have cut their homeowners insurance premium by as much as half after a new roof and an updated wind mitigation inspection. Results vary by home, policy and insurer, so ask your agent how your carrier credits each feature. On top of any credits, a 50-year metal roof avoids the cost of two full shingle replacements.</p>
           </section>
 
           <section className="mb-16">
