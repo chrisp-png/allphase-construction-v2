@@ -2,12 +2,20 @@ import { pvcFirst, HIDDEN_BLOG_SLUGS } from '../utils/blogDisplayFixes';
 import GetYourNumberCta, { COST_PAGE_BLOG_SLUGS } from '../components/GetYourNumberCta';
 import { BlogCoreLinks } from '../components/CoreTopicLinks';
 import blogOverrides from '../data/blogOverrides.json';
+import blogPatches from '../data/blogPatches.json';
 
 // PR-295: a refreshed copy in src/data/blogOverrides.json wins over the database row.
 const BLOG_OVERRIDES = blogOverrides as unknown as Record<string, Partial<BlogPost>>;
+// PR-310: targeted [find, replace] fixes for database posts (idempotent).
+const BLOG_PATCHES = blogPatches as unknown as Record<string, [string, string][]>;
 function withOverride<T extends BlogPost>(p: T): T {
   const o = BLOG_OVERRIDES[p.slug];
-  return o ? { ...p, ...o } : p;
+  const merged = o ? { ...p, ...o } : p;
+  const patches = BLOG_PATCHES[p.slug];
+  if (!patches || !Array.isArray(patches) || typeof merged.content !== 'string') return merged;
+  let content = merged.content;
+  for (const [find, replace] of patches) content = content.split(find).join(replace);
+  return { ...merged, content };
 }
 import { useEffect, useState } from 'react';
 import AISearchRail from '../components/AISearchRail';
