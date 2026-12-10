@@ -8,7 +8,7 @@ import stories from '../data/localRepairStories.json';
  * Content lives in src/data/localRepairStories.json, keyed by story id.
  */
 type Photo = { src: string; alt: string; caption: string; w: number; h: number };
-type Story = { city: string; heading: string; paragraphs: string[]; photos: Photo[] };
+type Story = { city: string; heading: string; paragraphs: string[]; photos: Photo[]; link?: string };
 
 const STORIES = stories as unknown as Record<string, Story>;
 
@@ -23,6 +23,11 @@ export default function LocalRepairStory({ story }: { story: string }) {
         <div className="grid md:grid-cols-2 gap-8 items-start">
           <div className="space-y-4 text-lg text-zinc-300 leading-relaxed">
             {s.paragraphs.map((p, i) => <p key={i}>{p}</p>)}
+            {s.link && (
+              <p className="text-base">
+                <Link to={s.link} className="text-red-400 underline hover:text-red-300">Read the full story of this job</Link>
+              </p>
+            )}
             <p className="text-base text-zinc-400">
               Every repair starts with finding the real source. <Link to="/roof-inspection" className="text-red-400 underline hover:text-red-300">Book a free roof inspection</Link> and you get photos of what we find.
             </p>
@@ -37,7 +42,7 @@ export default function LocalRepairStory({ story }: { story: string }) {
                   height={ph.h}
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-64 object-cover rounded-lg border border-zinc-800"
+                  className="w-full h-64 object-contain bg-zinc-900 rounded-lg border border-zinc-800"
                 />
                 <figcaption className="text-sm text-zinc-400 mt-2">{ph.caption}</figcaption>
               </figure>

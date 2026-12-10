@@ -7,6 +7,7 @@ import SEO from '../../components/SEO';
 import cities from '../../data/cities.json';
 import { isCityIndexable } from '../../config/indexableCities';
 import { getCityEnrichment } from '../../data/getCityEnrichment';
+import LocalRepairStory from '../../components/LocalRepairStory';
 
 export default function GenericRoofInspectionTemplate() {
   const { city: citySlug } = useParams<{ city: string }>();
@@ -115,6 +116,9 @@ export default function GenericRoofInspectionTemplate() {
             </div>
           </div>
         </section>
+
+        {/* PR-305: a real recent job in this city (renders only when a story exists) */}
+        {citySlug && <LocalRepairStory story={`inspection-${citySlug}`} />}
 
         {/* PR-90: City-specific enrichment to break the thin-content pattern.
             For cities with rich data (neighborhoods/zips/landmarks/localHook),
