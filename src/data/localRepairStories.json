@@ -1,0 +1,75 @@
+{
+  "_note": "PR-303: real recent repairs for the city roof-repair pages, written from each job's CompanyCam photos. City only; no customer names, street names, house numbers or faces.",
+  "davie": {
+    "city": "Davie",
+    "heading": "A recent repair in Davie: the leak was at a roof vent",
+    "paragraphs": [
+      "A Davie homeowner had water stains on the ceiling, and in the attic the roof decking was stained around one of the roof vents. On a tile roof, the tile sheds most of the water; the underlayment underneath is the real waterproofing, so that's where we looked.",
+      "We lifted the tile around the vent, installed new self-adhered tile underlayment (Polyglass Polystick TU Max) and a new vent hood, then relaid the tile. It was a targeted repair, finished in October 2026, not a new roof."
+    ],
+    "photos": [
+      {
+        "src": "/images/davie-tile-roof-vent-underlayment-repair-all-phase-usa.webp",
+        "alt": "Tile lifted around a roof vent in Davie, showing new self-adhered underlayment and the vent hood",
+        "caption": "Tile lifted at the vent: new self-adhered underlayment and vent hood going in.",
+        "w": 675,
+        "h": 1200
+      },
+      {
+        "src": "/images/davie-tile-roof-relaid-around-vents-all-phase-usa.webp",
+        "alt": "Red tile roof in Davie relaid around its roof vents after the repair",
+        "caption": "The same tile relaid around the vents.",
+        "w": 1200,
+        "h": 675
+      }
+    ]
+  },
+  "delray-beach": {
+    "city": "Delray Beach",
+    "heading": "A recent repair in Delray Beach: an AC platform and a chimney base",
+    "paragraphs": [
+      "This Delray Beach home has a barrel tile roof with a flat area that holds the AC unit, and the homeowner had a leak inside. On the roof we found standing water and a worn surface around the AC stand, and a weathered seal where the chimney meets the tile.",
+      "We pressure-washed the flat area and coated it white, including the pads under the AC stand, then resealed the chimney base and reset its vents. The work was done in December 2026."
+    ],
+    "photos": [
+      {
+        "src": "/images/delray-beach-flat-roof-ac-stand-coating-all-phase-usa.webp",
+        "alt": "White-coated flat roof area under an AC unit on a Delray Beach home",
+        "caption": "The flat area under the AC unit after cleaning and a white coating.",
+        "w": 1200,
+        "h": 900
+      },
+      {
+        "src": "/images/delray-beach-chimney-base-reseal-barrel-tile-all-phase-usa.webp",
+        "alt": "Resealed chimney base and vents on a Delray Beach barrel tile roof",
+        "caption": "The chimney base resealed where it meets the barrel tile, with its vents reset.",
+        "w": 1200,
+        "h": 900
+      }
+    ]
+  },
+  "parkland": {
+    "city": "Parkland",
+    "heading": "A recent repair in Parkland: cracked tiles someone had caulked",
+    "paragraphs": [
+      "On this Parkland flat concrete tile roof, cracked tiles had been patched with caulk at some point, and tiles were missing at the eave and along a hip. Caulk on a cracked tile doesn't hold up in our sun, and a missing tile leaves the underlayment exposed.",
+      "In May 2026 we pulled the broken and patched tiles at the eave and the hip down to the underlayment, so they could be replaced properly instead of caulked again."
+    ],
+    "photos": [
+      {
+        "src": "/images/parkland-cracked-concrete-tile-caulk-patch-all-phase-usa.webp",
+        "alt": "Cracked flat concrete roof tiles in Parkland with old caulk patches",
+        "caption": "What we found: cracked tiles with old caulk patches.",
+        "w": 1200,
+        "h": 900
+      },
+      {
+        "src": "/images/parkland-tile-repair-at-hip-all-phase-usa.webp",
+        "alt": "Broken tiles removed near a hip on a Parkland flat tile roof during the repair",
+        "caption": "Broken tiles removed at the hip during the repair.",
+        "w": 675,
+        "h": 1200
+      }
+    ]
+  }
+}

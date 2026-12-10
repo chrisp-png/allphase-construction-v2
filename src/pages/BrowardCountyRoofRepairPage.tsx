@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { CheckCircle2, AlertTriangle, ChevronRight, Plus, Minus } from 'lucide-react';
 import Header from '../components/Header';
 import Contact from '../components/Contact';
+import LocalRepairStory from '../components/LocalRepairStory';
 
 export default function BrowardCountyRoofRepairPage() {
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(null);
@@ -106,6 +107,8 @@ export default function BrowardCountyRoofRepairPage() {
           </div>
         </div>
       </section>
+
+      <LocalRepairStory story="davie" />
 
       {/* Common Broward County Repair Problems */}
       <section className="py-20 bg-zinc-900">

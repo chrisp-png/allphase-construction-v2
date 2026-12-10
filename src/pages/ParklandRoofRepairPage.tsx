@@ -4,6 +4,7 @@ import { CheckCircle2, AlertTriangle, FileCheck, Shield, ChevronRight, Plus, Min
 import Header from '../components/Header';
 import Contact from '../components/Contact';
 import CityRepairLeadForm from '../components/CityRepairLeadForm';
+import LocalRepairStory from '../components/LocalRepairStory';
 
 export default function ParklandRoofRepairPage() {
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(null);
@@ -109,6 +110,8 @@ export default function ParklandRoofRepairPage() {
 
         {/* PR-227: above-the-fold lead capture for paid traffic */}
         <CityRepairLeadForm city="Parkland" citySlug="parkland" />
+
+        <LocalRepairStory story="parkland" />
 
         {/* Common Parkland Repair Problems */}
         <section className="py-20 bg-zinc-900">
