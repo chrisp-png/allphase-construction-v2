@@ -452,6 +452,11 @@ export const SEO_TITLES: Record<string, SEOMetadata> = {
     description: 'Professional roof repair in Boca Raton \u2014 tile, shingle \u0026 flat leaks, storm damage, flashing. Licensed \u0026 insured.',
     canonical: 'https://allphaseconstructionfl.com/roof-repair/boca-raton'
   },
+  '/roof-repair/hallandale-beach': {
+    title: 'Hallandale Beach Roof Repair | Homes, Condos & Commercial',
+    description: 'Hallandale Beach roof repair for homes, condos and commercial flat roofs: leaks, PVC flat roofs and flashing. Scheduling guaranteed within 24 hours.',
+    canonical: 'https://allphaseconstructionfl.com/roof-repair/hallandale-beach'
+  },
   '/roof-repair/coral-springs': {
     title: 'Coral Springs Roof Repair | HVHZ-Certified | All Phase USA',
     description: 'Roof repair in Coral Springs, FL. Leaks, storm damage, tile & shingle repairs by a dual-licensed HVHZ contractor. Free inspection.',
