@@ -61,6 +61,8 @@ const EXCLUDED_PATH_PATTERNS = [
   /^\/calculator$/,              // Redirect-only route, canonical is /roof-cost-calculator
   /^\/sitemap$/,                 // Avoid recursion — sitemap.html lives at /sitemap.html not /sitemap
   /-roof-insurance-claim$/,       // Insurance-claim pages: noindex'd via _headers, keep out of sitemap
+  /^\/lp\//,                                    // PR-307: every /lp/ page is a noindexed paid landing page
+  /^\/pricing-guide$/,                          // PR-307: canonical points to /roof-cost-calculator
   /^\/lp\/chatgpt-roof-replacement$/,          // PR-286: noindexed paid LP
   /^\/lp\/roof-help$/,                          // PR-298: noindexed PMax test LP
   /^\/locations\/[^/]+\/best-roofers-[^/]+$/,   // PR-293: 301'd to /locations/<city>
