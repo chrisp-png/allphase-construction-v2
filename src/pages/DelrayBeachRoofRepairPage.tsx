@@ -5,6 +5,7 @@ import Header from '../components/Header';
 import Contact from '../components/Contact';
 import SEO from '../components/SEO';
 import CityRepairLeadForm from '../components/CityRepairLeadForm';
+import LocalRepairStory from '../components/LocalRepairStory';
 
 export default function DelrayBeachRoofRepairPage() {
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(null);
@@ -169,6 +170,8 @@ export default function DelrayBeachRoofRepairPage() {
 
         {/* PR-227: above-the-fold lead capture for paid traffic */}
         <CityRepairLeadForm city="Delray Beach" citySlug="delray-beach" />
+
+        <LocalRepairStory story="delray-beach" />
 
         {/* Common Delray Beach Repair Problems */}
         <section className="py-20 bg-zinc-900">

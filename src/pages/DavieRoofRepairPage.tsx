@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { CheckCircle2, AlertTriangle, FileCheck, Shield, ChevronRight, Plus, Minus } from 'lucide-react';
 import Header from '../components/Header';
 import Contact from '../components/Contact';
+import LocalRepairStory from '../components/LocalRepairStory';
 
 export default function DavieRoofRepairPage() {
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(null);
@@ -105,6 +106,8 @@ export default function DavieRoofRepairPage() {
             </div>
           </div>
         </section>
+
+        <LocalRepairStory story="davie" />
 
         {/* Common Davie Repair Problems */}
         <section className="py-20 bg-zinc-900">
