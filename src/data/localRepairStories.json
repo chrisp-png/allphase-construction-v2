@@ -192,5 +192,29 @@
         "h": 900
       }
     ]
+  },
+  "hallandale-beach": {
+    "city": "Hallandale Beach",
+    "heading": "A Hallandale Beach commercial roof we recovered, and still look after",
+    "paragraphs": [
+      "This Hallandale Beach commercial building had a low-slope roof that had been patched many times. Our 2020 inspection found patched and failing seams across the old membrane.",
+      "Instead of a full tear-off, we recovered the roof in place in December 2021: tapered insulation and a fastened cover board to slope the water toward the drains, then a new white heat-welded PVC membrane carried up and over the parapet walls, with walk pads around the rooftop units. We've been back for gutter, leak and walk-pad work since, most recently in October 2025."
+    ],
+    "photos": [
+      {
+        "src": "/images/hallandale-beach-commercial-roof-recover-tapered-insulation-all-phase-usa.webp",
+        "alt": "Tapered insulation and fastened cover board going down around a rooftop unit on a Hallandale Beach commercial roof",
+        "caption": "Tapered insulation and a fastened cover board going down around a rooftop unit, December 2021.",
+        "w": 1200,
+        "h": 900
+      },
+      {
+        "src": "/images/hallandale-beach-commercial-pvc-roof-welded-seams-all-phase-usa.webp",
+        "alt": "New white PVC membrane with heat-welded seams on a Hallandale Beach commercial roof",
+        "caption": "The new white PVC membrane, with heat-welded seams, carried up the parapet.",
+        "w": 1200,
+        "h": 900
+      }
+    ]
   }
 }

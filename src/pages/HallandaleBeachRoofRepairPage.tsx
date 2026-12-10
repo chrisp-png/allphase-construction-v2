@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { CheckCircle2, AlertTriangle, FileCheck, Shield, ChevronRight, Plus, Minus } from 'lucide-react';
 import Header from '../components/Header';
 import Contact from '../components/Contact';
+import LocalRepairStory from '../components/LocalRepairStory';
 
 export default function HallandaleBeachRoofRepairPage() {
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(null);
@@ -105,6 +106,8 @@ export default function HallandaleBeachRoofRepairPage() {
             </div>
           </div>
         </section>
+
+        <LocalRepairStory story="hallandale-beach" />
 
         {/* Common Hallandale Beach Repair Problems */}
         <section className="py-20 bg-zinc-900">
