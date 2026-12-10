@@ -257,8 +257,8 @@ export const SEO_TITLES: Record<string, SEOMetadata> = {
     canonical: 'https://allphaseconstructionfl.com/team/chris-porosky'
   },
   '/roof-cost-calculator': {
-    title: 'Florida Roof Cost Calculator — $6.5K to $45K Range (2026)',
-    description: 'Florida roof cost calculator 2026. 60-second estimate for shingle $6.5K–$16K, tile $12K–$38K, metal $15K–$45K, flat $9K–$22K. Free quote.',
+    title: 'Florida Roof Cost Calculator — $13K to $52K Range (2026)',
+    description: 'Florida roof cost calculator 2026. 60-second estimate for shingle $13K–$22K, tile $24K–$52K, metal $22K–$42K, flat $18K–$32K. Free quote.',
     canonical: 'https://allphaseconstructionfl.com/roof-cost-calculator'
   },
   '/pricing-guide': {
@@ -682,7 +682,7 @@ export const SEO_TITLES: Record<string, SEOMetadata> = {
   },
   '/boynton-beach-roof-replacement-guide': {
     title: 'Boynton Beach Roof Replacement Cost (2026) | All Phase',
-    description: 'Boynton Beach FL roof replacement cost guide (2026): $13K–$22K shingle, $22K–$40K tile, full permit + HOA timeline.',
+    description: 'Boynton Beach FL roof replacement cost guide (2026): $13K–$22K shingle, $24K–$52K tile, full permit + HOA timeline.',
     canonical: 'https://allphaseconstructionfl.com/boynton-beach-roof-replacement-guide'
   },
   '/boynton-beach-55-plus-community-roofing': {

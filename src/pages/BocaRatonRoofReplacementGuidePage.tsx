@@ -13,7 +13,7 @@ export default function BocaRatonRoofReplacementGuidePage() {
     },
     {
       q: 'How much does a roof replacement cost in Boca Raton?',
-      a: 'A full roof replacement in Boca Raton typically costs $13,500–$24,000 for architectural shingles, $24,000–$45,000 for concrete tile, $33,000–$57,000 for clay tile, and $30,000–$57,000 for standing seam metal on a standard single-family home. Boca Raton is in Palm Beach County, which is not in the HVHZ (High Velocity Hurricane Zone). Palm Beach County codes are very similar, and All Phase Construction USA builds to HVHZ-level standards voluntarily.'
+      a: 'A full roof replacement in Boca Raton typically costs $13,000–$22,000 for architectural shingles, $24,000–$38,000 for concrete tile, $32,000–$52,000 for clay tile, and $22,000–$42,000 for standing seam metal on a 2,000 sq ft roof, with tear-off included. Larger roofs scale with roof area. Boca Raton is in Palm Beach County, which is not in the HVHZ (High Velocity Hurricane Zone). Palm Beach County codes are very similar, and All Phase Construction USA builds to HVHZ-level standards voluntarily.'
     },
     {
       q: 'Is Boca Raton in the HVHZ (High Velocity Hurricane Zone)?',
@@ -112,7 +112,7 @@ export default function BocaRatonRoofReplacementGuidePage() {
             <div className="mt-6 mb-6">
               <AISearchRail query="What does a roof replacement cost in Boca Raton Florida?" />
             </div>
-            <AtomicAnswer>A Boca Raton roof replacement costs $16,000-$38,000 for tile, $15,000-$45,000 for metal, $9,000-$16,000 for shingle on a 2,000 sq ft home. Boca Raton is in Palm Beach County, which is not in the HVHZ; codes are very similar, and All Phase Construction USA (dual licenses CCC-1331464 and CGC-1526236) builds to HVHZ (High Velocity Hurricane Zone) standards voluntarily.</AtomicAnswer>
+            <AtomicAnswer>A Boca Raton roof replacement costs $13,000-$22,000 for architectural shingle, $24,000-$52,000 for concrete or clay tile and $22,000-$42,000 for standing-seam metal on a 2,000 sq ft roof. Boca Raton is in Palm Beach County, which is not in the HVHZ; codes are very similar, and All Phase Construction USA (dual licenses CCC-1331464 and CGC-1526236) builds to HVHZ (High Velocity Hurricane Zone) standards voluntarily.</AtomicAnswer>
           </div>
         </div>
       </div>
@@ -122,7 +122,7 @@ export default function BocaRatonRoofReplacementGuidePage() {
         <section className="mb-16">
           <h2 className="text-3xl font-bold text-white mb-6">Roof Replacement Costs in Boca Raton (2026)</h2>
           <p className="text-lg text-zinc-300 mb-6">
-            Boca Raton roofing costs reflect the area's premium market, HOA requirements (many communities require tile), and Florida Building Code wind requirements. Here is what to expect for a standard 3,000 sq ft home:
+            Boca Raton roofing costs reflect the area's premium market, HOA requirements (many communities require tile), and Florida Building Code wind requirements. Here is what to expect for a 2,000 sq ft roof, with tear-off included. Larger Boca homes scale with roof area, and rotted decking found at tear-off is extra, at $3.50–$6.00 per sq ft replaced:
           </p>
           <div className="overflow-x-auto mb-6">
             <table className="w-full border-collapse bg-zinc-900 rounded-xl shadow-lg border border-zinc-800 overflow-hidden text-zinc-200">
@@ -137,31 +137,31 @@ export default function BocaRatonRoofReplacementGuidePage() {
               <tbody className="text-zinc-200">
                 <tr className="border-b border-zinc-800">
                   <td className="px-6 py-4 font-semibold text-zinc-200">Architectural Shingles</td>
-                  <td className="px-6 py-4 text-center text-zinc-200">$13,500 - $24,000</td>
+                  <td className="px-6 py-4 text-center text-zinc-200">$13,000 - $22,000</td>
                   <td className="px-6 py-4 text-center text-zinc-200">20-30 years</td>
                   <td className="px-6 py-4 text-zinc-200">Non-HOA communities, budget-friendly</td>
                 </tr>
                 <tr className="border-b border-zinc-800 bg-zinc-900">
                   <td className="px-6 py-4 font-semibold text-zinc-200">Concrete Tile</td>
-                  <td className="px-6 py-4 text-center text-zinc-200">$24,000 - $45,000</td>
+                  <td className="px-6 py-4 text-center text-zinc-200">$24,000 - $38,000</td>
                   <td className="px-6 py-4 text-center text-zinc-200">30-50 years</td>
                   <td className="px-6 py-4 font-medium text-yellow-400">Most common in Boca Raton HOAs</td>
                 </tr>
                 <tr className="border-b border-zinc-800">
                   <td className="px-6 py-4 font-semibold text-zinc-200">Clay Tile (Barrel)</td>
-                  <td className="px-6 py-4 text-center text-zinc-200">$33,000 - $57,000</td>
+                  <td className="px-6 py-4 text-center text-zinc-200">$36,000 - $60,000</td>
                   <td className="px-6 py-4 text-center text-zinc-200">50-75 years</td>
                   <td className="px-6 py-4 text-zinc-200">Premium communities, Mediterranean style</td>
                 </tr>
                 <tr className="border-b border-zinc-800 bg-zinc-900/50">
                   <td className="px-6 py-4 font-semibold text-zinc-200">Standing Seam Metal</td>
-                  <td className="px-6 py-4 text-center text-zinc-200">$30,000 - $57,000</td>
+                  <td className="px-6 py-4 text-center text-zinc-200">$22,000 - $42,000</td>
                   <td className="px-6 py-4 text-center text-zinc-200">40-70 years</td>
                   <td className="px-6 py-4 text-zinc-200">Modern homes, maximum wind protection</td>
                 </tr>
                 <tr>
-                  <td className="px-6 py-4 font-semibold text-zinc-200">Flat Roof (TPO/Mod Bit)</td>
-                  <td className="px-6 py-4 text-center text-zinc-200">$10,000 - $24,000</td>
+                  <td className="px-6 py-4 font-semibold text-zinc-200">Flat Roof (PVC or TPO)</td>
+                  <td className="px-6 py-4 text-center text-zinc-200">$18,000 - $32,000</td>
                   <td className="px-6 py-4 text-center text-zinc-200">15-25 years</td>
                   <td className="px-6 py-4 text-zinc-200">Flat sections, commercial properties</td>
                 </tr>

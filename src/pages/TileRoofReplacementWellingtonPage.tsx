@@ -6,16 +6,15 @@ import { Link } from 'react-router-dom';
 
 export default function TileRoofReplacementWellingtonPage() {
   const tiles = [
-    { type: 'Concrete Flat Tile', sq: '$1,000 – $1,400', total: '$22,000 – $30,800', life: '40 – 50 yrs' },
-    { type: 'Concrete S-Tile (Spanish profile)', sq: '$1,100 – $1,600', total: '$24,200 – $35,200', life: '40 – 50 yrs' },
-    { type: 'Concrete Barrel / Mediterranean', sq: '$1,250 – $1,750', total: '$27,500 – $38,500', life: '50 yrs' },
-    { type: 'Clay S-Tile', sq: '$1,400 – $1,950', total: '$30,800 – $42,900', life: '60 – 100 yrs' },
-    { type: 'Clay Two-Piece Barrel', sq: '$1,600 – $2,250', total: '$35,200 – $49,500', life: '75 – 100 yrs' },
+    { type: 'Concrete Tile (flat, S or barrel profile)', sq: '$1,200 – $1,900', total: '$24,000 – $38,000', life: '40 – 50 yrs' },
+    { type: 'Clay Tile (flat profile)', sq: '$1,600 – $2,600', total: '$32,000 – $52,000', life: '60 – 100 yrs' },
+    { type: 'Clay S-Tile (Spanish profile)', sq: '$1,800 – $3,000', total: '$36,000 – $60,000', life: '60 – 100 yrs' },
+    { type: 'Clay Two-Piece Barrel', sq: '$1,800 – $3,000', total: '$36,000 – $60,000', life: '75 – 100 yrs' },
   ];
   const lineItems = [
     'Engineered tile load review (Wellington HOAs and Palm Beach County require this on most reroofs).',
     'Tear-off, dump fees, and disposal of existing tile or shingle layers.',
-    'Deck inspection, plywood replacement, and HVHZ re-nail with 8d ring-shank fasteners.',
+    'Deck inspection, plywood replacement (extra, at $3.50 – $6.00 per sq ft replaced), and HVHZ-level re-nail with 8d ring-shank fasteners.',
     'Peel-and-stick secondary water barrier across 100% of the deck.',
     'Engineered tile attachment system per current Florida Product Approval (foam-set, mechanical, or hybrid).',
     'New eave riser, anti-ponding metal, and pan flashing.',
@@ -26,10 +25,10 @@ export default function TileRoofReplacementWellingtonPage() {
     'Wind-mitigation report and manufacturer warranty registration.',
   ];
   const faqs = [
-    { q: 'How much does a tile roof replacement cost in Wellington in 2026?', a: 'A typical 22-square Wellington home runs $22,000 to $42,000 for concrete tile and $35,000 to $50,000 for clay tile, installed to current HVHZ code. The exact number depends on the tile profile, the existing deck condition, the engineered tile load review, and HOA-required color and profile approvals.' },
+    { q: 'How much does a tile roof replacement cost in Wellington in 2026?', a: 'A 2,000 sq ft Wellington roof runs $24,000 to $38,000 for concrete tile and $32,000 to $52,000 for clay tile ($36,000 to $60,000 for clay S-tile and barrel profiles), with tear-off included and built to HVHZ-level standards. Rotted decking found at tear-off is extra, at $3.50 to $6.00 per sq ft replaced. The exact number depends on the tile profile, the existing deck condition, the engineered tile load review, and HOA-required color and profile approvals.' },
     { q: 'Will my Wellington HOA let me change tile colors?', a: 'Most Wellington HOAs require an Architectural Review Board submission for any change in tile profile or color, and many limit replacement to the same family of profile and color. Submitting two or three pre-approved options up front and including a manufacturer color sample is the fastest path to approval. All Phase handles the ARB submission as part of every Wellington tile replacement.' },
     { q: 'Does my Wellington home need an engineered tile load review?', a: 'In most cases yes. Palm Beach County and the Village of Wellington require a registered engineer or design professional to certify that the truss and rafter system can carry the dead load of the new tile system, especially if you are switching from concrete to clay (clay is heavier) or upgrading to a barrel profile. The review typically costs $250 to $600 and is included in an All Phase Wellington tile quote.' },
-    { q: 'Can I switch from tile to shingles in Wellington?', a: 'Technically yes — but most Wellington HOAs prohibit it, and a switch from tile to shingle on a tile-rated home almost always requires HOA architectural approval and can hurt resale value. Insurance carriers also tend to write better terms on tile roofs in HVHZ. We typically recommend staying with tile in Wellington unless the HOA actively encourages a change.' },
+    { q: 'Can I switch from tile to shingles in Wellington?', a: 'Technically yes — but most Wellington HOAs prohibit it, and a switch from tile to shingle on a tile-rated home almost always requires HOA architectural approval and can hurt resale value. We typically recommend staying with tile in Wellington unless the HOA actively encourages a change.' },
   ];
   const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
   const breadcrumbSchema = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -37,7 +36,7 @@ export default function TileRoofReplacementWellingtonPage() {
     { '@type': 'ListItem', position: 2, name: 'Learning Center', item: 'https://allphaseconstructionfl.com/learning-center' },
     { '@type': 'ListItem', position: 3, name: 'Tile Roof Replacement in Wellington', item: 'https://allphaseconstructionfl.com/tile-roof-replacement-wellington' },
   ]};
-  const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: 'Tile Roof Replacement in Wellington (HOA + Weight Load Guide)', description: 'Complete 2026 Wellington tile roof guide — concrete vs clay pricing, HOA architectural approval, engineered weight load review, and HVHZ tile attachment requirements.', author: { '@type': 'Organization', name: 'All Phase Construction USA', url: 'https://allphaseconstructionfl.com' }, publisher: { '@type': 'Organization', name: 'All Phase Construction USA', url: 'https://allphaseconstructionfl.com' }, datePublished: '2026-04-07', dateModified: '2026-04-07' };
+  const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: 'Tile Roof Replacement in Wellington (HOA + Weight Load Guide)', description: 'Complete 2026 Wellington tile roof guide — concrete vs clay pricing, HOA architectural approval, engineered weight load review, and HVHZ-level tile attachment.', author: { '@type': 'Organization', name: 'All Phase Construction USA', url: 'https://allphaseconstructionfl.com' }, publisher: { '@type': 'Organization', name: 'All Phase Construction USA', url: 'https://allphaseconstructionfl.com' }, datePublished: '2026-04-07', dateModified: '2026-04-07' };
 
   return (
     <>
@@ -62,13 +61,13 @@ export default function TileRoofReplacementWellingtonPage() {
               Tile Roof Replacement in <span className="text-yellow-400">Wellington</span>
             </h1>
             <p className="text-xl text-zinc-300 mb-4 leading-relaxed">
-              Concrete vs clay pricing, HOA architectural approval, engineered weight load review, and the HVHZ attachment system that determines whether your tile roof passes inspection.
+              Concrete vs clay pricing, HOA architectural approval, engineered weight load review, and the HVHZ-level attachment system we use on every tile roof.
             </p>
 
             <div className="mt-6 mb-6">
               <AISearchRail query="What does a tile roof replacement cost in Wellington Florida and what HOA architectural approval is required?" />
             </div>
-            <AtomicAnswer>A Wellington tile roof replacement runs $22,000-$42,000 for concrete tile and $35,000-$50,000 for clay on a 22-square home. Every Wellington tile reroof requires HOA architectural review, engineered tile load certification, and HVHZ-compliant attachment. All Phase Construction USA installs to Miami-Dade NOA spec with full HOA documentation.</AtomicAnswer>
+            <AtomicAnswer>A Wellington tile roof replacement runs $24,000-$38,000 for concrete tile and $32,000-$52,000 for clay on a 2,000 sq ft roof. Every Wellington tile reroof requires HOA architectural review, engineered tile load certification, and an HVHZ-level attachment system. All Phase Construction USA installs to Miami-Dade NOA spec with full HOA documentation.</AtomicAnswer>
           </div>
         </div>
       </div>
@@ -77,19 +76,19 @@ export default function TileRoofReplacementWellingtonPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Quick Answer</h2>
-            <p className="text-lg text-zinc-300">A Wellington tile roof replacement runs $22,000 to $42,000 for concrete and $35,000 to $50,000 for clay on a typical 22-square home. Almost every Wellington tile reroof requires three things on top of the basic install — an HOA architectural review, an engineered tile load certification, and an HVHZ-compliant attachment system. Skipping any of the three is the most common reason a Wellington tile job fails inspection or gets stop-worked by code enforcement.</p>
+            <p className="text-lg text-zinc-300">A Wellington tile roof replacement runs $24,000 to $38,000 for concrete and $32,000 to $52,000 for clay on a 2,000 sq ft roof. Almost every Wellington tile reroof requires three things on top of the basic install — an HOA architectural review, an engineered tile load certification, and an HVHZ-level attachment system. Skipping any of the three is the most common reason a Wellington tile job fails inspection or gets stop-worked by code enforcement.</p>
           </section>
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Wellington Tile Roof Pricing by Profile</h2>
-            <p className="text-lg text-zinc-300 mb-6">Tile pricing in Wellington varies more by profile and material than by brand. Concrete tile is the most common across the village's primary subdivisions, while clay barrel and Mediterranean profiles are required by deed restriction in several communities west of 441. Pricing below assumes a clean tear-off and full HVHZ-level scope on a single-story 22-square home.</p>
+            <p className="text-lg text-zinc-300 mb-6">Tile pricing in Wellington varies more by profile and material than by brand. Concrete tile is the most common across the village's primary subdivisions, while clay barrel and Mediterranean profiles are required by deed restriction in several communities west of 441. Pricing below assumes a clean tear-off and full HVHZ-level scope on a single-story 2,000 sq ft roof.</p>
             <div className="overflow-x-auto mb-6">
               <table className="w-full border-collapse bg-zinc-900 rounded-xl shadow-lg border border-zinc-800 overflow-hidden text-zinc-200">
                 <thead>
                   <tr className="bg-zinc-900 text-white">
                     <th className="px-6 py-3 text-left">Tile Type</th>
                     <th className="px-6 py-3 text-center">Per Square</th>
-                    <th className="px-6 py-3 text-center">22-Square Home</th>
+                    <th className="px-6 py-3 text-center">2,000 sq ft Roof</th>
                     <th className="px-6 py-3 text-center">Lifespan</th>
                   </tr>
                 </thead>
@@ -126,8 +125,8 @@ export default function TileRoofReplacementWellingtonPage() {
           </section>
 
           <section className="mb-16">
-            <h2 className="text-3xl font-bold text-white mb-6">HVHZ Tile Attachment Systems</h2>
-            <p className="text-lg text-zinc-300">Inside the High Velocity Hurricane Zone, tile cannot simply be mortar-set the way it was 25 years ago. Current Florida Product Approval requires one of three engineered systems: a screwed-and-foamed hybrid where each tile is mechanically fastened to the deck and bonded with polyurethane foam, a fully foam-set system using NOA-approved single-component foam in a documented pattern, or a fully mechanical screw-down for steeper pitches. The system must match the manufacturer NOA exactly — including foam brand, screw length, and bead pattern. A Wellington tile job that uses a non-NOA attachment will fail inspection and require complete tear-off and re-install at the contractor's expense.</p>
+            <h2 className="text-3xl font-bold text-white mb-6">Tile Attachment Systems (Built to HVHZ-Level Standards)</h2>
+            <p className="text-lg text-zinc-300">Wellington is in Palm Beach County, which is not in the High Velocity Hurricane Zone, but we install tile here to the same HVHZ-level standard we use in Broward. Tile is no longer simply mortar-set the way it was 25 years ago. We use one of three attachment systems: a screwed-and-foamed hybrid where each tile is mechanically fastened to the deck and bonded with polyurethane foam, a fully foam-set system using NOA-approved single-component foam in a documented pattern, or a fully mechanical screw-down for steeper pitches. The system must match the manufacturer NOA exactly — including foam brand, screw length, and bead pattern.</p>
           </section>
 
           <section className="mb-16">

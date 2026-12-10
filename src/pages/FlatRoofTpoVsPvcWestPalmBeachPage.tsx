@@ -6,8 +6,8 @@ import { Link } from 'react-router-dom';
 
 export default function FlatRoofTpoVsPvcWestPalmBeachPage() {
   const compare = [
-    { f: 'Material Cost', tpo: '$8 – $11 per sq ft', pvc: '$10 – $14 per sq ft' },
-    { f: 'Lifespan in HVHZ', tpo: '18 – 25 years', pvc: '25 – 30 years' },
+    { f: 'Installed Cost (with tear-off)', tpo: '$9 – $16 per sq ft', pvc: '$9 – $16 per sq ft' },
+    { f: 'Lifespan in South Florida', tpo: '18 – 25 years', pvc: '25 – 30 years' },
     { f: 'Chemical Resistance', tpo: 'Good', pvc: 'Excellent (grease, oils, restaurant exhaust)' },
     { f: 'Heat Reflectivity (white)', tpo: '0.78 – 0.81', pvc: '0.83 – 0.87' },
     { f: 'Hot-Air Welded Seams', tpo: 'Yes', pvc: 'Yes (proven longer track record)' },
@@ -27,10 +27,10 @@ export default function FlatRoofTpoVsPvcWestPalmBeachPage() {
     'Wind-mitigation documentation and manufacturer warranty registration (typically 15 to 25 years).',
   ];
   const faqs = [
-    { q: 'TPO or PVC for a West Palm Beach flat roof?', a: 'For most West Palm Beach residential flat sections and condo amenity decks, TPO offers the best value at $8 to $11 per square foot installed. PVC at $10 to $14 per square foot is the right call when the roof carries restaurant exhaust, frequent grease or chemical exposure, or has chronic ponding water — PVC handles all three significantly better than TPO. Both systems are HVHZ-approved and both use hot-air welded seams.' },
+    { q: 'TPO or PVC for a West Palm Beach flat roof?', a: 'For West Palm Beach flat roofs we recommend PVC first: it handles restaurant exhaust, grease or chemical exposure and chronic ponding water significantly better than TPO, and it lasts longer. TPO is the alternative where those are not concerns. Both run $9 to $16 per square foot installed with tear-off. Both systems are HVHZ-approved and both use hot-air welded seams.' },
     { q: 'How long does a TPO or PVC roof last in West Palm Beach?', a: 'A properly installed TPO roof in West Palm Beach lasts 18 to 25 years before the membrane begins to chalk and lose flexibility. PVC typically lasts 25 to 30 years thanks to a more stable plasticizer chemistry. Both systems will reach the upper end of those ranges only if the seams are hot-air welded, the cover board is included, and the drains are kept clear.' },
     { q: 'Can I install a flat roof over my existing flat roof in West Palm Beach?', a: 'In most cases no. Florida code allows up to two roof system layers, but code requires the deck to be inspected and re-fastened, and most flat roofs already carry insulation that has absorbed moisture by the end of their service life. A full tear-off down to the deck is almost always the right call for a West Palm Beach flat roof replacement.' },
-    { q: 'What does a flat roof replacement cost in West Palm Beach in 2026?', a: 'A typical 2,000 square foot residential flat roof in West Palm Beach runs $16,000 to $22,000 in TPO and $20,000 to $28,000 in PVC, including tear-off, insulation, cover board, membrane, and permit. Roofs with multiple skylight curbs, AC stands, and complex parapet flashing push toward the upper end of each range.' },
+    { q: 'What does a flat roof replacement cost in West Palm Beach in 2026?', a: 'A 2,000 square foot residential flat roof in West Palm Beach runs $18,000 to $32,000 in PVC or TPO ($9 to $16 per sq ft), including tear-off, insulation, cover board, membrane, and permit. Rotted decking found at tear-off is extra, at $3.50 to $6.00 per sq ft replaced. Roofs with multiple skylight curbs, AC stands, and complex parapet flashing push toward the upper end of each range.' },
   ];
   const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
   const breadcrumbSchema = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -69,7 +69,7 @@ export default function FlatRoofTpoVsPvcWestPalmBeachPage() {
             <div className="mt-6 mb-6">
               <AISearchRail query="Should I install TPO or PVC flat roof in West Palm Beach Florida?" />
             </div>
-            <AtomicAnswer>TPO is the West Palm Beach default for residential and light commercial flat roofs ($9,000-$15,000). PVC is the upgrade tier for rooftops with chemical exposure or kitchen exhaust ($12,000-$22,000). Both heat-welded systems last 20-25 years in West Palm Beach. All Phase Construction USA installs both with Miami-Dade NOA documentation.</AtomicAnswer>
+            <AtomicAnswer>PVC is our first choice for West Palm Beach flat roofs, especially rooftops with ponding water, chemical exposure or kitchen exhaust; TPO is the second option. Both are heat-welded single-ply membranes that run $9-$16 per sq ft installed with tear-off, or $18,000-$32,000 for a 2,000 sq ft roof. All Phase Construction USA installs both with Miami-Dade NOA documentation.</AtomicAnswer>
           </div>
         </div>
       </div>
@@ -78,7 +78,7 @@ export default function FlatRoofTpoVsPvcWestPalmBeachPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Quick Answer</h2>
-            <p className="text-lg text-zinc-300">For most West Palm Beach residential and condo flat roofs, TPO is the best value at $8 to $11 per square foot installed and 18 to 25 years of service life. PVC at $10 to $14 per square foot is the right call any time the roof has chronic ponding, restaurant or kitchen exhaust grease exposure, or chemical contact — PVC handles all three significantly better and lasts 25 to 30 years. Both systems use hot-air welded seams and both hold current Florida Product Approval for HVHZ.</p>
+            <p className="text-lg text-zinc-300">For West Palm Beach residential and condo flat roofs, PVC is our first choice: it handles chronic ponding, restaurant or kitchen exhaust grease, and chemical contact significantly better than TPO and lasts 25 to 30 years. TPO, with 18 to 25 years of service life, is the alternative where those aren't concerns. Both run $9 to $16 per square foot installed with tear-off. Both systems use hot-air welded seams and both hold current Florida Product Approval.</p>
           </section>
 
           <section className="mb-16">
@@ -88,16 +88,16 @@ export default function FlatRoofTpoVsPvcWestPalmBeachPage() {
                 <thead>
                   <tr className="bg-zinc-900 text-white">
                     <th className="px-6 py-3 text-left">Factor</th>
-                    <th className="px-6 py-3 text-left">TPO</th>
                     <th className="px-6 py-3 text-left">PVC</th>
+                    <th className="px-6 py-3 text-left">TPO</th>
                   </tr>
                 </thead>
                 <tbody>
                   {compare.map((c, i) => (
                     <tr key={c.f} className={`border-b border-zinc-800 ${i % 2 ? 'bg-zinc-900/50' : ''}`}>
                       <td className="px-6 py-4 font-semibold text-zinc-200">{c.f}</td>
-                      <td className="px-6 py-4 text-zinc-200">{c.tpo}</td>
                       <td className="px-6 py-4 text-zinc-200">{c.pvc}</td>
+                      <td className="px-6 py-4 text-zinc-200">{c.tpo}</td>
                     </tr>
                   ))}
                 </tbody>

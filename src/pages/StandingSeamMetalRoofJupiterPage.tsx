@@ -4,14 +4,13 @@ import { Link } from 'react-router-dom';
 
 export default function StandingSeamMetalRoofJupiterPage() {
   const profiles = [
-    { p: 'Snap-Lock 1.5" (Aluminum)', sq: '$1,400 – $1,750', total: '$30,800 – $38,500' },
-    { p: 'Snap-Lock 1.75" (Aluminum)', sq: '$1,500 – $1,850', total: '$33,000 – $40,700' },
-    { p: 'Mechanical Lock 2" (Aluminum)', sq: '$1,700 – $2,100', total: '$37,400 – $46,200' },
-    { p: 'Snap-Lock 1.5" (24-ga Steel, inland only)', sq: '$1,200 – $1,500', total: '$26,400 – $33,000' },
+    { p: 'Snap-Lock (24-ga Steel, inland only)', sq: '$1,100 – $1,400', total: '$22,000 – $28,000' },
+    { p: 'Snap-Lock or Mechanical Lock (Aluminum or Steel, Kynar finish)', sq: '$1,300 – $1,700', total: '$26,000 – $34,000' },
+    { p: 'Mechanical Lock 2" (Aluminum, coastal)', sq: '$1,700 – $2,100', total: '$34,000 – $42,000' },
   ];
   const lineItems = [
     'Tear-off and dump fees for the existing roof system.',
-    'Deck inspection, plywood replacement, and HVHZ re-nail with 8d ring-shank fasteners.',
+    'Deck inspection, plywood replacement (extra, at $3.50 – $6.00 per sq ft replaced), and HVHZ-level re-nail with 8d ring-shank fasteners.',
     'High-temperature peel-and-stick underlayment rated for the heat trapped under standing seam panels.',
     'Engineered clip pattern per Florida Product Approval (NOA) for 170+ mph uplift on a coastal exposure.',
     '.032 or .040 aluminum standing seam panels in a Kynar 500 finish.',
@@ -22,9 +21,9 @@ export default function StandingSeamMetalRoofJupiterPage() {
     'Manufacturer paint warranty registration (typically 35 to 45 years on Kynar finishes).',
   ];
   const faqs = [
-    { q: 'Why is aluminum standing seam the right choice for Jupiter?', a: 'Jupiter sits directly on the Atlantic coast, and salt-laden air drives premature corrosion on galvanized and Galvalume steel within 8 to 12 years on beach-block homes. Aluminum is impervious to salt corrosion and is the only metal we install east of US-1 in Jupiter. The aluminum upgrade adds roughly $2,000 to $4,500 over a steel install of the same profile and pays for itself in avoided premature replacement.' },
-    { q: 'How much does a standing seam metal roof cost in Jupiter in 2026?', a: 'Most Jupiter standing seam projects run $30,000 to $46,000 installed on a 22-square home in 2026. Aluminum snap-lock systems sit at the lower end of that range, while mechanical-lock 2-inch profiles on barrier-island homes push toward the top. Pricing includes the full HVHZ scope, custom fabrication, and the wind-mitigation report.' },
-    { q: 'Will a standing seam roof survive a Jupiter hurricane?', a: 'A properly installed NOA-approved standing seam aluminum roof in Jupiter is engineered to resist 170+ mph wind uplift. The clip and fastener pattern, peel-and-stick underlayment, and seamed panel design all work together to keep the panels locked to the deck even in a major Category 4 storm. The 2017 and 2022 hurricane seasons proved that standing seam aluminum is the most storm-resilient residential roof system available in HVHZ.' },
+    { q: 'Why is aluminum standing seam the right choice for Jupiter?', a: 'Jupiter sits directly on the Atlantic coast, and salt-laden air drives premature corrosion on galvanized and Galvalume steel within 8 to 12 years on beach-block homes. Aluminum is impervious to salt corrosion and is the only metal we install east of US-1 in Jupiter. Aluminum sits in the middle to top of the standing-seam price range and pays for itself in avoided premature replacement.' },
+    { q: 'How much does a standing seam metal roof cost in Jupiter in 2026?', a: 'Most Jupiter standing seam projects run $22,000 to $42,000 installed on a 2,000 sq ft roof in 2026 ($11 to $21 per sq ft, tear-off included). Inland steel snap-lock sits at the lower end, and mechanical-lock 2-inch aluminum profiles on barrier-island homes push toward the top. Pricing includes an HVHZ-level scope, custom fabrication, and the wind-mitigation report.' },
+    { q: 'Will a standing seam roof survive a Jupiter hurricane?', a: 'A properly installed NOA-approved standing seam aluminum roof in Jupiter is engineered to resist 170+ mph wind uplift. The clip and fastener pattern, peel-and-stick underlayment, and seamed panel design all work together to keep the panels locked to the deck even in a major Category 4 storm. The 2017 and 2022 hurricane seasons proved that standing seam aluminum is the most storm-resilient residential roof system available.' },
     { q: 'Does standing seam qualify for insurance discounts in Palm Beach County?', a: 'Yes — a standing seam aluminum roof typically earns the maximum roof-cover credit, the maximum roof-deck attachment credit, and a secondary water resistance credit on a wind-mitigation inspection. Jupiter homeowners commonly see $600 to $1,800 per year in premium reduction compared to a baseline asphalt shingle roof.' },
   ];
   const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
@@ -68,7 +67,7 @@ export default function StandingSeamMetalRoofJupiterPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Quick Answer</h2>
-            <p className="text-lg text-zinc-300">Aluminum standing seam is the best metal roof choice for Jupiter, full stop. Salt-laden air on the Atlantic coast eats galvanized and Galvalume steel within 8 to 12 years, while .032 or .040 aluminum lasts 50 years or more without edge corrosion. Expect $30,000 to $46,000 installed on a 22-square Jupiter home in 2026, depending on profile and clip system. The pages below break down each profile, the HVHZ code that shapes the price, and the insurance credits that make standing seam the better long-term value on the coast.</p>
+            <p className="text-lg text-zinc-300">Aluminum standing seam is the best metal roof choice for Jupiter, full stop. Salt-laden air on the Atlantic coast eats galvanized and Galvalume steel within 8 to 12 years, while .032 or .040 aluminum lasts 50 years or more without edge corrosion. Expect $22,000 to $42,000 installed on a 2,000 sq ft Jupiter roof in 2026, depending on profile and clip system. The sections below break down each profile, the HVHZ-level standards we build to (Jupiter is in Palm Beach County, which is not in the HVHZ), and the insurance credits that make standing seam the better long-term value on the coast.</p>
           </section>
 
           <section className="mb-16">
@@ -79,7 +78,7 @@ export default function StandingSeamMetalRoofJupiterPage() {
                   <tr className="bg-zinc-900 text-white">
                     <th className="px-6 py-3 text-left">Profile</th>
                     <th className="px-6 py-3 text-center">Per Square</th>
-                    <th className="px-6 py-3 text-center">22-Square Home</th>
+                    <th className="px-6 py-3 text-center">2,000 sq ft Roof</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -120,7 +119,7 @@ export default function StandingSeamMetalRoofJupiterPage() {
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Hurricane Resilience and Insurance Credits</h2>
-            <p className="text-lg text-zinc-300">A code-compliant standing seam aluminum roof in Jupiter typically earns the maximum roof-cover credit, the maximum roof-deck attachment credit, and a secondary water resistance credit on a wind-mitigation inspection. Combined, those credits commonly cut a Jupiter homeowners premium by $600 to $1,800 per year compared to a baseline shingle roof. Over a 50-year metal roof lifespan, that is $30,000 to $90,000 in cumulative insurance savings — on top of the avoided cost of two full shingle replacements.</p>
+            <p className="text-lg text-zinc-300">A code-compliant standing seam aluminum roof in Jupiter typically earns the maximum roof-cover credit, the maximum roof-deck attachment credit, and a secondary water resistance credit on a wind-mitigation inspection. Credits differ by insurer, so we don't quote savings figures; ask your agent how your carrier credits each item. On top of any credits, a 50-year metal roof avoids the cost of two full shingle replacements.</p>
           </section>
 
           <section className="mb-16">

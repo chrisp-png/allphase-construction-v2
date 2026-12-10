@@ -8,15 +8,13 @@ import RelatedBlogResources from '../components/RelatedBlogResources';
 
 export default function MetalRoofingCostFortLauderdalePage() {
   const systems = [
-    { sys: '5V-Crimp Galvalume', sq: '$950 – $1,200', total: '$20,900 – $26,400', life: '40 – 50 yrs' },
-    { sys: 'Exposed-Fastener R-Panel', sq: '$900 – $1,150', total: '$19,800 – $25,300', life: '30 – 40 yrs' },
-    { sys: 'Standing-Seam (Snap-Lock)', sq: '$1,200 – $1,550', total: '$26,400 – $34,100', life: '50+ yrs' },
-    { sys: 'Standing-Seam (Mechanical Lock)', sq: '$1,400 – $1,800', total: '$30,800 – $39,600', life: '50+ yrs' },
-    { sys: 'Aluminum Standing-Seam (Coastal)', sq: '$1,500 – $1,950', total: '$33,000 – $42,900', life: '50+ yrs' },
+    { sys: 'Standing-Seam Steel (Snap-Lock)', sq: '$1,100 – $1,400', total: '$22,000 – $28,000', life: '40 – 50 yrs' },
+    { sys: 'Standing-Seam Steel or Aluminum (Mechanically Seamed, Kynar Finish)', sq: '$1,300 – $1,700', total: '$26,000 – $34,000', life: '50+ yrs' },
+    { sys: 'Aluminum Standing-Seam (Coastal)', sq: '$1,700 – $2,100', total: '$34,000 – $42,000', life: '50+ yrs' },
   ];
   const lineItems = [
     'Tear-off and dump fees for the existing shingle, tile, or metal roof.',
-    'Deck inspection, plywood replacement, and HVHZ re-nail with 8d ring-shank fasteners.',
+    'Deck inspection, plywood replacement (extra, at $3.50 – $6.00 per sq ft replaced), and HVHZ re-nail with 8d ring-shank fasteners.',
     'Peel-and-stick high-temperature secondary water barrier rated for metal roofs.',
     'Engineered clip and fastener pattern per Florida Product Approval (NOA) for 170+ mph uplift.',
     'Primary metal panels — 24-gauge steel or .032 / .040 aluminum for coastal homes.',
@@ -28,10 +26,10 @@ export default function MetalRoofingCostFortLauderdalePage() {
     'Manufacturer paint warranty registration (typically 35 – 45 years on Kynar 500 finishes).',
   ];
   const faqs = [
-    { q: 'How much does a metal roof cost in Fort Lauderdale in 2026?', a: 'A 22-square Fort Lauderdale home runs roughly $20,000 to $34,000 for a quality metal roof installed to HVHZ code. Exposed-fastener systems sit at the lower end, snap-lock standing seam in the middle, and mechanical-lock or aluminum coastal panels at the top. Pricing includes tear-off, peel-and-stick underlayment, custom flashing, and the wind-mitigation report.' },
+    { q: 'How much does a metal roof cost in Fort Lauderdale in 2026?', a: 'A standing-seam metal roof on a 2,000 sq ft Fort Lauderdale roof runs $22,000 to $42,000 installed to HVHZ code ($11 to $21 per sq ft). Snap-lock steel sits at the lower end, mechanically seamed steel or aluminum in the middle, and coastal aluminum at the top. Pricing includes tear-off, peel-and-stick underlayment, custom flashing, and the wind-mitigation report. Rotted decking found at tear-off is extra, at $3.50 to $6.00 per sq ft replaced.' },
     { q: 'Why does a metal roof cost more than shingles in Fort Lauderdale?', a: 'Metal panels themselves cost two to three times more than asphalt shingles, and the trim and flashing are custom-fabricated for each roof. You are also paying for a 50-year roof instead of an 18-year roof. Over a 40-year horizon, the total cost of ownership is usually lower with metal once you factor in one fewer replacement, lower insurance premiums, and a 5 – 15% energy savings from a reflective Kynar finish.' },
-    { q: 'Will a metal roof lower my home insurance in Broward County?', a: 'Almost always. A properly documented metal roof with a wind-mitigation report typically earns the maximum roof-cover and roof-deck attachment credits, which can reduce a Fort Lauderdale homeowners premium by $400 to $1,400 per year. The savings often pay for the cost difference vs shingles within 10 to 12 years.' },
-    { q: 'Is metal roofing worth it for a coastal Fort Lauderdale home?', a: 'For homes east of Federal Highway, aluminum standing seam is the smart play. Aluminum does not rust in salt-laden air, while galvanized steel can show edge corrosion within 8 to 12 years near the ocean. The upgrade from 24-gauge steel to .032 aluminum adds roughly $2,000 to $4,000 on a typical home and is almost always worth it inside one mile of the coast.' },
+    { q: 'Will a metal roof lower my home insurance in Broward County?', a: 'Almost always. A properly documented metal roof with a wind-mitigation report typically earns the maximum roof-cover and roof-deck attachment credits, which can lower a Fort Lauderdale homeowner premium. Credits differ by insurer, so ask your agent what your policy credits before you decide.' },
+    { q: 'Is metal roofing worth it for a coastal Fort Lauderdale home?', a: 'For homes east of Federal Highway, aluminum standing seam is the smart play. Aluminum does not rust in salt-laden air, while galvanized steel can show edge corrosion within 8 to 12 years near the ocean. Aluminum sits at the top of the standing-seam price range and is almost always worth it inside one mile of the coast.' },
   ];
   const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
   const breadcrumbSchema = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -70,7 +68,7 @@ export default function MetalRoofingCostFortLauderdalePage() {
             <div className="mt-6 mb-6">
               <AISearchRail query="How much does a metal roof cost in Fort Lauderdale Florida?" />
             </div>
-            <AtomicAnswer>Metal roof costs in Fort Lauderdale 2026 — standing seam $26,000-$45,000, 5V crimp $18,000-$28,000, ribbed $15,000-$22,000 for a typical 2,000 sq ft home. HVHZ-compliant installation and coastal-grade aluminum upgrades add 10-20%. All Phase Construction USA installs to Miami-Dade NOA spec with 50-year manufacturer warranty options.</AtomicAnswer>
+            <AtomicAnswer>Metal roof costs in Fort Lauderdale 2026: standing seam runs $11-$21 per sq ft installed with tear-off, or $22,000-$42,000 for a 2,000 sq ft roof, from snap-lock steel at the low end to coastal aluminum at the top. Every Broward metal roof is installed to HVHZ code. All Phase Construction USA installs to Miami-Dade NOA spec with 50-year manufacturer warranty options.</AtomicAnswer>
             {/* PR-278: calculator link in the first screen */}
             <GetYourNumberCta position="top" />
           </div>
@@ -81,19 +79,19 @@ export default function MetalRoofingCostFortLauderdalePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Quick Answer</h2>
-            <p className="text-lg text-zinc-300">A quality metal roof on a typical 22-square Fort Lauderdale home runs $20,000 to $34,000 installed in 2026, with coastal-grade aluminum standing seam pushing closer to $42,000. Pricing depends on panel system, gauge, color finish, and how close the home sits to the ocean. Below is the full per-square breakdown, the line items every quote should include, and the insurance and lifespan numbers that explain why metal usually wins on total cost of ownership in HVHZ.</p>
+            <p className="text-lg text-zinc-300">A standing-seam metal roof on a 2,000 sq ft Fort Lauderdale roof runs $22,000 to $42,000 installed in 2026, with coastal-grade aluminum at the top of that range. Pricing depends on panel system, gauge, color finish, and how close the home sits to the ocean. Below is the full per-square breakdown, the line items every quote should include, and the insurance and lifespan numbers that explain why metal usually wins on total cost of ownership in HVHZ.</p>
           </section>
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Fort Lauderdale Metal Roof Pricing by System</h2>
-            <p className="text-lg text-zinc-300 mb-6">Metal roofing is priced by panel system rather than by brand, because the labor, fastener pattern, and underlayment requirements change dramatically between systems. The ranges below assume a clean tear-off, full HVHZ scope, and a standard residential color from a Kynar 500 paint warranty program.</p>
+            <p className="text-lg text-zinc-300 mb-6">Metal roofing is priced by panel system rather than by brand, because the labor, fastener pattern, and underlayment requirements change dramatically between systems. The ranges below are for a 2,000 sq ft roof and assume a clean tear-off and full HVHZ scope. Exposed-fastener systems (5V-crimp and R-panel) are priced on inspection.</p>
             <div className="overflow-x-auto mb-6">
               <table className="w-full border-collapse bg-zinc-900 rounded-xl shadow-lg border border-zinc-800 overflow-hidden text-zinc-200">
                 <thead>
                   <tr className="bg-zinc-900 text-white">
                     <th className="px-6 py-3 text-left">System</th>
                     <th className="px-6 py-3 text-center">Per Square</th>
-                    <th className="px-6 py-3 text-center">22-Square Home</th>
+                    <th className="px-6 py-3 text-center">2,000 sq ft Roof</th>
                     <th className="px-6 py-3 text-center">Lifespan</th>
                   </tr>
                 </thead>
@@ -123,17 +121,17 @@ export default function MetalRoofingCostFortLauderdalePage() {
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Aluminum vs Steel: The Coastal Decision</h2>
-            <p className="text-lg text-zinc-300">Fort Lauderdale runs from the Intracoastal east to the Atlantic, and the closer a home sits to the ocean, the more aggressive salt corrosion becomes. 24-gauge Galvalume steel is the workhorse of metal roofing across most of Broward County and will last 40 to 50 years inland, but inside one mile of the coast we routinely see edge rust on steel panels within 8 to 12 years. .032 or .040 aluminum standing seam is impervious to salt corrosion and is the only metal we install on barrier-island and beach-block homes. The aluminum upgrade adds roughly $2,000 to $4,000 on a typical Fort Lauderdale home and pays for itself in avoided premature replacement.</p>
+            <p className="text-lg text-zinc-300">Fort Lauderdale runs from the Intracoastal east to the Atlantic, and the closer a home sits to the ocean, the more aggressive salt corrosion becomes. 24-gauge Galvalume steel is the workhorse of metal roofing across most of Broward County and will last 40 to 50 years inland, but inside one mile of the coast we routinely see edge rust on steel panels within 8 to 12 years. .032 or .040 aluminum standing seam is impervious to salt corrosion and is the only metal we install on barrier-island and beach-block homes. Aluminum sits at the top of the standing-seam range and pays for itself in avoided premature replacement.</p>
           </section>
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">How HVHZ Code Shapes the Price</h2>
-            <p className="text-lg text-zinc-300">Every metal panel system installed in Broward County must hold a current Florida Product Approval (NOA) for the specific deck, underlayment, fastener, and clip combination. That approval dictates the fastener pattern (typically 12 inches on center in the field, 6 inches at perimeter and corners), the clip spacing, and the minimum panel gauge. HVHZ also requires high-temperature peel-and-stick underlayment that can withstand the heat trapped under a metal panel without bleeding adhesive. These code items add roughly $1,500 to $3,000 over a non-HVHZ install of the same panel — and they are non-negotiable.</p>
+            <p className="text-lg text-zinc-300">Every metal panel system installed in Broward County must hold a current Florida Product Approval (NOA) for the specific deck, underlayment, fastener, and clip combination. That approval dictates the fastener pattern (typically 12 inches on center in the field, 6 inches at perimeter and corners), the clip spacing, and the minimum panel gauge. HVHZ also requires high-temperature peel-and-stick underlayment that can withstand the heat trapped under a metal panel without bleeding adhesive. These code items are non-negotiable.</p>
           </section>
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Insurance Credits and the 40-Year Math</h2>
-            <p className="text-lg text-zinc-300">A code-compliant metal roof in Fort Lauderdale typically earns the maximum roof-cover credit (FBC equivalent), the maximum roof-deck attachment credit, and a secondary water resistance credit on a wind-mitigation inspection. Combined, those credits cut a typical Broward homeowners premium by $400 to $1,400 per year. Over a 40-year metal roof lifespan, that is $16,000 to $56,000 in insurance savings — on top of avoiding the cost of one full shingle replacement at year 18 or 20. That is the math that makes metal the better lifetime value in HVHZ even when the upfront price is higher.</p>
+            <p className="text-lg text-zinc-300">A code-compliant metal roof in Fort Lauderdale typically earns the maximum roof-cover credit (FBC equivalent), the maximum roof-deck attachment credit, and a secondary water resistance credit on a wind-mitigation inspection. Credits differ by insurer, so we don't quote savings figures; ask your agent how your carrier credits each item. On top of any credits, a 40-year metal roof avoids the cost of one full shingle replacement at year 18 or 20. That is the math that makes metal the better lifetime value in HVHZ even when the upfront price is higher.</p>
           </section>
 
           <section className="mb-16">

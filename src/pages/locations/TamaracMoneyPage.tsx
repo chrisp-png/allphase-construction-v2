@@ -175,7 +175,7 @@ export default function TamaracMoneyPage() {
     },
     {
       question: 'How much does roof replacement cost in Tamarac?',
-      answer: 'For a typical 2,000 sq ft home, expect $8,000–$15,000 for quality shingle installation and $15,000–$30,000 for metal or premium tile. Condominium buildings vary by roof area and system type. We provide detailed free estimates covering all findings with no hidden fees.'
+      answer: 'For a 2,000 sq ft roof, expect $13,000–$22,000 for architectural shingle, $22,000–$42,000 for standing-seam metal and $24,000–$38,000 for concrete tile, with tear-off included. Condominium buildings vary by roof area and system type. We provide detailed free estimates covering all findings with no hidden fees.'
     }
   ];
 

@@ -10,7 +10,7 @@ export default function SouthFloridaRoofingReviewsPage() {
     },
     {
       q: 'What does a new roof cost in South Florida in 2026?',
-      a: 'Average costs range from $8,500–$15,000 for asphalt shingles, $15,000–$30,000 for tile, and $18,000–$35,000 for metal on a standard single-family home. Prices vary based on roof size, pitch, material, and whether the property is in an HVHZ zone, which requires additional engineering and inspections.'
+      a: 'For a 2,000 sq ft roof with tear-off included: $13,000–$22,000 for architectural shingles, $24,000–$52,000 for concrete or clay tile, $22,000–$42,000 for standing-seam metal and $18,000–$32,000 for flat roofs (PVC or TPO). Prices vary based on roof size, pitch, material and deck condition.'
     },
     {
       q: 'Do South Florida roofers handle insurance claims?',
@@ -366,35 +366,35 @@ export default function SouthFloridaRoofingReviewsPage() {
               <tbody>
                 <tr className="border-b border-zinc-800">
                   <td className="px-6 py-4 font-semibold text-zinc-200">Asphalt Shingles</td>
-                  <td className="px-6 py-4 text-center text-zinc-200">$8,500 - $15,000</td>
+                  <td className="px-6 py-4 text-center text-zinc-200">$13,000 - $22,000</td>
                   <td className="px-6 py-4 text-center text-zinc-200">15-25 years</td>
                   <td className="px-6 py-4 text-center text-zinc-200">Up to 130 mph</td>
                   <td className="px-6 py-4 text-zinc-200">Budget-friendly, quick installation</td>
                 </tr>
                 <tr className="border-b border-zinc-800 bg-zinc-900/50">
                   <td className="px-6 py-4 font-semibold text-zinc-200">Concrete Tile</td>
-                  <td className="px-6 py-4 text-center text-zinc-200">$15,000 - $28,000</td>
+                  <td className="px-6 py-4 text-center text-zinc-200">$24,000 - $38,000</td>
                   <td className="px-6 py-4 text-center text-zinc-200">30-50 years</td>
                   <td className="px-6 py-4 text-center text-zinc-200">Up to 150 mph</td>
                   <td className="px-6 py-4 text-zinc-200">Traditional South Florida look, durability</td>
                 </tr>
                 <tr className="border-b border-zinc-800">
                   <td className="px-6 py-4 font-semibold text-zinc-200">Clay Tile</td>
-                  <td className="px-6 py-4 text-center text-zinc-200">$20,000 - $35,000</td>
+                  <td className="px-6 py-4 text-center text-zinc-200">$32,000 - $52,000</td>
                   <td className="px-6 py-4 text-center text-zinc-200">50-75 years</td>
                   <td className="px-6 py-4 text-center text-zinc-200">Up to 150 mph</td>
                   <td className="px-6 py-4 text-zinc-200">Premium aesthetics, longest lifespan</td>
                 </tr>
                 <tr className="border-b border-zinc-800 bg-zinc-900/50">
                   <td className="px-6 py-4 font-semibold text-zinc-200">Standing Seam Metal</td>
-                  <td className="px-6 py-4 text-center text-zinc-200">$18,000 - $35,000</td>
+                  <td className="px-6 py-4 text-center text-zinc-200">$22,000 - $42,000</td>
                   <td className="px-6 py-4 text-center text-zinc-200">40-70 years</td>
                   <td className="px-6 py-4 text-center text-zinc-200">Up to 180 mph</td>
                   <td className="px-6 py-4 text-zinc-200">Maximum wind resistance, energy efficient</td>
                 </tr>
                 <tr>
-                  <td className="px-6 py-4 font-semibold text-zinc-200">Flat (PVC and TPO)/Modified Bitumen</td>
-                  <td className="px-6 py-4 text-center text-zinc-200">$10,000 - $22,000</td>
+                  <td className="px-6 py-4 font-semibold text-zinc-200">Flat (PVC or TPO)</td>
+                  <td className="px-6 py-4 text-center text-zinc-200">$18,000 - $32,000</td>
                   <td className="px-6 py-4 text-center text-zinc-200">15-25 years</td>
                   <td className="px-6 py-4 text-center text-zinc-200">Up to 120 mph</td>
                   <td className="px-6 py-4 text-zinc-200">Low-slope roofs, commercial applications</td>
