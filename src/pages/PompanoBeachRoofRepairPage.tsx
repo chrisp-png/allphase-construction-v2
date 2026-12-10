@@ -495,7 +495,7 @@ export default function PompanoBeachRoofRepairPage() {
                   Flat and Low-Slope Systems
                 </h3>
                 <p className="text-zinc-300 mb-3">
-                  Membrane repairs, seam correction, and drainage improvements for modified bitumen, TPO, and other flat and low-slope systems on commercial properties and residential flat roof sections. Repair techniques address both surface symptoms and underlying causal factors.
+                  Membrane repairs, seam correction, and drainage improvements for PVC, TPO, modified bitumen and other flat and low-slope systems on commercial properties and residential flat roof sections. Repair techniques address both surface symptoms and underlying causal factors.
                 </p>
                 <p className="text-sm text-zinc-400 italic">
                   Flat roof repairs require proper drainage correction and substrate preparation to achieve long-term performance.
@@ -764,7 +764,7 @@ export default function PompanoBeachRoofRepairPage() {
                   Flat Roofing
                 </h3>
                 <p className="text-zinc-300">
-                  Modified bitumen, TPO, and low-slope membrane systems for commercial and residential flat roof applications.
+                  PVC, TPO, modified bitumen and other low-slope membrane systems for commercial and residential flat roof applications.
                 </p>
               </Link>
 

@@ -970,7 +970,7 @@ export default function RoofInspectionPage() {
                 <ul className="space-y-3 text-zinc-300">
                   <li className="flex items-start gap-3">
                     <span className="text-red-600 mt-1">•</span>
-                    <span>Flat and low-slope roof systems: modified bitumen, TPO, EPDM, and built-up roofing</span>
+                    <span>Flat and low-slope roof systems: PVC, TPO, modified bitumen, EPDM, and built-up roofing</span>
                   </li>
                   <li className="flex items-start gap-3">
                     <span className="text-red-600 mt-1">•</span>
