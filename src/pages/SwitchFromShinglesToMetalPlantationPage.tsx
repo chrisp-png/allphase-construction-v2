@@ -9,7 +9,7 @@ export default function SwitchFromShinglesToMetalPlantationPage() {
   const compare = [
     { f: 'Upfront Cost (2,000 sq ft roof)', shingle: '$13,000 – $22,000', metal: '$22,000 – $42,000' },
     { f: 'Lifespan in HVHZ', shingle: '18 – 22 years', metal: '40 – 50+ years' },
-    { f: 'Insurance Premium Impact', shingle: 'Baseline', metal: 'Credits depend on your wind mitigation form and insurer' },
+    { f: 'Insurance Premium Impact', shingle: 'Baseline', metal: 'Some customers have cut premiums by as much as half' },
     { f: 'Energy Reflectivity', shingle: '0.20 – 0.30', metal: '0.65 – 0.85 (Kynar)' },
     { f: 'Hurricane Resilience', shingle: 'Good (with HVHZ shingle + 8d nail pattern)', metal: 'Excellent (NOA clip + seamed panel)' },
     { f: 'Maintenance', shingle: 'Replace lifted shingles after each storm', metal: 'Inspect fasteners and sealants every 5 yrs' },
@@ -97,7 +97,7 @@ export default function SwitchFromShinglesToMetalPlantationPage() {
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">The 40-Year Math</h2>
-            <p className="text-lg text-zinc-300">Take a typical Plantation home with a 2,000 sq ft roof. An architectural shingle roof costs $13,000 to $22,000 in 2026 and lasts about 20 years. Over 40 years that is two shingle roofs: $26,000 to $44,000 at today's prices, before future price increases. A standing-seam metal roof costs $22,000 to $42,000 today and lasts 40 to 50 years, so it's one roof for the same 40 years. Any wind-mitigation insurance credits and cooling savings come on top of that; credits differ by insurer, so ask your agent how yours credits each item.</p>
+            <p className="text-lg text-zinc-300">Take a typical Plantation home with a 2,000 sq ft roof. An architectural shingle roof costs $13,000 to $22,000 in 2026 and lasts about 20 years. Over 40 years that is two shingle roofs: $26,000 to $44,000 at today's prices, before future price increases. A standing-seam metal roof costs $22,000 to $42,000 today and lasts 40 to 50 years, so it's one roof for the same 40 years. Wind-mitigation insurance credits and cooling savings come on top of that. Some of our customers have cut their homeowners insurance premium by as much as half after a new roof and an updated wind mitigation inspection. Results vary by home, policy and insurer, so ask your agent how your carrier credits each feature.</p>
           </section>
 
           <section className="mb-16">
