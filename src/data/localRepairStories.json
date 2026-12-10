@@ -71,5 +71,29 @@
         "h": 1200
       }
     ]
+  },
+  "greenacres": {
+    "city": "Greenacres",
+    "heading": "A recent job in Greenacres: when the right call was a new tile roof",
+    "paragraphs": [
+      "Not every roof can be repaired. When replacement is the right call, here's what that looks like on one of our Greenacres jobs.",
+      "We tore the roof off down to the plywood deck, replaced rotted fascia and some deck boards at the eaves, and installed self-adhered tile underlayment (Polyglass Polystick TU MAX). Then we set new S-profile tile with mortar-set hips and ridges. The roof was finished in May 2025."
+    ],
+    "photos": [
+      {
+        "src": "/images/greenacres-tile-roof-replacement-in-progress-all-phase-usa.webp",
+        "alt": "New S-profile tile staged on self-adhered underlayment along a hip on a Greenacres roof",
+        "caption": "New tile staged on the self-adhered underlayment, ready to set along the hip.",
+        "w": 1200,
+        "h": 900
+      },
+      {
+        "src": "/images/greenacres-tile-roof-replacement-finished-all-phase-usa.webp",
+        "alt": "Finished S-profile tile roof on a Greenacres home",
+        "caption": "The finished tile roof, May 2025.",
+        "w": 1200,
+        "h": 900
+      }
+    ]
   }
 }
