@@ -126,7 +126,7 @@ export default function RoofRepairPage() {
       q: "What is the 5-year roof certification letter in Florida?",
       a: (
         <div className="space-y-4">
-          <p>Under <span className="text-white font-medium">Florida Statute 627.7011(5)</span>, insurance companies cannot drop your coverage solely because of your roof's age — if a licensed contractor certifies the roof has at least 5 years of remaining useful life.</p>
+          <p>Under <span className="text-white font-medium">Florida Statute 627.7011(5)</span>, insurance companies cannot drop your coverage solely because of your roof's age — if an authorized inspector, such as a licensed roofing contractor, finds the roof has at least 5 years of remaining useful life.</p>
           <p className="font-medium text-white">Here's how it works:</p>
           <ul className="space-y-2 pl-5 list-disc">
             <li>If your roof is under 15 years old, insurers cannot refuse coverage based on age alone</li>
@@ -165,11 +165,11 @@ export default function RoofRepairPage() {
           <ul className="space-y-2 pl-5 list-disc">
             <li>Licensed home inspectors</li>
             <li>Certified building code inspectors</li>
-            <li>Licensed general, building, or residential contractors</li>
+            <li>Licensed general, building, or residential contractors, and roofing contractors</li>
             <li>Professional engineers</li>
             <li>Professional architects</li>
           </ul>
-          <p>As holders of both a Roofing Contractor license (CCC-1331464) and a General Contractor license (CGC-1526236), we're fully authorized to inspect your roof and provide the certification documentation your insurance company requires.</p>
+          <p>As holders of both a Roofing Contractor license (CCC-1331464) and a General Contractor license (CGC-1526236), we're among the inspectors the statute lists. The insurer also has to approve the inspector, so ask your agent which inspectors and forms your carrier accepts.</p>
         </div>
       )
     },
@@ -496,7 +496,7 @@ export default function RoofRepairPage() {
               </p>
 
               <p>
-                As a dual-licensed roofing contractor (CCC + CGC) (CCC-1331464 / CGC-1526236), we're legally qualified under Florida Statute 627.7011(5)(a) to inspect your roof and provide the certification your insurance company must accept.
+                As a dual-licensed roofing contractor (CCC + CGC) (CCC-1331464 / CGC-1526236), we're among the inspectors listed in Florida Statute 627.7011(5) who can inspect your roof and document its remaining useful life. Your insurer also has to approve the inspector, so check with your agent first.
               </p>
 
               <p>
