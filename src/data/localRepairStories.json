@@ -95,5 +95,102 @@
         "h": 900
       }
     ]
+  },
+  "inspection-boca-raton": {
+    "city": "Boca Raton",
+    "heading": "A recent Boca Raton inspection: the leaks started at the penetrations",
+    "paragraphs": [
+      "On this Boca Raton flat concrete tile roof, the leaks traced back to the roof penetrations: the vent stacks, pipes and flashings where the waterproofing has to be sealed around something that goes through the roof. The sealant at those spots is the shortest-lived part of a tile roof.",
+      "The roof itself had years left, so the answer was targeted repairs, not a new roof. At each problem spot we lifted and stacked the tile, reworked the waterproofing underneath at the penetration, and set the same tile back down."
+    ],
+    "photos": [
+      {
+        "src": "/images/boca-raton-tile-roof-repair-in-progress-all-phase-usa.webp",
+        "alt": "Flat concrete tile lifted and stacked at a roof penetration in Boca Raton",
+        "caption": "Tile lifted and stacked at a penetration so the waterproofing underneath could be reworked.",
+        "w": 1200,
+        "h": 900
+      },
+      {
+        "src": "/images/tile-roof-repair-boca-raton-all-phase-usa.webp",
+        "alt": "Reworked area beneath lifted flat tile on a Boca Raton roof",
+        "caption": "The area underneath opened and reworked; the same tile goes back down.",
+        "w": 1200,
+        "h": 900
+      }
+    ],
+    "link": "/projects/flat-tile-roof-repair-boca-raton"
+  },
+  "inspection-deerfield-beach": {
+    "city": "Deerfield Beach",
+    "heading": "A recent Deerfield Beach inspection: a ceiling stain traced to a plumbing vent",
+    "paragraphs": [
+      "A Deerfield Beach homeowner had a stain on the ceiling. We checked it with a thermal camera, then went into the attic, where the underside of the roof deck was water-stained around a plumbing vent pipe.",
+      "On the roof, the inspection flagged two items: the lead boot on that plumbing vent needed replacing, and the drip edge transition at a raised roof section needed resealing. Two targeted repairs, not a new roof. October 2026."
+    ],
+    "photos": [
+      {
+        "src": "/images/deerfield-beach-roof-inspection-lead-boot-all-phase-usa.webp",
+        "alt": "Inspection photo marking a plumbing vent lead boot for replacement on a Deerfield Beach tile roof",
+        "caption": "The inspector's markup: the lead boot on this plumbing vent needs replacing.",
+        "w": 900,
+        "h": 1200
+      },
+      {
+        "src": "/images/deerfield-beach-attic-inspection-vent-water-stain-all-phase-usa.webp",
+        "alt": "Water staining on the attic roof deck around a plumbing vent pipe in a Deerfield Beach home",
+        "caption": "In the attic: water staining on the roof deck around the same vent pipe.",
+        "w": 675,
+        "h": 1200
+      }
+    ]
+  },
+  "inspection-wellington": {
+    "city": "Wellington",
+    "heading": "A recent Wellington inspection: cracked tiles where the roof meets a wall",
+    "paragraphs": [
+      "On this Wellington flat tile roof, the inspection found cracked tiles where the roof meets a stucco wall. Opening the area showed why that spot mattered: the metal flashing at the wall was rusted and the underlayment was worn.",
+      "We installed new self-adhered tile underlayment (Polyglass Polystick TU MAX) along the wall junction and reset the tile. December 2025."
+    ],
+    "photos": [
+      {
+        "src": "/images/wellington-roof-inspection-cracked-tile-at-wall-all-phase-usa.webp",
+        "alt": "Inspection photo marking a cracked flat tile for repair on a Wellington roof",
+        "caption": "What the inspection found: cracked tile, marked for repair.",
+        "w": 900,
+        "h": 1200
+      },
+      {
+        "src": "/images/wellington-tile-wall-junction-repair-finished-all-phase-usa.webp",
+        "alt": "Tile reset along a stucco wall on a Wellington roof after the underlayment repair",
+        "caption": "The wall junction after the repair, with the tile reset.",
+        "w": 900,
+        "h": 1200
+      }
+    ]
+  },
+  "inspection-palm-beach-gardens": {
+    "city": "Palm Beach Gardens",
+    "heading": "A Palm Beach Gardens inspection: the ceiling leak came from the ridge",
+    "paragraphs": [
+      "This Palm Beach Gardens homeowner had water damage on a ceiling. Water travels along the roof deck and framing before it shows, so a stain alone doesn't tell you where a leak starts.",
+      "The inspection traced it to the ridge of the S-tile roof, where the mortar along the ridge and hip caps was cracked and weathered. The recommendation was specific: remove and replace up to 14 linear feet of ridge tile to stop the leak, not replace the roof. October 2023."
+    ],
+    "photos": [
+      {
+        "src": "/images/palm-beach-gardens-roof-inspection-ridge-leak-all-phase-usa.webp",
+        "alt": "Inspector's markup tracing a leak to the ridge of a Palm Beach Gardens tile roof",
+        "caption": "The inspector's markup: the leak traced to the ridge, with the recommended repair.",
+        "w": 1200,
+        "h": 900
+      },
+      {
+        "src": "/images/palm-beach-gardens-ceiling-water-damage-inspection-all-phase-usa.webp",
+        "alt": "Water damage where a wall meets the ceiling, highlighted during a Palm Beach Gardens roof inspection",
+        "caption": "The water damage the homeowner saw, highlighted by the inspector.",
+        "w": 1200,
+        "h": 900
+      }
+    ]
   }
 }
