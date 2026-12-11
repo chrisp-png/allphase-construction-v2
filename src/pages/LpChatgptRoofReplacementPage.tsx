@@ -114,7 +114,7 @@ export default function LpChatgptRoofReplacementPage() {
               <p className="text-xs text-red-500 font-semibold">Dual-Licensed Roofing Contractor</p>
             </div>
             <a href="tel:754-258-6135" className="inline-flex items-center gap-2 bg-red-600 text-white px-4 sm:px-6 py-2.5 rounded-lg font-bold hover:bg-red-700 transition-all">
-              <Phone className="w-5 h-5" /><span className="whitespace-nowrap">(754) 258-6135</span>
+              <Phone className="w-5 h-5" /><span className="hidden sm:inline">(754) 258-6135</span><span className="sm:hidden">Call Now</span>
             </a>
           </div>
         </header>
