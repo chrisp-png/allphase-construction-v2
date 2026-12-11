@@ -13,10 +13,10 @@ export default function WindMitigationInspectionPalmBeachGardensPage() {
     { f: 'Roof Shape (Hip vs Gable)', d: 'Documented separately from geometry on the OIR-B1-1802 form for credit calculation.' },
   ];
   const faqs = [
-    { q: 'How much can a wind mitigation inspection save me on Palm Beach Gardens insurance?', a: 'Most Palm Beach Gardens homeowners save $400 to $1,800 per year on their homeowners premium after a clean wind mitigation inspection. Homes with hip roofs, peel-and-stick underlayment, and impact-rated openings often see savings closer to $2,000 or more annually. The inspection costs $75 to $150 and pays for itself in the first month.' },
+    { q: 'How much can a wind mitigation inspection save me on Palm Beach Gardens insurance?', a: 'It depends on your home, your policy and your insurer. The report documents your roof shape, deck attachment, roof-to-wall connections, secondary water resistance and opening protection, and your insurer applies its credits based on what is documented. Some of our customers have cut their homeowners insurance premium by as much as half after a new roof and an updated wind mitigation inspection. Results vary by home, policy and insurer.' },
     { q: 'How long is a wind mitigation report valid in Florida?', a: 'A Florida wind mitigation report (OIR-B1-1802) is valid for five years from the date of inspection. After that, the carrier requires a fresh inspection to continue applying the credits. If a roof replacement happens during that five-year window, the homeowner should order a new inspection immediately to capture the upgraded credits.' },
     { q: 'Who can perform a wind mitigation inspection in Florida?', a: 'Florida law restricts wind mitigation inspections to licensed contractors, professional engineers, registered architects, building code inspectors, and certified home inspectors. All Phase Construction USA performs wind mitigation inspections through our licensed contractor credentials and submits the OIR-B1-1802 form directly to your carrier.' },
-    { q: 'Do I need a new wind mitigation report after a roof replacement?', a: 'Absolutely yes. A new roof replacement almost always changes the deck attachment, the underlayment, and the secondary water resistance — all of which are major credit categories on the form. Skipping the post-replacement inspection means leaving 12 to 24 months of insurance discount on the table before the carrier catches up at the next renewal.' },
+    { q: 'Do I need a new wind mitigation report after a roof replacement?', a: 'Absolutely yes. A new roof replacement almost always changes the deck attachment, the underlayment, and the secondary water resistance — all of which are major credit categories on the form. Skipping the post-replacement inspection means your insurer keeps rating the home on the features of the old roof.' },
   ];
   const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
   const breadcrumbSchema = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -24,13 +24,13 @@ export default function WindMitigationInspectionPalmBeachGardensPage() {
     { '@type': 'ListItem', position: 2, name: 'Learning Center', item: 'https://allphaseconstructionfl.com/learning-center' },
     { '@type': 'ListItem', position: 3, name: 'Wind Mitigation Inspection in Palm Beach Gardens', item: 'https://allphaseconstructionfl.com/wind-mitigation-inspection-palm-beach-gardens' },
   ]};
-  const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: 'Wind Mitigation Inspection in Palm Beach Gardens (2026)', description: 'How a Florida wind mitigation inspection can save Palm Beach Gardens homeowners $400 to $2,000 per year on insurance, what the OIR-B1-1802 form covers, and how the credits work.', author: { '@type': 'Organization', name: 'All Phase Construction USA', url: 'https://allphaseconstructionfl.com' }, publisher: { '@type': 'Organization', name: 'All Phase Construction USA', url: 'https://allphaseconstructionfl.com' }, datePublished: '2026-04-07', dateModified: '2026-04-07' };
+  const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: 'Wind Mitigation Inspection in Palm Beach Gardens (2026)', description: 'What a Florida wind mitigation inspection (OIR-B1-1802) documents for Palm Beach Gardens homes, how the insurance credits work, and when to get a new one.', author: { '@type': 'Organization', name: 'All Phase Construction USA', url: 'https://allphaseconstructionfl.com' }, publisher: { '@type': 'Organization', name: 'All Phase Construction USA', url: 'https://allphaseconstructionfl.com' }, datePublished: '2026-04-07', dateModified: '2026-04-07' };
 
   return (
     <>
       <SEO
         title="Wind Mitigation Inspection in Palm Beach Gardens"
-        description="How a Florida wind mitigation inspection saves Palm Beach Gardens homeowners $400 to $2,000 per year on insurance — every credit category explained."
+        description="What a Florida wind mitigation inspection (OIR-B1-1802) documents for Palm Beach Gardens homes, how the insurance credits work, and when to get a new one."
         canonicalPath="/wind-mitigation-inspection-palm-beach-gardens"
       />
       <InlineSchema schemas={[faqSchema, breadcrumbSchema, articleSchema]} />
@@ -49,7 +49,7 @@ export default function WindMitigationInspectionPalmBeachGardensPage() {
               Wind Mitigation Inspection in <span className="text-yellow-400">Palm Beach Gardens</span>
             </h1>
             <p className="text-xl text-zinc-300 mb-4 leading-relaxed">
-              Every credit category on the Florida OIR-B1-1802 form, the average savings, and why most Palm Beach Gardens homeowners are leaving $1,000+ a year on the table.
+              Every credit category on the Florida OIR-B1-1802 form, what it documents, and why a new roof calls for a new inspection.
             </p>
           </div>
         </div>
@@ -59,7 +59,7 @@ export default function WindMitigationInspectionPalmBeachGardensPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Quick Answer</h2>
-            <p className="text-lg text-zinc-300">A Florida wind mitigation inspection produces an OIR-B1-1802 form that documents seven roof and structural features your insurance carrier is required by law to apply premium credits for. Most Palm Beach Gardens homeowners save $400 to $1,800 per year after a clean inspection, and homes with hip roofs, peel-and-stick underlayment, and impact-rated openings often save more than $2,000 annually. The inspection runs $75 to $150 and is valid for five years. After a roof replacement, a fresh inspection is essential to capture the new credits.</p>
+            <p className="text-lg text-zinc-300">A Florida wind mitigation inspection produces an OIR-B1-1802 form that documents seven roof and structural features your insurance carrier is required by law to apply premium credits for. How much that lowers your premium depends on your home, your policy and your insurer. The report is valid for five years. After a roof replacement, a fresh inspection is essential to capture the new credits.</p>
           </section>
 
           <section className="mb-16">
@@ -76,7 +76,7 @@ export default function WindMitigationInspectionPalmBeachGardensPage() {
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Why Palm Beach Gardens Homes Often Score Well</h2>
-            <p className="text-lg text-zinc-300">Most Palm Beach Gardens homes were built after Florida adopted the post-Andrew building code, and many newer subdivisions use hip roof geometry, modern roof-to-wall straps, and impact-rated openings as standard features. That combination scores high across the OIR-B1-1802 form and unlocks the largest possible credit stack. The challenge is that many homeowners never order the inspection in the first place — or never re-order one after a roof replacement. Either oversight commonly costs $1,000 to $2,000 per year.</p>
+            <p className="text-lg text-zinc-300">Most Palm Beach Gardens homes were built after Florida adopted the post-Andrew building code, and many newer subdivisions use hip roof geometry, modern roof-to-wall straps, and impact-rated openings as standard features. That combination scores high across the OIR-B1-1802 form and unlocks the largest possible credit stack. The challenge is that many homeowners never order the inspection in the first place — or never re-order one after a roof replacement. Either way, the insurer never sees the features the home already has.</p>
           </section>
 
           <section className="mb-16">
@@ -108,7 +108,7 @@ export default function WindMitigationInspectionPalmBeachGardensPage() {
 
           <section className="bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-2xl p-8 lg:p-12 text-center">
             <h2 className="text-3xl font-bold mb-4">Wind Mitigation Inspection in Palm Beach Gardens</h2>
-            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">Most homeowners save $400 to $2,000 per year. The inspection takes one hour and the report goes straight to your carrier.</p>
+            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">Some of our customers have cut their homeowners insurance premium by as much as half after a new roof and an updated wind mitigation inspection. Results vary by home, policy and insurer. The inspection takes about an hour.</p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link to="/contact" className="inline-flex items-center px-8 py-4 bg-yellow-500 text-white font-bold rounded-lg hover:bg-yellow-500 transition-colors text-lg">Schedule Inspection</Link>
               <a href="tel:+17542275605" className="inline-flex items-center px-8 py-4 border-2 border-white text-white font-bold rounded-lg hover:bg-zinc-900/10 transition-colors text-lg">Call (754) 227-5605</a>

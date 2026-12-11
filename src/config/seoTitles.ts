@@ -624,7 +624,7 @@ export const SEO_TITLES: Record<string, SEOMetadata> = {
   },
   '/wind-mitigation-inspection-palm-beach-gardens': {
     title: 'Wind Mitigation Inspection in Palm Beach Gardens (2026',
-    description: 'How a Florida wind mitigation inspection saves Palm Beach Gardens homeowners $400 to $2,000 a year on insurance — every credit category explained.',
+    description: 'What a Florida wind mitigation inspection (OIR-B1-1802) documents for Palm Beach Gardens homes, how the insurance credits work, and when to get a new one.',
     canonical: 'https://allphaseconstructionfl.com/wind-mitigation-inspection-palm-beach-gardens'
   },
   '/roof-maintenance-tips-miramar': {

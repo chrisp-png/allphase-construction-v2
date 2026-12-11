@@ -96,10 +96,10 @@ export default function LocationMap() {
                   Contact Information
                 </h4>
                 <a
-                  href="tel:+17542275605"
+                  href={cta.href}
                   className="text-white hover:text-red-400 transition-colors font-semibold text-xl block mb-2"
                 >
-                  (754) 227-5605
+                  {cta.display}
                 </a>
                 <p className="text-zinc-400 text-sm">Scheduling guaranteed within 24 hours</p>
                 <p className="text-zinc-400 text-sm">Serving Broward & Palm Beach Counties</p>
