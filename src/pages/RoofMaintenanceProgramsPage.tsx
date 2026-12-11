@@ -133,7 +133,7 @@ export default function RoofMaintenanceProgramsPage() {
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 mb-12">
             <Link
-              to="/contact/"
+              to="/contact"
               className="px-8 py-4 bg-red-600 text-white rounded-lg font-semibold hover:bg-red-700 transition-all duration-300 text-lg shadow-lg shadow-red-600/20 text-center"
             >
               Request Program Information
@@ -437,7 +437,7 @@ export default function RoofMaintenanceProgramsPage() {
           <p className="text-lg text-zinc-300 leading-relaxed">
             For comprehensive information about our commercial roofing services, visit our{" "}
             <Link
-              to="/commercial-roofing/"
+              to="/commercial-roofing"
               className="text-red-500 hover:text-red-400 underline"
             >
               Commercial Roofing page
@@ -507,19 +507,19 @@ export default function RoofMaintenanceProgramsPage() {
         <div className="max-w-5xl mx-auto">
           <h2 className="text-3xl font-bold text-white mb-8 text-center">Related Roofing Services</h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
-            <Link to="/roof-inspection/" className="bg-zinc-800 p-5 rounded-xl hover:bg-zinc-700 transition-colors group">
+            <Link to="/roof-inspection" className="bg-zinc-800 p-5 rounded-xl hover:bg-zinc-700 transition-colors group">
               <h3 className="font-semibold text-white group-hover:text-red-500 transition-colors mb-1">Roof Inspection</h3>
               <p className="text-sm text-zinc-400">Professional assessment for your maintenance plan.</p>
             </Link>
-            <Link to="/roof-repair/" className="bg-zinc-800 p-5 rounded-xl hover:bg-zinc-700 transition-colors group">
+            <Link to="/roof-repair" className="bg-zinc-800 p-5 rounded-xl hover:bg-zinc-700 transition-colors group">
               <h3 className="font-semibold text-white group-hover:text-red-500 transition-colors mb-1">Roof Repair</h3>
               <p className="text-sm text-zinc-400">Address issues found during maintenance inspections.</p>
             </Link>
-            <Link to="/flat-roofing/" className="bg-zinc-800 p-5 rounded-xl hover:bg-zinc-700 transition-colors group">
+            <Link to="/flat-roofing" className="bg-zinc-800 p-5 rounded-xl hover:bg-zinc-700 transition-colors group">
               <h3 className="font-semibold text-white group-hover:text-red-500 transition-colors mb-1">Flat Roofing</h3>
               <p className="text-sm text-zinc-400">PVC, TPO & modified bitumen systems we maintain.</p>
             </Link>
-            <Link to="/roof-replacement-process/" className="bg-zinc-800 p-5 rounded-xl hover:bg-zinc-700 transition-colors group">
+            <Link to="/roof-replacement-process" className="bg-zinc-800 p-5 rounded-xl hover:bg-zinc-700 transition-colors group">
               <h3 className="font-semibold text-white group-hover:text-red-500 transition-colors mb-1">Replacement Process</h3>
               <p className="text-sm text-zinc-400">When maintenance reveals it's time for a new roof.</p>
             </Link>
@@ -539,7 +539,7 @@ export default function RoofMaintenanceProgramsPage() {
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
             <Link
-              to="/contact/"
+              to="/contact"
               className="px-10 py-5 bg-red-600 text-white rounded-lg font-semibold hover:bg-red-700 transition-all duration-300 text-xl shadow-lg shadow-red-600/20"
             >
               Request Program Information

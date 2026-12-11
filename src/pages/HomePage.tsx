@@ -107,7 +107,7 @@ export default function HomePage() {
               <p className="text-gray-400 text-xs font-semibold">— Boca Raton Homeowner</p>
             </div>
           </div>
-          <a href="/reviews/" className="inline-flex items-center gap-2 mt-6 text-red-500 hover:text-red-400 font-semibold text-sm transition-colors">
+          <a href="/reviews" className="inline-flex items-center gap-2 mt-6 text-red-500 hover:text-red-400 font-semibold text-sm transition-colors">
             Read All Reviews →
           </a>
         </div>
@@ -469,7 +469,7 @@ export default function HomePage() {
                     {/* Roof Replacement */}
                     <tr className="border-b border-gray-700/50 hover:bg-gray-800/50 transition-colors duration-200">
                       <td className="px-6 py-4">
-                        <a href="/roof-replacement-process/" className="text-red-400 hover:text-red-300 font-semibold hover:underline transition-colors">Roof Replacement Process</a>
+                        <a href="/roof-replacement-process" className="text-red-400 hover:text-red-300 font-semibold hover:underline transition-colors">Roof Replacement Process</a>
                       </td>
                       <td className="px-6 py-4 text-gray-300">
                         Aging or storm-damaged roofs
@@ -510,7 +510,7 @@ export default function HomePage() {
                     {/* Tile Roofing */}
                     <tr className="border-b border-gray-700/50 hover:bg-gray-800/50 transition-colors duration-200">
                       <td className="px-6 py-4">
-                        <a href="/tile-roofing/" className="text-red-400 hover:text-red-300 font-semibold hover:underline transition-colors">
+                        <a href="/tile-roofing" className="text-red-400 hover:text-red-300 font-semibold hover:underline transition-colors">
                           Tile Roofing
                         </a>
                       </td>
@@ -525,7 +525,7 @@ export default function HomePage() {
                     {/* Metal Roofing */}
                     <tr className="border-b border-gray-700/50 hover:bg-gray-800/50 transition-colors duration-200">
                       <td className="px-6 py-4">
-                        <a href="/metal-roofing/" className="text-red-400 hover:text-red-300 font-semibold hover:underline transition-colors">
+                        <a href="/metal-roofing" className="text-red-400 hover:text-red-300 font-semibold hover:underline transition-colors">
                           Metal Roofing
                         </a>
                       </td>
@@ -540,7 +540,7 @@ export default function HomePage() {
                     {/* Flat Roofing */}
                     <tr className="border-b border-gray-700/50 hover:bg-gray-800/50 transition-colors duration-200">
                       <td className="px-6 py-4">
-                        <a href="/flat-roofing/" className="text-red-400 hover:text-red-300 font-semibold hover:underline transition-colors">
+                        <a href="/flat-roofing" className="text-red-400 hover:text-red-300 font-semibold hover:underline transition-colors">
                           Flat Roofing
                         </a>
                         <span className="text-gray-400 text-sm block mt-1">(PVC/TPO/EPDM)</span>
@@ -556,7 +556,7 @@ export default function HomePage() {
                     {/* Inspections & Maintenance */}
                     <tr className="hover:bg-gray-800/50 transition-colors duration-200">
                       <td className="px-6 py-4">
-                        <a href="/roof-inspection/" className="text-red-400 hover:text-red-300 font-semibold hover:underline transition-colors">
+                        <a href="/roof-inspection" className="text-red-400 hover:text-red-300 font-semibold hover:underline transition-colors">
                           Inspections & Maintenance
                         </a>
                       </td>

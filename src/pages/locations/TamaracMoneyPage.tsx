@@ -191,7 +191,7 @@ export default function TamaracMoneyPage() {
             <span className="text-zinc-400">/</span>
             <span className="text-zinc-400">Roofing</span>
             <span className="text-zinc-400">/</span>
-            <Link to="/locations/service-areas/" className="text-zinc-400 hover:text-red-600 transition-colors">
+            <Link to="/locations/service-areas" className="text-zinc-400 hover:text-red-600 transition-colors">
               Service Areas
             </Link>
             <span className="text-zinc-400">/</span>
@@ -241,7 +241,7 @@ export default function TamaracMoneyPage() {
             </div>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
-                to="/contact/"
+                to="/contact"
                 className="px-8 py-4 bg-red-600 text-white rounded-lg font-semibold hover:bg-red-700 transition-all duration-300 text-lg"
               >
                 Schedule Free Inspection in Tamarac
@@ -370,7 +370,7 @@ export default function TamaracMoneyPage() {
               ))}
             </div>
             <div className="text-center">
-              <Link to="/locations/" className="inline-flex items-center gap-2 text-red-500 hover:text-red-400 font-semibold transition-colors">
+              <Link to="/locations/service-areas" className="inline-flex items-center gap-2 text-red-500 hover:text-red-400 font-semibold transition-colors">
                 View All Service Areas <ArrowRight className="w-4 h-4" />
               </Link>
             </div>
@@ -429,7 +429,7 @@ export default function TamaracMoneyPage() {
             <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">Call (754) 227-5605 or Request Free Estimate</h2>
             <p className="text-zinc-400 text-lg mb-8 max-w-2xl mx-auto">Serving all of Tamarac from our Deerfield Beach headquarters since 2005. Licenses CCC-1331464 | CGC-1526236.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center mb-6">
-              <Link to="/contact/" className="px-8 py-4 bg-red-600 text-white rounded-lg font-semibold hover:bg-red-700 transition-all duration-300 text-lg">Request Free Estimate</Link>
+              <Link to="/contact" className="px-8 py-4 bg-red-600 text-white rounded-lg font-semibold hover:bg-red-700 transition-all duration-300 text-lg">Request Free Estimate</Link>
               <a href="tel:+17542275605" className="px-8 py-4 bg-zinc-800 text-white rounded-lg font-semibold hover:bg-zinc-700 transition-all duration-300 text-lg flex items-center justify-center gap-2 border border-zinc-700">
                 <Phone className="w-5 h-5" />(754) 227-5605
               </a>

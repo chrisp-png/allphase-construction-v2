@@ -42,7 +42,7 @@ export default function DavieRoofInspectionPage() {
     },
     {
       question: 'Do you help with insurance claims after storms?',
-      answer: 'We don\'t handle insurance claims. Our inspection gives you a written report with photos of your roof\'s condition, including any storm-related damage we find.',
+      answer: 'We don\'t handle insurance claims. Our inspection gives you photos of your roof\'s condition, including any storm-related damage we find.',
     },
   ];
 

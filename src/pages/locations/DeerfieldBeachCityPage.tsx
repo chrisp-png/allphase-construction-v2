@@ -1056,7 +1056,7 @@ export default function DeerfieldBeachCityPage() {
                 (754) 227-5605
               </a>{' '}
               or{' '}
-              <a href="/roof-inspection/" className="text-red-600 hover:text-red-500 font-semibold transition-colors">
+              <a href="/roof-inspection" className="text-red-600 hover:text-red-500 font-semibold transition-colors">
                 request a roof assessment online
               </a>.
             </p>

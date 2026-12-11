@@ -39,7 +39,7 @@ export default function PalmBeachCountyRoofRepairPage() {
     },
     {
       question: "Do you help with insurance claims?",
-      answer: "We don't handle insurance claims, and coverage decisions are made by your insurer. Our inspection gives you a written report with photos of your roof's condition."
+      answer: "We don't handle insurance claims, and coverage decisions are made by your insurer. Our inspection gives you photos of your roof's condition."
     }
   ];
 
@@ -85,7 +85,7 @@ export default function PalmBeachCountyRoofRepairPage() {
 
               <div className="text-lg md:text-xl text-zinc-300 mb-10 leading-relaxed space-y-4">
                 <p>
-                  Properties across Palm Beach County face sustained UV cycling, coastal humidity, and seasonal storm exposure that can accelerate roof deterioration. All Phase Construction USA provides inspection-first roof repair services designed to identify the root cause of leaks, material failures, or component distress before recommending a corrective approach. Every project begins with a <Link to="/roof-inspection/" className="text-red-600 hover:text-red-500 underline transition-colors">diagnostic roof inspection</Link> to assess conditions under the Florida Building Code and determine whether targeted repair is appropriate for the observed issues.
+                  Properties across Palm Beach County face sustained UV cycling, coastal humidity, and seasonal storm exposure that can accelerate roof deterioration. All Phase Construction USA provides inspection-first roof repair services designed to identify the root cause of leaks, material failures, or component distress before recommending a corrective approach. Every project begins with a <Link to="/roof-inspection" className="text-red-600 hover:text-red-500 underline transition-colors">diagnostic roof inspection</Link> to assess conditions under the Florida Building Code and determine whether targeted repair is appropriate for the observed issues.
                 </p>
               </div>
 
@@ -342,7 +342,7 @@ export default function PalmBeachCountyRoofRepairPage() {
               </p>
 
               <p>
-                Property owners across <Link to="/locations/palm-beach-county" className="text-red-600 hover:text-red-500 underline transition-colors">Palm Beach County</Link> can explore our <Link to="/roof-cost-calculator/" className="text-red-600 hover:text-red-500 underline transition-colors">roof cost calculator</Link> for early planning. <Link to="/easy-payments/" className="text-red-600 hover:text-red-500 underline transition-colors">Financing options</Link> are available to support repair and replacement projects.
+                Property owners across <Link to="/locations/palm-beach-county" className="text-red-600 hover:text-red-500 underline transition-colors">Palm Beach County</Link> can explore our <Link to="/roof-cost-calculator" className="text-red-600 hover:text-red-500 underline transition-colors">roof cost calculator</Link> for early planning. <Link to="/easy-payments" className="text-red-600 hover:text-red-500 underline transition-colors">Financing options</Link> are available to support repair and replacement projects.
               </p>
             </div>
           </div>

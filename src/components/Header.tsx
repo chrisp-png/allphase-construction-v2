@@ -294,13 +294,13 @@ export default function Header() {
               </button>
               <div className="absolute top-full left-0 mt-2 w-56 bg-black border border-gray-800 rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
                 <Link
-              to="/locations/deerfield-beach/"
+              to="/locations/deerfield-beach"
               className="block px-4 py-3 text-white hover:bg-red-600 transition-colors first:rounded-t-lg last:rounded-b-lg"
             >
               Deerfield Beach
             </Link>
             <Link
-              to="/locations/service-areas/"
+              to="/locations/service-areas"
               className="block px-4 py-3 text-white hover:bg-red-600 transition-colors first:rounded-t-lg last:rounded-b-lg"
             >
               Service Areas
@@ -316,7 +316,7 @@ export default function Header() {
 
             <div className="relative group">
               <Link
-                to="/learning-center/"
+                to="/learning-center"
                 className="text-white hover:text-red-600 transition-colors font-medium flex items-center gap-1 focus:outline-none focus:ring-2 focus:ring-red-600 rounded px-2 py-3 text-base whitespace-nowrap"
                 aria-label="Learning Center menu"
                 aria-haspopup="true"
@@ -337,7 +337,7 @@ export default function Header() {
               </div>
             </div>
 
-            <Link to="/about-us/" className="text-white hover:text-red-600 transition-colors font-medium text-base whitespace-nowrap">
+            <Link to="/about-us" className="text-white hover:text-red-600 transition-colors font-medium text-base whitespace-nowrap">
               About
             </Link>
           </nav>
@@ -502,14 +502,14 @@ export default function Header() {
               {isLocationsOpen && (
                 <div className="pl-4 mt-2 space-y-2">
                   <Link
-                    to="/locations/deerfield-beach/"
+                    to="/locations/deerfield-beach"
                     className="block text-gray-400 hover:text-red-600 transition-colors py-3"
                     onClick={() => setIsMobileMenuOpen(false)}
                   >
                     Deerfield Beach
                   </Link>
                   <Link
-                    to="/locations/service-areas/"
+                    to="/locations/service-areas"
                     className="block text-gray-400 hover:text-red-600 transition-colors py-3"
                     onClick={() => setIsMobileMenuOpen(false)}
                   >
@@ -529,7 +529,7 @@ export default function Header() {
             <div>
               <div className="flex items-center justify-between w-full">
                 <Link
-                  to="/learning-center/"
+                  to="/learning-center"
                   className="flex-1 text-white hover:text-red-600 transition-colors py-3 font-medium"
                   onClick={() => setIsMobileMenuOpen(false)}
                 >
@@ -560,7 +560,7 @@ export default function Header() {
               )}
             </div>
 
-            <Link to="/about-us/" className="block text-white hover:text-red-600 transition-colors py-3 font-medium" onClick={() => setIsMobileMenuOpen(false)}>
+            <Link to="/about-us" className="block text-white hover:text-red-600 transition-colors py-3 font-medium" onClick={() => setIsMobileMenuOpen(false)}>
               About
             </Link>
 

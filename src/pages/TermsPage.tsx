@@ -176,7 +176,7 @@ export default function TermsPage() {
             <h2 className="text-2xl font-bold mb-4">Contact Information</h2>
             <div className="bg-zinc-900 border border-zinc-800 rounded-lg p-6">
               <p className="font-semibold text-white mb-2">All Phase Construction USA, LLC</p>
-              <p className="text-zinc-300">Email: <a href="mailto:info@allphaseusa.com" className="text-red-500 hover:text-red-400">info@allphaseusa.com</a></p>
+              <p className="text-zinc-300">Email: <a href="mailto:leads@allphaseusa.com" className="text-red-500 hover:text-red-400">leads@allphaseusa.com</a></p>
               <p className="text-zinc-300">Phone: <a href="tel:+17542275605" className="text-red-500 hover:text-red-400">(754) 227-5605</a></p>
             </div>
           </section>
@@ -184,7 +184,7 @@ export default function TermsPage() {
 
         <div className="mt-12 pt-8 border-t border-zinc-800">
           <Link
-            to="/contact/"
+            to="/contact"
             className="inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white px-8 py-4 rounded-lg font-semibold transition-colors"
           >
             Contact Us

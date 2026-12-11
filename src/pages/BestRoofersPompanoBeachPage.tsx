@@ -836,7 +836,7 @@ export default function BestRoofersPompanoBeachPage() {
               Any quote significantly below these ranges in Pompano Beach deserves close scrutiny. Contractors operating below market pricing may cut corners on coastal preparation, fastener grade, or warranty terms.
             </p>
             <p className="text-zinc-300 leading-relaxed">
-              Use our <Link to="/roof-cost-calculator/" className="text-red-500 hover:text-red-400 underline">roof cost calculator</Link> to estimate your project before calling for quotes.
+              Use our <Link to="/roof-cost-calculator" className="text-red-500 hover:text-red-400 underline">roof cost calculator</Link> to estimate your project before calling for quotes.
             </p>
           </div>
 

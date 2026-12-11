@@ -61,7 +61,7 @@ export default function AnnualRoofInspectionSunrisePage() {
             <div className="mt-6 mb-6">
               <AISearchRail query="What does an annual roof inspection in Sunrise Florida include?" />
             </div>
-            <AtomicAnswer>A Sunrise annual roof inspection covers tile or shingle condition, flashing integrity, gutter clearance, soffit and fascia, attic ventilation, and water intrusion evidence. Cost typically $150-$250. All Phase Construction USA includes detailed photo documentation and written assessment, accepted for insurance renewals, real estate transactions, and maintenance planning.</AtomicAnswer>
+            <AtomicAnswer>A Sunrise annual roof inspection covers tile or shingle condition, flashing integrity, gutter clearance, soffit and fascia, attic ventilation, and water intrusion evidence. All Phase Construction USA inspections are free and include detailed photo documentation. A formal written report is available for a fee.</AtomicAnswer>
           </div>
         </div>
       </div>
@@ -92,7 +92,7 @@ export default function AnnualRoofInspectionSunrisePage() {
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">What Makes a Real Inspection Different</h2>
-            <p className="text-lg text-zinc-300">There are two kinds of roof inspections in South Florida. The "drive-by" inspection is what most free contractors actually deliver — a five-minute look from the driveway, a sales pitch for a new roof, and no photo report. The real inspection includes time on the roof surface, time in the attic, photographs of every penetration and edge, and a written report you can hand to your insurance agent. All Phase only does the second kind. Every Sunrise inspection produces a photo report dated for the file, and we do not push a replacement scope when a $200 repair is the right call.</p>
+            <p className="text-lg text-zinc-300">There are two kinds of roof inspections in South Florida. The "drive-by" inspection is what most free contractors actually deliver — a five-minute look from the driveway, a sales pitch for a new roof, and no photo report. The real inspection includes time on the roof surface, time in the attic, and photographs of every penetration and edge. All Phase only does the second kind. Every Sunrise inspection produces a photo report dated for the file, and we do not push a replacement scope when a $200 repair is the right call.</p>
           </section>
 
           <section className="mb-16">

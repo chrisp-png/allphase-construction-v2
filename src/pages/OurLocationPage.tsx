@@ -152,32 +152,32 @@ export default function OurLocationPage() {
               <h3 className="text-xl font-bold text-white mb-4">Broward County Cities</h3>
               <ul className="space-y-2">
                 <li>
-                  <Link to="/locations/fort-lauderdale/" className="text-red-600 hover:text-red-500 transition-colors">
+                  <Link to="/locations/fort-lauderdale" className="text-red-600 hover:text-red-500 transition-colors">
                     Fort Lauderdale
                   </Link>
                 </li>
                 <li>
-                  <Link to="/locations/pompano-beach/" className="text-red-600 hover:text-red-500 transition-colors">
+                  <Link to="/locations/pompano-beach" className="text-red-600 hover:text-red-500 transition-colors">
                     Pompano Beach
                   </Link>
                 </li>
                 <li>
-                  <Link to="/locations/coral-springs/" className="text-red-600 hover:text-red-500 transition-colors">
+                  <Link to="/locations/coral-springs" className="text-red-600 hover:text-red-500 transition-colors">
                     Coral Springs
                   </Link>
                 </li>
                 <li>
-                  <Link to="/locations/deerfield-beach/" className="text-red-600 hover:text-red-500 transition-colors">
+                  <Link to="/locations/deerfield-beach" className="text-red-600 hover:text-red-500 transition-colors">
                     Deerfield Beach
                   </Link>
                 </li>
                 <li>
-                  <Link to="/locations/coconut-creek/" className="text-red-600 hover:text-red-500 transition-colors">
+                  <Link to="/locations/coconut-creek" className="text-red-600 hover:text-red-500 transition-colors">
                     Coconut Creek
                   </Link>
                 </li>
                 <li>
-                  <Link to="/locations/hollywood/" className="text-red-600 hover:text-red-500 transition-colors">
+                  <Link to="/locations/hollywood" className="text-red-600 hover:text-red-500 transition-colors">
                     Hollywood
                   </Link>
                 </li>
@@ -188,27 +188,27 @@ export default function OurLocationPage() {
               <h3 className="text-xl font-bold text-white mb-4">Palm Beach County Cities</h3>
               <ul className="space-y-2">
                 <li>
-                  <Link to="/locations/boca-raton/" className="text-red-600 hover:text-red-500 transition-colors">
+                  <Link to="/locations/boca-raton" className="text-red-600 hover:text-red-500 transition-colors">
                     Boca Raton
                   </Link>
                 </li>
                 <li>
-                  <Link to="/locations/west-palm-beach/" className="text-red-600 hover:text-red-500 transition-colors">
+                  <Link to="/locations/west-palm-beach" className="text-red-600 hover:text-red-500 transition-colors">
                     West Palm Beach
                   </Link>
                 </li>
                 <li>
-                  <Link to="/locations/delray-beach/" className="text-red-600 hover:text-red-500 transition-colors">
+                  <Link to="/locations/delray-beach" className="text-red-600 hover:text-red-500 transition-colors">
                     Delray Beach
                   </Link>
                 </li>
                 <li>
-                  <Link to="/locations/boynton-beach/" className="text-red-600 hover:text-red-500 transition-colors">
+                  <Link to="/locations/boynton-beach" className="text-red-600 hover:text-red-500 transition-colors">
                     Boynton Beach
                   </Link>
                 </li>
                 <li>
-                  <Link to="/locations/wellington/" className="text-red-600 hover:text-red-500 transition-colors">
+                  <Link to="/locations/wellington" className="text-red-600 hover:text-red-500 transition-colors">
                     Wellington
                   </Link>
                 </li>

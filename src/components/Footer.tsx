@@ -33,7 +33,7 @@ export default function Footer() {
               Call {cta.display}
             </a>
             <Link
-              to="/contact/"
+              to="/contact"
               className="inline-flex items-center justify-center px-8 py-4 text-lg font-semibold text-white bg-neutral-800 hover:bg-neutral-700 border border-neutral-600 transition-all duration-300 rounded-lg shadow-lg hover:shadow-xl transform hover:scale-105"
             >
               Request Free Estimate
@@ -169,37 +169,37 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link to="/residential-roofing/" className="hover:text-red-600 transition-colors">
+                <Link to="/residential-roofing" className="hover:text-red-600 transition-colors">
                   Residential Roofing
                 </Link>
               </li>
               <li>
-                <Link to="/commercial-roofing/" className="hover:text-red-600 transition-colors">
+                <Link to="/commercial-roofing" className="hover:text-red-600 transition-colors">
                   Commercial Roofing
                 </Link>
               </li>
               <li>
-                <Link to="/tile-roofing/" className="hover:text-red-600 transition-colors">
+                <Link to="/tile-roofing" className="hover:text-red-600 transition-colors">
                   Tile Roofing
                 </Link>
               </li>
               <li>
-                <Link to="/metal-roofing/" className="hover:text-red-600 transition-colors">
+                <Link to="/metal-roofing" className="hover:text-red-600 transition-colors">
                   Metal Roofing
                 </Link>
               </li>
               <li>
-                <Link to="/shingle-roofing/" className="hover:text-red-600 transition-colors">
+                <Link to="/shingle-roofing" className="hover:text-red-600 transition-colors">
                   Shingle Roofing
                 </Link>
               </li>
               <li>
-                <Link to="/flat-roofing/" className="hover:text-red-600 transition-colors">
+                <Link to="/flat-roofing" className="hover:text-red-600 transition-colors">
                   Flat Roofing
                 </Link>
               </li>
               <li>
-                <Link to="/roof-repair/" className="hover:text-red-600 transition-colors">
+                <Link to="/roof-repair" className="hover:text-red-600 transition-colors">
                   Roof Repair
                 </Link>
               </li>
@@ -219,7 +219,7 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link to="/roof-replacement-process/" className="hover:text-red-600 transition-colors">
+                <Link to="/roof-replacement-process" className="hover:text-red-600 transition-colors">
                   Replacement Process
                 </Link>
               </li>
@@ -230,37 +230,37 @@ export default function Footer() {
             <h3 className="text-white font-semibold mb-4">Company</h3>
             <ul className="space-y-2 text-gray-400 text-sm">
               <li>
-                <Link to="/about-us/" className="hover:text-red-600 transition-colors">
+                <Link to="/about-us" className="hover:text-red-600 transition-colors">
                   About Us
                 </Link>
               </li>
               <li>
-                <Link to="/community/" className="hover:text-red-600 transition-colors">
+                <Link to="/community" className="hover:text-red-600 transition-colors">
                   Community Involvement
                 </Link>
               </li>
               <li>
-                <Link to="/projects/" className="hover:text-red-600 transition-colors">
+                <Link to="/projects" className="hover:text-red-600 transition-colors">
                   Our Projects
                 </Link>
               </li>
               <li>
-                <Link to="/reviews/" className="hover:text-red-600 transition-colors">
+                <Link to="/reviews" className="hover:text-red-600 transition-colors">
                   Reviews
                 </Link>
               </li>
               <li>
-                <Link to="/blog/" className="hover:text-red-600 transition-colors">
+                <Link to="/blog" className="hover:text-red-600 transition-colors">
                   Blog
                 </Link>
               </li>
               <li>
-                                <Link to="/frequently-asked-questions/" className="hover:text-red-600 transition-colors">
+                                <Link to="/frequently-asked-questions" className="hover:text-red-600 transition-colors">
                   FAQ
                 </Link>
               </li>
               <li>
-                <Link to="/contact/" className="hover:text-red-600 transition-colors">
+                <Link to="/contact" className="hover:text-red-600 transition-colors">
                   Contact
                 </Link>
               </li>
@@ -271,27 +271,27 @@ export default function Footer() {
             <h3 className="text-white font-semibold mb-4">Resources</h3>
             <ul className="space-y-2 text-gray-400 text-sm">
               <li>
-                <Link to="/roof-inspection/" className="hover:text-red-600 transition-colors">
+                <Link to="/roof-inspection" className="hover:text-red-600 transition-colors">
                   Roof Inspection Guide
                 </Link>
               </li>
               <li>
-                <Link to="/roof-replacement-process/" className="hover:text-red-600 transition-colors">
+                <Link to="/roof-replacement-process" className="hover:text-red-600 transition-colors">
                   Roof Replacement Process
                 </Link>
               </li>
               <li>
-                <Link to="/roof-repair/" className="hover:text-red-600 transition-colors">
+                <Link to="/roof-repair" className="hover:text-red-600 transition-colors">
                   Roof Repair Services
                 </Link>
               </li>
               <li>
-                <Link to="/roof-cost-calculator/" className="hover:text-red-600 transition-colors">
+                <Link to="/roof-cost-calculator" className="hover:text-red-600 transition-colors">
                   Roof Cost Calculator
                 </Link>
               </li>
               <li>
-                <Link to="/free-roof-estimate/" className="hover:text-red-600 transition-colors">
+                <Link to="/free-roof-estimate" className="hover:text-red-600 transition-colors">
                   Free Roof Estimate
                 </Link>
               </li>
@@ -301,7 +301,7 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link to="/blog/" className="hover:text-red-600 transition-colors">
+                <Link to="/blog" className="hover:text-red-600 transition-colors">
                   Roofing Blog
                 </Link>
               </li>
@@ -312,7 +312,7 @@ export default function Footer() {
             <h3 className="text-white font-semibold mb-4">Service Areas</h3>
             <ul className="space-y-2 text-gray-400 text-sm">
               <li>
-                <Link to="/locations/deerfield-beach/" className="hover:text-red-600 transition-colors font-medium">
+                <Link to="/locations/deerfield-beach" className="hover:text-red-600 transition-colors font-medium">
                   Deerfield Beach (HQ)
                 </Link>
               </li>
@@ -320,22 +320,22 @@ export default function Footer() {
                 <span className="text-gray-400 text-xs uppercase tracking-wider">Palm Beach County</span>
               </li>
               <li>
-                <Link to="/locations/boca-raton/" className="hover:text-red-600 transition-colors">
+                <Link to="/locations/boca-raton" className="hover:text-red-600 transition-colors">
                   Boca Raton
                 </Link>
               </li>
               <li>
-                <Link to="/locations/boynton-beach/" className="hover:text-red-600 transition-colors">
+                <Link to="/locations/boynton-beach" className="hover:text-red-600 transition-colors">
                   Boynton Beach
                 </Link>
               </li>
               <li>
-                <Link to="/locations/delray-beach/" className="hover:text-red-600 transition-colors">
+                <Link to="/locations/delray-beach" className="hover:text-red-600 transition-colors">
                   Delray Beach
                 </Link>
               </li>
               <li>
-                <Link to="/locations/west-palm-beach/" className="hover:text-red-600 transition-colors">
+                <Link to="/locations/west-palm-beach" className="hover:text-red-600 transition-colors">
                   West Palm Beach
                 </Link>
               </li>
@@ -343,22 +343,22 @@ export default function Footer() {
                 <span className="text-gray-400 text-xs uppercase tracking-wider">Broward County</span>
               </li>
               <li>
-                <Link to="/locations/coral-springs/" className="hover:text-red-600 transition-colors">
+                <Link to="/locations/coral-springs" className="hover:text-red-600 transition-colors">
                   Coral Springs
                 </Link>
               </li>
               <li>
-                <Link to="/locations/fort-lauderdale/" className="hover:text-red-600 transition-colors">
+                <Link to="/locations/fort-lauderdale" className="hover:text-red-600 transition-colors">
                   Fort Lauderdale
                 </Link>
               </li>
               <li>
-                <Link to="/locations/pompano-beach/" className="hover:text-red-600 transition-colors">
+                <Link to="/locations/pompano-beach" className="hover:text-red-600 transition-colors">
                   Pompano Beach
                 </Link>
               </li>
               <li className="pt-2 mt-2 border-t border-neutral-800">
-                <Link to="/sitemap/#palm-beach-county" className="hover:text-red-600 transition-colors hover:underline font-medium inline-flex items-center gap-1">
+                <Link to="/sitemap#palm-beach-county" className="hover:text-red-600 transition-colors hover:underline font-medium inline-flex items-center gap-1">
                   View All Cities <ArrowRight size={14} />
                 </Link>
               </li>
@@ -443,19 +443,19 @@ export default function Footer() {
               © 2025 All Phase Construction USA, LLC. All rights reserved.
             </p>
             <div className="flex gap-6 text-gray-400 text-sm">
-              <Link to="/privacy/" className="hover:text-red-600 transition-colors">
+              <Link to="/privacy" className="hover:text-red-600 transition-colors">
                 Privacy Policy
               </Link>
               <span>|</span>
-              <Link to="/terms/" className="hover:text-red-600 transition-colors">
+              <Link to="/terms" className="hover:text-red-600 transition-colors">
                 Terms of Service
               </Link>
               <span>|</span>
-              <Link to="/accessibility/" className="hover:text-red-600 transition-colors">
+              <Link to="/accessibility" className="hover:text-red-600 transition-colors">
                 Accessibility
               </Link>
               <span>|</span>
-              <Link to="/sitemap/" className="hover:text-red-600 transition-colors">
+              <Link to="/sitemap" className="hover:text-red-600 transition-colors">
                 Sitemap
               </Link>
             </div>

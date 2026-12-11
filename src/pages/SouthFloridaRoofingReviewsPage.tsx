@@ -14,7 +14,7 @@ export default function SouthFloridaRoofingReviewsPage() {
     },
     {
       q: 'Do South Florida roofers handle insurance claims?',
-      a: 'All Phase Construction USA does not handle insurance claims. Our inspection gives you a written report with photos of your roof\'s condition.'
+      a: 'All Phase Construction USA does not handle insurance claims. Our inspection gives you photos of your roof\'s condition.'
     },
     {
       q: 'What is the Florida 25% rule for roof replacement?',

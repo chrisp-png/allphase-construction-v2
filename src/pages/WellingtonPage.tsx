@@ -50,7 +50,7 @@ export default function WellingtonPage() {
     },
     {
       question: 'Does All Phase Construction USA handle insurance claims for storm damage in Wellington?',
-      answer: 'No. We don\'t handle insurance claims. Our 21-point inspection gives you a written report with photos of your roof\'s condition.'
+      answer: 'No. We don\'t handle insurance claims. Our 21-point inspection gives you photos of your roof\'s condition.'
     },
     {
       question: 'How do I know if I need a roof repair or a full roof replacement?',
@@ -109,7 +109,7 @@ export default function WellingtonPage() {
               Home
             </Link>
             <span className="text-zinc-600">/</span>
-            <Link to="/locations/service-areas/" className="text-zinc-400 hover:text-red-600 transition-colors">
+            <Link to="/locations/service-areas" className="text-zinc-400 hover:text-red-600 transition-colors">
               Service Areas
             </Link>
             <span className="text-zinc-600">/</span>

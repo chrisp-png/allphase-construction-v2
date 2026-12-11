@@ -384,7 +384,7 @@ export default function HappyCustomers() {
 
         <div className="text-center">
           <a
-            href="/projects/"
+            href="/projects"
             className="inline-block px-8 py-3 border-2 border-red-400 text-red-400 font-semibold rounded-lg hover:bg-red-400 hover:text-black transition-colors duration-300"
           >
             View All Projects

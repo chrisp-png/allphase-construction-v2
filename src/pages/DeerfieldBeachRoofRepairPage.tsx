@@ -36,7 +36,7 @@ export default function DeerfieldBeachRoofRepairPage() {
     },
     {
       question: "Does insurance usually cover roof repairs?",
-      answer: "Coverage depends on policy terms and cause of damage, and coverage decisions are made by your insurer. We don't handle insurance claims; our inspection gives you a written report with photos of your roof's condition."
+      answer: "Coverage depends on policy terms and cause of damage, and coverage decisions are made by your insurer. We don't handle insurance claims; our inspection gives you photos of your roof's condition."
     }
   ];
 

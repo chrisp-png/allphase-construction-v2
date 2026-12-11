@@ -1060,7 +1060,7 @@ export default function BestRoofersDaviePage() {
               Any quote significantly below these ranges in Davie deserves close scrutiny.
             </p>
             <p className="text-zinc-300 leading-relaxed">
-              Use our <Link to="/roof-cost-calculator/" className="text-red-500 hover:text-red-400 underline">roof cost calculator</Link> to estimate your project before calling.
+              Use our <Link to="/roof-cost-calculator" className="text-red-500 hover:text-red-400 underline">roof cost calculator</Link> to estimate your project before calling.
             </p>
           </div>
 

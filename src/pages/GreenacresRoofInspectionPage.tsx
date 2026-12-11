@@ -38,7 +38,7 @@ export default function GreenacresRoofInspectionPage() {
     },
     {
       question: 'Do you help with insurance claims?',
-      answer: 'We don\'t handle insurance claims. Our inspection gives you a written report with photos of your roof\'s condition.',
+      answer: 'We don\'t handle insurance claims. Our inspection gives you photos of your roof\'s condition.',
     },
   ];
 

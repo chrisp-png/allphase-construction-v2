@@ -37,7 +37,7 @@ function buildFaqs(cityName: string, county: string, hvhz: boolean, neighborhood
     },
     {
       question: `Do you offer free roof inspections in ${cityName}?`,
-      answer: `Yes. We provide free, no-pressure roof inspections throughout ${cityName} from our Deerfield Beach headquarters. A licensed estimator walks the roof, photographs every elevation, and gives you a written assessment with a transparent replacement quote — no obligation to move forward.`
+      answer: `Yes. We provide free, no-pressure roof inspections throughout ${cityName} from our Deerfield Beach headquarters. A licensed estimator walks the roof, photographs every elevation, and gives you photos and a written, transparent replacement quote — no obligation to move forward.`
     },
     {
       question: `What ${cityName} neighborhoods do you serve?`,

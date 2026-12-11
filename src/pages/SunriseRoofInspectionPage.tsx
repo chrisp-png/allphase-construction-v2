@@ -30,7 +30,7 @@ export default function SunriseRoofInspectionPage() {
     },
     {
       question: 'Will the inspection report help with my insurance company?',
-      answer: 'We don\'t handle insurance claims. Our inspection gives you a written report with photos of your roof\'s condition for your records.',
+      answer: 'We don\'t handle insurance claims. Our inspection gives you photos of your roof\'s condition for your records.',
     },
     {
       question: 'Do you walk the roof or use drones?',

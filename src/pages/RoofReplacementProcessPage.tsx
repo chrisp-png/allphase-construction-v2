@@ -84,7 +84,7 @@ export default function RoofReplacementProcessPage() {
     },
     {
       question: 'Will my insurance cover roof replacement in South Florida?',
-      answer: 'Insurance coverage depends on the cause of damage and your policy terms. Storm damage (wind, hail) with documented loss is typically covered minus your deductible. However, age-related wear and maintenance issues are not covered. We don\'t handle insurance claims; our inspection gives you a written report with photos of your roof\'s condition. Insurance companies in Florida require proper permits and code-compliant installation—unpermitted work voids coverage.'
+      answer: 'Insurance coverage depends on the cause of damage and your policy terms. Storm damage (wind, hail) with documented loss is typically covered minus your deductible. However, age-related wear and maintenance issues are not covered. We don\'t handle insurance claims; our inspection gives you photos of your roof\'s condition. Insurance companies in Florida require proper permits and code-compliant installation—unpermitted work voids coverage.'
     },
     {
       question: 'Do I need to be home during the roof replacement?',
@@ -517,7 +517,7 @@ export default function RoofReplacementProcessPage() {
                   </li>
                   <li className="flex items-start gap-3">
                     <CheckCircle2 className="w-5 h-5 text-red-500 mt-0.5 flex-shrink-0" />
-                    <span className="leading-relaxed"><strong className="text-white">Written Reports:</strong> You receive a detailed inspection report with annotated photos, not just a verbal summary.</span>
+                    <span className="leading-relaxed"><strong className="text-white">Photo documentation:</strong> You receive annotated photos of what we find, not just a verbal summary.</span>
                   </li>
                   <li className="flex items-start gap-3">
                     <CheckCircle2 className="w-5 h-5 text-red-500 mt-0.5 flex-shrink-0" />

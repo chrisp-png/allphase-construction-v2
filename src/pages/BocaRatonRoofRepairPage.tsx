@@ -36,7 +36,7 @@ export default function BocaRatonRoofRepairPage() {
     },
     {
       question: "Do you help with insurance claims?",
-      answer: "We don't handle insurance claims, and coverage decisions are made by your insurer. Our inspection gives you a written report with photos of your roof's condition."
+      answer: "We don't handle insurance claims, and coverage decisions are made by your insurer. Our inspection gives you photos of your roof's condition."
     }
   ];
 
@@ -88,7 +88,7 @@ export default function BocaRatonRoofRepairPage() {
 
               <div className="text-lg md:text-xl text-zinc-300 mb-10 leading-relaxed space-y-4">
                 <p>
-                  Homes and commercial properties in Boca Raton face intense UV exposure, seasonal storm activity, and long-term heat cycling that can accelerate roof wear. All Phase Construction USA provides inspection-first roof repair services designed to identify the root cause of leaks, fastener failure, or material deterioration before recommending a repair approach. Every project begins with a <Link to="/roof-inspection/" className="text-red-600 hover:text-red-500 underline transition-colors">diagnostic roof inspection</Link> to assess conditions under the Florida Building Code and determine whether targeted repair is appropriate versus broader corrective work.
+                  Homes and commercial properties in Boca Raton face intense UV exposure, seasonal storm activity, and long-term heat cycling that can accelerate roof wear. All Phase Construction USA provides inspection-first roof repair services designed to identify the root cause of leaks, fastener failure, or material deterioration before recommending a repair approach. Every project begins with a <Link to="/roof-inspection" className="text-red-600 hover:text-red-500 underline transition-colors">diagnostic roof inspection</Link> to assess conditions under the Florida Building Code and determine whether targeted repair is appropriate versus broader corrective work.
                 </p>
               </div>
 
@@ -414,7 +414,7 @@ export default function BocaRatonRoofRepairPage() {
             </div>
 
             <p className="text-lg text-zinc-300 mb-8 leading-relaxed">
-              Property owners can also explore the <Link to="/locations/deerfield-beach/service-area/boca-raton/" className="text-red-600 hover:text-red-500 underline transition-colors">Boca Raton service area hub</Link> and use our <a href="https://allphaseconstructionfl.com/roof-cost-calculator/" className="text-red-600 hover:text-red-500 underline transition-colors">roof cost estimate tool</a> for early planning. <Link to="/easy-payments/" className="text-red-600 hover:text-red-500 underline transition-colors">Financing options</Link> are available.
+              Property owners can also explore the <Link to="/locations/deerfield-beach/service-area/boca-raton" className="text-red-600 hover:text-red-500 underline transition-colors">Boca Raton service area hub</Link> and use our <a href="https://allphaseconstructionfl.com/roof-cost-calculator/" className="text-red-600 hover:text-red-500 underline transition-colors">roof cost estimate tool</a> for early planning. <Link to="/easy-payments" className="text-red-600 hover:text-red-500 underline transition-colors">Financing options</Link> are available.
             </p>
           </div>
         </section>

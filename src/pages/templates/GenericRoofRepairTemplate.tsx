@@ -86,7 +86,7 @@ export default function GenericRoofRepairTemplate() {
                 <ChevronRight className="w-4 h-4" />
                 <span className="text-zinc-500">Roofing</span>
                 <ChevronRight className="w-4 h-4" />
-                <Link to="/roof-repair/" className="hover:text-red-600 transition-colors">Roof Repair</Link>
+                <Link to="/roof-repair" className="hover:text-red-600 transition-colors">Roof Repair</Link>
                 <ChevronRight className="w-4 h-4" />
                 <span className="text-white">{cityName}</span>
               </nav>
@@ -97,7 +97,7 @@ export default function GenericRoofRepairTemplate() {
 
               <div className="text-lg md:text-xl text-zinc-300 mb-10 leading-relaxed space-y-4">
                 <p>
-                  Roofs in {cityName} take a beating. Strong sun, heavy storms, and year-round heat all speed up wear and tear. That's why we start every repair with a <Link to="/roof-inspection/" className="text-red-600 hover:text-red-500 underline transition-colors">diagnostic roof inspection</Link>. We find the real cause of the problem — whether it's a leak, loose fasteners, or worn materials. Then we give you a clear plan based on <a href="https://www.floridabuilding.org/" target="_blank" rel="noopener noreferrer" className="text-red-600 hover:text-red-500 underline transition-colors">Florida Building Code</a> standards: fix the issue or replace the roof.
+                  Roofs in {cityName} take a beating. Strong sun, heavy storms, and year-round heat all speed up wear and tear. That's why we start every repair with a <Link to="/roof-inspection" className="text-red-600 hover:text-red-500 underline transition-colors">diagnostic roof inspection</Link>. We find the real cause of the problem — whether it's a leak, loose fasteners, or worn materials. Then we give you a clear plan based on <a href="https://www.floridabuilding.org/" target="_blank" rel="noopener noreferrer" className="text-red-600 hover:text-red-500 underline transition-colors">Florida Building Code</a> standards: fix the issue or replace the roof.
                 </p>
               </div>
 
@@ -236,7 +236,7 @@ export default function GenericRoofRepairTemplate() {
                   Beyond structural concerns, delaying repairs can affect your insurance coverage. Many Florida insurers require roofs to be in good condition as a condition of coverage. If an adjuster finds pre-existing damage that wasn't addressed, storm damage claims can be denied or reduced. Keeping your roof in repair-ready condition protects both your home and your policy.
                 </p>
                 <p>
-                  Our repair process starts with a thorough <Link to="/roof-inspection/" className="text-red-600 hover:text-red-500 underline transition-colors">diagnostic inspection</Link> to identify every issue — not just the obvious one. We document everything with photos and provide a written scope of work before any repair begins. No guesswork, no surprises.
+                  Our repair process starts with a thorough <Link to="/roof-inspection" className="text-red-600 hover:text-red-500 underline transition-colors">diagnostic inspection</Link> to identify every issue — not just the obvious one. We document everything with photos and provide a written scope of work before any repair begins. No guesswork, no surprises.
                 </p>
               </div>
             </div>
@@ -284,7 +284,7 @@ export default function GenericRoofRepairTemplate() {
                   {cityName} sits in one of the most storm-active regions in the United States. Hurricane-force winds, driving rain, and hail can damage even well-maintained roofs. After a storm, the priority is getting your home protected quickly while ensuring the repair meets Florida Building Code standards.
                 </p>
                 <p>
-                  After storm damage, we can install a temporary tarp when needed to prevent further water intrusion. Once conditions allow, we perform a full inspection and give you a written report with photos. We don't inflate damage reports or push unnecessary replacements — we tell you exactly what happened and what it takes to fix it properly.
+                  After storm damage, we can install a temporary tarp when needed to prevent further water intrusion. Once conditions allow, we perform a full inspection and give you photos of what we find. We don't inflate damage reports or push unnecessary replacements — we tell you exactly what happened and what it takes to fix it properly.
                 </p>
                 <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-6 mt-6">
                   <h3 className="text-xl font-bold mb-4 text-white">After a Storm: What to Do</h3>
@@ -315,7 +315,7 @@ export default function GenericRoofRepairTemplate() {
                   We provide detailed, itemized estimates so you know exactly what you're paying for. There are no hidden fees or surprise charges. If we discover additional issues during the repair that weren't visible during inspection, we stop and discuss them with you before proceeding.
                 </p>
                 <p>
-                  For homeowners concerned about costs, a comprehensive repair with a <strong className="text-white">5-year certification letter</strong> can be a smart alternative to full replacement — extending your roof's insurable life at a fraction of the cost. Learn more about the <Link to="/roof-repair/" className="text-red-600 hover:text-red-500 underline transition-colors">5-year roof certification process</Link>.
+                  For homeowners concerned about costs, a comprehensive repair with a <strong className="text-white">5-year certification letter</strong> can be a smart alternative to full replacement — extending your roof's insurable life at a fraction of the cost. Learn more about the <Link to="/roof-repair" className="text-red-600 hover:text-red-500 underline transition-colors">5-year roof certification process</Link>.
                 </p>
               </div>
             </div>

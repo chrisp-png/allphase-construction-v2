@@ -33,7 +33,7 @@ export default function DelrayBeachRoofRepairPage() {
     },
     {
       question: "Do you help with insurance claims?",
-      answer: "We don't handle insurance claims, and coverage decisions are made by your insurer. Our inspection gives you a written report with photos of your roof's condition."
+      answer: "We don't handle insurance claims, and coverage decisions are made by your insurer. Our inspection gives you photos of your roof's condition."
     },
     {
       question: "How much does roof repair cost in Delray Beach?",

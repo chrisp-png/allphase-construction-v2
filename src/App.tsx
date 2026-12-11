@@ -270,7 +270,7 @@ function AppContent() {
             <Route path="/lp/roof-replacement" element={<LpRoofReplacementPage />} />
             <Route path="/lp/roofing-company" element={<LpRoofingCompanyPage />} />
             <Route path="/hoa-condo-roof-financing" element={<HoaRoofFinancingPage />} />
-            <Route path="/calculator" element={<Navigate to="/roof-cost-calculator/" replace />} />
+            <Route path="/calculator" element={<Navigate to="/roof-cost-calculator" replace />} />
             <Route path="/contact" element={<ContactPage />} />
             <Route path="/about-us" element={<AboutPage />} />
             <Route path="/community" element={<CommunityPage />} />
@@ -373,7 +373,7 @@ function AppContent() {
             <Route path="/our-location" element={<OurLocationPage />} />
             <Route path="/blog" element={<BlogIndexPage />} />
             <Route path="/blog/:slug" element={<BlogPostPage />} />
-            <Route path="/locations" element={<Navigate to="/locations/deerfield-beach/" replace />} />
+            <Route path="/locations" element={<Navigate to="/locations/deerfield-beach" replace />} />
             <Route path="/locations/deerfield-beach" element={<DeerfieldBeachCityPage />} />
             <Route path="/locations/deerfield-beach/best-roofers-deerfield-beach" element={<BestRoofersDeerfieldBeachPage />} />
             <Route path="/locations/boca-raton" element={<BocaRatonMoneyPage />} />

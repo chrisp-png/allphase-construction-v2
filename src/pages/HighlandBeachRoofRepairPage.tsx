@@ -126,7 +126,7 @@ export default function HighlandBeachRoofRepairPage() {
 
           {/* Hero Paragraph */}
           <p className="text-xl text-zinc-300 mb-8 max-w-4xl leading-relaxed">
-            In a coastal community like Highland Beach, roof leaks and deterioration often start at penetrations, flashings, edge conditions, or specific slopes exposed to salt air, wind-driven rain, and thermal cycling. A <Link to="/roof-inspection/" className="text-red-500 hover:text-red-400 underline">diagnostic roof inspection</Link> determines the root cause and extent of the problem before prescribing repair scope, ensuring code-aware repairs that address the full affected zone—not just the visible wet spot.
+            In a coastal community like Highland Beach, roof leaks and deterioration often start at penetrations, flashings, edge conditions, or specific slopes exposed to salt air, wind-driven rain, and thermal cycling. A <Link to="/roof-inspection" className="text-red-500 hover:text-red-400 underline">diagnostic roof inspection</Link> determines the root cause and extent of the problem before prescribing repair scope, ensuring code-aware repairs that address the full affected zone—not just the visible wet spot.
           </p>
 
           {/* Key Points */}
@@ -148,7 +148,7 @@ export default function HighlandBeachRoofRepairPage() {
           {/* CTAs */}
           <div className="flex flex-col sm:flex-row gap-4">
             <Link
-              to="/contact/"
+              to="/contact"
               className="inline-flex items-center justify-center gap-2 bg-red-600 hover:bg-red-700 text-white px-8 py-4 rounded-lg font-semibold transition-colors text-lg"
             >
               Schedule Free Inspection
@@ -673,7 +673,7 @@ export default function HighlandBeachRoofRepairPage() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
-              to="/contact/"
+              to="/contact"
               className="inline-flex items-center justify-center gap-2 bg-red-600 hover:bg-red-700 text-white px-8 py-4 rounded-lg font-semibold transition-colors text-lg"
             >
               Schedule an Inspection

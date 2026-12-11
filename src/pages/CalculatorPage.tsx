@@ -76,7 +76,7 @@ export default function CalculatorPage() {
           "name": "Does insurance cover roof replacement in Florida?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Insurance covers roof replacement in Florida only when damage results from a covered peril (wind, hail, fire) rather than normal wear and age-related deterioration. Wind damage from hurricanes or tropical storms is commonly covered, subject to deductibles and policy limits. Age-related granule loss, UV degradation, and general wear are not covered. Many Florida policies now include special hurricane deductibles (percentage of dwelling coverage) and depreciation schedules that reduce coverage as roofs age. Always document storm damage with photos and contact your insurance company; a professional roof inspection gives you a written report of your roof's condition."
+            "text": "Insurance covers roof replacement in Florida only when damage results from a covered peril (wind, hail, fire) rather than normal wear and age-related deterioration. Wind damage from hurricanes or tropical storms is commonly covered, subject to deductibles and policy limits. Age-related granule loss, UV degradation, and general wear are not covered. Many Florida policies now include special hurricane deductibles (percentage of dwelling coverage) and depreciation schedules that reduce coverage as roofs age. Always document storm damage with photos and contact your insurance company; a professional roof inspection gives you photos of your roof's condition."
           }
         },
         {
@@ -179,11 +179,11 @@ export default function CalculatorPage() {
           {/* PR-223: hydrated mirror of the prerendered metal cost section (PR-215) */}
           <h2 className="text-2xl font-bold text-white mb-4">Metal Roof Cost in South Florida (2026)</h2>
           <p className="text-zinc-300 leading-relaxed mb-6">
-            Searching for a straight answer on metal roof cost? Here it is. Standing-seam metal in Broward and Palm Beach County runs <strong className="text-white">$11 to $21 per square foot installed</strong>, tear-off included. Steel vs aluminum and the panel gauge set where you land, and coastal jobs tend to land toward the top of the range. On a 2,000 sq ft roof that puts a complete standing-seam roof at roughly <strong className="text-white">$22,000 to $42,000 installed</strong>. Near the coast, aluminum is worth the step up: it will not rust in salt air the way steel can. The calculator below prices metal side-by-side with shingle, tile, and flat systems for your actual roof size, and our <Link to="/metal-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">metal roofing guide</Link> covers the engineering — seam types, clip spacing, gauge, and HVHZ requirements — behind those numbers.
+            Searching for a straight answer on metal roof cost? Here it is. Standing-seam metal in Broward and Palm Beach County runs <strong className="text-white">$11 to $21 per square foot installed</strong>, tear-off included. Steel vs aluminum and the panel gauge set where you land, and coastal jobs tend to land toward the top of the range. On a 2,000 sq ft roof that puts a complete standing-seam roof at roughly <strong className="text-white">$22,000 to $42,000 installed</strong>. Near the coast, aluminum is worth the step up: it will not rust in salt air the way steel can. The calculator below prices metal side-by-side with shingle, tile, and flat systems for your actual roof size, and our <Link to="/metal-roofing" className="text-white font-semibold hover:text-zinc-100 underline">metal roofing guide</Link> covers the engineering — seam types, clip spacing, gauge, and HVHZ requirements — behind those numbers.
           </p>
           <h2 className="text-2xl font-bold text-white mb-4">Understanding Your Roof Replacement Cost</h2>
           <p className="text-zinc-300 leading-relaxed mb-6">
-            Roof replacement costs in Broward County and Palm Beach County depend on your roof system — <Link to="/shingle-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">shingle</Link>, <Link to="/tile-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">tile</Link>, <Link to="/metal-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">metal</Link>, or <Link to="/flat-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">flat roofing</Link> — along with roof size, condition, and code requirements. The estimates above give you a starting range. For an exact number based on your actual roof, schedule a <Link to="/roof-inspection/" className="text-white font-semibold hover:text-zinc-100 underline">free roof inspection</Link>. In some cases, <Link to="/roofing-services/roof-repair/" className="text-white font-semibold hover:text-zinc-100 underline">roof repair</Link> may be a cost-effective alternative to full replacement.
+            Roof replacement costs in Broward County and Palm Beach County depend on your roof system — <Link to="/shingle-roofing" className="text-white font-semibold hover:text-zinc-100 underline">shingle</Link>, <Link to="/tile-roofing" className="text-white font-semibold hover:text-zinc-100 underline">tile</Link>, <Link to="/metal-roofing" className="text-white font-semibold hover:text-zinc-100 underline">metal</Link>, or <Link to="/flat-roofing" className="text-white font-semibold hover:text-zinc-100 underline">flat roofing</Link> — along with roof size, condition, and code requirements. The estimates above give you a starting range. For an exact number based on your actual roof, schedule a <Link to="/roof-inspection" className="text-white font-semibold hover:text-zinc-100 underline">free roof inspection</Link>. In some cases, <Link to="/roofing-services/roof-repair" className="text-white font-semibold hover:text-zinc-100 underline">roof repair</Link> may be a cost-effective alternative to full replacement.
           </p>
 
           <div className="bg-zinc-900 border border-zinc-800 rounded-lg p-6 mb-8">
@@ -216,7 +216,7 @@ export default function CalculatorPage() {
                 <tbody>
                   <tr className="border-b border-zinc-700 bg-zinc-800/30">
                     <td className="py-3 px-4 text-zinc-300">
-                      <Link to="/shingle-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">Asphalt Shingle</Link>
+                      <Link to="/shingle-roofing" className="text-white font-semibold hover:text-zinc-100 underline">Asphalt Shingle</Link>
                     </td>
                     <td className="py-3 px-4 text-white font-bold">$6.50–$11</td>
                     <td className="py-3 px-4 text-zinc-300">20–30 years</td>
@@ -224,7 +224,7 @@ export default function CalculatorPage() {
                   </tr>
                   <tr className="border-b border-zinc-700">
                     <td className="py-3 px-4 text-zinc-300">
-                      <Link to="/tile-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">Tile (Concrete / Clay)</Link>
+                      <Link to="/tile-roofing" className="text-white font-semibold hover:text-zinc-100 underline">Tile (Concrete / Clay)</Link>
                     </td>
                     <td className="py-3 px-4 text-white font-bold">$12–$19 concrete · $16–$26 clay</td>
                     <td className="py-3 px-4 text-zinc-300">30–50 years</td>
@@ -232,7 +232,7 @@ export default function CalculatorPage() {
                   </tr>
                   <tr className="border-b border-zinc-700 bg-zinc-800/30">
                     <td className="py-3 px-4 text-zinc-300">
-                      <Link to="/metal-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">Metal (Standing Seam)</Link>
+                      <Link to="/metal-roofing" className="text-white font-semibold hover:text-zinc-100 underline">Metal (Standing Seam)</Link>
                     </td>
                     <td className="py-3 px-4 text-white font-bold">$11–$21</td>
                     <td className="py-3 px-4 text-zinc-300">40–70 years</td>
@@ -240,7 +240,7 @@ export default function CalculatorPage() {
                   </tr>
                   <tr>
                     <td className="py-3 px-4 text-zinc-300">
-                      <Link to="/flat-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">Flat / Low-Slope</Link>
+                      <Link to="/flat-roofing" className="text-white font-semibold hover:text-zinc-100 underline">Flat / Low-Slope</Link>
                     </td>
                     <td className="py-3 px-4 text-white font-bold">$9–$16</td>
                     <td className="py-3 px-4 text-zinc-300">20–30 years</td>
@@ -317,7 +317,7 @@ export default function CalculatorPage() {
               Accurate roof replacement pricing requires an on-site inspection to evaluate roof condition, identify hidden issues, measure roof dimensions, assess <span className="text-amber-400 font-semibold">code compliance requirements</span>, and develop a detailed scope of work. Calculator estimates provide general pricing ranges but cannot account for site-specific variables that affect final costs.
             </p>
             <Link
-              to="/roof-inspection/"
+              to="/roof-inspection"
               className="inline-flex items-center justify-center px-6 py-3 bg-red-600 text-white font-semibold rounded hover:bg-red-700 transition-colors"
             >
               Schedule a Roof Inspection
@@ -338,7 +338,7 @@ export default function CalculatorPage() {
                   Investing slightly more during roof replacement to meet enhanced wind resistance standards may result in lower insurance costs over the life of the roof. Some of our customers have cut their homeowners insurance premium by as much as half after a new roof and an updated wind mitigation inspection. Results vary by home, policy and insurer.
                 </p>
                 <Link
-                  to="/roof-inspection/"
+                  to="/roof-inspection"
                   className="inline-flex items-center justify-center px-6 py-3 border-2 border-amber-600/60 text-amber-100 font-semibold rounded hover:bg-amber-900/30 hover:border-amber-500 transition-colors"
                 >
                   Learn About Wind Mitigation Inspections
@@ -361,7 +361,7 @@ export default function CalculatorPage() {
               Financing allows you to address urgent roof needs without depleting savings or delaying necessary work. Payment terms and rates vary based on credit approval, project scope, and selected financing program.
             </p>
             <Link
-              to="/easy-payments/"
+              to="/easy-payments"
               className="inline-flex items-center justify-center px-6 py-3 border-2 border-zinc-600 text-zinc-200 font-semibold rounded hover:bg-zinc-700/50 hover:border-zinc-500 transition-colors"
             >
               View Roofing Financing Options
@@ -450,12 +450,12 @@ export default function CalculatorPage() {
 
           <h3 className="text-xl font-bold text-white mb-3">Asphalt Shingles</h3>
           <p className="text-zinc-300 leading-relaxed mb-6">
-            There's new technology in the shingle world that most homeowners aren't aware of. Wind ratings have improved dramatically. Right now, Tamko offers the highest wind rating in the industry at 160 mph for <Link to="/shingle-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">shingles</Link> — which matters when you're in a hurricane zone. Not all shingles are created equal, and the wind rating directly affects both your safety during a storm and your insurance premiums.
+            There's new technology in the shingle world that most homeowners aren't aware of. Wind ratings have improved dramatically. Right now, Tamko offers the highest wind rating in the industry at 160 mph for <Link to="/shingle-roofing" className="text-white font-semibold hover:text-zinc-100 underline">shingles</Link> — which matters when you're in a hurricane zone. Not all shingles are created equal, and the wind rating directly affects both your safety during a storm and your insurance premiums.
           </p>
 
           <h3 className="text-xl font-bold text-white mb-3">Tile Roofing: Where Roofers Cut Corners Most</h3>
           <p className="text-zinc-300 leading-relaxed mb-4">
-            With <Link to="/tile-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">tile roofs</Link>, the most important factor isn't actually the tile itself — it's <strong className="text-white">how that tile is installed.</strong>
+            With <Link to="/tile-roofing" className="text-white font-semibold hover:text-zinc-100 underline">tile roofs</Link>, the most important factor isn't actually the tile itself — it's <strong className="text-white">how that tile is installed.</strong>
           </p>
           <p className="text-zinc-300 leading-relaxed mb-4">
             Tile can be mechanically attached (screwed or nailed) or set with adhesive foam. There are many different grades of adhesives and different manufacturers, each offering different uplift calculations. A good roofer should take the time to educate you about whose foam they're using, how they're spraying it, and what size foam pad will go under each tile. The permit should match those specifications exactly.
@@ -541,7 +541,7 @@ export default function CalculatorPage() {
             <p className="text-xl font-bold text-white mb-3">Get Your Roof & Attic Documented — For Free</p>
             <p className="text-zinc-300 mb-6">We'll inspect your full roof system and attic, document everything with photos for your records, evaluate your wind mitigation, and show you what insurance discounts you could be getting.</p>
             <Link
-              to="/roof-inspection/"
+              to="/roof-inspection"
               className="inline-flex items-center justify-center px-8 py-4 bg-red-600 text-white font-semibold rounded-lg hover:bg-red-700 transition-colors shadow-lg"
             >
               <Shield className="w-5 h-5 mr-2" />
@@ -575,7 +575,7 @@ export default function CalculatorPage() {
               {openFaqIndex === 0 && (
                 <div className="px-6 pb-6">
                   <p className="text-zinc-300 leading-relaxed">
-                    New roof costs in Broward and Palm Beach County depend mostly on material and roof size. Installed with tear-off in 2026: <Link to="/shingle-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">architectural shingle</Link> about $6.50–$11 per sq ft, <Link to="/tile-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">concrete tile</Link> $12–$19, clay tile $16–$26 (barrel/Spanish $18–$30), <Link to="/metal-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">standing-seam metal</Link> $11–$21 and flat roofs $9–$16. A 2,000 sq ft shingle roof runs about $13,000–$22,000; concrete tile about $24,000–$38,000. Rotted decking found at tear-off is extra at $3.50–$6.00 per sq ft.
+                    New roof costs in Broward and Palm Beach County depend mostly on material and roof size. Installed with tear-off in 2026: <Link to="/shingle-roofing" className="text-white font-semibold hover:text-zinc-100 underline">architectural shingle</Link> about $6.50–$11 per sq ft, <Link to="/tile-roofing" className="text-white font-semibold hover:text-zinc-100 underline">concrete tile</Link> $12–$19, clay tile $16–$26 (barrel/Spanish $18–$30), <Link to="/metal-roofing" className="text-white font-semibold hover:text-zinc-100 underline">standing-seam metal</Link> $11–$21 and flat roofs $9–$16. A 2,000 sq ft shingle roof runs about $13,000–$22,000; concrete tile about $24,000–$38,000. Rotted decking found at tear-off is extra at $3.50–$6.00 per sq ft.
                   </p>
                 </div>
               )}
@@ -663,7 +663,7 @@ export default function CalculatorPage() {
                 <div className="px-6 pb-6">
                   <div className="space-y-4">
                     <p className="text-zinc-300 leading-relaxed">
-                      Start with a <Link to="/roof-inspection/" className="text-white font-semibold hover:text-zinc-100 underline">diagnostic roof inspection</Link> to evaluate <strong className="text-white">localized failure versus widespread deterioration</strong>. <Link to="/roofing-services/roof-repair/" className="text-white font-semibold hover:text-zinc-100 underline">Repair</Link> is often the better first option when damage is confined to specific slopes, penetrations, or flashings–addressing the failure pattern without replacing sound areas.
+                      Start with a <Link to="/roof-inspection" className="text-white font-semibold hover:text-zinc-100 underline">diagnostic roof inspection</Link> to evaluate <strong className="text-white">localized failure versus widespread deterioration</strong>. <Link to="/roofing-services/roof-repair" className="text-white font-semibold hover:text-zinc-100 underline">Repair</Link> is often the better first option when damage is confined to specific slopes, penetrations, or flashings–addressing the failure pattern without replacing sound areas.
                     </p>
                     <p className="text-zinc-300 leading-relaxed">
                       Replacement becomes necessary when deterioration is roof-wide, repeat failures are likely, or the system can no longer perform reliably.
@@ -697,7 +697,7 @@ export default function CalculatorPage() {
               {openFaqIndex === 5 && (
                 <div className="px-6 pb-6">
                   <p className="text-zinc-300 leading-relaxed">
-                    Yes. <Link to="/tile-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">Tile</Link> costs more than <Link to="/shingle-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">shingle</Link> because of material weight, installation and underlayment requirements. Installed with tear-off, concrete tile runs about $12–$19 per sq ft and clay tile $16–$26, compared with $6.50–$11 for architectural shingle. Tile typically lasts 30–75 years depending on concrete or clay, compared with 20–30 years for shingles, which is why it often wins on long-term value.
+                    Yes. <Link to="/tile-roofing" className="text-white font-semibold hover:text-zinc-100 underline">Tile</Link> costs more than <Link to="/shingle-roofing" className="text-white font-semibold hover:text-zinc-100 underline">shingle</Link> because of material weight, installation and underlayment requirements. Installed with tear-off, concrete tile runs about $12–$19 per sq ft and clay tile $16–$26, compared with $6.50–$11 for architectural shingle. Tile typically lasts 30–75 years depending on concrete or clay, compared with 20–30 years for shingles, which is why it often wins on long-term value.
                   </p>
                 </div>
               )}
@@ -718,7 +718,7 @@ export default function CalculatorPage() {
               {openFaqIndex === 6 && (
                 <div className="px-6 pb-6">
                   <p className="text-zinc-300 leading-relaxed">
-                    Insurance covers roof replacement in Florida only when damage results from a covered peril (wind, hail, fire) rather than normal wear and age-related deterioration. Wind damage from hurricanes or tropical storms is commonly covered, subject to deductibles and policy limits. Age-related granule loss, UV degradation, and general wear are not covered. Many Florida policies now include special hurricane deductibles (percentage of dwelling coverage) and depreciation schedules that reduce coverage as roofs age. Always document storm damage with photos and contact your insurance company; a professional <Link to="/roof-inspection/" className="text-white font-semibold hover:text-zinc-100 underline">roof inspection</Link> gives you a written report of your roof's condition.
+                    Insurance covers roof replacement in Florida only when damage results from a covered peril (wind, hail, fire) rather than normal wear and age-related deterioration. Wind damage from hurricanes or tropical storms is commonly covered, subject to deductibles and policy limits. Age-related granule loss, UV degradation, and general wear are not covered. Many Florida policies now include special hurricane deductibles (percentage of dwelling coverage) and depreciation schedules that reduce coverage as roofs age. Always document storm damage with photos and contact your insurance company; a professional <Link to="/roof-inspection" className="text-white font-semibold hover:text-zinc-100 underline">roof inspection</Link> gives you photos of your roof's condition.
                   </p>
                 </div>
               )}
@@ -739,7 +739,7 @@ export default function CalculatorPage() {
               {openFaqIndex === 7 && (
                 <div className="px-6 pb-6">
                   <p className="text-zinc-300 leading-relaxed">
-                    Most residential roof replacements in South Florida take 2–7 days depending on roof size, material type, weather, and system complexity. <Link to="/shingle-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">Shingle roofs</Link> on homes under 2,500 sq ft typically complete in 2–3 days. <Link to="/tile-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">Tile roof</Link> installations require 4–7 days due to weight, fastening requirements, and underlayment installation. <Link to="/metal-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">Metal roofs</Link> take 3–5 days for proper panel seaming and clip attachment. <Link to="/flat-roofing/" className="text-white font-semibold hover:text-zinc-100 underline">Flat or low-slope</Link> commercial roofs vary widely based on membrane type and roof area. Permit processing adds 1–3 weeks before work begins. Weather delays are common during Florida's rainy season (June–September).
+                    Most residential roof replacements in South Florida take 2–7 days depending on roof size, material type, weather, and system complexity. <Link to="/shingle-roofing" className="text-white font-semibold hover:text-zinc-100 underline">Shingle roofs</Link> on homes under 2,500 sq ft typically complete in 2–3 days. <Link to="/tile-roofing" className="text-white font-semibold hover:text-zinc-100 underline">Tile roof</Link> installations require 4–7 days due to weight, fastening requirements, and underlayment installation. <Link to="/metal-roofing" className="text-white font-semibold hover:text-zinc-100 underline">Metal roofs</Link> take 3–5 days for proper panel seaming and clip attachment. <Link to="/flat-roofing" className="text-white font-semibold hover:text-zinc-100 underline">Flat or low-slope</Link> commercial roofs vary widely based on membrane type and roof area. Permit processing adds 1–3 weeks before work begins. Weather delays are common during Florida's rainy season (June–September).
                   </p>
                 </div>
               )}
@@ -815,7 +815,7 @@ export default function CalculatorPage() {
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-bold text-white mb-6">Learn More About Roofing Options</h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            <Link to="/tile-roofing/" className="bg-zinc-900 border border-zinc-800 rounded-lg p-6 hover:border-red-600 transition-colors group">
+            <Link to="/tile-roofing" className="bg-zinc-900 border border-zinc-800 rounded-lg p-6 hover:border-red-600 transition-colors group">
               <h3 className="text-xl font-bold text-white mb-2 group-hover:text-red-500 transition-colors">Tile Roofing</h3>
               <p className="text-zinc-400 mb-4">Concrete and clay tile systems for South Florida homes</p>
               <div className="flex items-center text-red-600 font-medium">
@@ -823,7 +823,7 @@ export default function CalculatorPage() {
               </div>
             </Link>
 
-            <Link to="/metal-roofing/" className="bg-zinc-900 border border-zinc-800 rounded-lg p-6 hover:border-red-600 transition-colors group">
+            <Link to="/metal-roofing" className="bg-zinc-900 border border-zinc-800 rounded-lg p-6 hover:border-red-600 transition-colors group">
               <h3 className="text-xl font-bold text-white mb-2 group-hover:text-red-500 transition-colors">Metal Roofing</h3>
               <p className="text-zinc-400 mb-4">Standing seam metal roofs designed for hurricane resistance</p>
               <div className="flex items-center text-red-600 font-medium">
@@ -831,7 +831,7 @@ export default function CalculatorPage() {
               </div>
             </Link>
 
-            <Link to="/shingle-roofing/" className="bg-zinc-900 border border-zinc-800 rounded-lg p-6 hover:border-red-600 transition-colors group">
+            <Link to="/shingle-roofing" className="bg-zinc-900 border border-zinc-800 rounded-lg p-6 hover:border-red-600 transition-colors group">
               <h3 className="text-xl font-bold text-white mb-2 group-hover:text-red-500 transition-colors">Shingle Roofing</h3>
               <p className="text-zinc-400 mb-4">High-wind rated asphalt shingle systems</p>
               <div className="flex items-center text-red-600 font-medium">
@@ -839,7 +839,7 @@ export default function CalculatorPage() {
               </div>
             </Link>
 
-            <Link to="/flat-roofing/" className="bg-zinc-900 border border-zinc-800 rounded-lg p-6 hover:border-red-600 transition-colors group">
+            <Link to="/flat-roofing" className="bg-zinc-900 border border-zinc-800 rounded-lg p-6 hover:border-red-600 transition-colors group">
               <h3 className="text-xl font-bold text-white mb-2 group-hover:text-red-500 transition-colors">Flat Roofing</h3>
               <p className="text-zinc-400 mb-4">PVC, TPO, and modified bitumen membrane systems</p>
               <div className="flex items-center text-red-600 font-medium">
@@ -847,7 +847,7 @@ export default function CalculatorPage() {
               </div>
             </Link>
 
-            <Link to="/single-ply-roofing/" className="bg-zinc-900 border border-zinc-800 rounded-lg p-6 hover:border-red-600 transition-colors group">
+            <Link to="/single-ply-roofing" className="bg-zinc-900 border border-zinc-800 rounded-lg p-6 hover:border-red-600 transition-colors group">
               <h3 className="text-xl font-bold text-white mb-2 group-hover:text-red-500 transition-colors">Single-Ply Roofing</h3>
               <p className="text-zinc-400 mb-4">Commercial membrane roofing systems</p>
               <div className="flex items-center text-red-600 font-medium">
@@ -855,7 +855,7 @@ export default function CalculatorPage() {
               </div>
             </Link>
 
-            <Link to="/roof-inspection/" className="bg-zinc-900 border border-zinc-800 rounded-lg p-6 hover:border-red-600 transition-colors group">
+            <Link to="/roof-inspection" className="bg-zinc-900 border border-zinc-800 rounded-lg p-6 hover:border-red-600 transition-colors group">
               <h3 className="text-xl font-bold text-white mb-2 group-hover:text-red-500 transition-colors">Roof Inspection</h3>
               <p className="text-zinc-400 mb-4">Professional diagnostic evaluations</p>
               <div className="flex items-center text-red-600 font-medium">

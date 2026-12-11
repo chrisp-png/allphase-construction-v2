@@ -40,7 +40,7 @@ export default function BrowardCountyRoofRepairPage() {
     },
     {
       question: "Do you help with insurance claims?",
-      answer: "We don't handle insurance claims, and coverage decisions are made by your insurer. Our inspection gives you a written report with photos of your roof's condition."
+      answer: "We don't handle insurance claims, and coverage decisions are made by your insurer. Our inspection gives you photos of your roof's condition."
     }
   ];
 
@@ -86,7 +86,7 @@ export default function BrowardCountyRoofRepairPage() {
 
             <div className="text-lg md:text-xl text-zinc-300 mb-10 leading-relaxed space-y-4">
               <p>
-                Properties throughout Broward County are exposed to intense sun, seasonal storms, and prolonged heat cycling that can gradually compromise roof systems. All Phase Construction USA provides inspection-first roof repair services focused on identifying the underlying cause of leaks, material failure, or structural stress before recommending repairs. Every project begins with a <Link to="/roof-inspection/" className="text-red-600 hover:text-red-500 underline transition-colors">diagnostic roof inspection</Link> to evaluate conditions under the Florida Building Code and determine whether targeted roof repair is appropriate.
+                Properties throughout Broward County are exposed to intense sun, seasonal storms, and prolonged heat cycling that can gradually compromise roof systems. All Phase Construction USA provides inspection-first roof repair services focused on identifying the underlying cause of leaks, material failure, or structural stress before recommending repairs. Every project begins with a <Link to="/roof-inspection" className="text-red-600 hover:text-red-500 underline transition-colors">diagnostic roof inspection</Link> to evaluate conditions under the Florida Building Code and determine whether targeted roof repair is appropriate.
               </p>
             </div>
 
@@ -391,7 +391,7 @@ export default function BrowardCountyRoofRepairPage() {
           </div>
 
           <p className="text-lg text-zinc-300 mb-8 leading-relaxed">
-            Visit the <Link to="/locations/broward-county" className="text-red-600 hover:text-red-500 underline transition-colors">Broward County service area hub</Link> or use the Broward County roof cost estimate tool to support early planning. <Link to="/easy-payments/" className="text-red-600 hover:text-red-500 underline transition-colors">Financing options</Link> are available.
+            Visit the <Link to="/locations/broward-county" className="text-red-600 hover:text-red-500 underline transition-colors">Broward County service area hub</Link> or use the Broward County roof cost estimate tool to support early planning. <Link to="/easy-payments" className="text-red-600 hover:text-red-500 underline transition-colors">Financing options</Link> are available.
           </p>
         </div>
       </section>
