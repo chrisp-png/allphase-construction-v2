@@ -9336,9 +9336,9 @@ ${companyAuthorityFooter()}
 <p>When we replace a Palm Beach Gardens roof, we install to HVHZ specification — enhanced fastening, a full secondary water barrier, and upgraded roof-to-wall connections where accessible — the same features this inspection documents. Palm Beach Gardens is in Palm Beach County (not legal HVHZ), but we build to the stronger standard.</p>`,
       county: 'Palm Beach',
       title: 'Wind Mitigation Inspection in Palm Beach Gardens',
-      description: 'How a Florida wind mitigation inspection saves Palm Beach Gardens homeowners $400 to $2,000 per year on insurance — every credit category explained.',
+      description: 'What a Florida wind mitigation inspection (OIR-B1-1802) documents for Palm Beach Gardens homes, how the insurance credits work, and when to get a new one.',
       h1: 'Wind Mitigation Inspection in Palm Beach Gardens',
-      summary: 'How a Florida wind mitigation inspection saves Palm Beach Gardens homeowners $400 to $2,000 per year on insurance — every credit category on the OIR-B1-1802 form explained, plus which existing construction already qualifies for the maximum discount.',
+      summary: 'What a Florida wind mitigation inspection documents for Palm Beach Gardens homes — every credit category on the OIR-B1-1802 form explained, plus which existing construction may already qualify for credits.',
       hubSlug: 'palm-beach-gardens',
       hubName: 'Palm Beach Gardens',
       county: 'Palm Beach'
