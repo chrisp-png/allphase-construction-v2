@@ -10,6 +10,11 @@ import { trackLeadConversion, extractLeadUserData } from '../utils/leadConversio
  * (Chris, Dec 8 2026): published price ranges only, then why the exact price
  * needs the free inspection, with the call button and form right next to it.
  *
+ * PR-312 (Dec 11 2026): the phone is now the PRIMARY call to action. 86% of
+ * this ad group's clicks come from the ChatGPT iOS app and the one lead the
+ * channel has produced so far came by phone, not by form, so the hero leads
+ * with a full-width tap-to-call button and the form is the secondary path.
+ *
  * Same LP rules as /lp/roof-replacement:
  * - noindex (Helmet + prerender NOINDEX_PATHS), self-canonical, out of the
  *   sitemap, no internal links from the public site, slim /lp/ chrome.
@@ -109,7 +114,7 @@ export default function LpChatgptRoofReplacementPage() {
               <p className="text-xs text-red-500 font-semibold">Dual-Licensed Roofing Contractor</p>
             </div>
             <a href="tel:754-258-6135" className="inline-flex items-center gap-2 bg-red-600 text-white px-4 sm:px-6 py-2.5 rounded-lg font-bold hover:bg-red-700 transition-all">
-              <Phone className="w-5 h-5" /><span className="hidden sm:inline">(754) 258-6135</span><span className="sm:hidden">Call Now</span>
+              <Phone className="w-5 h-5" /><span className="whitespace-nowrap">(754) 258-6135</span>
             </a>
           </div>
         </header>
@@ -117,7 +122,20 @@ export default function LpChatgptRoofReplacementPage() {
         <section className="pt-28 pb-10 px-4 bg-gradient-to-b from-[#09090b] via-zinc-950 to-[#27272a]">
           <div className="max-w-3xl mx-auto text-center">
             <h1 className="text-4xl md:text-5xl font-bold mb-4 leading-tight">Roof replacement in Broward &amp; Palm Beach (2026)</h1>
-            <p className="text-xl text-zinc-300 leading-relaxed mb-5">What a new roof typically costs here, and why your exact price comes from a free inspection of your roof.</p>
+            <p className="text-xl text-zinc-300 leading-relaxed mb-6">What a new roof typically costs here, and why your exact price comes from a free inspection of your roof.</p>
+            <div className="mb-6">
+              <a
+                href="tel:754-258-6135"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-red-600 text-white px-6 sm:px-8 py-5 rounded-xl text-xl sm:text-3xl font-bold hover:bg-red-700 transition-all shadow-lg shadow-red-600/20"
+              >
+                <Phone className="w-7 h-7 shrink-0" />
+                <span>(754) 258-6135</span>
+              </a>
+              <p className="mt-3 text-zinc-300 font-semibold">A live person answers every call. Scheduling guaranteed within 24 hours.</p>
+              <p className="mt-1 text-sm text-zinc-500">
+                Rather not call? <a href="#inspection" className="text-red-400 underline font-semibold">Request your free inspection</a>.
+              </p>
+            </div>
             <div className="inline-flex flex-wrap items-center justify-center gap-x-3 gap-y-1 bg-black/40 border border-red-600/30 rounded-full px-4 py-2 text-sm sm:text-base font-semibold">
               <span>Dual-licensed CCC-1331464 / CGC-1526236</span>
               <span className="text-red-400">·</span><span>Founded 2005</span>
