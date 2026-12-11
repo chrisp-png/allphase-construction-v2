@@ -828,6 +828,8 @@ http://www.allphaseconstructionfl.com/* https://allphaseconstructionfl.com/:spla
 # there too, e.g. /projects/<job-story>.)
 /assets/*     /index.html   404
 /images/*     /index.html   404
+# PR-315: no agent manifests here yet; answer 404 instead of the SPA page (PageSpeed "ARD manifest is invalid")
+/.well-known/*  /index.html   404
 
 # SPA fallback — MUST remain the LAST rule (Netlify processes top-to-bottom, first match wins)
 /* /index.html 200

@@ -157,16 +157,35 @@
          Deferred to window.load like gtag + CallRail so it never competes
          with first paint / hydration. Lead fires on (a) tel: link clicks
          (here, once per page view) and (b) confirmed form submissions via
-         trackLeadConversion() in src/utils/leadConversion.ts. -->
+         trackLeadConversion() in src/utils/leadConversion.ts.
+         PR-315: fbevents.js is ~435 KB of script, the heaviest thing on the
+         page, and parsing it right at window.load landed on the first taps
+         of mobile visitors (Search Console: mobile INP 268 ms, 133 URLs).
+         The fbq queue, init, PageView and the SPA PageView hook are still
+         set up at window.load exactly as before, so nothing is lost: calls
+         queue up. Only the download of fbevents.js waits — about 4 s, then
+         the next idle moment (3 s cap). Any Lead (tel click or form) loads
+         it immediately so conversions never wait on the timer. -->
     <script>
       window.addEventListener('load', function() {
         !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-        n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
-        n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
-        t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+        n.callMethod.apply(n,arguments):n.queue.push(arguments);
+        if(arguments[0]==='track'&&arguments[1]==='Lead')f.__apcLoadFb()};if(!f._fbq)f._fbq=n;
+        n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];
+        f.__apcLoadFb=function(){if(f.__apcFbRequested)return;f.__apcFbRequested=!0;
+        t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}}(window,
         document,'script','https://connect.facebook.net/en_US/fbevents.js');
         window.fbq('init', '2901809730000637');
         window.fbq('track', 'PageView');
+        // PR-315: download fbevents.js ~4 s after load, at the next idle moment.
+        setTimeout(function() {
+          if (window.requestIdleCallback) {
+            window.requestIdleCallback(function() { window.__apcLoadFb(); }, { timeout: 3000 });
+          } else {
+            window.__apcLoadFb();
+          }
+        }, 4000);
         // SPA route changes: one PageView per client-side navigation.
         var lastPath = location.pathname;
         var onNav = function() {
