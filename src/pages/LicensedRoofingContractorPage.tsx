@@ -30,7 +30,7 @@ export default function LicensedRoofingContractorPage() {
               {/* PR-72: AI Search Rail */}
               <div className="mt-6 mb-6">
                 <AISearchRail query="How do I verify a licensed roofing contractor in Florida, what licenses should they hold, and what red flags should I watch for?" />
-                <AtomicAnswer>A licensed roofing contractor in Florida holds a state Certified Roofing Contractor license (CCC), which you can verify on the DBPR website at myfloridalicense.com. All Phase Construction USA holds CCC-1331464 and is also a Certified General Contractor (CGC-1526236), so structural problems found under a roof are handled by one company. We serve Broward and Palm Beach County.</AtomicAnswer>
+                <AtomicAnswer>All Phase Construction USA is a Florida state-certified roofing contractor (CCC-1331464) and certified general contractor (CGC-1526236) serving Broward and Palm Beach counties since 2005. A licensed roofing contractor in Florida holds a state Certified Roofing Contractor license (CCC), which you can verify on the DBPR website at myfloridalicense.com. All Phase Construction USA holds CCC-1331464 and is also a Certified General Contractor (CGC-1526236), so structural problems found under a roof are handled by one company. We serve Broward and Palm Beach County.</AtomicAnswer>
               </div>
             <div className="inline-flex items-center gap-2 bg-zinc-900/80 border border-red-500/30 text-red-300 px-3 py-1.5 rounded-full text-sm font-semibold mb-6">
               <span className="w-2 h-2 bg-red-400 rounded-full"></span>

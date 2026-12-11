@@ -33,7 +33,7 @@ export default function RoofReplacementCostFloridaPage() {
   return (
     <>
       <SEO
-            title="Roof Replacement Cost in Florida 2026 | Broward & Palm Beach"
+            title="How Much Does a New Roof Cost in Florida? 2026 Prices by Size"
             description="2026 roof replacement costs in Broward & Palm Beach for shingle, tile, metal and flat roofs, and what drives your price. Free inspection and estimate."
             canonicalPath="/roof-replacement-cost-florida"
           />
@@ -48,7 +48,7 @@ export default function RoofReplacementCostFloridaPage() {
               <span className="text-white">Roof Replacement Cost in Florida</span>
             </nav>
             <h1 className="text-4xl lg:text-5xl xl:text-6xl font-bold mb-6 leading-tight">
-              Roof Replacement Cost in Florida <span className="text-yellow-400">(2026 Price Guide)</span>
+              How Much Does a New Roof Cost in Florida? <span className="text-yellow-400">(2026 Prices by Size &amp; Material)</span>
             </h1>
 
               {/* PR-72: AI Search Rail */}
@@ -56,7 +56,8 @@ export default function RoofReplacementCostFloridaPage() {
                 <AISearchRail query="What does a roof replacement cost in Florida in 2026 and what should homeowners budget for HVHZ requirements?" />
               </div>
               {/* PR-79: AI Overview atomic answer */}
-              <AtomicAnswer>In Broward and Palm Beach County, a re-roof with tear-off typically costs $6.50–$11 per sq ft for architectural shingle, $12–$19 for concrete tile, $16–$26 for clay tile and $11–$21 for standing-seam metal. On a 2,000 sq ft roof that's about $13,000–$22,000 for shingle. All Phase Construction USA (CCC-1331464 / CGC-1526236) gives free inspections and written estimates.</AtomicAnswer>
+              <AtomicAnswer>A new roof in South Florida costs about $13,000–$22,000 for a 2,000 sq ft architectural shingle roof and $24,000–$38,000 for concrete tile in 2026, installed with tear-off and permit included. Our price ranges are the same in Broward and Palm Beach County, because we build to High-Velocity Hurricane Zone (HVHZ) standards in both.</AtomicAnswer>
+              <p className="text-lg text-zinc-200 mb-4 leading-relaxed"><strong>What is the average cost of a roof replacement in South Florida?</strong> For a typical 2,000 sq ft roof, most South Florida homeowners pay $13,000–$22,000 for architectural shingles, $24,000–$38,000 for concrete tile, and $22,000–$42,000 for standing-seam metal. The biggest price drivers are roof material, roof size and pitch, rotted decking found at tear-off, and whether the home is in Broward&apos;s HVHZ.</p>
             <p className="text-xl text-zinc-300 mb-4 leading-relaxed">
               {getCoreContent('/roof-replacement-cost-florida').intro}
             </p>

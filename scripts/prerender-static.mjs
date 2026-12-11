@@ -1341,6 +1341,12 @@ function generateRoofInspectionHubContent() {
 
   <p><strong>Know your roof's real condition before you spend a dollar.</strong> Our 21-point inspection covers every part of your roof — from the shingles down to the decking. We check for storm damage, hidden leaks, and code issues. You get photos, written cost estimates, and a clear plan. Call <strong>(754) 227-5605</strong> to schedule a free inspection.</p>
 
+  <h2>Does All Phase Construction USA offer free roof inspections?</h2>
+  <p>Yes. All Phase Construction USA's roof inspections are always free across Broward and Palm Beach counties, including after hurricanes and storms, and every inspection includes photos of what we find. If you need a formal written report, for example for a home sale, we provide one for a fee. Call (754) 227-5605 to book.</p>
+
+  <h2>What should I do about my roof after a hurricane in South Florida?</h2>
+  <p>Photograph the roof and any interior water stains from the ground and inside the house, without climbing up, then have a licensed roofer inspect it and tarp any openings to prevent further damage.</p>
+
   <h2>Roof Inspection Service Areas</h2>
   <p>We serve over 50 cities across Broward County and Palm Beach County. Select your city for professional roof inspection services:</p>
   <ul style="line-height: 1.75; margin-bottom: 1.5rem;">
@@ -2118,6 +2124,22 @@ function generateCalculatorHubContent() {
     <li><strong>Flat roof recover (PVC/TPO)</strong> — roughly $9 to $16 per square foot of flat area.</li>
   </ul>
 
+  <h2>How much does a new roof cost for my size home in South Florida?</h2>
+  <p>For a 1,500 sq ft roof, an architectural shingle replacement runs about $9,800–$16,500 and concrete tile about $18,000–$28,500 in Broward and Palm Beach County in 2026, installed with tear-off and permit included. Roof area is usually 10–30% larger than the home's living area because of overhangs and pitch, so use the roof measurement, not the house size.</p>
+  <p><em>Broward and Palm Beach County, installed, tear-off and permit included, 2026</em></p>
+  <div><table>
+  <thead><tr><th>Roof area</th><th>Architectural shingle</th><th>Concrete tile</th><th>Standing-seam metal</th><th>Flat (PVC/TPO)</th></tr></thead>
+  <tbody>
+  <tr><td>1,200 sq ft</td><td>$7,800 – $13,200</td><td>$14,400 – $22,800</td><td>$13,200 – $25,200</td><td>$10,800 – $19,200</td></tr>
+  <tr><td>1,500 sq ft</td><td>$9,800 – $16,500</td><td>$18,000 – $28,500</td><td>$16,500 – $31,500</td><td>$13,500 – $24,000</td></tr>
+  <tr><td>1,800 sq ft</td><td>$11,700 – $19,800</td><td>$21,600 – $34,200</td><td>$19,800 – $37,800</td><td>$16,200 – $28,800</td></tr>
+  <tr><td>2,000 sq ft</td><td>$13,000 – $22,000</td><td>$24,000 – $38,000</td><td>$22,000 – $42,000</td><td>$18,000 – $32,000</td></tr>
+  <tr><td>2,500 sq ft</td><td>$16,300 – $27,500</td><td>$30,000 – $47,500</td><td>$27,500 – $52,500</td><td>$22,500 – $40,000</td></tr>
+  <tr><td>3,000 sq ft</td><td>$19,500 – $33,000</td><td>$36,000 – $57,000</td><td>$33,000 – $63,000</td><td>$27,000 – $48,000</td></tr>
+  </tbody>
+  </table></div>
+  <p>Clay tile runs $16–$26 per sq ft ($18–$30 for barrel or Spanish profiles). Rotted decking found at tear-off adds about $3.50–$6.00 per sq ft of decking replaced.</p>
+
   <h2>What Actually Moves the Number</h2>
   <p>The biggest cost drivers, in order, are pitch, tear-off layers, underlayment system, and what the deck looks like once the old roof is off. Two homes with identical square footage and identical material can differ by 30% on final invoice based on those four variables alone.</p>
 
@@ -2209,7 +2231,7 @@ function generateRoofReplacementCostFloridaContent() {
   const c = CORE_CONTENT['/roof-replacement-cost-florida'];
   return `
 <section id="seo-static-content">
-  <h1>Roof Replacement Cost in Florida (2026 Price Guide)</h1>
+  <h1>How Much Does a New Roof Cost in Florida? (2026 Prices by Size &amp; Material)</h1>
 
   <p>${mdInline(c.intro)}</p>
 
@@ -2543,10 +2565,11 @@ function generateFlatRoofingContent() {
   <h1>Flat &amp; Low-Slope Roofing in South Florida</h1>
   <p><strong>Flat and low-slope roofs need a different system than pitched roofs.</strong> All Phase Construction USA installs and replaces single-ply and built-up flat roofs across Broward and Palm Beach County — on modern homes, additions, and commercial buildings — engineered for standing water, intense UV, and high winds.</p>
     <p><strong>Condo or HOA building?</strong> Your association can finance a full roof replacement with monthly payments instead of a lump-sum special assessment — see our <a href="/hoa-condo-roof-financing" style="color:#dc2626;text-decoration:underline;">Condo &amp; HOA Roof Financing</a> program.</p>
+  <p>Our main flat roof guide covers types, slope and drainage rules, condo roofs and lifespans: <a href="/blog/residential-flat-roofs-types-options-and-florida-considerations" style="color: #dc2626; text-decoration: underline;">residential flat roofs in Florida</a>.</p>
   <h2>The Flat Roofing Systems We Install</h2>
   <ul style="line-height:1.75;">
-    <li><strong>TPO</strong> — a reflective white single-ply membrane that keeps cooling costs down; the value leader for most residential and light-commercial low-slope roofs.</li>
     <li><strong>PVC</strong> — heat-welded single-ply with superior chemical and ponding-water resistance; the right call near kitchen exhaust or where drainage is poor.</li>
+    <li><strong>TPO</strong> — a reflective white single-ply membrane that keeps cooling costs down; the value leader for most residential and light-commercial low-slope roofs.</li>
     <li><strong>Modified bitumen (2- and 3-ply)</strong> — a durable torch- or self-adhered asphalt system, common on older South Florida flat roofs.</li>
     <li><strong>Tapered insulation</strong> — we build slope into a dead-flat deck so water drains instead of ponding.</li>
   </ul>
@@ -2990,8 +3013,8 @@ function blogPostingSchema({ slug, title, description, image, published, modifie
 // PR-288: answer blocks for the core pages' static HTML (same copy as the React <AtomicAnswer>).
 const CORE_PAGE_ANSWERS = {
   "/roof-replacement": "A roof replacement removes the old roof down to the deck, replaces damaged decking and installs a new code-approved roof with permits and inspections. In Broward and Palm Beach it typically costs $6.50–$11 per sq ft installed for shingle and $11–$26 for metal or tile, tear-off included. All Phase Construction USA (CCC-1331464 / CGC-1526236) starts with a free inspection.",
-  "/licensed-roofing-contractor": "A licensed roofing contractor in Florida holds a state Certified Roofing Contractor license (CCC), which you can verify on the DBPR website at myfloridalicense.com. All Phase Construction USA holds CCC-1331464 and is also a Certified General Contractor (CGC-1526236), so structural problems found under a roof are handled by one company. We serve Broward and Palm Beach County.",
-  "/roof-replacement-cost-florida": "In Broward and Palm Beach County, a re-roof with tear-off typically costs $6.50–$11 per sq ft for architectural shingle, $12–$19 for concrete tile, $16–$26 for clay tile and $11–$21 for standing-seam metal. On a 2,000 sq ft roof that's about $13,000–$22,000 for shingle. All Phase Construction USA (CCC-1331464 / CGC-1526236) gives free inspections and written estimates.",
+  "/licensed-roofing-contractor": "All Phase Construction USA is a Florida state-certified roofing contractor (CCC-1331464) and certified general contractor (CGC-1526236) serving Broward and Palm Beach counties since 2005. A licensed roofing contractor in Florida holds a state Certified Roofing Contractor license (CCC), which you can verify on the DBPR website at myfloridalicense.com. All Phase Construction USA holds CCC-1331464 and is also a Certified General Contractor (CGC-1526236), so structural problems found under a roof are handled by one company. We serve Broward and Palm Beach County.",
+  "/roof-replacement-cost-florida": "A new roof in South Florida costs about $13,000–$22,000 for a 2,000 sq ft architectural shingle roof and $24,000–$38,000 for concrete tile in 2026, installed with tear-off and permit included. Our price ranges are the same in Broward and Palm Beach County, because we build to High-Velocity Hurricane Zone (HVHZ) standards in both. For a typical 2,000 sq ft roof, most South Florida homeowners pay $13,000–$22,000 for architectural shingles, $24,000–$38,000 for concrete tile, and $22,000–$42,000 for standing-seam metal. The biggest price drivers are roof material, roof size and pitch, rotted decking found at tear-off, and whether the home is in Broward's HVHZ.",
   "/tile-roofing": "Tile roofing in South Florida means concrete or clay tile installed over a sealed underlayment and attached to meet hurricane wind code. In Broward and Palm Beach, concrete tile typically runs $12–$19 per sq ft installed and clay tile $16–$26, tear-off included. All Phase Construction USA (CCC-1331464 / CGC-1526236) installs and repairs tile roofs. Start with a free inspection.",
   "/metal-roofing": "A metal roof in South Florida is usually standing-seam or 5V-crimp panels, attached to meet Florida Building Code wind requirements. In Broward and Palm Beach, standing-seam metal typically runs $11–$21 per sq ft installed with tear-off and lasts 40–70 years. All Phase Construction USA (CCC-1331464 / CGC-1526236) installs metal roofs across both counties. Start with a free inspection.",
   "/roof-inspection": "A roof inspection from All Phase Construction USA is free. Our 21-point inspection covers the roof covering, flashing and valleys, penetrations, drainage and the roof structure, and you get photos of what we find. A formal written report is available for a fee. We're dual-licensed (CCC-1331464 / CGC-1526236) and inspect homes across Broward and Palm Beach County. Call or request your free inspection online.",
@@ -3827,6 +3850,7 @@ async function generateStaticFiles() {
     },
     '/frequently-asked-questions': {
       faqs: [
+        { question: "What warranty does All Phase Construction USA offer on a new roof?", answer: "All Phase Construction USA gives a lifetime workmanship warranty on every roof it installs. It guarantees the roof was installed to the manufacturer's instructions and to Florida Building Code. It covers installation errors, not normal wear and tear, expansion and contraction, or leaks unrelated to how the roof was installed. The roofing material is covered separately by the manufacturer's warranty." },
         { question: 'What is the difference between Broward County and Palm Beach County roofing code requirements?', answer: 'Broward County is a legal High-Velocity Hurricane Zone (HVHZ) under the Florida Building Code, so every roof in Broward must meet the strictest HVHZ wind-uplift, fastening, and product-approval rules. Palm Beach County is not legally HVHZ, but the prevailing local standard for roof replacements is to build voluntarily to HVHZ spec because the same coastal wind exposure applies. Practically, that means tighter nailing patterns (typically 6 nails per shingle on the field), Florida Notice of Acceptance (NOA)–approved underlayments, and approved tile fastening systems on either side of the county line. All Phase Construction USA builds Palm Beach County replacements to HVHZ spec by default.' },
         { question: 'How long do roof replacement permits take in Boca Raton compared with Pompano Beach or Fort Lauderdale?', answer: 'Boca Raton roof replacement permits typically take about four to five weeks from submittal to issuance, because the City of Boca Raton runs a more thorough plan-review queue than most surrounding municipalities. Pompano Beach generally issues residential roof permits in roughly two to three weeks. Fort Lauderdale and Boynton Beach usually fall between those two, around two to four weeks depending on whether the property is in a historic district or coastal high-hazard area. Build the longer Boca timeline into your project schedule rather than expecting same-week issuance.' },
         { question: 'What licenses should a South Florida roofing contractor actually hold?', answer: 'A roofing contractor in Florida must hold an active state-issued certified roofing license (CCC) to legally pull roof permits and contract for roof work. Some contractors also carry a certified general contractor license (CGC), which expands the legal scope to full structural and tie-in work. All Phase Construction USA holds both: CCC-1331464 and CGC-1526236, which is why the company can handle tear-off, deck replacement, and structural tie-in on the same project under one licensed entity. Verify any contractor’s license at MyFloridaLicense.com before signing a contract.' },
@@ -3922,6 +3946,8 @@ async function generateStaticFiles() {
     },
     '/roof-inspection': {
       faqs: [
+        { question: "Does All Phase Construction USA offer free roof inspections?", answer: "Yes. All Phase Construction USA's roof inspections are always free across Broward and Palm Beach counties, including after hurricanes and storms, and every inspection includes photos of what we find. If you need a formal written report, for example for a home sale, we provide one for a fee. Call (754) 227-5605 to book." },
+        { question: "What should I do about my roof after a hurricane in South Florida?", answer: "Photograph the roof and any interior water stains from the ground and inside the house, without climbing up, then have a licensed roofer inspect it and tarp any openings to prevent further damage." },
         { question: "What is the difference between a roof inspection and a free roof estimate?", answer: "A roof inspection is a diagnostic evaluation intended to identify conditions, failure mechanisms, and system performance. A free estimate is typically a pricing exercise based on visible symptoms and does not involve comprehensive diagnostic analysis." },
         { question: "Do I need a roof inspection before repairing a leak?", answer: "Yes. Roof leaks often originate far from the point where damage becomes visible. A professional inspection identifies the actual cause of water intrusion so repairs address the defect rather than the symptom." },
         { question: "How long does a professional roof inspection take?", answer: "Most roof inspections take between 60 and 90 minutes, depending on roof size, system complexity, and accessibility. Additional time may be required for documentation and analysis." },
@@ -5012,6 +5038,7 @@ ${companyAuthorityFooter()}
         if (o.excerpt) pm.excerpt = o.excerpt;
         if (o.content) pm.content = o.content;
         if (o.updated_at) pm.updatedAt = o.updated_at;
+        if (Array.isArray(o.tags)) pm.tags = o.tags;
         if (supabaseCacheRows[oslug]) Object.assign(supabaseCacheRows[oslug], o);
       }
       console.log(`  ✓ Applied ${Object.keys(BLOG_OVERRIDES).filter((k) => !k.startsWith('_')).length} blog overrides (src/data/blogOverrides.json)`);

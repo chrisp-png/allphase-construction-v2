@@ -12,6 +12,11 @@ interface FAQItem {
 }
 
 const faqData: FAQItem[] = [
+  {
+    category: 'Top Questions (Quick Reference)',
+    question: "What warranty does All Phase Construction USA offer on a new roof?",
+    answer: <>All Phase Construction USA gives a lifetime workmanship warranty on every roof it installs. It guarantees the roof was installed to the manufacturer&apos;s instructions and to Florida Building Code. It covers installation errors, not normal wear and tear, expansion and contraction, or leaks unrelated to how the roof was installed. The roofing material is covered separately by the manufacturer&apos;s warranty.</>
+  },
   // Quick Reference
   {
     category: 'Top Questions (Quick Reference)',

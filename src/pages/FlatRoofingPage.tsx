@@ -147,6 +147,10 @@ export default function FlatRoofingPage() {
             Most flat roof problems aren't material failures — they're installation failures. We install PVC, TPO, and modified bitumen systems with the precision that South Florida's hurricane zone demands.
           </p>
 
+          <p className="text-lg text-zinc-300 mb-4 max-w-4xl">
+            New to flat roofs? Start with our main guide: <Link to="/blog/residential-flat-roofs-types-options-and-florida-considerations" className="text-red-400 underline hover:text-red-300">residential flat roofs in Florida: types, slope, drainage and lifespan</Link>.
+          </p>
+
           <p className="text-lg text-zinc-400 mb-8 max-w-4xl">
             Serving homeowners, condos, HOAs, and commercial properties across Broward & Palm Beach Counties.
           </p>

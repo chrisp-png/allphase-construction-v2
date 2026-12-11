@@ -174,8 +174,8 @@
         "answer": "A CCC (Certified Roofing Contractor) license covers the roof system: coverings, underlayment, flashing and the repair or replacement of wood roof sheathing and fascia found during the job. A CGC (Certified General Contractor) license covers structural work such as framing, rafters, trusses, beams and load-bearing walls. All Phase holds both."
       },
       {
-        "question": "Is a certified roofing contractor different from a registered one?",
-        "answer": "Yes. A certified contractor passed the state exam and can work anywhere in Florida; certified roofing licenses start with CCC. A registered contractor (RC) holds a local certificate of competency and can work only where that registration is valid."
+        "question": "What is the difference between a certified and a registered roofer in Florida?",
+        "answer": "A certified roofing contractor (license starting with CCC) passed the state exam and can work anywhere in Florida. A registered roofing contractor (license starting with RC) passed a local exam and can only work in the cities or counties where they're registered. Both are licensed by the Florida DBPR. \"Licensed\" is the umbrella term, and \"certified\" is the statewide version."
       },
       {
         "question": "Does a roof job need a permit in Broward or Palm Beach County?",
@@ -188,12 +188,88 @@
       {
         "question": "Why does dual licensing matter on a roof replacement?",
         "answer": "Structural damage under a roof, such as rotted rafter tails or damaged trusses, only shows up once the old roof is off. Sheathing and fascia are roofing work, but framing repairs are general contractor work. With both a CCC and a CGC license, All Phase handles the roof and the structure under one contract instead of bringing in a second company."
+      },
+      {
+        "question": "Does a certified roofing contractor in Florida have to pass an exam?",
+        "answer": "Yes. Certified roofing contractors must pass the state contractor exam, show experience and financial stability, and carry liability and workers' comp insurance before DBPR issues the CCC license."
+      },
+      {
+        "question": "How do I choose a roofing contractor in South Florida?",
+        "answer": "Hire a roofer whose license is active on myfloridalicense.com (CCC for statewide roofing), who carries liability and workers' comp insurance, pulls the permit in their own name, and puts both the manufacturer warranty and the workmanship warranty in writing. In Broward, also confirm the roofer regularly installs to HVHZ code with Miami-Dade NOA products. Check recent Google reviews for jobs in your city."
+      },
+      {
+        "question": "What warranty does All Phase Construction USA offer on a new roof?",
+        "answer": "All Phase Construction USA gives a lifetime workmanship warranty on every roof it installs. It guarantees the roof was installed to the manufacturer's instructions and to Florida Building Code. It covers installation errors, not normal wear and tear, expansion and contraction, or leaks unrelated to how the roof was installed. The roofing material is covered separately by the manufacturer's warranty."
       }
     ]
   },
   "/roof-replacement-cost-florida": {
     "intro": "In Broward and Palm Beach County, a full re-roof with tear-off costs roughly $6.50–$11 per square foot for architectural shingle, $12–$19 for concrete tile, $16–$26 for clay tile, $11–$21 for standing-seam metal and $9–$16 for flat roofs in 2026. On a 2,000 sq ft roof that's about $13,000–$22,000 for shingle and $22,000–$42,000 for standing-seam metal. Here is what goes into those numbers.",
     "sections": [
+      {
+        "id": "cost-by-size",
+        "h2": "Roof replacement cost by roof size (2026)",
+        "paras": [
+          "**How much does a new roof cost for my size home in South Florida?** For a 1,500 sq ft roof, an architectural shingle replacement runs about $9,800–$16,500 and concrete tile about $18,000–$28,500 in Broward and Palm Beach County in 2026, installed with tear-off and permit included. Roof area is usually 10–30% larger than the home's living area because of overhangs and pitch, so use the roof measurement, not the house size.",
+          "Broward and Palm Beach County, installed, tear-off and permit included, 2026:"
+        ],
+        "table": {
+          "head": [
+            "Roof area",
+            "Architectural shingle",
+            "Concrete tile",
+            "Standing-seam metal",
+            "Flat (PVC/TPO)"
+          ],
+          "rows": [
+            [
+              "1,200 sq ft",
+              "$7,800 – $13,200",
+              "$14,400 – $22,800",
+              "$13,200 – $25,200",
+              "$10,800 – $19,200"
+            ],
+            [
+              "1,500 sq ft",
+              "$9,800 – $16,500",
+              "$18,000 – $28,500",
+              "$16,500 – $31,500",
+              "$13,500 – $24,000"
+            ],
+            [
+              "1,800 sq ft",
+              "$11,700 – $19,800",
+              "$21,600 – $34,200",
+              "$19,800 – $37,800",
+              "$16,200 – $28,800"
+            ],
+            [
+              "2,000 sq ft",
+              "$13,000 – $22,000",
+              "$24,000 – $38,000",
+              "$22,000 – $42,000",
+              "$18,000 – $32,000"
+            ],
+            [
+              "2,500 sq ft",
+              "$16,300 – $27,500",
+              "$30,000 – $47,500",
+              "$27,500 – $52,500",
+              "$22,500 – $40,000"
+            ],
+            [
+              "3,000 sq ft",
+              "$19,500 – $33,000",
+              "$36,000 – $57,000",
+              "$33,000 – $63,000",
+              "$27,000 – $48,000"
+            ]
+          ]
+        },
+        "after": [
+          "Clay tile runs $16–$26 per sq ft ($18–$30 for barrel or Spanish profiles). Rotted decking found at tear-off adds about $3.50–$6.00 per sq ft of decking replaced."
+        ]
+      },
       {
         "id": "cost-by-material",
         "h2": "Roof replacement cost by material (2026)",
@@ -378,6 +454,18 @@
       }
     ],
     "faqs": [
+      {
+        "question": "How much does a new roof cost in Florida?",
+        "answer": "A new roof in South Florida costs about $13,000–$22,000 for a 2,000 sq ft architectural shingle roof and $24,000–$38,000 for concrete tile in 2026, installed with tear-off and permit included. Our price ranges are the same in Broward and Palm Beach County, because we build to High-Velocity Hurricane Zone (HVHZ) standards in both."
+      },
+      {
+        "question": "What is the average cost of a roof replacement in South Florida?",
+        "answer": "For a typical 2,000 sq ft roof, most South Florida homeowners pay $13,000–$22,000 for architectural shingles, $24,000–$38,000 for concrete tile, and $22,000–$42,000 for standing-seam metal. The biggest price drivers are roof material, roof size and pitch, rotted decking found at tear-off, and whether the home is in Broward's HVHZ."
+      },
+      {
+        "question": "How much does a new roof cost for my size home in South Florida?",
+        "answer": "For a 1,500 sq ft roof, an architectural shingle replacement runs about $9,800–$16,500 and concrete tile about $18,000–$28,500 in Broward and Palm Beach County in 2026, installed with tear-off and permit included. Roof area is usually 10–30% larger than the home's living area because of overhangs and pitch, so use the roof measurement, not the house size."
+      },
       {
         "question": "How much does a roof replacement cost in Florida in 2026?",
         "answer": "Installed, with tear-off: about $6.50–$11 per sq ft for architectural shingle, $12–$19 for concrete tile, $16–$26 for clay tile, $11–$21 for standing-seam metal and $9–$16 for flat roofs (PVC or TPO). On a 2,000 sq ft roof that's roughly $13,000–$22,000 shingle, $24,000–$38,000 concrete tile, $32,000–$52,000 clay tile, $22,000–$42,000 metal and $18,000–$32,000 flat. Rotted decking found at tear-off is extra at $3.50–$6.00 per sq ft."
