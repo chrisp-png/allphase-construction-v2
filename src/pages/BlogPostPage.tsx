@@ -216,6 +216,18 @@ export default function BlogPostPage() {
   // Hoisted so the static-synthesis path can be reached from multiple branches
   // (Supabase returned null OR Supabase threw).
   const staticPostMeta: Record<string, Partial<BlogPost>> = {
+    'is-your-roof-too-old-to-insure-florida': {
+      title: 'Is Your Roof Too Old to Insure? What Florida Homeowners Should Know Before Renewal',
+      excerpt: "Florida's roof-age law in plain English: what insurers can and can't do at renewal, how your roof's age is counted, who can inspect it, and your options if the inspection finds problems.",
+      author: 'All Phase Construction USA Team',
+      published_date: '2026-12-11',
+      categories: ['Roofing Education'],
+      tags: ['Roof Age', 'Homeowners Insurance', 'Roof Inspection', 'Florida Law', 'Broward County', 'Palm Beach County'],
+      featured_image: '/images/lauderdale-by-the-sea-shingle-roof-repair-all-phase-usa.webp',
+      meta_title: 'Is Your Roof Too Old to Insure in Florida? What the Law Says',
+      meta_description: "Florida's roof-age law in plain English: what insurers can and can't do at renewal, how roof age is counted, who can inspect, and your options.",
+      faqs: [],
+    },
     'what-2026-taught-us-about-south-florida-roofs': {
       title: 'What 2026 Taught Us About South Florida Roofs: Sideways Rain, Old Flashing and Gutters That Were Too Small',
       excerpt: "Roofs that leak only in wind-driven rain, valleys and old flashing giving out, and rotted fascia from gutters that couldn't keep up: what a year of extreme rain in Broward and Palm Beach showed us.",
