@@ -61,7 +61,7 @@ The question at renewal is simple: how much useful life does this roof have left
 - **Find your roof's permit date.** That's how its age is counted.
 - **Book the inspection early.** If the roof does need work, permits and, in many communities, HOA approval take time. HOA review alone can take anywhere from 2 weeks to 60 days.
 
-We don't handle insurance claims or deal with insurers on your behalf. Our job is to tell you the truth about your roof's condition, in writing and with photos, and to fix or replace it if it needs it.
+We don't handle insurance claims or deal with insurers on your behalf. Our job is to tell you the truth about your roof's condition, with photos, and to fix or replace it if it needs it. If you need a formal written report for your insurer, we provide one for a fee.
 
 ## What a replacement costs if it comes to that
 

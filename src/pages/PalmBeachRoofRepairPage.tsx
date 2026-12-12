@@ -39,7 +39,7 @@ export default function PalmBeachRoofRepairPage() {
     },
     {
       question: "Do you help with insurance claims?",
-      answer: "We don't handle insurance claims, and coverage decisions are made by your insurer. Our inspection gives you a written report with photos of your roof's condition."
+      answer: "We don't handle insurance claims, and coverage decisions are made by your insurer. Our inspection gives you photos of your roof's condition."
     }
   ];
 
@@ -84,7 +84,7 @@ export default function PalmBeachRoofRepairPage() {
 
             <div className="text-lg md:text-xl text-zinc-300 mb-10 leading-relaxed space-y-4">
               <p>
-                All Phase Construction USA provides inspection-first roof repair services across Palm Beach County, FL. Our approach begins with a <Link to="/roof-inspection/" className="text-red-600 hover:text-red-500 underline transition-colors">diagnostic roof inspection</Link> to identify the true source of leaks, storm-related damage, or system deterioration before any repair scope is defined. We evaluate repairs for code compliance under the Florida Building Code (and HVHZ requirements where applicable), while accounting for coastal exposure, intense UV cycling, and the prevalence of HOA-governed communities throughout the county.
+                All Phase Construction USA provides inspection-first roof repair services across Palm Beach County, FL. Our approach begins with a <Link to="/roof-inspection" className="text-red-600 hover:text-red-500 underline transition-colors">diagnostic roof inspection</Link> to identify the true source of leaks, storm-related damage, or system deterioration before any repair scope is defined. We evaluate repairs for code compliance under the Florida Building Code (and HVHZ requirements where applicable), while accounting for coastal exposure, intense UV cycling, and the prevalence of HOA-governed communities throughout the county.
               </p>
             </div>
 
@@ -390,7 +390,7 @@ export default function PalmBeachRoofRepairPage() {
               Palm Beach County Service Area
             </Link>
             <Link
-              to="/easy-payments/"
+              to="/easy-payments"
               className="text-red-600 hover:text-red-500 underline transition-colors"
             >
               Financing Options

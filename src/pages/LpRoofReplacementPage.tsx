@@ -187,7 +187,7 @@ export default function LpRoofReplacementPage() {
             <div className="grid md:grid-cols-2 gap-6">
               <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-6">
                 <h3 className="text-xl font-bold mb-3 text-red-400">Insurance requiring a new roof?</h3>
-                <p className="text-zinc-300 leading-relaxed">Florida carriers increasingly decline or non-renew homes with roofs past the 15-year mark. If you&apos;ve received that letter, the clock is real &mdash; but the first step is free: our inspection documents your roof&apos;s actual condition with photos and a written report. Sometimes that report satisfies the carrier. When it doesn&apos;t, you&apos;ll have a line-item replacement scope the same week, and we build to the deadline your policy gives you.</p>
+                <p className="text-zinc-300 leading-relaxed">Florida carriers increasingly decline or non-renew homes with roofs past the 15-year mark. If you&apos;ve received that letter, the clock is real &mdash; but the first step is free: our inspection documents your roof&apos;s actual condition with photos. Sometimes that report satisfies the carrier. When it doesn&apos;t, you&apos;ll have a line-item replacement scope the same week, and we build to the deadline your policy gives you.</p>
               </div>
               <div className="bg-zinc-900 border border-zinc-800 rounded-xl p-6">
                 <h3 className="text-xl font-bold mb-3 text-green-400">A new roof can lower what you pay</h3>

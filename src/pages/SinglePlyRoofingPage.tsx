@@ -175,7 +175,7 @@ export default function SinglePlyRoofingPage() {
               Home
             </Link>
             <ChevronRight className="w-4 h-4" />
-            <Link to="/commercial-roofing/" className="hover:text-red-500 transition-colors">
+            <Link to="/commercial-roofing" className="hover:text-red-500 transition-colors">
               Commercial Roofing
             </Link>
             <ChevronRight className="w-4 h-4" />
@@ -202,7 +202,7 @@ export default function SinglePlyRoofingPage() {
           {/* CTAs */}
           <div className="flex flex-col sm:flex-row gap-4">
             <Link
-              to="/contact/"
+              to="/contact"
               className="inline-flex items-center justify-center px-8 py-4 bg-red-600 text-white rounded-lg font-semibold hover:bg-red-700 transition-all duration-300 shadow-lg shadow-red-600/30 hover:shadow-red-600/50 text-lg"
             >
               Request Roof Assessment
@@ -678,7 +678,7 @@ export default function SinglePlyRoofingPage() {
                     We inspect your existing roof condition, measure the building, assess drainage, identify structural concerns, and evaluate insulation needs. If replacing an existing roof, we use infrared scanning to detect trapped moisture.
                   </p>
                   <p className="text-sm text-zinc-400">
-                    <strong className="text-white">Deliverable:</strong> Detailed inspection report with photos, measurements, and recommendations
+                    <strong className="text-white">Deliverable:</strong> Photos, measurements, and recommendations (a formal written report is available for a fee)
                   </p>
                 </div>
               </div>
@@ -917,7 +917,7 @@ export default function SinglePlyRoofingPage() {
             </p>
           </div>
           <Link
-            to="/contact/"
+            to="/contact"
             className="inline-flex items-center justify-center px-8 py-4 bg-red-600 text-white rounded-lg font-semibold hover:bg-red-700 transition-all duration-300 shadow-lg shadow-red-600/30"
           >
             Get Your Free Commercial Roof Assessment
@@ -930,19 +930,19 @@ export default function SinglePlyRoofingPage() {
         <div className="max-w-5xl mx-auto">
           <h2 className="text-3xl font-bold text-white mb-8 text-center">Related Roofing Services</h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
-            <Link to="/flat-roofing/" className="bg-zinc-800 p-5 rounded-xl hover:bg-zinc-700 transition-colors group">
+            <Link to="/flat-roofing" className="bg-zinc-800 p-5 rounded-xl hover:bg-zinc-700 transition-colors group">
               <h3 className="font-semibold text-white group-hover:text-red-500 transition-colors mb-1">Flat Roofing</h3>
               <p className="text-sm text-zinc-400">All flat roof systems including TPO & modified bitumen.</p>
             </Link>
-            <Link to="/metal-roofing/" className="bg-zinc-800 p-5 rounded-xl hover:bg-zinc-700 transition-colors group">
+            <Link to="/metal-roofing" className="bg-zinc-800 p-5 rounded-xl hover:bg-zinc-700 transition-colors group">
               <h3 className="font-semibold text-white group-hover:text-red-500 transition-colors mb-1">Metal Roofing</h3>
               <p className="text-sm text-zinc-400">Standing seam metal for commercial applications.</p>
             </Link>
-            <Link to="/roof-maintenance-programs/" className="bg-zinc-800 p-5 rounded-xl hover:bg-zinc-700 transition-colors group">
+            <Link to="/roof-maintenance-programs" className="bg-zinc-800 p-5 rounded-xl hover:bg-zinc-700 transition-colors group">
               <h3 className="font-semibold text-white group-hover:text-red-500 transition-colors mb-1">Maintenance Programs</h3>
               <p className="text-sm text-zinc-400">Preventive maintenance to extend roof life.</p>
             </Link>
-            <Link to="/roof-inspection/" className="bg-zinc-800 p-5 rounded-xl hover:bg-zinc-700 transition-colors group">
+            <Link to="/roof-inspection" className="bg-zinc-800 p-5 rounded-xl hover:bg-zinc-700 transition-colors group">
               <h3 className="font-semibold text-white group-hover:text-red-500 transition-colors mb-1">Roof Inspection</h3>
               <p className="text-sm text-zinc-400">Professional single-ply membrane assessments.</p>
             </Link>
@@ -964,7 +964,7 @@ export default function SinglePlyRoofingPage() {
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
             <Link
-              to="/contact/"
+              to="/contact"
               className="inline-flex items-center justify-center px-10 py-5 bg-red-600 text-white rounded-lg font-semibold hover:bg-red-700 transition-all duration-300 shadow-lg shadow-red-600/30 hover:shadow-red-600/50 text-lg"
             >
               Request Free Assessment

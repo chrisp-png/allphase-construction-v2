@@ -65,7 +65,7 @@ export default function InsuranceRoofInspectionPage() {
               Home
             </Link>
             <ChevronRight className="w-4 h-4 text-slate-400" />
-            <Link to="/roof-inspection/" className="text-slate-300 hover:text-white transition-colors">
+            <Link to="/roof-inspection" className="text-slate-300 hover:text-white transition-colors">
               Roof Inspection
             </Link>
             <ChevronRight className="w-4 h-4 text-slate-400" />
@@ -89,7 +89,7 @@ export default function InsuranceRoofInspectionPage() {
                 (754) 227-5605
               </a>
               <Link
-                to="/contact/"
+                to="/contact"
                 className="inline-flex items-center justify-center gap-2 bg-slate-800 text-white px-8 py-4 rounded-lg font-semibold hover:bg-slate-700 transition-colors border border-slate-700"
               >
                 Request Inspection
@@ -680,7 +680,7 @@ export default function InsuranceRoofInspectionPage() {
                 (754) 227-5605
               </a>
               <Link
-                to="/contact/"
+                to="/contact"
                 className="block text-center bg-slate-800 text-white px-6 py-4 rounded-lg font-semibold hover:bg-slate-700 transition-colors border border-slate-700"
               >
                 Request Online
@@ -693,25 +693,25 @@ export default function InsuranceRoofInspectionPage() {
                 </h3>
                 <div className="space-y-2">
                   <Link
-                    to="/roof-inspection/"
+                    to="/roof-inspection"
                     className="block text-slate-300 hover:text-white transition-colors"
                   >
                     Standard Roof Inspection
                   </Link>
                   <Link
-                    to="/tile-roof-inspection-broward-county/"
+                    to="/tile-roof-inspection-broward-county"
                     className="block text-slate-300 hover:text-white transition-colors"
                   >
                     Tile Roof Inspection
                   </Link>
                   <Link
-                    to="/metal-roof-inspection-broward-county/"
+                    to="/metal-roof-inspection-broward-county"
                     className="block text-slate-300 hover:text-white transition-colors"
                   >
                     Metal Roof Inspection
                   </Link>
                   <Link
-                    to="/flat-roof-inspection-broward-county/"
+                    to="/flat-roof-inspection-broward-county"
                     className="block text-slate-300 hover:text-white transition-colors"
                   >
                     Flat Roof Inspection

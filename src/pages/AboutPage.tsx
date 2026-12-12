@@ -197,7 +197,7 @@ export default function AboutPage() {
     logo: 'https://allphaseconstructionfl.com/logo.png',
     image: 'https://allphaseconstructionfl.com/images/og-default.jpg',
     telephone: '+17542275605',
-    email: 'info@allphaseusa.com',
+    email: 'leads@allphaseusa.com',
     foundingDate: '2005-12',
     founder: {
       '@type': 'Person',
@@ -495,7 +495,7 @@ export default function AboutPage() {
                 </p>
               </div>
               <Link
-                to="/contact/"
+                to="/contact"
                 className="inline-block mt-8 px-8 py-4 bg-red-600 text-white rounded-lg font-semibold hover:bg-red-700 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-red-600"
               >
                 Schedule Your Free Inspection
@@ -532,13 +532,13 @@ export default function AboutPage() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <Link
-              to="/projects/"
+              to="/projects"
               className="inline-flex items-center gap-2 px-6 py-3 bg-red-600 text-white rounded-lg font-semibold hover:bg-red-700 transition-all duration-300"
             >
               View Our Projects <ArrowRight className="w-4 h-4" />
             </Link>
             <Link
-              to="/reviews/"
+              to="/reviews"
               className="inline-flex items-center gap-2 px-6 py-3 bg-zinc-800 border border-zinc-700 text-white rounded-lg font-semibold hover:border-red-600/50 transition-all duration-300"
             >
               <Star className="w-4 h-4 text-yellow-400" /> Read Customer Reviews
@@ -646,7 +646,7 @@ export default function AboutPage() {
             <p className="text-gray-400">Get an instant ballpark estimate with our free calculator — no commitment required.</p>
           </div>
           <Link
-            to="/roof-cost-calculator/"
+            to="/roof-cost-calculator"
             className="inline-flex items-center gap-2 px-6 py-3 bg-red-600 text-white rounded-lg font-semibold hover:bg-red-700 transition-all duration-300 whitespace-nowrap shrink-0"
           >
             <Calculator className="w-4 h-4" /> Estimate My Roof
@@ -710,7 +710,7 @@ export default function AboutPage() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8">
             <Link
-              to="/contact/"
+              to="/contact"
               className="px-8 py-4 bg-red-600 text-white rounded-lg font-semibold hover:bg-red-700 transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-red-600"
             >
               Schedule Free Inspection
@@ -737,7 +737,7 @@ export default function AboutPage() {
               <CheckCircle className="w-5 h-5 text-green-500" />
               <span>2,500+ Projects</span>
             </div>
-            <Link to="/reviews/" className="flex items-center gap-2 hover:text-red-500 transition-colors">
+            <Link to="/reviews" className="flex items-center gap-2 hover:text-red-500 transition-colors">
               <Star className="w-5 h-5 text-yellow-400" />
               <span className="underline decoration-gray-600 hover:decoration-red-500">5-Star Rated</span>
             </Link>

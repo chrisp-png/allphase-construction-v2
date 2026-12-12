@@ -122,7 +122,7 @@ export default function RoofInspectionPage() {
   ];
 
   const pageUrl = 'https://allphaseconstructionfl.com/roof-inspection';
-  const pageDescription = "Free 21-point roof inspection in Broward & Palm Beach County with a written report and photos. Dual-licensed roofer CCC-1331464 / CGC-1526236.";
+  const pageDescription = "Free 21-point roof inspection in Broward & Palm Beach County, with photos of what we find. Dual-licensed roofer CCC-1331464 / CGC-1526236.";
 
   const localBusinessSchema = generateLocalBusinessSchema(pageUrl);
   const serviceSchema = generateServiceSchema(
@@ -161,7 +161,7 @@ export default function RoofInspectionPage() {
             </span>
           </h1>
           {/* PR-288: 40–60 word answer block (AI Overviews / ChatGPT lift target) */}
-          <AtomicAnswer>A roof inspection from All Phase Construction USA is free. Our 21-point inspection covers the roof covering, flashing and valleys, penetrations, drainage and the roof structure, and you get a written report with photos. We're dual-licensed (CCC-1331464 / CGC-1526236) and inspect homes across Broward and Palm Beach County. Call or request your free inspection online.</AtomicAnswer>
+          <AtomicAnswer>A roof inspection from All Phase Construction USA is free. Our 21-point inspection covers the roof covering, flashing and valleys, penetrations, drainage and the roof structure, and you get photos of what we find. A formal written report is available for a fee. We're dual-licensed (CCC-1331464 / CGC-1526236) and inspect homes across Broward and Palm Beach County. Call or request your free inspection online.</AtomicAnswer>
 
           {/* Direct-Answer Opening for AI Extraction */}
           <p className="text-xl text-zinc-300 leading-relaxed mb-6 max-w-4xl">
@@ -175,7 +175,7 @@ export default function RoofInspectionPage() {
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 mb-12">
             <Link
-              to="/contact/"
+              to="/contact"
               className="px-8 py-4 bg-red-600 text-white rounded-lg font-semibold hover:bg-red-700 transition-all duration-300 text-lg shadow-lg shadow-red-600/20 text-center"
             >
               Schedule Free Inspection
@@ -255,7 +255,7 @@ export default function RoofInspectionPage() {
                   Before you hire anyone to work on your roof, read our comprehensive guide covering HVHZ requirements, dual licensing, wind mitigation reports, insurance documentation, and what to verify for different roof types.
                 </p>
                 <Link
-                  to="/locations/deerfield-beach/how-to-hire-a-roofing-contractor/"
+                  to="/locations/deerfield-beach/how-to-hire-a-roofing-contractor"
                   className="inline-flex items-center gap-2 text-red-500 hover:text-red-400 font-semibold transition-colors"
                 >
                   <span>Read the Complete Hiring Guide</span>
@@ -538,7 +538,7 @@ export default function RoofInspectionPage() {
             </div>
 
             <div className="border-l-2 border-red-600 pl-6">
-              <Link to="/residential-roofing/" className="text-xl font-semibold text-white hover:text-red-600 transition-colors">
+              <Link to="/residential-roofing" className="text-xl font-semibold text-white hover:text-red-600 transition-colors">
                 Residential Roofing
               </Link>
               <p className="text-zinc-300 mt-2">
@@ -547,7 +547,7 @@ export default function RoofInspectionPage() {
             </div>
 
             <div className="border-l-2 border-red-600 pl-6">
-              <Link to="/commercial-roofing/" className="text-xl font-semibold text-white hover:text-red-600 transition-colors">
+              <Link to="/commercial-roofing" className="text-xl font-semibold text-white hover:text-red-600 transition-colors">
                 Commercial Roofing
               </Link>
               <p className="text-zinc-300 mt-2">
@@ -556,7 +556,7 @@ export default function RoofInspectionPage() {
             </div>
 
             <div className="border-l-2 border-red-600 pl-6">
-              <Link to="/tile-roofing/" className="text-xl font-semibold text-white hover:text-red-600 transition-colors">
+              <Link to="/tile-roofing" className="text-xl font-semibold text-white hover:text-red-600 transition-colors">
                 Tile Roofing
               </Link>
               <p className="text-zinc-300 mt-2">
@@ -565,7 +565,7 @@ export default function RoofInspectionPage() {
             </div>
 
             <div className="border-l-2 border-red-600 pl-6">
-              <Link to="/metal-roofing/" className="text-xl font-semibold text-white hover:text-red-600 transition-colors">
+              <Link to="/metal-roofing" className="text-xl font-semibold text-white hover:text-red-600 transition-colors">
                 Metal Roofing
               </Link>
               <p className="text-zinc-300 mt-2">
@@ -574,7 +574,7 @@ export default function RoofInspectionPage() {
             </div>
 
             <div className="border-l-2 border-red-600 pl-6">
-              <Link to="/shingle-roofing/" className="text-xl font-semibold text-white hover:text-red-600 transition-colors">
+              <Link to="/shingle-roofing" className="text-xl font-semibold text-white hover:text-red-600 transition-colors">
                 Shingle Roofing
               </Link>
               <p className="text-zinc-300 mt-2">
@@ -766,7 +766,7 @@ export default function RoofInspectionPage() {
           </p>
 
           <p className="text-lg text-zinc-300 leading-relaxed">
-            For commercial properties requiring ongoing condition monitoring and early problem detection, scheduled inspections through a <Link to="/roof-maintenance-programs/" className="text-red-600 hover:text-red-500 underline transition-colors">preventative roof maintenance program</Link> provide consistent documentation, reduce emergency repair costs, and support insurance compliance requirements.
+            For commercial properties requiring ongoing condition monitoring and early problem detection, scheduled inspections through a <Link to="/roof-maintenance-programs" className="text-red-600 hover:text-red-500 underline transition-colors">preventative roof maintenance program</Link> provide consistent documentation, reduce emergency repair costs, and support insurance compliance requirements.
           </p>
         </div>
       </section>
@@ -1072,7 +1072,7 @@ export default function RoofInspectionPage() {
               </div>
             </Link>
 
-            <Link to="/residential-roofing/" className="bg-zinc-950 border border-zinc-800 rounded-xl p-8 hover:border-red-600 transition-all duration-300 group">
+            <Link to="/residential-roofing" className="bg-zinc-950 border border-zinc-800 rounded-xl p-8 hover:border-red-600 transition-all duration-300 group">
               <Home className="w-10 h-10 text-red-600 mb-4" />
               <h3 className="text-2xl font-bold mb-3 text-white group-hover:text-red-500 transition-colors">
                 Residential Roof Replacement
@@ -1085,7 +1085,7 @@ export default function RoofInspectionPage() {
               </div>
             </Link>
 
-            <Link to="/commercial-roofing/" className="bg-zinc-950 border border-zinc-800 rounded-xl p-8 hover:border-red-600 transition-all duration-300 group">
+            <Link to="/commercial-roofing" className="bg-zinc-950 border border-zinc-800 rounded-xl p-8 hover:border-red-600 transition-all duration-300 group">
               <Building2 className="w-10 h-10 text-red-600 mb-4" />
               <h3 className="text-2xl font-bold mb-3 text-white group-hover:text-red-500 transition-colors">
                 Commercial Roofing
@@ -1098,7 +1098,7 @@ export default function RoofInspectionPage() {
               </div>
             </Link>
 
-            <Link to="/tile-roofing/" className="bg-zinc-950 border border-zinc-800 rounded-xl p-8 hover:border-red-600 transition-all duration-300 group">
+            <Link to="/tile-roofing" className="bg-zinc-950 border border-zinc-800 rounded-xl p-8 hover:border-red-600 transition-all duration-300 group">
               <Layers className="w-10 h-10 text-red-600 mb-4" />
               <h3 className="text-2xl font-bold mb-3 text-white group-hover:text-red-500 transition-colors">
                 Tile Roofing
@@ -1111,7 +1111,7 @@ export default function RoofInspectionPage() {
               </div>
             </Link>
 
-            <Link to="/metal-roofing/" className="bg-zinc-950 border border-zinc-800 rounded-xl p-8 hover:border-red-600 transition-all duration-300 group">
+            <Link to="/metal-roofing" className="bg-zinc-950 border border-zinc-800 rounded-xl p-8 hover:border-red-600 transition-all duration-300 group">
               <Shield className="w-10 h-10 text-red-600 mb-4" />
               <h3 className="text-2xl font-bold mb-3 text-white group-hover:text-red-500 transition-colors">
                 Metal Roofing
@@ -1124,7 +1124,7 @@ export default function RoofInspectionPage() {
               </div>
             </Link>
 
-            <Link to="/shingle-roofing/" className="bg-zinc-950 border border-zinc-800 rounded-xl p-8 hover:border-red-600 transition-all duration-300 group">
+            <Link to="/shingle-roofing" className="bg-zinc-950 border border-zinc-800 rounded-xl p-8 hover:border-red-600 transition-all duration-300 group">
               <Home className="w-10 h-10 text-red-600 mb-4" />
               <h3 className="text-2xl font-bold mb-3 text-white group-hover:text-red-500 transition-colors">
                 Shingle Roofing
@@ -1155,7 +1155,7 @@ export default function RoofInspectionPage() {
           </p>
 
           <Link
-            to="/contact/"
+            to="/contact"
             className="inline-block px-8 py-4 bg-red-600 text-white rounded-lg font-semibold hover:bg-red-700 transition-all duration-300 text-lg shadow-lg shadow-red-600/20"
           >
             Schedule Your Free Inspection
@@ -1478,7 +1478,7 @@ export default function RoofInspectionPage() {
 
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
             <Link
-              to="/locations/boca-raton/"
+              to="/locations/boca-raton"
               className="bg-zinc-800 hover:bg-red-600 border border-zinc-700 hover:border-red-500 rounded-lg p-6 text-center transition-all duration-300 group"
             >
               <MapPin className="w-8 h-8 text-red-500 group-hover:text-white mx-auto mb-3" />
@@ -1487,7 +1487,7 @@ export default function RoofInspectionPage() {
             </Link>
 
             <Link
-              to="/locations/deerfield-beach/"
+              to="/locations/deerfield-beach"
               className="bg-zinc-800 hover:bg-red-600 border border-zinc-700 hover:border-red-500 rounded-lg p-6 text-center transition-all duration-300 group"
             >
               <MapPin className="w-8 h-8 text-red-500 group-hover:text-white mx-auto mb-3" />
@@ -1496,7 +1496,7 @@ export default function RoofInspectionPage() {
             </Link>
 
             <Link
-              to="/locations/fort-lauderdale/"
+              to="/locations/fort-lauderdale"
               className="bg-zinc-800 hover:bg-red-600 border border-zinc-700 hover:border-red-500 rounded-lg p-6 text-center transition-all duration-300 group"
             >
               <MapPin className="w-8 h-8 text-red-500 group-hover:text-white mx-auto mb-3" />
@@ -1505,7 +1505,7 @@ export default function RoofInspectionPage() {
             </Link>
 
             <Link
-              to="/locations/coral-springs/"
+              to="/locations/coral-springs"
               className="bg-zinc-800 hover:bg-red-600 border border-zinc-700 hover:border-red-500 rounded-lg p-6 text-center transition-all duration-300 group"
             >
               <MapPin className="w-8 h-8 text-red-500 group-hover:text-white mx-auto mb-3" />
@@ -1514,7 +1514,7 @@ export default function RoofInspectionPage() {
             </Link>
 
             <Link
-              to="/locations/pompano-beach/"
+              to="/locations/pompano-beach"
               className="bg-zinc-800 hover:bg-red-600 border border-zinc-700 hover:border-red-500 rounded-lg p-6 text-center transition-all duration-300 group"
             >
               <MapPin className="w-8 h-8 text-red-500 group-hover:text-white mx-auto mb-3" />
@@ -1523,7 +1523,7 @@ export default function RoofInspectionPage() {
             </Link>
 
             <Link
-              to="/locations/west-palm-beach/"
+              to="/locations/west-palm-beach"
               className="bg-zinc-800 hover:bg-red-600 border border-zinc-700 hover:border-red-500 rounded-lg p-6 text-center transition-all duration-300 group"
             >
               <MapPin className="w-8 h-8 text-red-500 group-hover:text-white mx-auto mb-3" />
@@ -1532,7 +1532,7 @@ export default function RoofInspectionPage() {
             </Link>
 
             <Link
-              to="/locations/delray-beach/"
+              to="/locations/delray-beach"
               className="bg-zinc-800 hover:bg-red-600 border border-zinc-700 hover:border-red-500 rounded-lg p-6 text-center transition-all duration-300 group"
             >
               <MapPin className="w-8 h-8 text-red-500 group-hover:text-white mx-auto mb-3" />
@@ -1541,7 +1541,7 @@ export default function RoofInspectionPage() {
             </Link>
 
             <Link
-              to="/locations/boynton-beach/"
+              to="/locations/boynton-beach"
               className="bg-zinc-800 hover:bg-red-600 border border-zinc-700 hover:border-red-500 rounded-lg p-6 text-center transition-all duration-300 group"
             >
               <MapPin className="w-8 h-8 text-red-500 group-hover:text-white mx-auto mb-3" />
@@ -1550,7 +1550,7 @@ export default function RoofInspectionPage() {
             </Link>
 
             <Link
-              to="/locations/wellington/"
+              to="/locations/wellington"
               className="bg-zinc-800 hover:bg-red-600 border border-zinc-700 hover:border-red-500 rounded-lg p-6 text-center transition-all duration-300 group"
             >
               <MapPin className="w-8 h-8 text-red-500 group-hover:text-white mx-auto mb-3" />
@@ -1559,7 +1559,7 @@ export default function RoofInspectionPage() {
             </Link>
 
             <Link
-              to="/locations/coconut-creek/"
+              to="/locations/coconut-creek"
               className="bg-zinc-800 hover:bg-red-600 border border-zinc-700 hover:border-red-500 rounded-lg p-6 text-center transition-all duration-300 group"
             >
               <MapPin className="w-8 h-8 text-red-500 group-hover:text-white mx-auto mb-3" />
@@ -1571,7 +1571,7 @@ export default function RoofInspectionPage() {
           <div className="text-center mt-8">
             <p className="text-zinc-400">
               Serving 50+ cities across Broward and Palm Beach Counties.{' '}
-              <Link to="/our-location/" className="text-red-500 hover:text-red-400 underline">
+              <Link to="/our-location" className="text-red-500 hover:text-red-400 underline">
                 View all service areas
               </Link>
             </p>
@@ -1590,7 +1590,7 @@ export default function RoofInspectionPage() {
               Before hiring a roofing contractor for repairs or replacement, learn what to look for in South Florida's High Velocity Hurricane Zone. Our comprehensive guide covers HVHZ requirements, wind mitigation, documentation, dual licensing, and what to verify before you sign.
             </p>
             <Link
-              to="/locations/deerfield-beach/how-to-hire-a-roofing-contractor/"
+              to="/locations/deerfield-beach/how-to-hire-a-roofing-contractor"
               className="inline-flex items-center gap-2 text-red-500 hover:text-red-400 font-semibold transition-colors"
             >
               Read: How to Hire a Roofing Contractor in South Florida
@@ -1611,13 +1611,13 @@ export default function RoofInspectionPage() {
           </p>
 
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-            <Link to="/roof-inspection/boca-raton/" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Boca Raton</Link>
+            <Link to="/roof-inspection/boca-raton" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Boca Raton</Link>
             <Link to="/locations/boynton-beach" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Boynton Beach</Link>
             <Link to="/locations/coconut-creek" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Coconut Creek</Link>
             <Link to="/locations/cooper-city" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Cooper City</Link>
             <Link to="/locations/coral-springs" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Coral Springs</Link>
             <Link to="/locations/davie" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Davie</Link>
-            <Link to="/roof-inspection/deerfield-beach/" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Deerfield Beach</Link>
+            <Link to="/roof-inspection/deerfield-beach" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Deerfield Beach</Link>
             <Link to="/locations/delray-beach" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Delray Beach</Link>
             <Link to="/locations/fort-lauderdale" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Fort Lauderdale</Link>
             <Link to="/locations/greenacres" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Greenacres</Link>
@@ -1637,7 +1637,7 @@ export default function RoofInspectionPage() {
             <Link to="/locations/oakland-park" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Oakland Park</Link>
             <Link to="/locations/ocean-ridge" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Ocean Ridge</Link>
             <Link to="/locations/palm-beach" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Palm Beach</Link>
-            <Link to="/roof-inspection/palm-beach-gardens/" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Palm Beach Gardens</Link>
+            <Link to="/roof-inspection/palm-beach-gardens" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Palm Beach Gardens</Link>
             <Link to="/locations/parkland" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Parkland</Link>
             <Link to="/locations/pembroke-pines" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Pembroke Pines</Link>
             <Link to="/locations/plantation" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Plantation</Link>
@@ -1645,7 +1645,7 @@ export default function RoofInspectionPage() {
             <Link to="/locations/royal-palm-beach" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Royal Palm Beach</Link>
             <Link to="/locations/sunrise" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Sunrise</Link>
             <Link to="/locations/tamarac" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Tamarac</Link>
-            <Link to="/roof-inspection/wellington/" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Wellington</Link>
+            <Link to="/roof-inspection/wellington" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Wellington</Link>
             <Link to="/locations/west-palm-beach" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">West Palm Beach</Link>
             <Link to="/locations/weston" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Weston</Link>
             <Link to="/locations/wilton-manors" className="px-4 py-3 bg-zinc-800 hover:bg-zinc-700 rounded-lg text-center transition-colors border border-zinc-700 hover:border-red-600">Wilton Manors</Link>
@@ -1665,7 +1665,7 @@ export default function RoofInspectionPage() {
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
             <Link
-              to="/contact/"
+              to="/contact"
               className="px-10 py-5 bg-red-600 text-white rounded-lg font-semibold hover:bg-red-700 transition-all duration-300 text-xl shadow-lg shadow-red-600/20"
             >
               Schedule Free Inspection
@@ -1725,7 +1725,7 @@ export default function RoofInspectionPage() {
           {
             title: "What a Free Roof Inspection Actually Checks",
             url: "/blog/professional-roof-inspection-south-florida",
-            excerpt: "What we check on every free inspection, in plain language, and the photos and written report you get afterward."
+            excerpt: "What we check on every free inspection, in plain language, and the photos you get afterward."
           },
           {
             title: "Do I Need a Roof Inspection After a Storm?",

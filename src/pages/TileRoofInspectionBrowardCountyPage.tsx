@@ -60,7 +60,7 @@ export default function TileRoofInspectionBrowardCountyPage() {
           <div className="flex items-center gap-2 text-sm text-zinc-400 mb-8">
             <Link to="/" className="hover:text-red-500 transition-colors">Home</Link>
             <ChevronRight className="w-4 h-4" />
-            <Link to="/roof-inspection/" className="hover:text-red-500 transition-colors">Roof Inspection</Link>
+            <Link to="/roof-inspection" className="hover:text-red-500 transition-colors">Roof Inspection</Link>
             <ChevronRight className="w-4 h-4" />
             <span className="text-white">Tile Roof Inspection Broward County</span>
           </div>
@@ -81,7 +81,7 @@ export default function TileRoofInspectionBrowardCountyPage() {
           {/* CTA Buttons */}
           <div className="flex flex-col sm:flex-row gap-4 mb-12">
             <Link
-              to="/contact/"
+              to="/contact"
               className="px-8 py-4 bg-red-600 text-white rounded-lg font-semibold hover:bg-red-700 transition-all duration-300 text-lg shadow-lg shadow-red-600/20 text-center"
             >
               Schedule Tile Roof Inspection
@@ -429,7 +429,7 @@ export default function TileRoofInspectionBrowardCountyPage() {
           </div>
 
           <div className="grid md:grid-cols-2 gap-6">
-            <Link to="/roof-inspection/" className="bg-zinc-950 border border-zinc-800 rounded-xl p-8 hover:border-red-600 transition-all duration-300 group">
+            <Link to="/roof-inspection" className="bg-zinc-950 border border-zinc-800 rounded-xl p-8 hover:border-red-600 transition-all duration-300 group">
               <ClipboardCheck className="w-10 h-10 text-red-600 mb-4" />
               <h3 className="text-2xl font-bold mb-3 text-white group-hover:text-red-500 transition-colors">
                 Professional Roof Inspection Services
@@ -442,7 +442,7 @@ export default function TileRoofInspectionBrowardCountyPage() {
               </div>
             </Link>
 
-            <Link to="/tile-roofing/" className="bg-zinc-950 border border-zinc-800 rounded-xl p-8 hover:border-red-600 transition-all duration-300 group">
+            <Link to="/tile-roofing" className="bg-zinc-950 border border-zinc-800 rounded-xl p-8 hover:border-red-600 transition-all duration-300 group">
               <Layers className="w-10 h-10 text-red-600 mb-4" />
               <h3 className="text-2xl font-bold mb-3 text-white group-hover:text-red-500 transition-colors">
                 Tile Roofing Installation & Restoration
@@ -482,7 +482,7 @@ export default function TileRoofInspectionBrowardCountyPage() {
             </p>
 
             <p>
-              All Phase Construction USA holds both Roofing Contractor (CCC-1331464) and General Contractor (CGC-1526236) licenses. Our tile roof inspections are performed by personnel with direct installation experience in tile roofing systems, familiarity with HVHZ requirements applicable throughout Broward County, and the statutory authorization to provide insurance certification under Florida Statute 627.7011(5). For properties requiring insurance-compliant certification for Citizens Property Insurance or private carriers, our <Link to="/insurance-roof-inspection/" className="text-red-500 hover:text-red-400 underline transition-colors">Insurance Roof Inspection & Certification Services</Link> provide carrier-accepted documentation and remaining useful life attestation.
+              All Phase Construction USA holds both Roofing Contractor (CCC-1331464) and General Contractor (CGC-1526236) licenses. Our tile roof inspections are performed by personnel with direct installation experience in tile roofing systems, familiarity with HVHZ requirements applicable throughout Broward County, and the statutory authorization to provide insurance certification under Florida Statute 627.7011(5). For properties requiring insurance-compliant certification for Citizens Property Insurance or private carriers, our <Link to="/roof-inspection" className="text-red-500 hover:text-red-400 underline transition-colors">Insurance Roof Inspection & Certification Services</Link> provide carrier-accepted documentation and remaining useful life attestation.
             </p>
           </div>
         </div>
@@ -500,7 +500,7 @@ export default function TileRoofInspectionBrowardCountyPage() {
 
           <div className="grid md:grid-cols-2 gap-6">
             <Link
-              to="/roof-inspection/"
+              to="/roof-inspection"
               className="bg-zinc-900 border border-zinc-800 rounded-xl p-6 hover:border-red-600 transition-all duration-300 group"
             >
               <h3 className="text-xl font-bold text-white group-hover:text-red-500 transition-colors mb-3">
@@ -512,7 +512,7 @@ export default function TileRoofInspectionBrowardCountyPage() {
             </Link>
 
             <Link
-              to="/insurance-roof-inspection/"
+              to="/roof-inspection"
               className="bg-zinc-900 border border-zinc-800 rounded-xl p-6 hover:border-red-600 transition-all duration-300 group"
             >
               <h3 className="text-xl font-bold text-white group-hover:text-red-500 transition-colors mb-3">
@@ -524,7 +524,7 @@ export default function TileRoofInspectionBrowardCountyPage() {
             </Link>
 
             <Link
-              to="/metal-roof-inspection-broward-county/"
+              to="/metal-roof-inspection-broward-county"
               className="bg-zinc-900 border border-zinc-800 rounded-xl p-6 hover:border-red-600 transition-all duration-300 group"
             >
               <h3 className="text-xl font-bold text-white group-hover:text-red-500 transition-colors mb-3">
@@ -536,7 +536,7 @@ export default function TileRoofInspectionBrowardCountyPage() {
             </Link>
 
             <Link
-              to="/flat-roof-inspection-broward-county/"
+              to="/flat-roof-inspection-broward-county"
               className="bg-zinc-900 border border-zinc-800 rounded-xl p-6 hover:border-red-600 transition-all duration-300 group"
             >
               <h3 className="text-xl font-bold text-white group-hover:text-red-500 transition-colors mb-3">
@@ -548,7 +548,7 @@ export default function TileRoofInspectionBrowardCountyPage() {
             </Link>
 
             <Link
-              to="/tile-roof-inspection-palm-beach-county/"
+              to="/tile-roof-inspection-palm-beach-county"
               className="bg-zinc-900 border border-zinc-800 rounded-xl p-6 hover:border-red-600 transition-all duration-300 group"
             >
               <h3 className="text-xl font-bold text-white group-hover:text-red-500 transition-colors mb-3">
@@ -574,7 +574,7 @@ export default function TileRoofInspectionBrowardCountyPage() {
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
             <Link
-              to="/contact/"
+              to="/contact"
               className="px-10 py-5 bg-red-600 text-white rounded-lg font-semibold hover:bg-red-700 transition-all duration-300 text-xl shadow-lg shadow-red-600/20"
             >
               Schedule a Tile Roof Inspection

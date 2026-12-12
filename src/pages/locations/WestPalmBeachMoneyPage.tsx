@@ -268,7 +268,7 @@ export default function WestPalmBeachMoneyPage() {
                   <div>
                     <h3 className="text-2xl font-bold mb-3">Leak and Storm-Damage Repairs</h3>
                     <p className="text-zinc-300 leading-relaxed">
-                      <Link to="/roof-repair/west-palm-beach/" className="text-red-600 hover:text-red-500 underline transition-colors">Roof repair service</Link> for {cityName}. Experienced in dealing with active leaks, storm damage, and missing shingles, we guarantee scheduling within 24 hours. Learn to recognize <Link to="/blog/how-to-spot-early-signs-of-roof-damage-before-it-gets-expensive" className="text-red-600 hover:text-red-500 underline transition-colors">early signs of roof damage</Link> before they become expensive problems.
+                      <Link to="/roof-repair/west-palm-beach" className="text-red-600 hover:text-red-500 underline transition-colors">Roof repair service</Link> for {cityName}. Experienced in dealing with active leaks, storm damage, and missing shingles, we guarantee scheduling within 24 hours. Learn to recognize <Link to="/blog/how-to-spot-early-signs-of-roof-damage-before-it-gets-expensive" className="text-red-600 hover:text-red-500 underline transition-colors">early signs of roof damage</Link> before they become expensive problems.
                     </p>
                   </div>
                 </div>

@@ -342,7 +342,7 @@ export default function CityMoneyPage({ city }: CityMoneyPageProps) {
                     Call (754) 227-5605
                   </a>
                   <Link
-                    to="/contact/"
+                    to="/contact"
                     className="inline-flex items-center justify-center gap-2 bg-gray-900 text-white px-6 py-3 rounded-lg font-bold hover:bg-gray-800 transition-colors"
                   >
                     <ArrowRight className="w-5 h-5" />

@@ -40,11 +40,11 @@ export default function GenericRoofInspectionTemplate() {
     },
     {
       question: "Will you provide a written inspection report?",
-      answer: "Yes. You get a written report with photos. It shows what we found and what work you need."
+      answer: "Yes. You get photos of what we found and a clear answer on what work you need. A formal written report is available for a fee."
     },
     {
       question: "What does the inspection report include?",
-      answer: `A written report with photos and notes on your roof's condition, including any storm damage we find. Our licensed contractors can also confirm how many years your roof should last for ${county} insurance. We don't handle insurance claims.`
+      answer: `Photos and notes on your roof's condition, including any storm damage we find. A formal written report is available for a fee. Our licensed contractors can also confirm how many years your roof should last for ${county} insurance. We don't handle insurance claims.`
     }
   ];
 
@@ -84,7 +84,7 @@ export default function GenericRoofInspectionTemplate() {
                 <ChevronRight className="w-4 h-4" />
                 <span className="text-zinc-500">Roofing</span>
                 <ChevronRight className="w-4 h-4" />
-                <Link to="/roof-inspection/" className="hover:text-red-600 transition-colors">Roof Inspection</Link>
+                <Link to="/roof-inspection" className="hover:text-red-600 transition-colors">Roof Inspection</Link>
                 <ChevronRight className="w-4 h-4" />
                 <span className="text-white">{cityName}</span>
               </nav>
@@ -270,7 +270,7 @@ export default function GenericRoofInspectionTemplate() {
                     <div>
                       <h3 className="text-xl font-bold mb-2">Storm Damage Assessment</h3>
                       <p className="text-zinc-300">
-                        After a storm, we document any wind and hail damage with photos in your written report. We also check if the repairs need a permit.
+                        After a storm, we document any wind and hail damage with photos. We also check if the repairs need a permit.
                       </p>
                     </div>
                   </div>

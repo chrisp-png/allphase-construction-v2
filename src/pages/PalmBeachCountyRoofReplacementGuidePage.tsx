@@ -34,7 +34,7 @@ export default function PalmBeachCountyRoofReplacementGuidePage() {
     },
     {
       q: 'Can I get help with my roof insurance claim in Palm Beach County?',
-      a: 'We don\'t handle insurance claims. Our inspection gives you a written report with photos of your roof\'s condition.'
+      a: 'We don\'t handle insurance claims. Our inspection gives you photos of your roof\'s condition.'
     }
   ];
   const pageSchema1 = {

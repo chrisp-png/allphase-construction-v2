@@ -109,7 +109,7 @@ export default function TileRoofingPage() {
           {/* CTAs */}
           <div className="flex flex-col sm:flex-row gap-4">
             <Link
-              to="/contact/"
+              to="/contact"
               className="inline-flex items-center justify-center gap-2 bg-red-600 hover:bg-red-700 text-white px-8 py-4 rounded-lg font-semibold transition-colors text-lg"
             >
               Schedule Free Tile Roof Inspection
@@ -161,10 +161,10 @@ export default function TileRoofingPage() {
 
           <p className="text-lg text-zinc-300 leading-relaxed">
             In these situations, a{' '}
-            <Link to="/roof-inspection/" className="text-red-600 hover:text-red-500 underline transition-colors">
+            <Link to="/roof-inspection" className="text-red-600 hover:text-red-500 underline transition-colors">
               diagnostic roof inspection
             </Link>
-            {' '}is necessary to determine whether tile roof repair, partial remediation, or full replacement is technically appropriate. Tile roofing systems throughout South Florida require professional diagnostic evaluation to assess underlayment condition, attachment integrity, and concealed failure mechanisms before repair or replacement decisions are made. Our <Link to="/roof-inspection/" className="text-red-600 hover:text-red-500 underline transition-colors">roof inspection services</Link> provide material-specific technical assessment of tile condition, underlayment performance, and structural attachment throughout Broward County and Palm Beach County.
+            {' '}is necessary to determine whether tile roof repair, partial remediation, or full replacement is technically appropriate. Tile roofing systems throughout South Florida require professional diagnostic evaluation to assess underlayment condition, attachment integrity, and concealed failure mechanisms before repair or replacement decisions are made. Our <Link to="/roof-inspection" className="text-red-600 hover:text-red-500 underline transition-colors">roof inspection services</Link> provide material-specific technical assessment of tile condition, underlayment performance, and structural attachment throughout Broward County and Palm Beach County.
           </p>
         </div>
       </section>
@@ -263,7 +263,7 @@ export default function TileRoofingPage() {
           </div>
 
           <Link
-            to="/contact/"
+            to="/contact"
             className="inline-flex items-center gap-2 text-red-500 hover:text-red-400 font-semibold text-lg transition-colors"
           >
             Get a free inspection to see if your roof has proper flashings
@@ -1055,7 +1055,7 @@ export default function TileRoofingPage() {
           </div>
 
           <Link
-            to="/contact/"
+            to="/contact"
             className="inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white px-8 py-4 rounded-lg font-semibold transition-colors text-lg"
           >
             Schedule Your Free Tile Roof Inspection
@@ -1101,33 +1101,33 @@ export default function TileRoofingPage() {
         <div className="max-w-6xl mx-auto">
           <h2 className="text-3xl font-bold text-white mb-8 text-center">Explore Other Roofing Options</h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
-            <Link to="/shingle-roofing/" className="bg-zinc-800 p-6 rounded-xl hover:bg-zinc-700 transition-colors group">
+            <Link to="/shingle-roofing" className="bg-zinc-800 p-6 rounded-xl hover:bg-zinc-700 transition-colors group">
               <h3 className="font-semibold text-white group-hover:text-red-500 transition-colors mb-2">Shingle Roofing</h3>
               <p className="text-sm text-zinc-400">Architectural asphalt shingles rated for HVHZ wind speeds.</p>
             </Link>
-            <Link to="/metal-roofing/" className="bg-zinc-800 p-6 rounded-xl hover:bg-zinc-700 transition-colors group">
+            <Link to="/metal-roofing" className="bg-zinc-800 p-6 rounded-xl hover:bg-zinc-700 transition-colors group">
               <h3 className="font-semibold text-white group-hover:text-red-500 transition-colors mb-2">Metal Roofing</h3>
               <p className="text-sm text-zinc-400">Standing seam metal for superior hurricane performance.</p>
             </Link>
-            <Link to="/flat-roofing/" className="bg-zinc-800 p-6 rounded-xl hover:bg-zinc-700 transition-colors group">
+            <Link to="/flat-roofing" className="bg-zinc-800 p-6 rounded-xl hover:bg-zinc-700 transition-colors group">
               <h3 className="font-semibold text-white group-hover:text-red-500 transition-colors mb-2">Flat Roofing</h3>
               <p className="text-sm text-zinc-400">PVC, TPO & modified bitumen for low-slope applications.</p>
             </Link>
-            <Link to="/roof-replacement-process/" className="bg-zinc-800 p-6 rounded-xl hover:bg-zinc-700 transition-colors group">
+            <Link to="/roof-replacement-process" className="bg-zinc-800 p-6 rounded-xl hover:bg-zinc-700 transition-colors group">
               <h3 className="font-semibold text-white group-hover:text-red-500 transition-colors mb-2">Replacement Process</h3>
               <p className="text-sm text-zinc-400">Step-by-step guide to your South Florida roof replacement.</p>
             </Link>
           </div>
           <div className="grid md:grid-cols-3 gap-4 mt-4">
-            <Link to="/pricing-guide/" className="bg-zinc-800 p-5 rounded-xl hover:bg-zinc-700 transition-colors group">
+            <Link to="/pricing-guide" className="bg-zinc-800 p-5 rounded-xl hover:bg-zinc-700 transition-colors group">
               <h3 className="font-semibold text-white group-hover:text-red-500 transition-colors mb-1">Pricing Guide</h3>
               <p className="text-sm text-zinc-400">Detailed cost breakdowns by material and roof size.</p>
             </Link>
-            <Link to="/roof-repair/" className="bg-zinc-800 p-5 rounded-xl hover:bg-zinc-700 transition-colors group">
+            <Link to="/roof-repair" className="bg-zinc-800 p-5 rounded-xl hover:bg-zinc-700 transition-colors group">
               <h3 className="font-semibold text-white group-hover:text-red-500 transition-colors mb-1">Roof Repair</h3>
               <p className="text-sm text-zinc-400">Expert tile roof repair and maintenance services.</p>
             </Link>
-            <Link to="/residential-roofing/" className="bg-zinc-800 p-5 rounded-xl hover:bg-zinc-700 transition-colors group">
+            <Link to="/residential-roofing" className="bg-zinc-800 p-5 rounded-xl hover:bg-zinc-700 transition-colors group">
               <h3 className="font-semibold text-white group-hover:text-red-500 transition-colors mb-1">Residential Roofing</h3>
               <p className="text-sm text-zinc-400">Complete home roofing services overview.</p>
             </Link>
@@ -1150,7 +1150,7 @@ export default function TileRoofingPage() {
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
             <Link
-              to="/contact/"
+              to="/contact"
               className="inline-flex items-center justify-center gap-2 bg-red-600 hover:bg-red-700 text-white px-8 py-4 rounded-lg font-semibold transition-colors text-lg"
             >
               Schedule Free Tile Roof Inspection

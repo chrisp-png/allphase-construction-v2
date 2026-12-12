@@ -28,7 +28,7 @@ export default function MidPageCTA({
             {cta.display}
           </a>
           <Link
-            to="/contact/"
+            to="/contact"
             className="inline-flex items-center justify-center gap-2 bg-red-600 text-white px-6 py-3 rounded-lg font-bold hover:bg-red-700 transition-colors"
           >
             Free Estimate

@@ -132,7 +132,7 @@ export default function ServiceAreasHubPage() {
               Home
             </Link>
             <span className="text-zinc-600">/</span>
-            <Link to="/locations/deerfield-beach/" className="text-zinc-500 hover:text-white transition-colors">
+            <Link to="/locations/deerfield-beach" className="text-zinc-500 hover:text-white transition-colors">
               Deerfield Beach
             </Link>
             <span className="text-zinc-600">/</span>
@@ -204,7 +204,7 @@ export default function ServiceAreasHubPage() {
               Broward County Service Areas
             </h2>
                                 <Link
-            to="/locations/deerfield-beach/"
+            to="/locations/deerfield-beach"
             className="mb-6 p-4 bg-red-950/30 border border-red-800/50 rounded-lg flex items-center justify-between group hover:bg-red-950/50 hover:border-red-600 transition-all duration-300 cursor-pointer"
           >
             <div className="flex items-start gap-3">
@@ -269,7 +269,7 @@ export default function ServiceAreasHubPage() {
                 Call (754) 227-5605
               </a>
               <Link
-                to="/contact/"
+                to="/contact"
                 className="px-8 py-4 bg-zinc-800 text-white rounded-lg font-semibold hover:bg-zinc-700 transition-all duration-300 text-lg border border-zinc-700"
               >
                 Request a Roofing Estimate

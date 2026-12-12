@@ -32,7 +32,7 @@ export default function PompanoBeachRoofRepairPage() {
     },
     {
       question: "Do you help with insurance claims?",
-      answer: "We don't handle insurance claims, and coverage decisions are made by your insurer. Our inspection gives you a written report with photos of your roof's condition."
+      answer: "We don't handle insurance claims, and coverage decisions are made by your insurer. Our inspection gives you photos of your roof's condition."
     }
   ];
 
@@ -886,7 +886,7 @@ export default function PompanoBeachRoofRepairPage() {
 
             <div className="grid md:grid-cols-3 gap-6">
               <Link
-                to="/roof-repair/fort-lauderdale/"
+                to="/roof-repair/fort-lauderdale"
                 className="bg-zinc-800 border border-zinc-700 rounded-lg p-6 hover:border-red-600 transition-all hover:shadow-lg hover:shadow-red-600/10 group"
               >
                 <h3 className="text-xl font-semibold text-white mb-3 group-hover:text-red-600 transition-colors">
@@ -898,7 +898,7 @@ export default function PompanoBeachRoofRepairPage() {
               </Link>
 
               <Link
-                to="/roof-repair/coral-springs/"
+                to="/roof-repair/coral-springs"
                 className="bg-zinc-800 border border-zinc-700 rounded-lg p-6 hover:border-red-600 transition-all hover:shadow-lg hover:shadow-red-600/10 group"
               >
                 <h3 className="text-xl font-semibold text-white mb-3 group-hover:text-red-600 transition-colors">
@@ -910,7 +910,7 @@ export default function PompanoBeachRoofRepairPage() {
               </Link>
 
               <Link
-                to="/roof-repair/deerfield-beach/"
+                to="/roof-repair/deerfield-beach"
                 className="bg-zinc-800 border border-zinc-700 rounded-lg p-6 hover:border-red-600 transition-all hover:shadow-lg hover:shadow-red-600/10 group"
               >
                 <h3 className="text-xl font-semibold text-white mb-3 group-hover:text-red-600 transition-colors">
@@ -922,7 +922,7 @@ export default function PompanoBeachRoofRepairPage() {
               </Link>
 
               <Link
-                to="/roof-repair/boca-raton/"
+                to="/roof-repair/boca-raton"
                 className="bg-zinc-800 border border-zinc-700 rounded-lg p-6 hover:border-red-600 transition-all hover:shadow-lg hover:shadow-red-600/10 group"
               >
                 <h3 className="text-xl font-semibold text-white mb-3 group-hover:text-red-600 transition-colors">
@@ -934,7 +934,7 @@ export default function PompanoBeachRoofRepairPage() {
               </Link>
 
               <Link
-                to="/roof-repair/delray-beach/"
+                to="/roof-repair/delray-beach"
                 className="bg-zinc-800 border border-zinc-700 rounded-lg p-6 hover:border-red-600 transition-all hover:shadow-lg hover:shadow-red-600/10 group"
               >
                 <h3 className="text-xl font-semibold text-white mb-3 group-hover:text-red-600 transition-colors">
@@ -946,7 +946,7 @@ export default function PompanoBeachRoofRepairPage() {
               </Link>
 
               <Link
-                to="/roof-repair/boynton-beach/"
+                to="/roof-repair/boynton-beach"
                 className="bg-zinc-800 border border-zinc-700 rounded-lg p-6 hover:border-red-600 transition-all hover:shadow-lg hover:shadow-red-600/10 group"
               >
                 <h3 className="text-xl font-semibold text-white mb-3 group-hover:text-red-600 transition-colors">

@@ -27,7 +27,7 @@ function defaultFaqs(serviceName: string) {
     },
     {
       question: `Do you offer free inspections before quoting ${serviceName.toLowerCase()}?`,
-      answer: `Yes. A licensed estimator walks the roof, photographs every elevation, and gives you a written assessment with a transparent quote — at no cost and with no obligation to move forward.`
+      answer: `Yes. A licensed estimator walks the roof, photographs every elevation, and gives you photos and a written, transparent quote — at no cost and with no obligation to move forward.`
     },
     {
       question: `What warranty comes with ${serviceName.toLowerCase()}?`,

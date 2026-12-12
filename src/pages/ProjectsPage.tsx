@@ -299,7 +299,7 @@ export default function ProjectsPage() {
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                       <Link
-                        to="/contact/"
+                        to="/contact"
                         className="inline-flex items-center gap-2 bg-red-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-red-700 transition-colors"
                       >
                         <Phone className="w-5 h-5" />
@@ -328,7 +328,7 @@ export default function ProjectsPage() {
                     Call <a href={cta.href} className="font-bold hover:underline">{cta.display}</a> for a Free Estimate
                   </p>
                   <a
-                    href="/contact/"
+                    href="/contact"
                     className="inline-flex items-center gap-2 bg-white text-red-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
                   >
                     <Phone className="w-5 h-5" />

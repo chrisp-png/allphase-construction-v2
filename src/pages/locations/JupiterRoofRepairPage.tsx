@@ -47,7 +47,7 @@ export default function JupiterRoofRepairPage() {
     },
     {
       question: 'Do you help with insurance claims for storm damage in Jupiter?',
-      answer: 'We don\'t handle insurance claims. Our inspection gives you a written report with photos of your roof\'s condition and a detailed repair estimate; coverage decisions are between you and your insurer.'
+      answer: 'We don\'t handle insurance claims. Our inspection gives you photos of your roof\'s condition and a detailed repair estimate; coverage decisions are between you and your insurer.'
     },
     {
       question: 'What is the typical cost difference between roof repair and replacement in Jupiter?',

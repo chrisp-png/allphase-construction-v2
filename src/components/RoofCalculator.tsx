@@ -709,7 +709,7 @@ export default function RoofCalculator() {
       </div>
 
       <div className="flex justify-center mb-2">
-        <a href="/easy-payments/" className="inline-flex items-center gap-1.5 px-6 py-3 border border-blue-500/40 text-blue-400 rounded-xl font-semibold text-sm hover:bg-blue-600/10 hover:text-white transition-all">
+        <a href="/easy-payments" className="inline-flex items-center gap-1.5 px-6 py-3 border border-blue-500/40 text-blue-400 rounded-xl font-semibold text-sm hover:bg-blue-600/10 hover:text-white transition-all">
           Explore Easy Payment Options <ArrowRight className="w-4 h-4" />
         </a>
       </div>
@@ -751,7 +751,7 @@ export default function RoofCalculator() {
           </div>
           <div>
             <p className="text-base font-bold text-amber-400 mb-1">Full Photo Documentation Included</p>
-            <p className="text-sm text-gray-400 leading-relaxed">Every finding photographed. Infrared imaging. Moisture meter readings. You get a complete written report — yours to keep, whether you roof with us or not.</p>
+            <p className="text-sm text-gray-400 leading-relaxed">Every finding photographed. Infrared imaging. Moisture meter readings. You get the photos, whether you roof with us or not. A formal written report is available for a fee.</p>
           </div>
         </div>
       </div>
@@ -794,7 +794,7 @@ export default function RoofCalculator() {
           </div>
 
           <div className="flex flex-col sm:flex-row gap-3 justify-center mb-4">
-            <a href="/contact/" className="px-10 py-4 bg-red-600 text-white rounded-xl font-bold text-lg hover:bg-red-500 transition-all shadow-lg hover:shadow-xl hover:scale-105 flex items-center justify-center gap-2">
+            <a href="/contact" className="px-10 py-4 bg-red-600 text-white rounded-xl font-bold text-lg hover:bg-red-500 transition-all shadow-lg hover:shadow-xl hover:scale-105 flex items-center justify-center gap-2">
               <Calendar className="w-5 h-5" />Schedule My Free Inspection
             </a>
             <a href="tel:+17542275605" className="px-8 py-4 border-2 border-slate-600 text-gray-300 rounded-xl font-semibold hover:border-gray-400 hover:text-white transition-all flex items-center justify-center gap-2">

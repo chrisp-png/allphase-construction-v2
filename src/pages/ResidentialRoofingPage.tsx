@@ -127,7 +127,7 @@ export default function ResidentialRoofingPage() {
           {/* CTAs */}
           <div className="flex flex-col sm:flex-row gap-4">
             <Link
-              to="/contact/"
+              to="/contact"
               className="inline-flex items-center justify-center px-8 py-4 bg-red-600 text-white rounded-lg font-semibold hover:bg-red-700 transition-all duration-300 shadow-lg shadow-red-600/30 hover:shadow-red-600/50 text-lg"
             >
               Schedule Free Inspection
@@ -183,7 +183,7 @@ export default function ResidentialRoofingPage() {
 
           <p className="text-lg text-zinc-300 leading-relaxed mb-6">
             In many cases, a{' '}
-            <Link to="/roof-inspection/" className="text-red-600 hover:text-red-500 underline transition-colors">
+            <Link to="/roof-inspection" className="text-red-600 hover:text-red-500 underline transition-colors">
               professional roof inspection
             </Link>
             {' '}is required to confirm whether replacement is necessary versus repair, based on documented conditions and system performance.
@@ -191,7 +191,7 @@ export default function ResidentialRoofingPage() {
 
           <p className="text-lg text-zinc-300 leading-relaxed">
             Want to know exactly what happens during a roof replacement?{' '}
-            <Link to="/roof-replacement-process/" className="text-red-600 hover:text-red-500 underline transition-colors font-semibold">
+            <Link to="/roof-replacement-process" className="text-red-600 hover:text-red-500 underline transition-colors font-semibold">
               See our 10-step roof replacement process
             </Link>
             {' '}from initial inspection through final walkthrough.
@@ -387,7 +387,7 @@ export default function ResidentialRoofingPage() {
               We're one of the few contractors in South Florida who can perform both your roof replacement AND the structural upgrades that qualify you for insurance discounts — all in one project.
             </p>
             <Link
-              to="/contact/"
+              to="/contact"
               className="inline-flex items-center gap-2 text-red-500 hover:text-red-400 font-semibold transition-colors"
             >
               Get your free inspection & insurance savings assessment
@@ -410,7 +410,7 @@ export default function ResidentialRoofingPage() {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-6">
             {/* Tile Roofing - Featured */}
             <Link
-              to="/tile-roofing/"
+              to="/tile-roofing"
               className="bg-gradient-to-br from-red-950/40 to-zinc-900 border-2 border-red-900/50 rounded-xl p-6 hover:border-red-700/50 transition-all duration-300 group"
             >
               <div className="w-12 h-12 bg-red-600/20 rounded-lg flex items-center justify-center mb-4 group-hover:bg-red-600/30 transition-colors">
@@ -423,7 +423,7 @@ export default function ResidentialRoofingPage() {
             </Link>
 
             <Link
-              to="/metal-roofing/"
+              to="/metal-roofing"
               className="bg-zinc-900 border border-zinc-800 rounded-xl p-6 hover:border-zinc-700 transition-all duration-300 group"
             >
               <div className="w-12 h-12 bg-zinc-800 rounded-lg flex items-center justify-center mb-4 group-hover:bg-zinc-700 transition-colors">
@@ -436,7 +436,7 @@ export default function ResidentialRoofingPage() {
             </Link>
 
             <Link
-              to="/shingle-roofing/"
+              to="/shingle-roofing"
               className="bg-zinc-900 border border-zinc-800 rounded-xl p-6 hover:border-zinc-700 transition-all duration-300 group"
             >
               <div className="w-12 h-12 bg-zinc-800 rounded-lg flex items-center justify-center mb-4 group-hover:bg-zinc-700 transition-colors">
@@ -449,7 +449,7 @@ export default function ResidentialRoofingPage() {
             </Link>
 
             <Link
-              to="/flat-roofing/"
+              to="/flat-roofing"
               className="bg-zinc-900 border border-zinc-800 rounded-xl p-6 hover:border-zinc-700 transition-all duration-300 group"
             >
               <div className="w-12 h-12 bg-zinc-800 rounded-lg flex items-center justify-center mb-4 group-hover:bg-zinc-700 transition-colors">
@@ -481,7 +481,7 @@ export default function ResidentialRoofingPage() {
             </Link>
 
             <Link
-              to="/roof-replacement/"
+              to="/roof-replacement"
               className="bg-zinc-900 border border-zinc-800 rounded-xl p-6 hover:border-zinc-700 transition-all duration-300 group"
             >
               <div className="flex items-start gap-4">
@@ -584,7 +584,7 @@ export default function ResidentialRoofingPage() {
             Boca Raton • Deerfield Beach • Pompano Beach • Fort Lauderdale • Delray Beach • Coral Springs • Boynton Beach • West Palm Beach & surrounding areas
           </p>
           <Link
-            to="/contact/"
+            to="/contact"
             className="inline-flex items-center justify-center px-8 py-4 bg-red-600 text-white rounded-lg font-semibold hover:bg-red-700 transition-all duration-300 shadow-lg shadow-red-600/30"
           >
             Check If We Service Your Area
@@ -630,7 +630,7 @@ export default function ResidentialRoofingPage() {
 
           <div className="mt-8 text-center">
             <Link
-              to="/faq/"
+              to="/faq"
               className="inline-flex items-center gap-2 text-red-500 hover:text-red-400 font-semibold transition-colors"
             >
               View All FAQs
@@ -654,7 +654,7 @@ export default function ResidentialRoofingPage() {
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-8">
             <Link
-              to="/contact/"
+              to="/contact"
               className="inline-flex items-center justify-center px-10 py-5 bg-red-600 text-white rounded-lg font-semibold hover:bg-red-700 transition-all duration-300 shadow-lg shadow-red-600/30 hover:shadow-red-600/50 text-lg"
             >
               Schedule Free Inspection
