@@ -2974,6 +2974,26 @@ function getYourNumberHtml(slug, position) {
   return `<div style="background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 8px; padding: 1.5rem; margin: 2rem 0; text-align: center;"><h2 style="color: #111827; font-size: 1.5rem; font-weight: 700; margin: 0 0 0.75rem;">Get your number</h2><p style="color: #374151; margin: 0 0 1rem;">The prices on this page are ranges. The free calculator narrows them to your home: pick its size and the roof you want.</p><a href="/roof-cost-calculator" style="display: inline-block; background: #dc2626; color: white; padding: 0.875rem 1.75rem; border-radius: 6px; text-decoration: none; font-weight: 600;">Open the roof cost calculator</a></div>`;
 }
 
+// PR-320: render a post's FAQs (blogOverrides.json or the database row) as plain HTML in the
+// static page, so crawlers that don't run JavaScript (GPTBot, ClaudeBot, PerplexityBot) see them.
+// FAQPage JSON-LD stays with the React page (BlogPostPage.tsx) to avoid a duplicate block.
+let __blogOverridesForFaq = null;
+function blogFaqHtml(slug, faqs) {
+  if (!Array.isArray(faqs) || !faqs.length) {
+    try {
+      if (!__blogOverridesForFaq) __blogOverridesForFaq = JSON.parse(fs.readFileSync(path.join(__dirname, '../src/data/blogOverrides.json'), 'utf8'));
+      const o = __blogOverridesForFaq[slug];
+      faqs = o && Array.isArray(o.faqs) ? o.faqs : [];
+    } catch (e) { faqs = []; }
+  }
+  if (!faqs.length) return '';
+  const esc = (t) => String(t || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  return `<section data-marker="blog-faqs" style="margin: 2rem 0;">
+      <h2 style="color: #111827; font-size: 1.75rem; font-weight: 600; margin: 2rem 0 1rem;">Frequently Asked Questions</h2>
+      ${faqs.map((f) => `<h3 style="color: #111827; font-size: 1.2rem; font-weight: 600; margin: 1.25rem 0 0.5rem;">${esc(f.question)}</h3>\n      <p style="color: #374151; line-height: 1.75;">${esc(f.answer)}</p>`).join('\n      ')}
+    </section>`;
+}
+
 function blogPostingSchema({ slug, title, description, image, published, modified, content, tags = [], categories = [] }) {
   const abs = (u) => !u ? '' : (String(u).startsWith('http') ? u : `https://allphaseconstructionfl.com${String(u).startsWith('/') ? '' : '/'}${u}`);
   const plain = String(content || '').replace(/<[^>]*>/g, ' ');
@@ -4787,6 +4807,7 @@ ${companyAuthorityFooter()}
     <p style="color: #6b7280; font-size: 1.1rem; line-height: 1.75; margin-bottom: 2rem;">${blogDescription}</p>
     ${getYourNumberHtml(slug, 'top')}
     <div style="color: #374151; font-size: 1.05rem; line-height: 1.75;">${mdBody}</div>
+    ${blogFaqHtml(slug, null)}
     ${getYourNumberHtml(slug, 'end')}
     ${coreTopicLinksHtml(mdBody)}
     <div style="background: #111827; color: white; padding: 2rem; border-radius: 8px; margin: 2rem 0;">
@@ -4995,6 +5016,7 @@ ${companyAuthorityFooter()}
             updatedAt: post.updated_at || post.published_date || '',
             tags: Array.isArray(post.tags) ? post.tags : [],
             categories: Array.isArray(post.categories) ? post.categories : [],
+            faqs: Array.isArray(post.faqs) ? post.faqs : [],
           };
           // Mirror the full row into the client cache, coercing nullable
           // fields to the shapes BlogPostPage expects (string | array | 0).
@@ -5039,6 +5061,7 @@ ${companyAuthorityFooter()}
         if (o.content) pm.content = o.content;
         if (o.updated_at) pm.updatedAt = o.updated_at;
         if (Array.isArray(o.tags)) pm.tags = o.tags;
+        if (Array.isArray(o.faqs)) pm.faqs = o.faqs;
         if (supabaseCacheRows[oslug]) Object.assign(supabaseCacheRows[oslug], o);
       }
       console.log(`  ✓ Applied ${Object.keys(BLOG_OVERRIDES).filter((k) => !k.startsWith('_')).length} blog overrides (src/data/blogOverrides.json)`);
@@ -5161,6 +5184,7 @@ ${companyAuthorityFooter()}
     <p style="color: #6b7280; font-size: 1.1rem; line-height: 1.75; margin-bottom: 2rem;">${escapeAttr(leadParagraph)}</p>
     ${getYourNumberHtml(slug, 'top')}
     <div style="color: #374151; font-size: 1.05rem; line-height: 1.75;">${supabaseContent}</div>
+    ${blogFaqHtml(slug, meta.faqs)}
     ${getYourNumberHtml(slug, 'end')}
     ${coreTopicLinksHtml(supabaseContent)}
     <div style="background: #111827; color: white; padding: 2rem; border-radius: 8px; margin: 2rem 0;">
