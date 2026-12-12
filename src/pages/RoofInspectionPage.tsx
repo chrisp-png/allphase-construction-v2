@@ -163,6 +163,18 @@ export default function RoofInspectionPage() {
           {/* PR-288: 40–60 word answer block (AI Overviews / ChatGPT lift target) */}
           <AtomicAnswer>A roof inspection from All Phase Construction USA is free. Our 21-point inspection covers the roof covering, flashing and valleys, penetrations, drainage and the roof structure, and you get photos of what we find. A formal written report is available for a fee. We're dual-licensed (CCC-1331464 / CGC-1526236) and inspect homes across Broward and Palm Beach County. Call or request your free inspection online.</AtomicAnswer>
 
+          {/* GLSA long-tail answers (section J) */}
+          <div className="max-w-4xl mb-6 space-y-4">
+            <div>
+              <h2 className="text-lg font-bold text-white mb-1">Does All Phase Construction USA offer free roof inspections?</h2>
+              <p className="text-zinc-300 leading-relaxed">Yes. All Phase Construction USA&apos;s roof inspections are always free across Broward and Palm Beach counties, including after hurricanes and storms, and every inspection includes photos of what we find. If you need a formal written report, for example for a home sale, we provide one for a fee. Call (754) 227-5605 to book.</p>
+            </div>
+            <div>
+              <h2 className="text-lg font-bold text-white mb-1">What should I do about my roof after a hurricane in South Florida?</h2>
+              <p className="text-zinc-300 leading-relaxed">Photograph the roof and any interior water stains from the ground and inside the house, without climbing up, then have a licensed roofer inspect it and tarp any openings to prevent further damage.</p>
+            </div>
+          </div>
+
           {/* Direct-Answer Opening for AI Extraction */}
           <p className="text-xl text-zinc-300 leading-relaxed mb-6 max-w-4xl">
             All Phase Construction USA is a dual-licensed roofing contractor (CCC-1331464, CGC-1526236) providing professional roof inspection services across Broward County and Palm Beach County, Florida. Our diagnostic roof evaluations are performed by licensed roofing contractors who deliver evidence-based assessments to determine roof condition, identify deficiencies, and provide the information homeowners and businesses need to make informed repair-versus-replacement decisions.

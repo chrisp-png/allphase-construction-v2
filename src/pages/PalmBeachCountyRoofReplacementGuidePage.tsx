@@ -25,12 +25,12 @@ export default function PalmBeachCountyRoofReplacementGuidePage() {
       a: 'Verify licenses at myfloridalicense.com (look for CCC or CGC designations). Check the contractor’s permit history through the Palm Beach County Building Division. Read Google reviews. Confirm they carry workers compensation and liability insurance. Ask for local references. For HVHZ areas, ensure they have experience with Miami-Dade NOA product installations.'
     },
     {
-      q: 'Does Palm Beach County require permits for roof replacement?',
-      a: 'Yes. All roof replacements require a building permit from either the Palm Beach County Building Division (for unincorporated areas) or the municipal building department (for cities like Boca Raton, Delray Beach, West Palm Beach, etc.). Permits require product specifications, contractor licensing, and for tile/metal in HVHZ areas, engineered drawings.'
+      q: "Do you need a permit to replace a roof in Palm Beach County?",
+      a: "Yes. Every roof replacement in Palm Beach County and its cities requires a building permit, plus a mid-roof (in-progress) inspection and a final inspection. A licensed roofer pulls the permit in their own name. If a homeowner pulls an owner-builder permit, the homeowner takes on the legal liability for the work."
     },
     {
       q: 'How long does roof replacement take in Palm Beach County?',
-      a: 'Physical installation takes 2–5 days for shingles and 5–10 days for tile or metal. The full timeline including permitting runs 3–6 weeks. Permit processing varies by municipality — Boca Raton, West Palm Beach, Delray Beach, and Boynton Beach each have their own building departments with different turnaround times. Your contractor manages the entire permit process.'
+      a: "A typical roof replacement takes 2\u20135 working days on site for shingle or metal and 1\u20133 weeks for tile, plus 1\u20134 weeks beforehand for the permit and any HOA approval. Permit processing varies by city."
     },
     {
       q: 'Can I get help with my roof insurance claim in Palm Beach County?',

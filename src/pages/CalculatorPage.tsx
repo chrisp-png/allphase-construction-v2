@@ -25,6 +25,14 @@ export default function CalculatorPage() {
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "How much does a new roof cost for my size home in South Florida?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For a 1,500 sq ft roof, an architectural shingle replacement runs about $9,800–$16,500 and concrete tile about $18,000–$28,500 in Broward and Palm Beach County in 2026, installed with tear-off and permit included. Roof area is usually 10–30% larger than the home's living area because of overhangs and pitch, so use the roof measurement, not the house size."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "How much does a new roof cost in South Florida?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -273,6 +281,27 @@ export default function CalculatorPage() {
               </div>
             </div>
             <p className="text-zinc-400 text-sm leading-relaxed">Pricing is consistent across most cities in our service area. The real cost drivers are roof size, pitch, decking condition, and the material system you choose — not your zip code. <Link to="/contact" className="text-red-500 hover:text-red-400">Request a free inspection</Link> for a quote based on your actual roof.</p>
+          </div>
+
+          {/* Long-tail answer: cost by roof size (GLSA handoff, section B) */}
+          <div className="bg-zinc-900 border border-zinc-800 rounded-lg p-6 mb-8">
+            <h2 className="text-xl font-bold text-white mb-3">How much does a new roof cost for my size home in South Florida?</h2>
+            <p className="text-zinc-300 text-sm leading-relaxed mb-4">For a 1,500 sq ft roof, an architectural shingle replacement runs about $9,800–$16,500 and concrete tile about $18,000–$28,500 in Broward and Palm Beach County in 2026, installed with tear-off and permit included. Roof area is usually 10–30% larger than the home&apos;s living area because of overhangs and pitch, so use the roof measurement, not the house size.</p>
+            <p className="text-zinc-400 text-xs italic mb-2">Broward and Palm Beach County, installed, tear-off and permit included, 2026</p>
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm">
+                <thead><tr><th className="text-left py-2 px-3 text-white font-semibold">Roof area</th><th className="text-left py-2 px-3 text-white font-semibold">Architectural shingle</th><th className="text-left py-2 px-3 text-white font-semibold">Concrete tile</th><th className="text-left py-2 px-3 text-white font-semibold">Standing-seam metal</th><th className="text-left py-2 px-3 text-white font-semibold">Flat (PVC/TPO)</th></tr></thead>
+                <tbody>
+                  <tr className="border-t border-zinc-800"><td className="py-2 px-3 text-zinc-300">1,200 sq ft</td><td className="py-2 px-3 text-zinc-300">$7,800 – $13,200</td><td className="py-2 px-3 text-zinc-300">$14,400 – $22,800</td><td className="py-2 px-3 text-zinc-300">$13,200 – $25,200</td><td className="py-2 px-3 text-zinc-300">$10,800 – $19,200</td></tr>
+                  <tr className="border-t border-zinc-800"><td className="py-2 px-3 text-zinc-300">1,500 sq ft</td><td className="py-2 px-3 text-zinc-300">$9,800 – $16,500</td><td className="py-2 px-3 text-zinc-300">$18,000 – $28,500</td><td className="py-2 px-3 text-zinc-300">$16,500 – $31,500</td><td className="py-2 px-3 text-zinc-300">$13,500 – $24,000</td></tr>
+                  <tr className="border-t border-zinc-800"><td className="py-2 px-3 text-zinc-300">1,800 sq ft</td><td className="py-2 px-3 text-zinc-300">$11,700 – $19,800</td><td className="py-2 px-3 text-zinc-300">$21,600 – $34,200</td><td className="py-2 px-3 text-zinc-300">$19,800 – $37,800</td><td className="py-2 px-3 text-zinc-300">$16,200 – $28,800</td></tr>
+                  <tr className="border-t border-zinc-800"><td className="py-2 px-3 text-zinc-300">2,000 sq ft</td><td className="py-2 px-3 text-zinc-300">$13,000 – $22,000</td><td className="py-2 px-3 text-zinc-300">$24,000 – $38,000</td><td className="py-2 px-3 text-zinc-300">$22,000 – $42,000</td><td className="py-2 px-3 text-zinc-300">$18,000 – $32,000</td></tr>
+                  <tr className="border-t border-zinc-800"><td className="py-2 px-3 text-zinc-300">2,500 sq ft</td><td className="py-2 px-3 text-zinc-300">$16,300 – $27,500</td><td className="py-2 px-3 text-zinc-300">$30,000 – $47,500</td><td className="py-2 px-3 text-zinc-300">$27,500 – $52,500</td><td className="py-2 px-3 text-zinc-300">$22,500 – $40,000</td></tr>
+                  <tr className="border-t border-zinc-800"><td className="py-2 px-3 text-zinc-300">3,000 sq ft</td><td className="py-2 px-3 text-zinc-300">$19,500 – $33,000</td><td className="py-2 px-3 text-zinc-300">$36,000 – $57,000</td><td className="py-2 px-3 text-zinc-300">$33,000 – $63,000</td><td className="py-2 px-3 text-zinc-300">$27,000 – $48,000</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p className="text-zinc-400 text-sm leading-relaxed mt-4">Clay tile runs $16–$26 per sq ft ($18–$30 for barrel or Spanish profiles). Rotted decking found at tear-off adds about $3.50–$6.00 per sq ft of decking replaced.</p>
           </div>
 
           {/* Cost Factors Section */}

@@ -523,7 +523,7 @@ export const SEO_TITLES: Record<string, SEOMetadata> = {
     canonical: 'https://allphaseconstructionfl.com/broward-county-roof-replacement-guide'
   },
   '/roof-replacement-cost-florida': {
-    title: "Roof Replacement Cost in Florida 2026 | Broward & Palm Beach",
+    title: "How Much Does a New Roof Cost in Florida? 2026 Prices by Size",
     description: "2026 roof replacement costs in Broward & Palm Beach for shingle, tile, metal and flat roofs, and what drives your price. Free inspection and estimate.",
     canonical: 'https://allphaseconstructionfl.com/roof-replacement-cost-florida'
   },
