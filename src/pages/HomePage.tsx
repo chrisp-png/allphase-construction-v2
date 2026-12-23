@@ -19,7 +19,6 @@ const ServiceAreasCTA = lazy(() => import('../components/ServiceAreasCTA'));
 const HomeownerResources = lazy(() => import('../components/HomeownerResources'));
 const MicroFAQ = lazy(() => import('../components/MicroFAQ'));
 const FAQ = lazy(() => import('../components/FAQ'));
-const ChamberBadge = lazy(() => import('../components/ChamberBadge'));
 const ChamberBadges = lazy(() => import('../components/ChamberBadges'));
 const LocationMap = lazy(() => import('../components/LocationMap'));
 
@@ -925,7 +924,6 @@ export default function HomePage() {
         <HomeownerResources />
         <MicroFAQ />
         <FAQ />
-        <ChamberBadge />
         <LocationMap />
       </Suspense>
     </>

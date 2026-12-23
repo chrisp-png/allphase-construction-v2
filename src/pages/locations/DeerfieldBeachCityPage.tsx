@@ -225,7 +225,7 @@ export default function DeerfieldBeachCityPage() {
 
               {/* CTA Buttons */}
               <div className="flex flex-wrap gap-3 mt-6">
-                <a href="/contact" className="inline-flex items-center gap-2 bg-[#C5A572] text-white px-6 py-3 rounded-lg font-bold hover:bg-[#b8935f] transition-colors">Schedule 21-Point Inspection</a>
+                <a href="/contact" className="inline-flex items-center gap-2 bg-[#C5A572] text-neutral-950 px-6 py-3 rounded-lg font-bold hover:bg-[#b8935f] transition-colors">Schedule 21-Point Inspection</a>
               </div>
 
               {/* Gold Phone Number */}

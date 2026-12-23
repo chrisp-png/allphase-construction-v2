@@ -392,7 +392,7 @@ function createHybridHTMLPage(title, description, canonical, seoContent, cityNam
 </head>
 <body>
     <!-- Static navigation for crawlers (hidden from view, visible in source) -->
-    <nav style="position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden;">
+    <nav aria-label="Site links" style="position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden;">
       <a href="/">Home</a>
       <a href="/about-us">About</a>
       <a href="/contact">Contact</a>
