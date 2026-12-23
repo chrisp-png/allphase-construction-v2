@@ -43,7 +43,7 @@ export default function ProjectFlatTileRepairBocaRatonPage() {
     <>
       <SEO
         title="Flat Tile Roof Repair in Boca Raton | Job Story"
-        description="Targeted flat tile repairs in Boca Raton: tile lifted at the penetrations, the waterproofing underneath reworked, the same tile reset — and why careless foot traffic is this roof type's enemy."
+        description="Targeted flat tile repairs in Boca Raton: tile lifted at the penetrations, the waterproofing underneath reworked, the same tiles reinstalled — and why careless foot traffic is this roof type's enemy."
         canonicalPath="/projects/flat-tile-roof-repair-boca-raton"
       />
       <InlineSchema schemas={[breadcrumbSchema, articleSchema]} />

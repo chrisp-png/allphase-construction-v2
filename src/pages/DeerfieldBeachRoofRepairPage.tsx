@@ -331,7 +331,7 @@ export default function DeerfieldBeachRoofRepairPage() {
                       <td className="py-3 px-4">Loose or slipped roof tiles</td>
                       <td className="py-3 px-4">Wind uplift from coastal storms</td>
                       <td className="py-3 px-4">Exposes underlayment to UV and water intrusion</td>
-                      <td className="py-3 px-4">Tile reset or replacement with proper fastening</td>
+                      <td className="py-3 px-4">Tile repair or replacement with proper fastening</td>
                     </tr>
                     <tr className="border-b border-zinc-800">
                       <td className="py-3 px-4">Flat roof leaks near seams</td>

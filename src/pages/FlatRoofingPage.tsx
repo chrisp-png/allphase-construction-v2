@@ -63,8 +63,8 @@ export default function FlatRoofingPage() {
       a: "The most common causes are seam failures (from improper heat welding), flashing failures around penetrations (HVAC units, vents, pipes), and ponding water that breaks down the membrane over time. In Florida, UV exposure and thermal cycling also accelerate wear if the system isn't designed for our climate."
     },
     {
-      q: "What's the real difference between TPO and PVC?",
-      a: "The difference is in how the seams bond — and it matters more than most contractors will tell you.\n\nWhen TPO is heat-welded, the seam bonds through adhesion. It's a good bond, but with enough force, it can be separated. TPO in the U.S. market also isn't naturally fire retardant — manufacturers add chalk fillers to meet fire ratings. Over time, those fillers bleed to the surface, making the membrane harder to weld. This means repairs 10-15 years from now may not hold as well.\n\nWhen PVC is heat-welded, the material molecularly fuses through cohesion — becoming one continuous piece. The seam becomes the strongest part of the entire roof. You can't pull it apart; you'd have to tear the membrane itself. PVC is also naturally Class A fire rated with no fillers, so repairs decades later weld just as cleanly as day one.\n\nLabor costs are identical for both. PVC material costs slightly more upfront. But for long-term repairability and seam integrity, PVC often delivers better lifetime value — especially for properties you plan to own for decades."
+      q: "Should I choose PVC or TPO for my flat roof?",
+      a: "We recommend PVC first for flat and low-slope roofs. PVC seams are heat-welded so the material fuses into one piece, and PVC resists ponding water and chemicals well. We also install TPO when it is the better fit for the building or budget, and we explain both options during your free inspection."
     },
     {
       q: "What is KEE and why does it matter in PVC roofing?",

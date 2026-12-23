@@ -417,7 +417,7 @@ export default function BestRoofersRoyalPalmBeachPage() {
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Certifications:</h3>
             <p className="text-zinc-300 leading-relaxed mb-4">
-              Owens Corning Platinum Preferred Contractor, GAF Certified Contractor, IB Roof Systems Certified, Soprema Certified, TAMKO Pro Platinum, CertainTeed Select Shingle Master, TRI (Tile Roofing Institute) Certified, Fibertite Certified, Mule-Hide Certified, Conklin Preferred Contractor, MySafeFloridaHome Certified Contractor, Wind Loss Mitigator, Certified Energy Rater (Level 2), Expert Witness for roof damage assessments, Directorii-backed workmanship guarantee, 160+ MPH wind warranty.
+              Owens Corning Platinum Preferred Contractor, GAF Certified Contractor, IB Roof Systems Certified, Soprema Certified, CertainTeed Select Shingle Master, TRI (Tile Roofing Institute) Certified, Fibertite Certified, Mule-Hide Certified, Conklin Preferred Contractor, MySafeFloridaHome Certified Contractor, Wind Loss Mitigator, Certified Energy Rater (Level 2), Expert Witness for roof damage assessments, Directorii-backed workmanship guarantee, 160+ MPH wind warranty.
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Community Affiliations:</h3>

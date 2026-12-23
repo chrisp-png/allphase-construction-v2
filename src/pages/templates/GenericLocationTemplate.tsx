@@ -57,7 +57,7 @@ export default function GenericLocationTemplate() {
         }
       }
     },
-    "openingHours": "Mo-Fr 07:00-18:00, Sa 08:00-16:00"
+    "openingHours": "Mo-Fr 08:00-18:00, Sa 09:00-14:00"
   };
 
   return (

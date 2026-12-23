@@ -9,6 +9,15 @@ interface CustomerPhoto {
   linkTo: string;
 }
 
+// PR-322: the gallery shows 280x280 tiles, so it serves 280/560px WebP copies
+// (short side 280/560, metadata stripped) from /img/home/ instead of the
+// full-size camera JPEGs. The original files stay in /social-proof/ for other pages.
+const optimizedBase = (src: string) =>
+  '/img/home/' + src.split('/').pop()!.replace(/\.[^.]+$/, '');
+const tileSrc = (src: string) => `${optimizedBase(src)}-280w.webp`;
+const tileSrcSet = (src: string) =>
+  `${optimizedBase(src)}-280w.webp 280w, ${optimizedBase(src)}-560w.webp 560w`;
+
 // CUSTOMER PHOTOS WITH CITY-SPECIFIC ROUTING
 const allCustomerPhotos: CustomerPhoto[] = [
   {
@@ -344,7 +353,9 @@ export default function HappyCustomers() {
               >
                 {/* Image - Always render for desktop */}
                 <img
-                  src={photo.src}
+                  src={tileSrc(photo.src)}
+                  srcSet={tileSrcSet(photo.src)}
+                  sizes="280px"
                   alt={photo.alt}
                   width="280"
                   height="280"

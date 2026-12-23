@@ -221,7 +221,7 @@ As a Metal Alliance certified contractor, we work with all major metal coil manu
 
 **Dual-Licensed:** Roofing Contractor (CCC-1331464) + General Contractor (CGC-1526236) for roof structural work — we handle structural upgrades, hurricane straps, and complete code compliance under one contract.
 
-**Certifications:** Metal Alliance Certified, Owens Corning Platinum Preferred, CertainTeed Master, Tamko Pro Platinum, Certified Wind Mitigation Inspector
+**Certifications:** Metal Alliance Certified, Owens Corning Platinum Preferred, CertainTeed Master, Certified Wind Mitigation Inspector
 
 **Financing Available:** Flexible payment options through Service Finance Company, LLC (FHA Title I Lender)
 

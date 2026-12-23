@@ -29,7 +29,7 @@ export default function LocationMap() {
           <div className="bg-[#27272a] border border-zinc-800 rounded-2xl overflow-hidden shadow-xl">
             <div className="relative w-full" style={{ paddingBottom: '62.5%' }}>
               <img
-                src="/deerfield-beach-all-phase-construction-office-building.JPG"
+                src="/img/home/deerfield-beach-all-phase-construction-office-building-800w.webp"
                 alt="All Phase Construction USA office building in Deerfield Beach, Florida"
                 width={800}
                 height={500}

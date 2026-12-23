@@ -163,14 +163,16 @@ export default function RoofInspectionPage() {
           {/* PR-288: 40–60 word answer block (AI Overviews / ChatGPT lift target) */}
           <AtomicAnswer>A roof inspection from All Phase Construction USA is free. Our 21-point inspection covers the roof covering, flashing and valleys, penetrations, drainage and the roof structure, and you get photos of what we find. A formal written report is available for a fee. We're dual-licensed (CCC-1331464 / CGC-1526236) and inspect homes across Broward and Palm Beach County. Call or request your free inspection online.</AtomicAnswer>
 
-          {/* GLSA long-tail answers (section J) */}
+          {/* GLSA long-tail answers (section J). PR-322: "Quick answers" heading; same text as the FAQPage JSON-LD. */}
           <div className="max-w-4xl mb-6 space-y-4">
+            <h2 className="text-2xl font-bold text-white">Quick answers</h2>
             <div>
-              <h2 className="text-lg font-bold text-white mb-1">Does All Phase Construction USA offer free roof inspections?</h2>
-              <p className="text-zinc-300 leading-relaxed">Yes. All Phase Construction USA&apos;s roof inspections are always free across Broward and Palm Beach counties, including after hurricanes and storms, and every inspection includes photos of what we find. If you need a formal written report, for example for a home sale, we provide one for a fee. Call (754) 227-5605 to book.</p>
+              <h3 className="text-lg font-bold text-white mb-1">Is your roof inspection really free?</h3>
+              <p className="text-zinc-300 leading-relaxed">Yes. Our roof inspections are always free across Broward and Palm Beach counties, and every inspection includes photos of what we find. If you need a formal written report, for example for a home sale, we provide one for a fee.</p>
+              <p className="text-zinc-300 leading-relaxed mt-1">Call (754) 227-5605 to book.</p>
             </div>
             <div>
-              <h2 className="text-lg font-bold text-white mb-1">What should I do about my roof after a hurricane in South Florida?</h2>
+              <h3 className="text-lg font-bold text-white mb-1">What should I do about my roof after a hurricane in South Florida?</h3>
               <p className="text-zinc-300 leading-relaxed">Photograph the roof and any interior water stains from the ground and inside the house, without climbing up, then have a licensed roofer inspect it and tarp any openings to prevent further damage.</p>
             </div>
           </div>
@@ -181,7 +183,7 @@ export default function RoofInspectionPage() {
           </p>
 
           <p className="text-lg text-zinc-300 leading-relaxed mb-8 max-w-4xl">
-            Based in Deerfield Beach since 2005, we serve Boca Raton, Fort Lauderdale, Coral Springs, Delray Beach, Pompano Beach, Margate, and surrounding communities throughout South Florida. Call (754) 227-5605 to schedule a free roof inspection.
+            Founded December 2005 and based in Deerfield Beach, we serve Boca Raton, Fort Lauderdale, Coral Springs, Delray Beach, Pompano Beach, Margate, and surrounding communities throughout South Florida. Call (754) 227-5605 to schedule a free roof inspection.
           </p>
 
           {/* CTA Buttons */}
@@ -1022,7 +1024,7 @@ export default function RoofInspectionPage() {
 
           <div className="space-y-6 text-lg text-zinc-300 leading-relaxed mb-12">
             <p>
-              Florida's High Velocity Hurricane Zone encompasses Broward and Miami-Dade Counties, with portions of Palm Beach County also subject to enhanced wind load requirements. HVHZ provisions impose specific fastening schedules, material approvals, and installation methods that differ substantially from standard code requirements.
+              Florida's High Velocity Hurricane Zone covers only Broward and Miami-Dade Counties. Palm Beach County is not in the HVHZ, although its wind code is very similar. HVHZ provisions impose specific fastening schedules, material approvals, and installation methods that differ substantially from standard code requirements.
             </p>
             <p>
               Contractors who primarily work outside the HVHZ may lack familiarity with these requirements. A tile roof that appears properly installed may have inadequate foam adhesive coverage or incorrect fastening patterns — deficiencies not apparent from visual inspection alone but critical to wind performance. Metal roofing systems require specific clip spacing and attachment methods in the HVHZ. Single-ply membrane installations demand higher seam strength and perimeter attachment loads.

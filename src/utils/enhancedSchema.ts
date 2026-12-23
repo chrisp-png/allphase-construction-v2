@@ -197,20 +197,7 @@ export function generateOrganizationSchema(): object {
       'https://www.linkedin.com/company/all-phase-construction-usa-llc',
       'https://www.youtube.com/@allphaseconstructionFL'
     ],
-    'openingHoursSpecification': [
-      {
-        '@type': 'OpeningHoursSpecification',
-        'dayOfWeek': ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-        'opens': '07:00',
-        'closes': '18:00'
-      },
-      {
-        '@type': 'OpeningHoursSpecification',
-        'dayOfWeek': 'Saturday',
-        'opens': '08:00',
-        'closes': '16:00'
-      }
-    ]
+    'openingHoursSpecification': [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "18:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "14:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "00:00", "closes": "00:00"}]
   };
 }
 

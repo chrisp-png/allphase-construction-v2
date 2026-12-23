@@ -1,5 +1,5 @@
 {
-  "_note": "PR-289: shared copy for the core pages. React renders it via src/components/CoreContentSections.tsx; scripts/prerender-static.mjs renders the same text into the static HTML and builds FAQPage JSON-LD from the same faqs, so visible FAQs and schema always match. Prices are only the ranges already published on the site. [text](url) = link, **text** = bold.",
+  "_note": "PR-289: shared copy for the core pages. React renders it via src/components/CoreContentSections.tsx; scripts/prerender-static.mjs renders the same text into the static HTML and builds FAQPage JSON-LD from the same faqs, so visible FAQs and schema always match. Prices are only the ranges already published on the site. [text](url) = link, **text** = bold. PR-322: `quickAnswers` = the visible \"Quick answers\" block near the top of the page; prerender adds them to the same FAQPage JSON-LD (before `faqs`).",
   "/licensed-roofing-contractor": {
     "intro": "Florida requires anyone who contracts for roofing work to hold a state roofing license. In Broward County, which is in the High-Velocity Hurricane Zone (HVHZ), and in Palm Beach County, whose wind code is very similar, an unlicensed or unqualified roofer puts your home, your warranty and your permit record at risk. This page explains the licenses, how to check them in five minutes, and what a licensed contractor should put in writing.",
     "sections": [
@@ -154,7 +154,7 @@
           "**Certified General Contractor:** CGC-1526236 (structural work on the whole building)",
           "**Founded:** December 2005, based in Deerfield Beach",
           "**Insurance:** general liability and workers' compensation, documentation on request",
-          "**Manufacturer certifications:** Tamko Pro Platinum, Owens Corning Platinum, CertainTeed Master",
+          "**Manufacturer certifications:** GAF Certified Contractor (residential), GAF GoldElite Commercial Contractor (commercial)",
           "**FRSA member:** Florida Roofing & Sheet Metal Contractors Association",
           "**Family owned and operated,** serving Broward and Palm Beach County"
         ]
@@ -511,8 +511,8 @@
         "answer": "The hands-on work usually takes 3-7 working days: asphalt shingle roofs typically take 2-4 days, tile roofs 4-7 days, metal roofs 3-5 days, and flat roofs 3-6 days. The waiting around the work is what stretches the timeline. If you have an HOA, its approval comes first and can take anywhere from 2 weeks to 60 days, and the permit can't be submitted until it comes back. Lately most building departments issue permits in about 30 days, longer around the holidays. Tile roofs also need an engineer's uplift test, which adds about a week, and material delivery and inspection scheduling can add time as well."
       },
       {
-        "question": "What's different about roof replacement in Broward vs Palm Beach County?",
-        "answer": "Broward County is in the High-Velocity Hurricane Zone (HVHZ), so roofing products need HVHZ approval (such as a Miami-Dade NOA) and installation follows the stricter HVHZ rules, with inspections during and after the job. Palm Beach County isn't in the HVHZ, but its wind code is very similar, and we build to HVHZ-level standards in both counties."
+        "question": "What's different about roof replacement in Broward vs. Palm Beach County?",
+        "answer": "Broward County is in Florida's High-Velocity Hurricane Zone (HVHZ), so roofing products there need HVHZ approval and installation follows the stricter HVHZ rules and inspections. Palm Beach County is not in the HVHZ, but its wind code is very similar, and All Phase Construction USA builds to HVHZ-level standards in both counties."
       },
       {
         "question": "Do I need a permit for roof replacement?",
@@ -531,12 +531,22 @@
         "answer": "A written, line-item estimate before work starts, a contract with our license numbers and warranty terms, the permit and inspection results through final, manufacturer warranty registration and our lifetime workmanship warranty."
       },
       {
-        "question": "What does your lifetime workmanship warranty cover?",
-        "answer": "Our lifetime workmanship warranty means your roof was installed to the manufacturer's instructions and to code. If we installed something wrong, we fix it. It doesn't cover normal wear and tear, leaks from expansion and contraction over time, or damage from storms or falling trees."
+        "question": "What warranty does All Phase Construction USA give on a new roof?",
+        "answer": "Every new roof comes with our lifetime workmanship warranty. It means the roof was installed to the manufacturer's instructions and to Florida Building Code. It covers installation errors, not normal wear and tear, expansion and contraction, or leaks unrelated to how the roof was installed. The roofing materials are covered separately by the manufacturer's warranty."
       },
       {
         "question": "Do you offer financing for roof replacement?",
         "answer": "Yes. We offer monthly payment options for qualified homeowners. Ask during your free estimate or see our payment options page."
+      }
+    ],
+    "quickAnswers": [
+      {
+        "question": "What happens during a free roof inspection and estimate?",
+        "answer": "We inspect the roof for free and take photos of what we find. Then you get a written, line-item estimate before any work starts, with no charge and no obligation. If a formal written report is needed, for example for a home sale, that report costs extra. A live person answers every call, and scheduling is guaranteed within 24 hours."
+      },
+      {
+        "question": "Can you replace the roof on a mobile home with a wooden deck?",
+        "answer": "Yes. For a mobile home with a wooden roof deck, All Phase Construction USA can install any roof type that meets the Florida Building Code, and we confirm the right system for your home during the free inspection."
       }
     ]
   },
@@ -567,8 +577,8 @@
         "answer": "Often, yes. If your roof was installed without proper flashings but the underlayment is still in decent condition, we can add flashings to extend the roof's life. This is significantly less expensive than full replacement."
       },
       {
-        "question": "What is a \"tile reset\" or underlayment replacement?",
-        "answer": "When your tiles are still in good condition but your underlayment has failed, we can remove the tiles, install new underlayment and flashings, and reset your existing tiles. This costs less than a full replacement with new tiles."
+        "question": "Can you fix a leaking tile roof without replacing the whole roof?",
+        "answer": "Often, yes. When a tile roof leaks in an isolated area, we repair just that area, removing and reinstalling tiles only where the repair is needed. We do not do full-roof tile lift-and-relay (removing and reinstalling all the tiles to replace the underlayment). When the underlayment has reached the end of its life across the roof, we recommend a full tile roof replacement."
       },
       {
         "question": "Why do you need a general contractor license for tile roofing?",
@@ -678,6 +688,16 @@
       {
         "question": "What is the 5-year roof certification letter in Florida?",
         "answer": "Under Florida Statute 627.7011(5), insurance companies cannot drop your coverage solely because of your roof's age — if an authorized inspector, such as a licensed roofing contractor, finds the roof has at least 5 years of remaining useful life. We provide this certification letter when a roof qualifies."
+      }
+    ],
+    "quickAnswers": [
+      {
+        "question": "My tile roof is leaking. Should I repair it or replace it?",
+        "answer": "If the leak is limited to one area, such as a valley, flashing, or a few broken tiles, a repair is usually enough. We remove and reinstall tiles only in that isolated area to fix the problem underneath. If the underlayment has failed across the roof or leaks keep coming back in new places, a full tile roof replacement is the better long-term fix. We do not offer full-roof tile lift-and-relay. Every recommendation starts with a free inspection with photos."
+      },
+      {
+        "question": "What happens during a free roof inspection?",
+        "answer": "We inspect the roof for free, including leak tracing, and take photos of what we find. Then we tell you honestly whether a repair will solve the problem and give you a written estimate. A formal written report, if needed, costs extra."
       }
     ]
   },

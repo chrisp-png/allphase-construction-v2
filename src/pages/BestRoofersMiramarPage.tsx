@@ -411,7 +411,7 @@ export default function BestRoofersMiramarPage() {
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Licenses & Certifications:</h3>
             <p className="text-zinc-300 leading-relaxed mb-4">
-              Florida Certified Roofing Contractor (CCC-1331464) | Florida Certified General Contractor (CGC-1526236) | Owens Corning Platinum Preferred Contractor | TAMKO Pro Platinum | GAF Certified Contractor | IB Roof Systems Certified | Soprema Certified | CertainTeed Master Shingle Certified | OC Platinum | Certified MySafeFloridaHome Contractor | Wind Loss Mitigator | TRI Certified | Brava Tile Certified | Englert Metal Certified | Metal Alliance Preferred Contractor | Expert Witness for roof damage assessments | Directorii-backed $25,000 workmanship guarantee | 160 MPH wind warranty.
+              Florida Certified Roofing Contractor (CCC-1331464) | Florida Certified General Contractor (CGC-1526236) | Owens Corning Platinum Preferred Contractor | GAF Certified Contractor | IB Roof Systems Certified | Soprema Certified | CertainTeed Master Shingle Certified | OC Platinum | Certified MySafeFloridaHome Contractor | Wind Loss Mitigator | TRI Certified | Brava Tile Certified | Englert Metal Certified | Metal Alliance Preferred Contractor | Expert Witness for roof damage assessments | Directorii-backed $25,000 workmanship guarantee | 160 MPH wind warranty.
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Service Area & Community Focus:</h3>

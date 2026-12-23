@@ -360,7 +360,7 @@ export default function BrowardCountyRoofRepairPage() {
                   <td className="px-6 py-4 text-zinc-300">Displaced or cracked roof tiles</td>
                   <td className="px-6 py-4 text-zinc-300">Wind uplift from seasonal storms</td>
                   <td className="px-6 py-4 text-zinc-300">Exposes the roof assembly to water intrusion</td>
-                  <td className="px-6 py-4 text-zinc-300">Tile reset or replacement with proper fastening</td>
+                  <td className="px-6 py-4 text-zinc-300">Tile repair or replacement with proper fastening</td>
                 </tr>
                 <tr className="border-b border-zinc-700">
                   <td className="px-6 py-4 text-zinc-300">Flat roof leaks near seams</td>

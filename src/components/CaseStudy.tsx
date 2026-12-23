@@ -6,7 +6,8 @@ const caseStudies = [
   {
     id: 1,
     subtitle: 'How a Boca Raton homeowner turned a $49,999 roof into $109,000+ in savings',
-    image: '/case-studies/new-tile-roof-all-phase-construction-usa.jpg',
+    image: '/img/home/new-tile-roof-all-phase-construction-usa-1200w.webp',
+    imageSrcSet: '/img/home/new-tile-roof-all-phase-construction-usa-800w.webp 800w, /img/home/new-tile-roof-all-phase-construction-usa-1200w.webp 1200w',
     imageAlt: 'Barrel tile roof replacement in Boca Raton by All Phase Construction USA',
     customerName: 'Maria T. — Boca Raton, FL',
     title: 'Barrel Tile Roof Replacement',
@@ -135,6 +136,8 @@ export default function CaseStudy() {
                 <div className="h-64 md:h-auto md:flex-1 bg-neutral-800">
                   <img
                     src={imageErrors[currentStudy.id] ? fallbackImage : currentStudy.image}
+                    srcSet={imageErrors[currentStudy.id] ? undefined : (currentStudy as { imageSrcSet?: string }).imageSrcSet}
+                    sizes="(min-width: 1024px) 600px, 100vw"
                     alt={currentStudy.imageAlt}
                     width="600"
                     height="400"

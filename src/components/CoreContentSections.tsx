@@ -12,7 +12,7 @@ type Item = { h3: string; p: string };
 type Table = { head: string[]; rows: string[][] };
 export type CoreSection = { id: string; h2: string; paras?: string[]; table?: Table; items?: Item[]; list?: string[]; after?: string[] };
 export type CoreFaq = { question: string; answer: string };
-type PageContent = { intro?: string; sections?: CoreSection[]; faqs?: CoreFaq[] };
+type PageContent = { intro?: string; sections?: CoreSection[]; faqs?: CoreFaq[]; quickAnswers?: CoreFaq[] };
 
 const PAGES = content as unknown as Record<string, PageContent>;
 
@@ -99,6 +99,28 @@ export function CoreFaqList({ page, dark = true }: { page: string; dark?: boolea
           </div>
         </Fragment>
       ))}
+    </div>
+  );
+}
+
+/**
+ * PR-322: "Quick answers" block (coreContent `quickAnswers`). The prerender lists the
+ * same questions first in the page's FAQPage JSON-LD, word for word.
+ */
+export function QuickAnswers({ page }: { page: string }) {
+  const qa = getCoreContent(page).quickAnswers || [];
+  if (!qa.length) return null;
+  return (
+    <div className="max-w-4xl my-8 bg-black/30 border border-zinc-700 rounded-xl p-6 text-left">
+      <h2 className="text-2xl font-bold text-white mb-4">Quick answers</h2>
+      <div className="space-y-4">
+        {qa.map((f) => (
+          <div key={f.question}>
+            <h3 className="text-lg font-bold text-white mb-1">{f.question}</h3>
+            <p className="text-zinc-300 leading-relaxed">{inline(f.answer)}</p>
+          </div>
+        ))}
+      </div>
     </div>
   );
 }
