@@ -1,5 +1,5 @@
 import CoreProofStrip from '../components/CoreProofStrip';
-import { CoreFaqList } from '../components/CoreContentSections';
+import { CoreFaqList, QuickAnswers } from '../components/CoreContentSections';
 import ServicePageEnhancements from '../components/ServicePageEnhancements';
 import { Link } from 'react-router-dom';
 import { Phone, CheckCircle2, Clock, DollarSign, Shield, FileText, Users, Award } from 'lucide-react';
@@ -33,6 +33,7 @@ export default function RoofReplacementPage() {
               </h1>
               {/* PR-288: 40–60 word answer block (AI Overviews / ChatGPT lift target) */}
               <AtomicAnswer>A roof replacement removes the old roof down to the deck, replaces damaged decking and installs a new code-approved roof with permits and inspections. In Broward and Palm Beach it typically costs $6.50–$11 per sq ft installed for shingle and $11–$26 for metal or tile, tear-off included. All Phase Construction USA (CCC-1331464 / CGC-1526236) starts with a free inspection.</AtomicAnswer>
+              <QuickAnswers page="/roof-replacement" />
               <p className="text-xl text-gray-300 mb-8 leading-relaxed">
                 Expert roof replacement services for Broward and Palm Beach County. Dual-licensed CCC-1331464 &
                 CGC-1526236. Founded 2005.

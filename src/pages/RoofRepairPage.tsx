@@ -35,6 +35,7 @@ import { generateLocalBusinessSchema, generateServiceSchema } from '../utils/seo
 import RoofCostResourcesSection from '../components/RoofCostResourcesSection';
 import RelatedBlogResources from '../components/RelatedBlogResources';
 import AtomicAnswer from '../components/AtomicAnswer';
+import { QuickAnswers } from '../components/CoreContentSections';
 
 export default function RoofRepairPage() {
   const roofRepairPages = useMemo(() => {
@@ -269,6 +270,7 @@ export default function RoofRepairPage() {
             </h1>
             {/* PR-288: 40–60 word answer block (AI Overviews / ChatGPT lift target) */}
             <AtomicAnswer>Roof repair fixes leaks and storm damage, such as cracked or slipped tiles, lifted shingles, failed flashing, worn pipe boots and soft decking, without replacing the whole roof. All Phase Construction USA (CCC-1331464 / CGC-1526236) repairs roofs across Broward and Palm Beach County. Every repair starts with a free inspection and a written price before any work begins.</AtomicAnswer>
+            <QuickAnswers page="/roof-repair" />
             <p className="text-xl md:text-2xl text-zinc-300 mb-4 leading-relaxed">
               All Phase Construction USA is a dual-licensed roofing contractor (CCC-1331464, CGC-1526236) providing expert roof repair in South Florida for storm damage, active leaks, wind uplift, and aging roofing systems across Broward and Palm Beach Counties. We don't just patch — we restore your entire roof system to its original intent.
             </p>

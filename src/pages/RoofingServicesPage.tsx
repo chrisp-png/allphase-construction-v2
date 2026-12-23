@@ -115,7 +115,7 @@ const whyChooseUs = [
   },
   {
     title: 'Manufacturer Certified',
-    description: 'Tamko Pro Platinum, Owens Corning Platinum and CertainTeed Master certified contractor.'
+    description: 'GAF Certified Contractor (residential) and GAF GoldElite Commercial Contractor (commercial).'
   },
   {
     title: 'Founded 2005',

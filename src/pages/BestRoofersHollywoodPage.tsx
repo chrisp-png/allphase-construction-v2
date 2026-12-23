@@ -292,7 +292,7 @@ export default function BestRoofersHollywoodPage() {
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Certifications:</h3>
             <p className="text-zinc-300 leading-relaxed mb-4">
-              TRI Alliance Florida High Wind Certified, Owens Corning Platinum Preferred Contractor, TAMKO Pro Platinum, CertainTeed Select Shingle Master, GAF Certified Contractor, IB Roof Systems Certified, Soprema Certified, MySafeFloridaHome Certified, Wind Loss Mitigator, Certified Energy Rater, AAMA Installation Masters Certified, Directorii-backed $25,000 workmanship guarantee, 160 MPH wind warranty.
+              TRI Alliance Florida High Wind Certified, Owens Corning Platinum Preferred Contractor, CertainTeed Select Shingle Master, GAF Certified Contractor, IB Roof Systems Certified, Soprema Certified, MySafeFloridaHome Certified, Wind Loss Mitigator, Certified Energy Rater, AAMA Installation Masters Certified, Directorii-backed $25,000 workmanship guarantee, 160 MPH wind warranty.
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Community Affiliations:</h3>

@@ -61,7 +61,7 @@ So it helps to know what the three words mean, because they are not three sizes 
 
 A **repair** fixes a specific, local problem on a roof that is otherwise sound: a cracked tile, a failed pipe boot, a run of flashing, a few lifted shingles. The surrounding roof has life left, so you fix the spot and leave the rest alone.
 
-A **restore** (a coating or a recover) treats the surface of a roof that is tired but structurally intact. On a flat roof that means cleaning, repairing seams and applying a new waterproof coating over the existing membrane; on tile it can mean lifting and resetting the tile over new underlayment. It buys time at a fraction of replacement cost, but only if what is underneath is still sound. A coating over a saturated deck or a rusted pan is money on top of a problem.
+A **restore** (a coating or a recover) treats the surface of a roof that is tired but structurally intact. On a flat roof that means cleaning, repairing seams and applying a new waterproof coating over the existing membrane; on tile it can mean repairing the underlayment in the damaged area and reinstalling the tiles there. It buys time at a fraction of replacement cost, but only if what is underneath is still sound. A coating over a saturated deck or a rusted pan is money on top of a problem.
 
 A **replacement** takes the roof covering down to the deck and starts over: new underlayment, new flashing, new covering, and new wood wherever the old wood is bad. It is the right answer when the underlying components have failed, when the roof has reached the end of its life, or when the cost of repairs is approaching the cost of doing it right.
 

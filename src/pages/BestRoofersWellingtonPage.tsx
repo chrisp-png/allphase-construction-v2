@@ -479,7 +479,7 @@ export default function BestRoofersWellingtonPage() {
               <div className="mt-6">
                 <h4 className="text-lg font-bold text-white mb-3">Certifications:</h4>
                 <p className="text-zinc-400 leading-relaxed">
-                  Owens Corning Platinum Preferred Contractor, TAMKO Pro Platinum, CertainTeed Select Shingle Master, GAF Certified Contractor, IB Roof Systems Certified, Soprema Certified, Fibertite Certified, Mule-Hide Certified, Conklin Preferred Contractor, Eagle Tile Certified, Westlake Tile Certified, Brava Tile Certified, Englert Metal Certified, Metal Alliance Preferred Contractor, Certified MySafeFloridaHome Contractor, Wind Loss Mitigator, Certified Energy Rater (Level 2), AAMA Installation Masters Certified, Certified Asbestos Remediator, Certified Mold Remediator, Expert Witness for roof damage assessments, Directorii-backed $25,000 workmanship guarantee, 160 MPH wind warranty.
+                  Owens Corning Platinum Preferred Contractor, CertainTeed Select Shingle Master, GAF Certified Contractor, IB Roof Systems Certified, Soprema Certified, Fibertite Certified, Mule-Hide Certified, Conklin Preferred Contractor, Eagle Tile Certified, Westlake Tile Certified, Brava Tile Certified, Englert Metal Certified, Metal Alliance Preferred Contractor, Certified MySafeFloridaHome Contractor, Wind Loss Mitigator, Certified Energy Rater (Level 2), AAMA Installation Masters Certified, Certified Asbestos Remediator, Certified Mold Remediator, Expert Witness for roof damage assessments, Directorii-backed $25,000 workmanship guarantee, 160 MPH wind warranty.
                 </p>
               </div>
 

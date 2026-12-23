@@ -344,7 +344,7 @@ export default function MetalRoofInspectionPalmBeachCountyPage() {
             </p>
 
             <p>
-              Portions of Palm Beach County fall within the High Velocity Hurricane Zone, requiring enhanced wind load provisions and specific attachment methods for metal roofing systems. Our inspections evaluate compliance with applicable code requirements and identify deficiencies that may affect wind performance or insurance eligibility.
+              Palm Beach County is not in the High Velocity Hurricane Zone (that covers Broward and Miami-Dade only), but its wind code is very similar and sets specific attachment methods for metal roofing systems. Our inspections evaluate compliance with applicable code requirements and identify deficiencies that may affect wind performance or insurance eligibility.
             </p>
           </div>
         </div>

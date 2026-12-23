@@ -99,7 +99,7 @@ Call **(754) 227-5605** for a free in-person flat-roof inspection. We document m
 ## Related reading
 
 - [Single-Ply Commercial Roofing — PVC, TPO, EPDM](/single-ply-roofing) — the commercial deep dive that complements this residential guide
-- [Tile Roofing Installation, Repair, and Lift-and-Relay](/tile-roofing) — when a flat roof isn't the right answer for the main roof area
+- [Tile Roofing Installation and Repair](/tile-roofing) — when a flat roof isn't the right answer for the main roof area
 - [Roof Cost Calculator](/roof-cost-calculator) — preliminary 2026 estimate by material and pitch
 - [Frequently Asked Questions](/frequently-asked-questions) — 12 plain-English answers including the NOA verification flow
 - [About Chris Porosky](/team/chris-porosky) — Florida State Certified Roofing Contractor CCC-1331464 / Certified General Contractor CGC-1526236

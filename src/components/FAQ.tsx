@@ -37,7 +37,7 @@ const faqs: FAQItem[] = [
   {
     question: 'Does homeowner\'s insurance cover roof replacement in Florida?',
     answer: [
-      'If your roof was damaged by a covered peril—such as a hurricane, hailstorm, or falling debris—your homeowner\'s insurance may cover part or all of the replacement cost. We assist with insurance documentation, damage assessments, and claims coordination.'
+      'If your roof was damaged by a covered peril—such as a hurricane, hailstorm, or falling debris—your homeowner\'s insurance may cover part or all of the replacement cost.'
     ],
   },
   {

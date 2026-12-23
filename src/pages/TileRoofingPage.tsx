@@ -704,7 +704,7 @@ export default function TileRoofingPage() {
                 <div>
                   <h4 className="font-bold text-white mb-2">Age</h4>
                   <p className="text-zinc-400 text-sm">
-                    Even with perfect installation, underlayment needs replacement every 20-25 years (tiles can often be reset on new underlayment)
+                    Even with perfect installation, underlayment needs replacement every 20-25 years
                   </p>
                 </div>
               </div>
@@ -858,10 +858,10 @@ export default function TileRoofingPage() {
               <div className="w-12 h-12 bg-red-600/20 rounded-lg flex items-center justify-center mb-4">
                 <Shield className="w-6 h-6 text-red-500" />
               </div>
-              <h3 className="text-xl font-bold mb-3">Underlayment Replacement (Tile Reset)</h3>
+              <h3 className="text-xl font-bold mb-3">Isolated Tile Leak Repairs</h3>
               <p className="text-zinc-400 text-sm">
-                When your tiles are still good but your underlayment has failed, we remove tiles, install new
-                underlayment and flashings, and reset your existing tiles.
+                When a leak is limited to one area, we remove and reinstall tiles only where the repair is
+                needed and fix the problem underneath.
               </p>
             </div>
 
@@ -938,7 +938,7 @@ export default function TileRoofingPage() {
               {
                 problem: "Early underlayment failure",
                 cause: "Water exposure from missing flashings, thermal shock from poor ventilation",
-                fix: "Address root cause (flashings, ventilation), then reset tiles on new underlayment"
+                fix: "Address the root cause (flashings, ventilation) and repair the affected area; replace the roof if the underlayment has failed across it"
               },
               {
                 problem: "Efflorescence (white residue on concrete tiles)",

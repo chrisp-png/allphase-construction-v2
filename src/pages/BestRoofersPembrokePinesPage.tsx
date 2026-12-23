@@ -420,7 +420,7 @@ export default function BestRoofersPembrokePinesPage() {
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Certifications & Licenses:</h3>
             <p className="text-zinc-300 leading-relaxed mb-4">
-              CCC-1331464 (Roofing Contractor), CGC-1526236 (General Contractor), Owens Corning Platinum Preferred, TAMKO Pro Platinum, CertainTeed Select Shingle Master, GAF Certified Contractor, IB Roof Systems Certified, TRI Certified (Tile Roofing Institute), MySafeFloridaHome Certified Contractor, Wind Loss Mitigator, 160 MPH wind warranty, $25,000 workmanship guarantee.
+              CCC-1331464 (Roofing Contractor), CGC-1526236 (General Contractor), Owens Corning Platinum Preferred, CertainTeed Select Shingle Master, GAF Certified Contractor, IB Roof Systems Certified, TRI Certified (Tile Roofing Institute), MySafeFloridaHome Certified Contractor, Wind Loss Mitigator, 160 MPH wind warranty, $25,000 workmanship guarantee.
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Community Presence:</h3>

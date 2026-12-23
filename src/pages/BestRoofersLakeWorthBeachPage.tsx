@@ -353,7 +353,7 @@ export default function BestRoofersLakeWorthBeachPage() {
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Certifications & Licenses:</h3>
             <p className="text-zinc-300 leading-relaxed mb-4">
-              CCC-1331464 (Roofing Contractor) | CGC-1526236 (General Contractor) | OC Platinum Preferred Contractor | GAF Certified Contractor | Isover Board Flat Roof Certified | Tile Roofing Institute Certified | MySafeFloridaHome Certified Inspector | TAMKO Pro Platinum | CertainTeed Select Shingle Master | IB Roof Systems Certified | Soprema Certified | Fibertite Certified | Mule-Hide Certified | Conklin Preferred Contractor | Eagle Tile Certified | Westlake Tile Certified | Brava Tile Certified | Englert Metal Certified | Metal Alliance Preferred Contractor | Wind Loss Mitigator | Certified Energy Rater (Level 2) | Expert Witness for roof damage assessments | Directorii-backed $25,000 workmanship guarantee
+              CCC-1331464 (Roofing Contractor) | CGC-1526236 (General Contractor) | OC Platinum Preferred Contractor | GAF Certified Contractor | Isover Board Flat Roof Certified | Tile Roofing Institute Certified | MySafeFloridaHome Certified Inspector | CertainTeed Select Shingle Master | IB Roof Systems Certified | Soprema Certified | Fibertite Certified | Mule-Hide Certified | Conklin Preferred Contractor | Eagle Tile Certified | Westlake Tile Certified | Brava Tile Certified | Englert Metal Certified | Metal Alliance Preferred Contractor | Wind Loss Mitigator | Certified Energy Rater (Level 2) | Expert Witness for roof damage assessments | Directorii-backed $25,000 workmanship guarantee
             </p>
 
             <h3 className="text-xl font-bold text-white mt-6 mb-3">Community Affiliations:</h3>
