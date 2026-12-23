@@ -435,5 +435,65 @@
       }
     ],
     "updated_at": "2026-12-12T12:00:00+00:00"
+  },
+  "leaking-tile-roof-repair-vs-replacement": {
+    "faqs": [
+      {
+        "question": "Can a leaking tile roof be repaired instead of replaced?",
+        "answer": "Yes, when the leak is isolated, such as a few broken tiles, one bad penetration or one section of flashing, and the underlayment around it is still sound. We remove and reinstall tiles only in that isolated area to make the repair."
+      },
+      {
+        "question": "Why is my tile roof leaking if the tiles look fine?",
+        "answer": "Tile sheds water but is not the waterproof layer. The underlayment underneath does that job. If the underlayment has worn out, or flashing at a wall, valley or penetration has failed, the roof can leak even when the tiles look good from the street."
+      },
+      {
+        "question": "Does All Phase offer tile lift-and-relay for a whole roof?",
+        "answer": "No. All Phase Construction USA does not offer full-roof tile lift-and-relay for a re-roof. Removing and reinstalling tiles is done only on isolated areas for a repair. When the whole roof's underlayment is worn out, we replace the roof."
+      },
+      {
+        "question": "How long does tile roof underlayment last in South Florida?",
+        "answer": "Tile underlayment in South Florida typically lasts about 20 to 30 years, which is often shorter than the life of the tile itself. That is why an older tile roof can leak even though the tiles still look intact."
+      },
+      {
+        "question": "Should I walk on my tile roof to check a leak?",
+        "answer": "No. Tile, especially flat concrete tile, can crack when walked on carelessly. Check for stains inside and look at the roof from the ground, and have a professional inspect the roof itself."
+      },
+      {
+        "question": "Is Broward County's tile roof code different from Palm Beach County's?",
+        "answer": "Yes. Broward County is in the High Velocity Hurricane Zone (HVHZ), which has stricter product approval and installation requirements. Palm Beach County is not in the HVHZ but still enforces high design wind speeds under the Florida Building Code."
+      },
+      {
+        "question": "Do you repair tile roofs in both Broward and Palm Beach County?",
+        "answer": "Yes. All Phase Construction USA repairs and replaces tile roofs throughout Broward and Palm Beach County from our office at 590 Goolsby Blvd in Deerfield Beach."
+      }
+    ]
+  },
+  "mobile-home-wooden-deck-roof-replacement": {
+    "faqs": [
+      {
+        "question": "Can I replace my mobile home roof with a different material?",
+        "answer": "Yes, if your mobile home has a wooden deck. For mobile homes with a wooden deck, All Phase Construction USA can install any type of roof that adheres to the Florida Building Code, including shingle, metal and flat or low-slope systems."
+      },
+      {
+        "question": "What is a wooden deck on a mobile home?",
+        "answer": "It's the solid layer of wood sheathing, usually plywood or OSB, that roofing material is attached to. Some mobile homes have a wood deck and some have an original metal roof without one, so an inspection is the reliable way to know."
+      },
+      {
+        "question": "Do you install metal roofs on mobile homes?",
+        "answer": "Yes. If your mobile home has a wooden deck, standing-seam metal is one of the roof types we can install, as long as it meets the Florida Building Code."
+      },
+      {
+        "question": "Do I need a permit to replace a mobile home roof in Broward or Palm Beach County?",
+        "answer": "Yes, a roof replacement requires a permit. Broward County is in the High Velocity Hurricane Zone (HVHZ), while Palm Beach County is not, but Palm Beach County still enforces high design wind speeds under the Florida Building Code."
+      },
+      {
+        "question": "What if the wooden deck on my mobile home is rotted?",
+        "answer": "Rotted or soft deck sheets are replaced before the new roof is installed so the new roof is properly fastened. As a dual-licensed roofing and general contractor, All Phase can handle both the roof and the deck repair."
+      },
+      {
+        "question": "Do you work on mobile homes in both Broward and Palm Beach County?",
+        "answer": "Yes. All Phase Construction USA serves mobile and manufactured homeowners throughout Broward and Palm Beach County from our office at 590 Goolsby Blvd in Deerfield Beach."
+      }
+    ]
   }
 }
