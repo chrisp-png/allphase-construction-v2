@@ -216,6 +216,30 @@ export default function BlogPostPage() {
   // Hoisted so the static-synthesis path can be reached from multiple branches
   // (Supabase returned null OR Supabase threw).
   const staticPostMeta: Record<string, Partial<BlogPost>> = {
+    'leaking-tile-roof-repair-vs-replacement': {
+      title: "Leaking Tile Roof in South Florida: Repair vs. Full Replacement",
+      excerpt: "A leaking tile roof can usually be repaired when the leak comes from a few cracked, slipped or broken tiles, or flashing at one spot, and the underlayment is still sound. Full replacement is the better call when the underlayment has worn out across the roof.",
+      author: 'All Phase Construction USA Team',
+      published_date: '2026-12-23',
+      categories: ['Roofing Education'],
+      tags: ["Tile Roofing", "Roof Leaks", "Roof Repair", "Broward County", "Palm Beach County"],
+      featured_image: "/images/repairing-this-clay-tile-roof-in-west-palm-beach-all-phase-usa.webp",
+      meta_title: "Leaking Tile Roof: Repair or Replace? | All Phase",
+      meta_description: "Tile roof leaking in Broward or Palm Beach? Learn why tile roofs leak, when an isolated repair is enough, and when full replacement is the smarter fix.",
+      faqs: [],
+    },
+    'mobile-home-wooden-deck-roof-replacement': {
+      title: "Mobile Home Roof Replacement on a Wooden Deck in Broward & Palm Beach",
+      excerpt: "If your mobile home has a wooden roof deck, All Phase Construction USA can install any type of roof that meets the Florida Building Code, including shingle, metal, and flat or low-slope systems.",
+      author: 'All Phase Construction USA Team',
+      published_date: '2026-12-23',
+      categories: ['Roofing Education'],
+      tags: ["Mobile Home Roofing", "Roof Replacement", "Florida Building Code", "Broward County", "Palm Beach County"],
+      featured_image: "",
+      meta_title: "Mobile Home Roof on a Wooden Deck: Your Options",
+      meta_description: "Replacing a mobile home roof on a wooden deck in Broward or Palm Beach? With a wood deck, you can choose any roof type that meets the Florida Building Code.",
+      faqs: [],
+    },
     'is-your-roof-too-old-to-insure-florida': {
       title: 'Is Your Roof Too Old to Insure? What Florida Homeowners Should Know Before Renewal',
       excerpt: "Florida's roof-age law in plain English: what insurers can and can't do at renewal, how your roof's age is counted, who can inspect it, and your options if the inspection finds problems.",

@@ -58,6 +58,8 @@ const roofReplacementRepair = [
   { title: 'Delray Beach: Roof Overlay vs Full Tear-Off', href: '/delray-beach-roof-overlay-vs-tear-off' },
   { title: 'Complete Roof Replacement Process: 10 Steps', href: '/blog/complete-roof-replacement-process-10-steps' },
   { title: 'Choosing Between Roof Repair and Full Replacement', href: '/blog/choosing-between-roof-repair-and-full-replacement' },
+  { title: 'Leaking Tile Roof: Repair vs. Full Replacement', href: '/blog/leaking-tile-roof-repair-vs-replacement' },
+  { title: 'Mobile Home Roof Replacement on a Wooden Deck', href: '/blog/mobile-home-wooden-deck-roof-replacement' },
   { title: 'Don\'t Replace Your Roof — Restore It Instead', href: '/blog/dont-replace-your-roof-restore-it-instead' }
 ];
 
