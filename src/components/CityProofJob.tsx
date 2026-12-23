@@ -36,12 +36,13 @@ export default function CityProofJob({ heading, photo, alt, caption, facts, loca
           <div>
             <dl className="space-y-4 mb-8">
               {facts.map(([k, v]) => (
-                <div key={k} className="flex gap-3">
-                  <CheckCircle2 className="w-5 h-5 text-red-500 shrink-0 mt-1" aria-hidden="true" />
-                  <div>
-                    <dt className="text-sm uppercase tracking-wide text-zinc-400">{k}</dt>
-                    <dd className="text-lg text-zinc-100">{v}</dd>
-                  </div>
+                <div key={k} className="pl-8">
+                  {/* PR-323: dt/dd sit directly in this div so the <dl> is valid; the icon lives inside the <dt>. */}
+                  <dt className="relative text-sm uppercase tracking-wide text-zinc-400">
+                    <CheckCircle2 className="absolute -left-8 top-0 w-5 h-5 text-red-500" aria-hidden="true" />
+                    {k}
+                  </dt>
+                  <dd className="text-lg text-zinc-100">{v}</dd>
                 </div>
               ))}
             </dl>

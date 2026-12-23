@@ -188,14 +188,6 @@ const customerPhotos = allCustomerPhotos
     };
   });
 
-// Diagnostic log to track carousel health
-if (typeof window !== 'undefined') {
-  console.log('=== Happy Customers Carousel Diagnostic ===');
-  console.log(`Total photos after filtering: ${customerPhotos.length}/${allCustomerPhotos.length}`);
-  console.log('All carousel images:', customerPhotos.map((p, i) => `\n  [${i+1}] ${p.src} → ${p.linkTo}`).join(''));
-  console.log('==========================================');
-}
-
 export default function HappyCustomers() {
   const scrollContainerRef = useRef<HTMLDivElement>(null);
   const [canScrollLeft, setCanScrollLeft] = useState(false);
@@ -235,25 +227,6 @@ export default function HappyCustomers() {
         window.removeEventListener('resize', checkScrollability);
       };
     }
-  }, []);
-
-  // Diagnostic: Log full carousel array on mount
-  useEffect(() => {
-    console.log('=== Happy Customers Carousel Diagnostic ===');
-    console.log(`Total photos after filtering: ${customerPhotos.length}/${allCustomerPhotos.length}`);
-    console.log('\nAll carousel images:');
-    customerPhotos.forEach((photo, index) => {
-      console.log(`  [${index + 1}] ${photo.src}`);
-    });
-    console.log('\nFirst 3 images (detailed):');
-    customerPhotos.slice(0, 3).forEach((photo, index) => {
-      console.log(`  Image ${index + 1}:`);
-      console.log(`    src: ${photo.src}`);
-      console.log(`    alt: ${photo.alt}`);
-      console.log(`    city: ${photo.city}`);
-      console.log(`    linkTo: ${photo.linkTo}`);
-    });
-    console.log('==========================================');
   }, []);
 
   useEffect(() => {
