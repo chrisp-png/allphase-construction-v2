@@ -6,6 +6,7 @@ import { trackLeadConversion, extractLeadUserData } from '../utils/leadConversio
 import { roofSizes, roofTypes, pricingData } from '../components/RoofCalculator';
 import type { RoofSize, RoofType } from '../components/RoofCalculator';
 
+import FormPrivacyNote from '../components/FormPrivacyNote';
 /**
  * PPC landing page for the "Search - Roof Cost Calculator - Caged" campaign
  * (PR-225). Gated variant of the public calculator: visitors pick size and
@@ -238,6 +239,7 @@ export default function LpRoofCalculatorPage() {
                       </button>
                       {error && <p className="text-amber-400 text-sm font-semibold">{error}</p>}
                       <p className="text-zinc-500 text-xs text-center">No spam, no pressure. A licensed team member confirms your number against your actual roof.</p>
+                      <FormPrivacyNote />
                     </form>
                     <button onClick={() => setStep(2)} className="inline-flex items-center gap-2 text-zinc-400 hover:text-white font-semibold text-sm mt-4">
                       <ArrowLeft className="w-4 h-4" /> Back

@@ -5,6 +5,7 @@ import { Mail, Phone, MapPin, Send, CheckCircle } from 'lucide-react';
 import { useCtaPhone } from '../utils/ctaPhone';
 import { CityCoreLinks } from './CoreTopicLinks';
 
+import FormPrivacyNote from './FormPrivacyNote';
 export default function Contact() {
   const cta = useCtaPhone(); // PR-285: paid number on ad destinations
   const [formData, setFormData] = useState({
@@ -304,6 +305,7 @@ export default function Contact() {
                   <span className="text-lg">Send Message</span>
                   <Send className="w-5 h-5" />
                 </button>
+                <FormPrivacyNote />
               </form>
             )}
           </div>

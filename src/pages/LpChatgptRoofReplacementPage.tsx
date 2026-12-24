@@ -4,6 +4,7 @@ import { Phone, Star, CheckCircle2, Ruler, Mountain, Layers, Shield, FileCheck, 
 import { appendClickIds } from '../utils/clickId';
 import { trackLeadConversion, extractLeadUserData } from '../utils/leadConversion';
 
+import FormPrivacyNote from '../components/FormPrivacyNote';
 /**
  * PR-286: landing page for the ChatGPT Ads roof-replacement ad group.
  * Built to get a CALL or a short form, not to hand out an instant number
@@ -203,6 +204,7 @@ export default function LpChatgptRoofReplacementPage() {
                 <button type="submit" disabled={submitting} className="w-full border-2 border-red-600 text-white py-3 rounded-lg font-bold hover:bg-red-600/10 transition-all disabled:opacity-60">
                   {submitting ? 'Sending…' : 'Request my free inspection'}
                 </button>
+                <FormPrivacyNote />
               </form>
               <p className="text-zinc-500 text-xs text-center mt-3">No spam, no pressure.</p>
             </div>

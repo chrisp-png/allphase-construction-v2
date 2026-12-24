@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { appendClickIds } from '../utils/clickId';
 import { trackLeadConversion, extractLeadUserData } from '../utils/leadConversion';
 
+import FormPrivacyNote from './FormPrivacyNote';
 interface CalculatorLeadCaptureProps {
   isOpen: boolean;
   onClose: () => void;
@@ -199,8 +200,9 @@ export default function CalculatorLeadCapture({
         </button>
 
         <p className="text-gray-500 text-sm text-center">
-          🔒 Your info is secure and never shared
+          🔒 Your info is secure
         </p>
+        <FormPrivacyNote />
       </form>
     </div>
   );

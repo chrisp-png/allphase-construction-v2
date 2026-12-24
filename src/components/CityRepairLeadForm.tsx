@@ -2,6 +2,7 @@ import { Phone, CheckCircle2 } from 'lucide-react';
 import { interceptLeadSubmit } from '../utils/leadConversion';
 import { useCtaPhone } from '../utils/ctaPhone';
 
+import FormPrivacyNote from './FormPrivacyNote';
 /**
  * Above-the-fold lead capture for the /roof-repair/:city pages (PR-227).
  * Paid traffic does not hunt for a form at the bottom of 3,000 words —
@@ -69,6 +70,7 @@ export default function CityRepairLeadForm({ city, citySlug }: { city: string; c
               Request My Free Inspection
             </button>
             <p className="text-zinc-500 text-xs text-center">No spam, no pressure. Straight answers about your roof.</p>
+            <FormPrivacyNote />
           </form>
         </div>
       </div>

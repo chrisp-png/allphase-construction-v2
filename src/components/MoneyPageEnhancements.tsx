@@ -1,4 +1,5 @@
 import { useCtaPhone } from '../utils/ctaPhone';
+import FormPrivacyNote from './FormPrivacyNote';
 interface MoneyPageEnhancementsProps {
   cityName: string;
   county?: string;
@@ -163,6 +164,7 @@ export default function MoneyPageEnhancements({
               {cta.display}
             </a>
           </p>
+          <FormPrivacyNote />
         </form>
       </aside>
 

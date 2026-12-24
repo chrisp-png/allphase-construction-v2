@@ -2,6 +2,7 @@ import { Helmet } from 'react-helmet-async';
 import { interceptLeadSubmit } from '../utils/leadConversion';
 import { useCtaPhone } from '../utils/ctaPhone';
 
+import FormPrivacyNote from './FormPrivacyNote';
 interface ServicePageEnhancementsProps {
   serviceName: string;
   serviceSlug: string;
@@ -145,6 +146,7 @@ export default function ServicePageEnhancements({
               {cta.display}
             </a>
           </p>
+          <FormPrivacyNote />
         </form>
       </aside>
 

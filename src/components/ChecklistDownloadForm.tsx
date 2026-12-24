@@ -3,6 +3,7 @@ import { appendClickIds } from '../utils/clickId';
 import { trackLeadConversion, extractLeadUserData } from '../utils/leadConversion';
 import { Check, FileText, Shield, HelpCircle, AlertTriangle, DollarSign, MessageSquare } from 'lucide-react';
 
+import FormPrivacyNote from './FormPrivacyNote';
 interface ChecklistDownloadFormProps {
   roofType?: string;
   roofSize?: string;
@@ -182,6 +183,7 @@ export default function ChecklistDownloadForm({ roofType, roofSize, roofSqft }: 
                 {isSubmitting ? 'Sending...' : 'Download Free Guide'}
               </button>
             </div>
+            <FormPrivacyNote />
           </form>
           <p className="text-gray-400 text-sm mt-2">
             We'll email you the PDF too. No spam — just the guide and occasional roofing tips.

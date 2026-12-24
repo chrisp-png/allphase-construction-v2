@@ -5,6 +5,7 @@ import { appendClickIds } from '../utils/clickId';
 import { trackLeadConversion, extractLeadUserData } from '../utils/leadConversion';
 import { newOpenAiEventId, trackOpenAiLead, OPENAI_EVENT_ID_FIELD } from '../utils/openaiAds';
 
+import FormPrivacyNote from '../components/FormPrivacyNote';
 /**
  * PPC landing page for the general roof-replacement ad group (PR-233).
  * Message-matched to the head terms the campaign buys — "roof replacement",
@@ -150,6 +151,7 @@ export default function LpRoofReplacementPage() {
                   {submitting ? 'Sending…' : 'Get My Free Estimate'}
                 </button>
                 <p className="text-zinc-500 text-xs text-center">No spam, no pressure. A written scope either way.</p>
+                <FormPrivacyNote />
               </form>
             </div>
           </div>

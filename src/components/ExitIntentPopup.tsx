@@ -3,6 +3,7 @@ import { interceptLeadSubmit } from '../utils/leadConversion';
 import { useLocation } from 'react-router-dom';
 import { X, CheckCircle } from 'lucide-react';
 
+import FormPrivacyNote from './FormPrivacyNote';
 /**
  * Helper: returns true on mobile / touch devices.
  * Uses pointer:coarse (touch) OR viewport < 1024 px.
@@ -205,11 +206,9 @@ export default function ExitIntentPopup() {
             >
               Get My Free Guide
             </button>
+            <FormPrivacyNote />
           </form>
 
-          <p className="text-center text-xs text-gray-500 mt-4">
-            We respect your privacy. Your information is never shared.
-          </p>
         </div>
       </div>
     </div>

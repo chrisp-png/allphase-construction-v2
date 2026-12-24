@@ -6,6 +6,7 @@ import { useAssessmentModal } from '../context/AssessmentModalContext';
 import { EXTERNAL_LINKS } from '../config/links';
 
 import { useCtaPhone } from '../utils/ctaPhone';
+import FormPrivacyNote from './FormPrivacyNote';
 const urgencyMessages = [
   'Only 3 inspection slots remaining this week',
   'Only 4 inspection slots remaining this week',
@@ -352,6 +353,7 @@ export default function HeroRoofing() {
                   {cta.display}
                 </a>
               </p>
+              <FormPrivacyNote />
             </form>
           </div>
         </div>
