@@ -2,6 +2,7 @@ import { X, Clock, CheckCircle, Flame } from 'lucide-react';
 import { interceptLeadSubmit } from '../utils/leadConversion';
 import { useState, useEffect } from 'react';
 
+import FormPrivacyNote from './FormPrivacyNote';
 interface AssessmentModalProps {
   isOpen: boolean;
   onClose: () => void;
@@ -282,6 +283,7 @@ export default function AssessmentModal({ isOpen, onClose }: AssessmentModalProp
                   (754) 227-5605
                 </a>
               </p>
+              <FormPrivacyNote />
             </form>
           </div>
         </div>

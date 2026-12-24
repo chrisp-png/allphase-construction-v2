@@ -23,6 +23,7 @@ import { buildLocationSeo, generateDeerfieldBeachSchema } from '../../lib/locati
 import InlineSchema from '../../components/InlineSchema';
 import CityProofJob from '../../components/CityProofJob';
 
+import FormPrivacyNote from '../../components/FormPrivacyNote';
 export default function DeerfieldBeachCityPage() {
   // Get location data and SEO from single source of truth
   const location = getLocationBySlug('deerfield-beach');
@@ -394,6 +395,7 @@ export default function DeerfieldBeachCityPage() {
               <p className="text-xs text-gray-400 text-center leading-relaxed">
                 A live person answers every call, and we guarantee scheduling within 24 hours.
               </p>
+              <FormPrivacyNote />
             </form>
             </div>
           </div>

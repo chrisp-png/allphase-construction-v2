@@ -4,6 +4,7 @@ import { trackLeadConversion, extractLeadUserData } from '../utils/leadConversio
 import { Helmet } from 'react-helmet-async';
 import { Phone, ArrowLeft, CheckCircle, Wrench, Home, Layers, Grid3X3, Minus } from 'lucide-react';
 
+import FormPrivacyNote from '../components/FormPrivacyNote';
 export default function ContactPage() {
   useEffect(() => {
     document.title = "Contact Our Roofing Team | All Phase USA";
@@ -380,6 +381,7 @@ export default function ContactPage() {
                     <p className="text-sm text-gray-400 text-center">
                       We'll contact you within 24 hours to confirm your appointment.
                     </p>
+                    <FormPrivacyNote />
                   </form>
                 </div>
               )}

@@ -3,6 +3,7 @@ import { Helmet } from 'react-helmet-async';
 import { Phone, Droplets, Wind, Home, ClipboardCheck, Camera, FileText, CheckCircle2, Star, MapPin } from 'lucide-react';
 import { interceptLeadSubmit } from '../utils/leadConversion';
 
+import FormPrivacyNote from '../components/FormPrivacyNote';
 /**
  * PPC landing page for the Roofing Core campaign (PR-213).
  * Deliberately noindexed (Helmet + prerender NOINDEX_PATHS) and excluded
@@ -80,6 +81,7 @@ export default function LpRoofRepairPage() {
                   Request My Free Inspection
                 </button>
                 <p className="text-xs text-zinc-500 text-center">No spam, no obligation. Prefer to talk? <a href="tel:754-258-6135" className="text-red-400 underline">(754) 258-6135</a></p>
+                <FormPrivacyNote />
               </form>
             </div>
           </div>

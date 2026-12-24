@@ -4,6 +4,7 @@ import { Phone, Star, CheckCircle2, Wrench, Home, ClipboardCheck } from 'lucide-
 import { appendClickIds } from '../utils/clickId';
 import { trackLeadConversion, extractLeadUserData } from '../utils/leadConversion';
 
+import FormPrivacyNote from '../components/FormPrivacyNote';
 /**
  * PR-298: /lp/roof-help, the test page for the Non-Brand Core PMax landing-page
  * test (starts Jan 5, 2027; GLSA chat runs it, homepage is the control).
@@ -161,6 +162,7 @@ export default function LpRoofHelpPage() {
                 <button type="submit" disabled={submitting} className="w-full bg-white text-black py-3 rounded-lg font-bold hover:bg-zinc-200 transition-all disabled:opacity-60">
                   {submitting ? 'Sending…' : 'Request my free inspection'}
                 </button>
+                <FormPrivacyNote />
               </form>
               <p className="text-zinc-500 text-xs text-center mt-3">No spam, no pressure.</p>
             </div>

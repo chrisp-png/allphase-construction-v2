@@ -3,6 +3,7 @@ import { Helmet } from 'react-helmet-async';
 import { Phone, Building2, Landmark, ClipboardList, CheckCircle2, Shield, Scale } from 'lucide-react';
 import { interceptLeadSubmit } from '../utils/leadConversion';
 
+import FormPrivacyNote from '../components/FormPrivacyNote';
 export default function HoaRoofFinancingPage() {
   useEffect(() => {
     document.title = 'Condo & HOA Roof Financing in South Florida | All Phase USA';
@@ -185,6 +186,7 @@ export default function HoaRoofFinancingPage() {
                   </button>
                   <p className="text-xs text-zinc-500 text-center mt-3">No spam, no obligation, and nothing shared with your owners. Prefer to talk now? <a href="tel:754-227-5605" className="text-red-400 underline">(754) 227-5605</a> — a live person answers every call, scheduling guaranteed within 24 hours.</p>
                 </div>
+                <FormPrivacyNote />
               </form>
             </div>
           </div>

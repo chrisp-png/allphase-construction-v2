@@ -4,6 +4,7 @@ import { trackLeadConversion, extractLeadUserData } from '../utils/leadConversio
 import { Phone, Calendar, Check, Layers, Grid3X3, Wrench, Minus, Shield, Home, Ruler, ClipboardCheck, ArrowRight, ArrowLeft, ChevronRight, Sparkles, TrendingDown, Lock, Eye, DollarSign, FileText, Zap } from 'lucide-react';
 import ChecklistDownloadForm from './ChecklistDownloadForm';
 
+import FormPrivacyNote from './FormPrivacyNote';
 /* ------------------------------------------------------------------ */
 /*  DATA                                                              */
 /* ------------------------------------------------------------------ */
@@ -543,6 +544,7 @@ export default function RoofCalculator() {
               }`}>
               {leadSubmitting ? 'Unlocking...' : wantsInspection ? 'Unlock & Book My Free Inspection' : 'Unlock Full Analysis'}
             </button>
+            <FormPrivacyNote />
           </form>
 
           <div className="flex flex-wrap justify-center gap-4 mt-4 text-xs text-gray-500">

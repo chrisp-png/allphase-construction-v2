@@ -3,6 +3,7 @@ import { Helmet } from 'react-helmet-async';
 import { Phone, Star, CheckCircle2, Shield, MapPin, Clock } from 'lucide-react';
 import { interceptLeadSubmit } from '../utils/leadConversion';
 
+import FormPrivacyNote from '../components/FormPrivacyNote';
 /**
  * PPC landing page for the "Roofer Near Me" ad group (PR-236) — keywords
  * like "roofing companies near me" / "roofer near me". This searcher is
@@ -90,6 +91,7 @@ export default function LpRoofingCompanyPage() {
                   Request My Free Inspection
                 </button>
                 <p className="text-zinc-500 text-xs text-center">No spam, no pressure. Straight answers about your roof.</p>
+                <FormPrivacyNote />
               </form>
             </div>
           </div>
