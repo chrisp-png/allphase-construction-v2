@@ -510,7 +510,7 @@ export default function RoofRepairPage() {
               </p>
 
               <p>
-                For commercial buildings and properties requiring ongoing monitoring to maximize roof life and reduce emergency repair costs, consider enrolling in a <Link to="/roof-maintenance-programs" className="text-red-600 hover:text-red-500 underline transition-colors">preventative roof maintenance program</Link> that includes scheduled inspections and documentation to support insurance requirements.
+                For commercial buildings and properties requiring ongoing monitoring to maximize roof life and reduce unexpected repair costs, consider enrolling in a <Link to="/roof-maintenance-programs" className="text-red-600 hover:text-red-500 underline transition-colors">preventative roof maintenance program</Link> that includes scheduled inspections and documentation to support insurance requirements.
               </p>
 
               <div className="bg-zinc-950 border border-zinc-700 rounded-lg p-6 my-8">
@@ -1044,11 +1044,6 @@ export default function RoofRepairPage() {
             title: "Tree Damage Roof Repair in Parkland",
             url: "/tree-damage-roof-repair-parkland",
             excerpt: "Parkland tree damage repair — structural assessment of decking and trusses before patching surface materials, with single-contract dual-license scope."
-          },
-          {
-            title: "Roof Tarp in Lighthouse Point",
-            url: "/emergency-roof-tarp-lighthouse-point",
-            excerpt: "Roof tarping in Lighthouse Point for storm damage, active leaks, and post-hurricane scenarios."
           },
           {
             title: "Storm Damage Repair or Replace in Davie",
