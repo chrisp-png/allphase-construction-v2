@@ -1062,6 +1062,11 @@ export default function RoofRepairPage() {
         sectionIntro="Learn when to repair vs replace, how to handle storm damage, and what to expect from a professional repair."
         blogPosts={[
           {
+            title: "Is It Really the Roof? How to Find Where a Leak Is Coming From",
+            url: "/blog/is-it-the-roof-finding-a-leak-source-south-florida",
+            excerpt: "How to tell a roof leak from an AC, plumbing or window leak, and what a free roof inspection checks."
+          },
+          {
             title: "Choosing Between Roof Repair and Full Replacement",
             url: "/blog/choosing-between-roof-repair-and-full-replacement",
             excerpt: "Understand the factors that determine whether repair or replacement is the right choice for your roof."

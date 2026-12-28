@@ -495,5 +495,29 @@
         "answer": "Yes. All Phase Construction USA serves mobile and manufactured homeowners throughout Broward and Palm Beach County from our office at 590 Goolsby Blvd in Deerfield Beach."
       }
     ]
+  },
+  "is-it-the-roof-finding-a-leak-source-south-florida": {
+    "faqs": [
+      {
+        "question": "Can a roof leak only when it rains hard?",
+        "answer": "Yes. Many roof leaks only show up in heavy or wind-driven rain, when water is pushed sideways under tiles, shingles or flashing. Light rain may run off without getting in. A leak that appears only in hard storms often points to flashing, a vent or a valley."
+      },
+      {
+        "question": "Is a ceiling stain always a roof leak?",
+        "answer": "No. Ceiling stains can also come from an AC condensate line or drain pan, a plumbing supply or drain line, or water getting in around windows and walls. A stain that appears in dry weather or on a lower floor with a full story above it usually isn't the roof."
+      },
+      {
+        "question": "Will my AC cause a ceiling stain?",
+        "answer": "It can. A clogged condensate line or an overflowing drain pan is a common cause of ceiling stains in South Florida, especially near the air handler and on days when the AC runs for hours. If the stain shows up in dry weather near the air handler, call an AC technician first."
+      },
+      {
+        "question": "Do you repair or just replace?",
+        "answer": "We do both. Most leaks we find are repairs, such as one penetration, one section of flashing, a valley or a few broken tiles. We recommend replacement only when the underlayment has worn out across the roof or leaks keep coming back in new places."
+      },
+      {
+        "question": "How long does an inspection take?",
+        "answer": "Most roof inspections take between 60 and 90 minutes, depending on roof size, system complexity, and accessibility. Inspections are free and include photos of what we find."
+      }
+    ]
   }
 }

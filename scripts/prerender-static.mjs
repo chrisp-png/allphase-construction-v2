@@ -1191,6 +1191,7 @@ function generateRoofRepairHubContent() {
   <h2>Helpful Roof Repair Resources</h2>
   <p>Learn more about roof repairs and maintenance from our expert guides:</p>
   <ul style="line-height: 1.75; margin-bottom: 1.5rem;">
+    <li><a href="/blog/is-it-the-roof-finding-a-leak-source-south-florida" style="color: #dc2626; text-decoration: underline;">Is It Really the Roof? How to Find Where a Leak Is Coming From</a></li>
     <li><a href="/blog/the-cost-of-waiting-why-delaying-roof-replacement-in-south-florida-hurts-your-wallet" style="color: #dc2626; text-decoration: underline;">How Often Should I Replace My Roof?</a></li>
     <li><a href="/blog/dont-replace-your-roof-restore-it-instead" style="color: #dc2626; text-decoration: underline;">Don't Replace Your Roof — Restore It Instead</a></li>
     <li><a href="/blog/what-is-25-percent-rule-roofing-florida" style="color: #dc2626; text-decoration: underline;">What Is Florida's 25% Roof Rule?</a></li>
