@@ -216,6 +216,18 @@ export default function BlogPostPage() {
   // Hoisted so the static-synthesis path can be reached from multiple branches
   // (Supabase returned null OR Supabase threw).
   const staticPostMeta: Record<string, Partial<BlogPost>> = {
+    'is-it-the-roof-finding-a-leak-source-south-florida': {
+      title: "Is It Really the Roof? How to Find Where a Leak Is Coming From (Broward & Palm Beach)",
+      excerpt: "Not every ceiling stain is a roof leak. Roof leaks usually show up after rain and on the top floor; plumbing and AC leaks often show up in dry weather or near fixtures and the air handler.",
+      author: 'All Phase Construction USA Team',
+      published_date: '2026-12-28',
+      categories: ['Roofing Education'],
+      tags: ['Roof Leaks', 'Roof Repair', 'Roof Inspection', 'Broward County', 'Palm Beach County'],
+      featured_image: '/images/repairing-this-clay-tile-roof-in-west-palm-beach-all-phase-usa.webp',
+      meta_title: "Is It the Roof? How to Find a Roof Leak Source",
+      meta_description: "Ceiling stain or drip? How to tell a roof leak from an AC, plumbing or window leak, and what a free roof inspection checks in Broward & Palm Beach.",
+      faqs: [],
+    },
     'leaking-tile-roof-repair-vs-replacement': {
       title: "Leaking Tile Roof in South Florida: Repair vs. Full Replacement",
       excerpt: "A leaking tile roof can usually be repaired when the leak comes from a few cracked, slipped or broken tiles, or flashing at one spot, and the underlayment is still sound. Full replacement is the better call when the underlayment has worn out across the roof.",
