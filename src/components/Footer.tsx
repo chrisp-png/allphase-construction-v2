@@ -116,10 +116,9 @@ export default function Footer() {
               </p>
             </div>
             {/* PR-282: availability block — the only approved availability
-                promise (no 24/7 / emergency wording). Site-wide. */}
+                promise (no 24/7 / emergency / live-person wording). Site-wide. */}
             <div className="mb-6 p-3 bg-red-950/30 border-l-2 border-red-600 rounded-r">
-              <p className="text-white font-bold text-sm">A live person answers every call.</p>
-              <p className="text-gray-400 text-xs mt-1">Scheduling guaranteed within 24 hours.</p>
+              <p className="text-white font-bold text-sm">Scheduling guaranteed within 24 hours.</p>
             </div>
             <div>
               <h3 className="text-white font-semibold text-sm mb-2">Get Directions</h3>

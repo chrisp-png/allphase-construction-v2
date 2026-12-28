@@ -80,7 +80,7 @@ export default function HomePage() {
           <div className="flex items-start gap-4 justify-center text-center sm:text-left">
             <Clock className="w-6 h-6 text-red-500 flex-shrink-0 mt-1 hidden sm:block" />
             <div>
-              <p className="text-white font-bold text-lg sm:text-xl">A live person answers every call, scheduling guaranteed within 24 hours.</p>
+              <p className="text-white font-bold text-lg sm:text-xl">Scheduling guaranteed within 24 hours.</p>
             </div>
           </div>
         </div>

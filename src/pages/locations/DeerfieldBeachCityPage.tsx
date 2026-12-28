@@ -189,7 +189,7 @@ export default function DeerfieldBeachCityPage() {
                 className="mb-6"
               />
 
-              <AtomicAnswer>All Phase Construction USA is a roofing company headquartered at 590 Goolsby Blvd in Deerfield Beach since 2005. We replace and repair tile, metal, shingle and flat roofs to Broward County's High-Velocity Hurricane Zone code, licensed as CCC-1331464 and CGC-1526236. Every job starts with a free inspection and a written estimate. A live person answers every call.</AtomicAnswer>
+              <AtomicAnswer>All Phase Construction USA is a roofing company headquartered at 590 Goolsby Blvd in Deerfield Beach since 2005. We replace and repair tile, metal, shingle and flat roofs to Broward County's High-Velocity Hurricane Zone code, licensed as CCC-1331464 and CGC-1526236. Every job starts with a free inspection and a written estimate.</AtomicAnswer>
                             {/* Credential Box */}
               <div className="mt-6 bg-white/5 border border-white/10 rounded-xl p-5 max-w-md">
                 <div className="flex items-center gap-2 mb-3">
@@ -251,14 +251,11 @@ export default function DeerfieldBeachCityPage() {
                 </div>
               </div>
 
-              {/* PR-69: availability block (approved live-person line) — matches GBP + GLSA
-                  for hours consistency. After-hours answering service makes the
-                  "real team member answers" claim accurate. */}
+              {/* PR-328: availability block — scheduling promise only (no live-person claim). */}
               <div className="flex items-start gap-3 mb-8 p-4 bg-gray-900/40 border-l-4 border-red-600 rounded">
                 <Clock className="w-6 h-6 text-red-500 flex-shrink-0 mt-0.5" />
                 <div>
-                  <p className="text-white font-bold text-base">A live person answers every call.</p>
-                  <p className="text-gray-400 text-sm mt-1">Scheduling guaranteed within 24 hours.</p>
+                  <p className="text-white font-bold text-base">Scheduling guaranteed within 24 hours.</p>
                 </div>
               </div>
 
@@ -393,7 +390,7 @@ export default function DeerfieldBeachCityPage() {
               </button>
 
               <p className="text-xs text-gray-400 text-center leading-relaxed">
-                A live person answers every call, and we guarantee scheduling within 24 hours.
+                Scheduling guaranteed within 24 hours.
               </p>
               <FormPrivacyNote />
             </form>
@@ -963,10 +960,10 @@ export default function DeerfieldBeachCityPage() {
                   <Phone className="w-6 h-6 text-red-600" />
                 </div>
                 <h3 className="text-xl font-bold text-white mb-3">
-                  Live Person Answers
+                  24-Hour Scheduling
                 </h3>
                 <p className="text-gray-400">
-                  A live person answers every call, scheduling guaranteed within 24 hours, for roof inspections, storm damage evaluations, and repair needs in Deerfield Beach.
+                  Scheduling guaranteed within 24 hours, for roof inspections, storm damage evaluations, and repair needs in Deerfield Beach.
                 </p>
               </div>
 

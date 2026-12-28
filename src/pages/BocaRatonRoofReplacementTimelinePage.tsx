@@ -7,7 +7,7 @@ import RelatedBlogResources from '../components/RelatedBlogResources';
 
 export default function BocaRatonRoofReplacementTimelinePage() {
   const phases = [
-    { h: 'Phase 1 — Inspection and Quote (Day 0)', p: "The clock starts the day you book a free inspection. A live person answers every call, and we guarantee scheduling within 24 hours. An All Phase project manager will take measurements and drone photos, document any damage, and email you a fixed all-inclusive quote." },
+    { h: 'Phase 1 — Inspection and Quote (Day 0)', p: "The clock starts the day you book a free inspection. Scheduling guaranteed within 24 hours. An All Phase project manager will take measurements and drone photos, document any damage, and email you a fixed all-inclusive quote." },
     { h: 'Phase 2 — Contract Signing and Material Order (Days 1–5)', p: "Once your contract is signed, your project enters the production queue. We order your shingles, tile, or metal panels directly from the manufacturer with product approval (NOA) documentation attached. Most architectural shingle orders arrive within 3 to 5 business days, while concrete and clay tile orders can take 1 to 3 weeks depending on color and profile." },
     { h: 'Phase 3 — Palm Beach County Permit (Days 5–15)', p: "Palm Beach County requires a permit for any roof replacement over 25% of the surface, any material change, or any structural alteration. We submit the permit electronically with a sealed product approval package. Most Boca Raton residential roofing permits are issued within 5 to 10 business days. We monitor the queue daily and respond to any reviewer questions." },
     { h: 'Phase 4 — Tear-Off and Dry-In', p: "On the morning of install, our crew arrives at sunrise, protects your landscaping with tarps and plywood, and begins tearing off the existing roof down to the deck. By mid-afternoon the entire deck is exposed, inspected, and re-nailed to current Florida code. The deck is then sealed with peel-and-stick underlayment so it is waterproof." },
@@ -110,7 +110,7 @@ export default function BocaRatonRoofReplacementTimelinePage() {
 
           <section className="bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-2xl p-8 lg:p-12 text-center">
             <h2 className="text-3xl font-bold mb-4">Schedule Your Free Boca Raton Roof Inspection</h2>
-            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">A live person answers every call, and we guarantee scheduling within 24 hours. For the rest of the questions Boca Raton homeowners ask, see our complete <Link to="/boca-raton-roof-replacement-guide" className="text-yellow-400 underline">Boca Raton roof replacement guide</Link>.</p>
+            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">Scheduling guaranteed within 24 hours. For the rest of the questions Boca Raton homeowners ask, see our complete <Link to="/boca-raton-roof-replacement-guide" className="text-yellow-400 underline">Boca Raton roof replacement guide</Link>.</p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link to="/contact" className="inline-flex items-center px-8 py-4 bg-yellow-500 text-white font-bold rounded-lg hover:bg-yellow-500 transition-colors text-lg">Schedule Free Inspection</Link>
               <a href="tel:+17542275605" className="inline-flex items-center px-8 py-4 border-2 border-white text-white font-bold rounded-lg hover:bg-zinc-900/10 transition-colors text-lg">Call (754) 227-5605</a>

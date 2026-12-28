@@ -19,7 +19,7 @@ export default function TreeDamageRoofRepairParklandPage() {
   const faqs = [
     {
       q: 'What should I do first after a tree limb damages my Parkland roof?',
-      a: 'Document the damage with date-stamped photos from the ground and from inside the attic before you move anything. Get a temporary tarp on any active leak. Call a licensed roofing contractor for a full inspection — do not climb the roof yourself, and do not let a tree service cut up the limb on top of the roof because that often causes more damage than the original strike. All Phase provides free tree-damage inspections across Parkland. A live person answers every call, and we guarantee scheduling within 24 hours.'
+      a: 'Document the damage with date-stamped photos from the ground and from inside the attic before you move anything. Get a temporary tarp on any active leak. Call a licensed roofing contractor for a full inspection — do not climb the roof yourself, and do not let a tree service cut up the limb on top of the roof because that often causes more damage than the original strike. All Phase provides free tree-damage inspections across Parkland. Scheduling guaranteed within 24 hours.'
     },
     {
       q: 'Will my Parkland homeowners insurance cover tree damage to my roof?',
@@ -81,7 +81,7 @@ export default function TreeDamageRoofRepairParklandPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Quick Answer</h2>
-            <p className="text-lg text-zinc-300">If a tree limb has damaged your Parkland roof, document the scene with date-stamped photos before anything is moved, get a temporary tarp on any active leak, and call a licensed roofing contractor for a full inspection. Do not climb the roof yourself, and do not let the tree service cut the limb up on the roof — that often causes more damage than the original strike. Florida homeowners insurance typically covers tree damage including removal of the portion on the roof. All Phase Construction USA provides free tree-damage inspections across Parkland. A live person answers every call, and we guarantee scheduling within 24 hours.</p>
+            <p className="text-lg text-zinc-300">If a tree limb has damaged your Parkland roof, document the scene with date-stamped photos before anything is moved, get a temporary tarp on any active leak, and call a licensed roofing contractor for a full inspection. Do not climb the roof yourself, and do not let the tree service cut the limb up on the roof — that often causes more damage than the original strike. Florida homeowners insurance typically covers tree damage including removal of the portion on the roof. All Phase Construction USA provides free tree-damage inspections across Parkland. Scheduling guaranteed within 24 hours.</p>
           </section>
 
           <section className="mb-16">
@@ -120,7 +120,7 @@ export default function TreeDamageRoofRepairParklandPage() {
 
           <section className="bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-2xl p-8 lg:p-12 text-center">
             <h2 className="text-3xl font-bold mb-4">Free Parkland Tree Damage Inspection</h2>
-            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">A live person answers every call, and we guarantee scheduling within 24 hours. You'll get a date-stamped photo report of your roof's condition.</p>
+            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">Scheduling guaranteed within 24 hours. You'll get a date-stamped photo report of your roof's condition.</p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link to="/contact" className="inline-flex items-center px-8 py-4 bg-yellow-500 text-white font-bold rounded-lg hover:bg-yellow-500 transition-colors text-lg">Schedule Free Inspection</Link>
               <a href="tel:+17542275605" className="inline-flex items-center px-8 py-4 border-2 border-white text-white font-bold rounded-lg hover:bg-zinc-900/10 transition-colors text-lg">Call (754) 227-5605</a>

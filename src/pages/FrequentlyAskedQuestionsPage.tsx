@@ -567,7 +567,7 @@ export default function FrequentlyAskedQuestionsPage() {
               Roofing Frequently Asked Questions
             </h1>
             <div className="mt-6 mb-6">
-              <AtomicAnswer>All Phase Construction USA is a dual-licensed Florida roofing contractor (CCC-1331464, CGC-1526236) based in Deerfield Beach and serving Broward and Palm Beach County. The team handles tile, metal, shingle, flat, and commercial roofing, has completed 2,500+ projects since 2005, holds 160+ five-star Google reviews. A live person answers every call, scheduling guaranteed within 24 hours.</AtomicAnswer>
+              <AtomicAnswer>All Phase Construction USA is a dual-licensed Florida roofing contractor (CCC-1331464, CGC-1526236) based in Deerfield Beach and serving Broward and Palm Beach County. The team handles tile, metal, shingle, flat, and commercial roofing, has completed 2,500+ projects since 2005, holds 160+ five-star Google reviews. Scheduling guaranteed within 24 hours.</AtomicAnswer>
             </div>
             <p className="text-xl text-gray-400 max-w-3xl mx-auto mb-4">
               HVHZ – South Florida Guide

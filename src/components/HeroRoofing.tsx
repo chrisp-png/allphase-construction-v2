@@ -262,7 +262,7 @@ export default function HeroRoofing() {
               <div className="bg-amber-50 border-l-4 border-amber-500 p-3 rounded-r-lg flex items-start gap-2">
                 <Clock className="w-5 h-5 text-amber-600 flex-shrink-0 mt-0.5" />
                 <p className="text-sm text-gray-700">
-                  <span className="font-semibold">A live person answers every call, scheduling guaranteed within 24 hours.</span>
+                  <span className="font-semibold">Scheduling guaranteed within 24 hours.</span>
                 </p>
               </div>
             </div>

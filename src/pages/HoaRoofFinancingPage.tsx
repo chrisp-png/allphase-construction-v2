@@ -184,7 +184,7 @@ export default function HoaRoofFinancingPage() {
                   <button type="submit" className="w-full bg-red-600 text-white py-4 rounded-lg text-lg font-bold hover:bg-red-700 transition-all">
                     Request My Free Assessment — We&apos;ll Call You Back Next Business Day
                   </button>
-                  <p className="text-xs text-zinc-500 text-center mt-3">No spam, no obligation, and nothing shared with your owners. Prefer to talk now? <a href="tel:754-227-5605" className="text-red-400 underline">(754) 227-5605</a> — a live person answers every call, scheduling guaranteed within 24 hours.</p>
+                  <p className="text-xs text-zinc-500 text-center mt-3">No spam, no obligation, and nothing shared with your owners. Prefer to talk now? <a href="tel:754-227-5605" className="text-red-400 underline">(754) 227-5605</a> — scheduling guaranteed within 24 hours.</p>
                 </div>
                 <FormPrivacyNote />
               </form>

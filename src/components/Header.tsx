@@ -133,7 +133,7 @@ export default function Header() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between py-2 text-xs">
             <div className="flex items-center gap-4 md:gap-6">
-              <span className="text-gray-300 font-medium">A live person answers every call, scheduling guaranteed within 24 hours.</span>
+              <span className="text-gray-300 font-medium">Scheduling guaranteed within 24 hours.</span>
               <span className="hidden md:inline text-gray-400">
                 Licensed Roofing Contractor — CCC-1331464 | CGC-1526236
               </span>

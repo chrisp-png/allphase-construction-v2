@@ -17,7 +17,7 @@ export default function EmergencyRoofTarpLighthousePointPage() {
   const faqs = [
     {
       q: 'How fast can you get an emergency roof tarp on my Lighthouse Point home?',
-      a: 'Our Deerfield Beach headquarters is about five minutes from Lighthouse Point. A live person answers every call, and we guarantee scheduling within 24 hours.'
+      a: 'Our Deerfield Beach headquarters is about five minutes from Lighthouse Point. Scheduling guaranteed within 24 hours.'
     },
     {
       q: 'How much does an emergency roof tarp cost in Lighthouse Point?',
@@ -75,7 +75,7 @@ export default function EmergencyRoofTarpLighthousePointPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Quick Answer</h2>
-            <p className="text-lg text-zinc-300">If your Lighthouse Point roof has an active leak, exposed deck, or storm damage that cannot wait, call All Phase Construction USA. A live person answers every call, and we guarantee scheduling within 24 hours. Our headquarters is on Goolsby Blvd in Deerfield Beach — about five minutes from any point in Lighthouse Point. A standard tarp install runs $400 to $1,200.</p>
+            <p className="text-lg text-zinc-300">If your Lighthouse Point roof has an active leak, exposed deck, or storm damage that cannot wait, call All Phase Construction USA. Scheduling guaranteed within 24 hours. Our headquarters is on Goolsby Blvd in Deerfield Beach — about five minutes from any point in Lighthouse Point. A standard tarp install runs $400 to $1,200.</p>
           </section>
 
           <section className="mb-16">
@@ -97,7 +97,7 @@ export default function EmergencyRoofTarpLighthousePointPage() {
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Why Choose All Phase for Lighthouse Point Emergency Service</h2>
-            <p className="text-lg text-zinc-300">All Phase Construction USA is dual-licensed in Florida (CCC-1331464 and CGC-1526236), headquartered five minutes from Lighthouse Point in Deerfield Beach. A live person answers every call, and we guarantee scheduling within 24 hours.</p>
+            <p className="text-lg text-zinc-300">All Phase Construction USA is dual-licensed in Florida (CCC-1331464 and CGC-1526236), headquartered five minutes from Lighthouse Point in Deerfield Beach. Scheduling guaranteed within 24 hours.</p>
           </section>
 
           <section className="mb-16">
@@ -114,7 +114,7 @@ export default function EmergencyRoofTarpLighthousePointPage() {
 
           <section className="bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-2xl p-8 lg:p-12 text-center">
             <h2 className="text-3xl font-bold mb-4">Lighthouse Point Emergency Tarp Service</h2>
-            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">Five minutes from our Deerfield Beach HQ. A live person answers every call, and we guarantee scheduling within 24 hours.</p>
+            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">Five minutes from our Deerfield Beach HQ. Scheduling guaranteed within 24 hours.</p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link to="/contact" className="inline-flex items-center px-8 py-4 bg-yellow-500 text-white font-bold rounded-lg hover:bg-yellow-500 transition-colors text-lg">Request Service</Link>
               <a href="tel:+17542275605" className="inline-flex items-center px-8 py-4 border-2 border-white text-white font-bold rounded-lg hover:bg-zinc-900/10 transition-colors text-lg">Call (754) 227-5605</a>

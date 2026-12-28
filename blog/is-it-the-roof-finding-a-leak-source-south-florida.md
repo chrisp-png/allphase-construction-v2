@@ -69,6 +69,6 @@ The plywood decking at the penetration was rotted. We replaced the rotted sectio
 
 ## Book a free roof inspection
 
-If you're not sure where your leak is coming from, start with a [free roof inspection](/roof-inspection). We'll find the source, show you photos, and tell you honestly whether it's the roof and what it will take to fix. A live person answers every call, scheduling guaranteed within 24 hours.
+If you're not sure where your leak is coming from, start with a [free roof inspection](/roof-inspection). We'll find the source, show you photos, and tell you honestly whether it's the roof and what it will take to fix. Scheduling guaranteed within 24 hours.
 
 All Phase Construction USA is a dual-licensed roofing and general contractor (CCC-1331464 / CGC-1526236), founded December 2005, serving Broward and Palm Beach County from Deerfield Beach.

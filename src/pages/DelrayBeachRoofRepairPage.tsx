@@ -41,7 +41,7 @@ export default function DelrayBeachRoofRepairPage() {
     },
     {
       question: "How quickly can you schedule a roof repair in Delray Beach?",
-      answer: "A live person answers every call, and we guarantee scheduling within 24 hours, dispatching from our Deerfield Beach headquarters. For active leaks or storm damage, call (754) 258-6135 immediately."
+      answer: "Scheduling guaranteed within 24 hours, dispatching from our Deerfield Beach headquarters. For active leaks or storm damage, call (754) 258-6135 immediately."
     },
     {
       question: "How often should I have my roof inspected in Delray Beach?",

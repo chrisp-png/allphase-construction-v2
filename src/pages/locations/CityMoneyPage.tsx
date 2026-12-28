@@ -259,7 +259,7 @@ export default function CityMoneyPage({ city }: CityMoneyPageProps) {
                   {/* Mid-Page Phone CTA */}
                   <div className="bg-gray-900 rounded-xl p-6 mt-6 not-prose text-center">
                     <p className="text-white font-semibold text-lg mb-1">Ready to talk to a local Boca Raton roofer?</p>
-                    <p className="text-gray-400 text-sm mb-4">Free inspection — no obligation. A live person answers every call, scheduling guaranteed within 24 hours.</p>
+                    <p className="text-gray-400 text-sm mb-4">Free inspection — no obligation. Scheduling guaranteed within 24 hours.</p>
                     <a href="tel:754-227-5605" className="inline-flex items-center gap-3 bg-[#C5A572] text-neutral-950 px-8 py-4 rounded-lg text-xl font-bold hover:bg-[#B08D5B] transition-colors">
                       <Phone className="w-6 h-6" />
                       (754) 227-5605
@@ -377,8 +377,8 @@ export default function CityMoneyPage({ city }: CityMoneyPageProps) {
               <div className="flex justify-center mb-3">
                 <Clock className="w-12 h-12 text-[#C5A572]" />
               </div>
-              <h3 className="font-bold text-gray-900 mb-2">Live Person Answers</h3>
-              <p className="text-sm text-gray-400">Scheduling Within 24 Hours</p>
+              <h3 className="font-bold text-gray-900 mb-2">24-Hour Scheduling</h3>
+              <p className="text-sm text-gray-400">Scheduling Guaranteed</p>
             </div>
             <div>
               <div className="flex justify-center mb-3">

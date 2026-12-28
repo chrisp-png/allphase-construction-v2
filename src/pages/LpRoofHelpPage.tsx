@@ -140,7 +140,7 @@ export default function LpRoofHelpPage() {
 
             <div id="inspection" className="lg:col-span-2 bg-zinc-900 border border-zinc-700 rounded-xl p-6 scroll-mt-24">
               <p className="text-white font-bold text-xl mb-1">Book your free inspection</p>
-              <p className="text-zinc-400 text-sm mb-4">A live person answers every call, scheduling guaranteed within 24 hours.</p>
+              <p className="text-zinc-400 text-sm mb-4">Scheduling guaranteed within 24 hours.</p>
               <a href="tel:754-258-6135" className="w-full inline-flex items-center justify-center gap-2 bg-red-600 text-white py-4 rounded-lg text-lg font-bold hover:bg-red-700 transition-all mb-4">
                 <Phone className="w-5 h-5" /> Call (754) 258-6135
               </a>
@@ -228,7 +228,7 @@ export default function LpRoofHelpPage() {
               <a href="tel:754-258-6135" className="inline-flex items-center gap-2 bg-red-600 text-white px-8 py-4 rounded-lg text-lg font-bold hover:bg-red-700 transition-all">
                 <Phone className="w-5 h-5" /> Call (754) 258-6135 for a free inspection
               </a>
-              <p className="text-zinc-400 mt-3"><CheckCircle2 className="w-5 h-5 text-red-500 inline mr-1" />A live person answers every call, scheduling guaranteed within 24 hours.</p>
+              <p className="text-zinc-400 mt-3"><CheckCircle2 className="w-5 h-5 text-red-500 inline mr-1" />Scheduling guaranteed within 24 hours.</p>
             </div>
           </div>
         </section>

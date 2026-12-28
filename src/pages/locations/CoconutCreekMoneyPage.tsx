@@ -192,7 +192,7 @@ export default function CoconutCreekMoneyPage() {
 
             <div className="space-y-6 text-lg text-zinc-300 leading-relaxed">
               <p>
-                Operating from our Deerfield Beach headquarters just 8 miles from {cityName}, we serve the community with intimate knowledge of {county} building codes, permit requirements, and inspection procedures. Our proximity means quicker permit pulls. A live person answers every call, scheduling guaranteed within 24 hours.
+                Operating from our Deerfield Beach headquarters just 8 miles from {cityName}, we serve the community with intimate knowledge of {county} building codes, permit requirements, and inspection procedures. Our proximity means quicker permit pulls. Scheduling guaranteed within 24 hours.
               </p>
 
               <p>
@@ -544,8 +544,8 @@ export default function CoconutCreekMoneyPage() {
                 <div className="flex justify-center mb-3">
                   <Clock className="w-12 h-12 text-red-600" />
                 </div>
-                <h3 className="font-bold text-white mb-2">Live Person Answers</h3>
-                <p className="text-sm text-zinc-400">Scheduling Within 24 Hours</p>
+                <h3 className="font-bold text-white mb-2">24-Hour Scheduling</h3>
+                <p className="text-sm text-zinc-400">Scheduling Guaranteed</p>
               </div>
               <div>
                 <div className="flex justify-center mb-3">
