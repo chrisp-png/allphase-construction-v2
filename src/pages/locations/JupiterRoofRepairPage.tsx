@@ -43,7 +43,7 @@ export default function JupiterRoofRepairPage() {
     },
     {
       question: 'How quickly can you schedule a roof leak repair in Jupiter?',
-      answer: 'A live person answers every call, and we guarantee scheduling within 24 hours. Every hour of water intrusion increases damage exponentially.'
+      answer: 'Scheduling guaranteed within 24 hours. Every hour of water intrusion increases damage exponentially.'
     },
     {
       question: 'Do you help with insurance claims for storm damage in Jupiter?',
@@ -110,7 +110,7 @@ export default function JupiterRoofRepairPage() {
         <div className="space-y-6">
           <div>
             <h3 className="text-xl font-semibold mb-2">Step 1: Free Comprehensive Roof Inspection</h3>
-            <p className="text-gray-300">A live person answers every call, and we guarantee scheduling within 24 hours. We inspect every inch of your roof — including flashing, soffit, and ventilation systems — to identify problems invisible from ground level. Free estimates with zero obligation.</p>
+            <p className="text-gray-300">Scheduling guaranteed within 24 hours. We inspect every inch of your roof — including flashing, soffit, and ventilation systems — to identify problems invisible from ground level. Free estimates with zero obligation.</p>
           </div>
           <div>
             <h3 className="text-xl font-semibold mb-2">Step 2: Detailed Repair Plan with Transparent Pricing</h3>

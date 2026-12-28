@@ -69,7 +69,7 @@ export const landmarks: Landmark[] = [
       },
       {
         question: "How fast can you respond to a roof leak near Mizner Park?",
-        answer: "Our Deerfield Beach headquarters is roughly 11 miles south of Mizner Park on I-95. A live person answers every call, and we guarantee scheduling within 24 hours."
+        answer: "Our Deerfield Beach headquarters is roughly 11 miles south of Mizner Park on I-95. Scheduling guaranteed within 24 hours."
       }
     ]
   },

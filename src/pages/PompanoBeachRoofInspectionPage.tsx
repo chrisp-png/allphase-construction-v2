@@ -73,7 +73,7 @@ export default function PompanoBeachRoofInspectionPage() {
 
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">What to Do If You See Any of These Signs</h2>
-            <p className="text-lg text-zinc-300">Schedule a free roof inspection. A live person answers every call, and we guarantee scheduling within 24 hours. All Phase Construction USA will take drone photos, document the condition of every slope, and send you the photos. If a repair will buy you reliable years, we will tell you. If replacement is the right call, the photos show why. For more on costs and timing, see our <Link to="/broward-county-roof-replacement-guide" className="text-yellow-400 underline">Broward County roof replacement guide</Link>.</p>
+            <p className="text-lg text-zinc-300">Schedule a free roof inspection. Scheduling guaranteed within 24 hours. All Phase Construction USA will take drone photos, document the condition of every slope, and send you the photos. If a repair will buy you reliable years, we will tell you. If replacement is the right call, the photos show why. For more on costs and timing, see our <Link to="/broward-county-roof-replacement-guide" className="text-yellow-400 underline">Broward County roof replacement guide</Link>.</p>
           </section>
 
           <section className="mb-16">

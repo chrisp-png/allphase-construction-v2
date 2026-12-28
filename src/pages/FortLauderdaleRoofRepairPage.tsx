@@ -43,7 +43,7 @@ export default function FortLauderdaleRoofRepairPage() {
     },
     {
       question: 'How quickly can you schedule a roof leak repair in Fort Lauderdale?',
-      answer: 'A live person answers every call, and we guarantee scheduling within 24 hours for active leaks. We dispatch from our Deerfield Beach headquarters about 20 minutes up I-95.'
+      answer: 'Scheduling guaranteed within 24 hours for active leaks. We dispatch from our Deerfield Beach headquarters about 20 minutes up I-95.'
     }
   ];
 

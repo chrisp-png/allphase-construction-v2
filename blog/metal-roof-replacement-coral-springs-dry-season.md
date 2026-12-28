@@ -108,13 +108,13 @@ It depends on your community's rules. See our guide [Can Your HOA Say No to a Me
 Yes. Coral Springs is in Broward County, which is covered by the Florida Building Code's High-Velocity Hurricane Zone provisions. Your roof has to be installed to those standards, with products approved for HVHZ use.
 
 **How quickly can I get an assessment?**
-A live person answers every call, and we guarantee scheduling within 24 hours.
+Scheduling guaranteed within 24 hours.
 
 **Can I finance a metal roof?**
 Yes. Flexible financing options are available. Try our [Financing Calculator](/easy-payments) to estimate payments.
 
 ## Plan Your Coral Springs Metal Roof Before June 1
 
-The dry season won't last, and the next hurricane season starts June 1. If your roof is aging or showing problems, now is the time to find out where it stands. Request a free, no-obligation assessment from All Phase Construction USA. We'll inspect your roof, tell you whether you need a repair or a replacement, and give you clear pricing with no hidden fees. A live person answers every call, and we guarantee scheduling within 24 hours. Call (754) 227-5605.
+The dry season won't last, and the next hurricane season starts June 1. If your roof is aging or showing problems, now is the time to find out where it stands. Request a free, no-obligation assessment from All Phase Construction USA. We'll inspect your roof, tell you whether you need a repair or a replacement, and give you clear pricing with no hidden fees. Scheduling guaranteed within 24 hours. Call (754) 227-5605.
 
 [Request a free roof assessment](/roof-inspection)

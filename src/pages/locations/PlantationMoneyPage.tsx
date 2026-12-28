@@ -101,7 +101,7 @@ export default function PlantationMoneyPage() {
 
               <div className="inline-flex items-center gap-2 bg-zinc-800 text-zinc-300 px-4 py-2 rounded-lg text-sm font-medium mb-4 border border-zinc-700">
                 <Clock className="w-4 h-4" />
-                A live person answers every call, scheduling guaranteed within 24 hours.
+                Scheduling guaranteed within 24 hours.
               </div>
 
               <div className="flex items-center gap-3 mb-6">
@@ -239,7 +239,7 @@ export default function PlantationMoneyPage() {
                   <h3 className="text-xl font-bold">Leak &amp; Storm-Damage Repairs</h3>
                 </div>
                 <p className="text-zinc-400 leading-relaxed">
-                  A live person answers every call, and we guarantee scheduling within 24 hours. Our team performs comprehensive assessments and coordinates permanent <Link to="/roof-repair" className="text-red-500 hover:text-red-400 underline transition-colors">roof repairs</Link>. Free <Link to="/roof-inspection" className="text-red-500 hover:text-red-400 underline transition-colors">roof inspections</Link> available.
+                  Scheduling guaranteed within 24 hours. Our team performs comprehensive assessments and coordinates permanent <Link to="/roof-repair" className="text-red-500 hover:text-red-400 underline transition-colors">roof repairs</Link>. Free <Link to="/roof-inspection" className="text-red-500 hover:text-red-400 underline transition-colors">roof inspections</Link> available.
                 </p>
               </div>
             </div>

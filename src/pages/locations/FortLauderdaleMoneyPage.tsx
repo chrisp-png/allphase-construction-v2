@@ -81,7 +81,7 @@ export default function FortLauderdaleMoneyPage() {
               <div className="mt-6 mb-6">
                 <AISearchRail query="Who are the top dual-licensed roofing contractors in Fort Lauderdale Florida and what should I know about HVHZ-compliant roofing in Broward County?" />
               </div>
-              <AtomicAnswer>All Phase Construction USA installs and repairs roofs across Fort Lauderdale, FL under dual Florida licenses CCC-1331464 (Certified Roofing) and CGC-1526236 (Certified General Contractor). The Deerfield Beach-based team has completed 2,500+ South Florida roofs since 2005 and serves Fort Lauderdale homes and commercial properties with 160+ verified five-star Google reviews. A live person answers every call, scheduling guaranteed within 24 hours.</AtomicAnswer>
+              <AtomicAnswer>All Phase Construction USA installs and repairs roofs across Fort Lauderdale, FL under dual Florida licenses CCC-1331464 (Certified Roofing) and CGC-1526236 (Certified General Contractor). The Deerfield Beach-based team has completed 2,500+ South Florida roofs since 2005 and serves Fort Lauderdale homes and commercial properties with 160+ verified five-star Google reviews. Scheduling guaranteed within 24 hours.</AtomicAnswer>
                 <div data-marker="above-fold-proof" className="mt-4 mb-6 inline-flex flex-wrap items-center justify-center gap-x-3 gap-y-1 bg-black/40 backdrop-blur-sm border border-red-600/30 rounded-full px-4 py-2 text-sm sm:text-base font-semibold text-white">
                   <span className="text-yellow-400">★ 4.9 Google</span>
                   <span className="text-red-400">·</span>
@@ -690,8 +690,8 @@ export default function FortLauderdaleMoneyPage() {
                 <div className="flex justify-center mb-3">
                   <Clock className="w-12 h-12 text-red-600" />
                 </div>
-                <h3 className="font-bold text-white mb-2">Live Person Answers</h3>
-                <p className="text-sm text-zinc-400">Scheduling Within 24 Hours</p>
+                <h3 className="font-bold text-white mb-2">24-Hour Scheduling</h3>
+                <p className="text-sm text-zinc-400">Scheduling Guaranteed</p>
               </div>
               <div>
                 <div className="flex justify-center mb-3">

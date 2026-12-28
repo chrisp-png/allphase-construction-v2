@@ -290,7 +290,7 @@ export default function LpRoofCalculatorPage() {
           <div className="max-w-3xl mx-auto mt-8 grid sm:grid-cols-3 gap-4 text-center text-sm text-zinc-400">
             <p><CheckCircle2 className="w-5 h-5 text-red-500 inline mr-1" /> Dual-licensed: CCC-1331464 &amp; CGC-1526236</p>
             <p><CheckCircle2 className="w-5 h-5 text-red-500 inline mr-1" /> 2,500+ South Florida roofs since 2005</p>
-            <p><CheckCircle2 className="w-5 h-5 text-red-500 inline mr-1" /> A live person answers every call</p>
+            <p><CheckCircle2 className="w-5 h-5 text-red-500 inline mr-1" /> Scheduling guaranteed within 24 hours</p>
           </div>
         </section>
 

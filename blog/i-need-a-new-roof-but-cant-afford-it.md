@@ -178,7 +178,7 @@ For a few small problems, often yes. When problems are widespread, repeated repa
 It depends on the roof type, size, pitch and the condition of the decking. Our [roof cost calculator](/roof-cost-calculator) gives a city-specific range, and an assessment gives you an exact price.
 
 **How fast can someone look at my roof?**
-A live person answers every call, and we guarantee scheduling within 24 hours.
+Scheduling guaranteed within 24 hours.
 
 **Do you serve all of Broward and Palm Beach Counties?**
 Yes. We're based in Deerfield Beach and dual-licensed to work throughout both counties.
@@ -188,7 +188,7 @@ Don't sign. Real programs have published rules and timelines, and none of them d
 
 ## Your Next Step
 
-Not being able to afford a roof right now doesn't mean you're out of options. Start with an honest assessment so you know what your roof actually needs. Then we'll walk you through the program, financing or repair path that fits your situation, with transparent pricing and no pressure. Homeowners 65 and older automatically receive $750 off projects of $25,000 or more. All Phase Construction USA, 590 Goolsby Blvd, Deerfield Beach, has protected homes across Broward and Palm Beach Counties since 2005. A live person answers every call, and we guarantee scheduling within 24 hours. Call (754) 227-5605.
+Not being able to afford a roof right now doesn't mean you're out of options. Start with an honest assessment so you know what your roof actually needs. Then we'll walk you through the program, financing or repair path that fits your situation, with transparent pricing and no pressure. Homeowners 65 and older automatically receive $750 off projects of $25,000 or more. All Phase Construction USA, 590 Goolsby Blvd, Deerfield Beach, has protected homes across Broward and Palm Beach Counties since 2005. Scheduling guaranteed within 24 hours. Call (754) 227-5605.
 
 [Request a free roof assessment](/roof-inspection)
 

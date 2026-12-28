@@ -31,14 +31,14 @@ export default function CityRepairLeadForm({ city, citySlug }: { city: string; c
             Get a Free Roof Inspection in {city}
           </h2>
           <p className="text-zinc-300 leading-relaxed mb-4">
-            A live person answers every call, and we guarantee scheduling within 24 hours. We repair before we ever try to sell you a new
+            Scheduling guaranteed within 24 hours. We repair before we ever try to sell you a new
             roof — most {city} leaks are repairs, not replacements. Free inspection with photo
             documentation, and an honest repair-or-replace answer.
           </p>
           <div className="space-y-2 text-zinc-300">
             <p className="flex items-start gap-2"><CheckCircle2 className="w-5 h-5 text-red-500 shrink-0 mt-0.5" /> Licensed &amp; insured — CCC-1331464 &amp; CGC-1526236</p>
             <p className="flex items-start gap-2"><CheckCircle2 className="w-5 h-5 text-red-500 shrink-0 mt-0.5" /> 4.9 stars across 170 Google reviews</p>
-            <p className="flex items-start gap-2"><CheckCircle2 className="w-5 h-5 text-red-500 shrink-0 mt-0.5" /> A live person answers every call, scheduling guaranteed within 24 hours.</p>
+            <p className="flex items-start gap-2"><CheckCircle2 className="w-5 h-5 text-red-500 shrink-0 mt-0.5" /> Scheduling guaranteed within 24 hours.</p>
           </div>
           <a href={cta.href} className="mt-5 inline-flex items-center gap-2 bg-red-600 text-white px-6 py-3 rounded-lg font-bold hover:bg-red-700 transition-all">
             <Phone className="w-5 h-5" /> {cta.display}

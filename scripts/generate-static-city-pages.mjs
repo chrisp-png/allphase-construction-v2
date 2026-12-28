@@ -160,7 +160,7 @@ function generateServiceHubContent(cityName, citySlug) {
 
     <h3>Roof Repair</h3>
     <p>
-      Storm damage? Leak in your ceiling? We repair leaks and storm damage throughout ${cityName}. A live person answers every call, scheduling guaranteed within 24 hours.
+      Storm damage? Leak in your ceiling? We repair leaks and storm damage throughout ${cityName}. Scheduling guaranteed within 24 hours.
     </p>
     <p>
       <a href="/roof-repair/${citySlug}/">Learn more about roof repair in ${cityName} →</a>
@@ -210,7 +210,7 @@ function generateRoofRepairContent(cityName, citySlug) {
     <h1>Roof Repair in ${cityName}, FL</h1>
 
     <p>
-      <strong>A live person answers every call, scheduling guaranteed within 24 hours.</strong> For reliable roof repair in ${cityName}, We're a dual-licensed contractor (CCC-1331464 & CGC-1526236) equipped to handle any roof repair.
+      <strong>Scheduling guaranteed within 24 hours.</strong> For reliable roof repair in ${cityName}, We're a dual-licensed contractor (CCC-1331464 & CGC-1526236) equipped to handle any roof repair.
     </p>
 
     <h2>Common ${cityName} Roof Repairs</h2>
@@ -256,7 +256,7 @@ function generateRoofRepairContent(cityName, citySlug) {
 
     <h2>Roof Repair in ${cityName}</h2>
     <p>
-      Call <a href="tel:+17542275605">(754) 227-5605</a>. A live person answers every call, scheduling guaranteed within 24 hours.
+      Call <a href="tel:+17542275605">(754) 227-5605</a>. Scheduling guaranteed within 24 hours.
     </p>`;
 }
 
@@ -312,7 +312,7 @@ function generateRoofInspectionContent(cityName, citySlug) {
 
     <h2>Schedule Your ${cityName} Roof Inspection</h2>
     <p>
-      Get peace of mind with a professional roof inspection. Call <a href="tel:+17542275605">(754) 227-5605</a> to schedule your ${cityName} roof inspection today. A live person answers every call, scheduling guaranteed within 24 hours.
+      Get peace of mind with a professional roof inspection. Call <a href="tel:+17542275605">(754) 227-5605</a> to schedule your ${cityName} roof inspection today. Scheduling guaranteed within 24 hours.
     </p>`;
 }
 
@@ -412,7 +412,7 @@ function createHybridHTMLPage(title, description, canonical, seoContent, cityNam
         <p><strong>Email:</strong> <a href="mailto:leads@allphaseusa.com">leads@allphaseusa.com</a></p>
         <p><strong>Address:</strong> 590 Goolsby Blvd, Deerfield Beach, FL 33442</p>
         <p><strong>Licenses:</strong> CCC-1331464 (Roofing) • CGC-1526236 (General Contractor)</p>
-        <p><strong>Availability:</strong> A live person answers every call, scheduling guaranteed within 24 hours.</p>
+        <p><strong>Availability:</strong> Scheduling guaranteed within 24 hours.</p>
       </div>
     </div>
 

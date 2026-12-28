@@ -246,7 +246,7 @@ export default function WellingtonPage() {
               <div className="mb-10">
                 <h3 className="text-2xl font-bold text-white mb-4">Leak &amp; Storm-Damage Repairs</h3>
                 <p className="text-lg text-zinc-300 leading-relaxed mb-4">
-                  Storm damage won't wait. We offer leak and storm-damage repairs across Wellington and Palm Beach County. Wind damage near the Preserve or a fallen limb in Binks Forest? A live person answers every call, and we guarantee scheduling within 24 hours.
+                  Storm damage won't wait. We offer leak and storm-damage repairs across Wellington and Palm Beach County. Wind damage near the Preserve or a fallen limb in Binks Forest? Scheduling guaranteed within 24 hours.
                 </p>
               </div>
 

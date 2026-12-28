@@ -17,7 +17,7 @@ export default function HurricaneRoofDamageInspectionHollywoodPage() {
     'Debris impact damage from limbs, signs, or wind-borne tile fragments.',
   ];
   const faqs = [
-    { q: 'What should I do first after a hurricane damages my Hollywood roof?', a: 'Document the damage with date-stamped photos from the ground and from inside the attic, get a temporary tarp on any active leak, and call a licensed Hollywood roofing contractor for a full inspection. Do not climb the roof yourself — wet decking and lifted shingles cause serious falls every storm season. At All Phase Construction USA, a live person answers every call, and we guarantee scheduling within 24 hours.' },
+    { q: 'What should I do first after a hurricane damages my Hollywood roof?', a: 'Document the damage with date-stamped photos from the ground and from inside the attic, get a temporary tarp on any active leak, and call a licensed Hollywood roofing contractor for a full inspection. Do not climb the roof yourself — wet decking and lifted shingles cause serious falls every storm season. At All Phase Construction USA, we guarantee scheduling within 24 hours.' },
     { q: 'Will my Hollywood homeowners insurance cover hurricane roof damage?', a: 'In most cases yes, if the damage is storm-related and the roof was less than 25 years old at the time of loss. Florida requires you to file a windstorm or hurricane claim within one year of the date of loss. Most carriers will issue an actual cash value payment up front and a recoverable depreciation payment after the work is completed.' },
     { q: 'How long do I have to file a hurricane roof claim in Florida?', a: 'Florida statute gives homeowners one year from the date of loss to file a hurricane or windstorm claim, and 18 months for a supplemental or reopened claim. The sooner you file, the cleaner the chain of evidence — wait too long and the carrier may argue the damage was pre-existing.' },
     { q: 'How much does a hurricane roof inspection cost in Hollywood?', a: 'All Phase Construction USA provides free post-storm inspections for Hollywood homeowners. We document every damage point with date-stamped photos, and prepare an itemized scope of repair. We don\'t handle insurance claims.' },
@@ -68,7 +68,7 @@ export default function HurricaneRoofDamageInspectionHollywoodPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
           <section className="mb-16">
             <h2 className="text-3xl font-bold text-white mb-6">Quick Answer</h2>
-            <p className="text-lg text-zinc-300">After a hurricane hits Hollywood, document every damage point with date-stamped photos within 24 hours, get a temporary tarp on any active leak, and call a licensed roofing contractor for a full inspection. Florida law gives you one year from the date of loss to file a hurricane claim. All Phase Construction USA provides free post-storm inspections; a live person answers every call, and we guarantee scheduling within 24 hours.</p>
+            <p className="text-lg text-zinc-300">After a hurricane hits Hollywood, document every damage point with date-stamped photos within 24 hours, get a temporary tarp on any active leak, and call a licensed roofing contractor for a full inspection. Florida law gives you one year from the date of loss to file a hurricane claim. All Phase Construction USA provides free post-storm inspections; we guarantee scheduling within 24 hours.</p>
           </section>
 
           <section className="mb-16">
@@ -113,7 +113,7 @@ export default function HurricaneRoofDamageInspectionHollywoodPage() {
 
           <section className="bg-gradient-to-br from-slate-900 to-slate-800 text-white rounded-2xl p-8 lg:p-12 text-center">
             <h2 className="text-3xl font-bold mb-4">Free Post-Storm Inspection in Hollywood</h2>
-            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">A live person answers every call, and we guarantee scheduling within 24 hours. You'll get a date-stamped photo report of your roof's condition.</p>
+            <p className="text-xl text-zinc-300 mb-8 max-w-2xl mx-auto">Scheduling guaranteed within 24 hours. You'll get a date-stamped photo report of your roof's condition.</p>
             <div className="flex flex-wrap justify-center gap-4">
               <Link to="/contact" className="inline-flex items-center px-8 py-4 bg-yellow-500 text-white font-bold rounded-lg hover:bg-yellow-500 transition-colors text-lg">Schedule Free Inspection</Link>
               <a href="tel:+17542275605" className="inline-flex items-center px-8 py-4 border-2 border-white text-white font-bold rounded-lg hover:bg-zinc-900/10 transition-colors text-lg">Call (754) 227-5605</a>

@@ -142,7 +142,7 @@ export default function LocationMap() {
             </a>
 
             <p className="text-gray-400 text-sm mt-2">
-              A live person answers every call, and we guarantee scheduling within 24 hours.
+              Scheduling guaranteed within 24 hours.
             </p>
           </div>
         </div>

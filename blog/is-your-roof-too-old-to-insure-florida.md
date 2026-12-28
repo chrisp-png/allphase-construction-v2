@@ -76,6 +76,6 @@ Rotted decking found at tear-off is extra, at $3.50 to $6.00 per sq ft replaced.
 
 ## Get your roof checked before your renewal
 
-All Phase Construction USA is a dual-licensed roofing contractor serving Broward and Palm Beach County from Deerfield Beach. Start with a [free roof inspection](/roof-inspection). A live person answers every call, and scheduling is guaranteed within 24 hours.
+All Phase Construction USA is a dual-licensed roofing contractor serving Broward and Palm Beach County from Deerfield Beach. Start with a [free roof inspection](/roof-inspection). Scheduling guaranteed within 24 hours.
 
 *This article explains Florida law in general terms and isn't legal advice. Your policy, your insurer's requirements and your agent's guidance come first.*
