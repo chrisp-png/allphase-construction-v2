@@ -115,6 +115,10 @@ const BLOG_REDIRECTS: Record<string, { to: string; status: number }> = {
   //   /blog/impact-of-tariffs-on-metal-roofing-prices
   //   /blog/why-choose-tile-roofing-in-south-florida
   //   /blog/residential-flat-roofs-types-options-and-florida-considerations
+
+  // PR-327 (2026-12-28): empty placeholder slugs Google still shows
+  '/blog/allphase-blog-roof-replacement-cost-broward-2026': { to: '/blog/roof-replacement-cost-broward-county-2026', status: 301 },
+  '/blog/how-to-choose-the-best-roofer-in-deerfield-beach-fl-for-insurance-savings': { to: '/locations/deerfield-beach', status: 301 },
 };
 
 // Blog tag and feed wildcards

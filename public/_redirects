@@ -483,7 +483,6 @@ http://www.allphaseconstructionfl.com/* https://allphaseconstructionfl.com/:spla
 /blog/*/ /blog/:splat 301!
 
 # Blog posts that were never created in Supabase - redirect to related content
-/blog/what-makes-a-roof-hurricane-resistant /blog/metal-roof-vs-tile-roof-south-florida-hurricanes 301!
 /blog/top-roofers-in-broward-and-palm-beach-counties /blog 301!
 
 # ======================================================================
@@ -785,8 +784,6 @@ http://www.allphaseconstructionfl.com/* https://allphaseconstructionfl.com/:spla
 /blog/tips-for-preparing-for-the-construction-of-your-new-roof/ /blog 301!
 /blog/top-5-benefits-of-installing-a-screen-room-in-florida /blog 301!
 /blog/top-5-benefits-of-installing-a-screen-room-in-florida/ /blog 301!
-/blog/the-role-of-roof-pitch-in-water-drainage-and-design /blog 301!
-/blog/the-role-of-roof-pitch-in-water-drainage-and-design/ /blog 301!
 /blog/all-phase-construction-unique-benefits /blog 301!
 /blog/all-phase-construction-unique-benefits/ /blog 301!
 /blog/one-contractor-or-multiple-why-a-full-service-contractor-is-best-for-your-south-florida-roof /blog 301!

@@ -1169,14 +1169,14 @@ function generateRoofRepairHubContent() {
 
   <div style="background: #fef2f2; border-left: 4px solid #dc2626; padding: 1.5rem; margin: 2rem 0;">
     <h3 style="font-size: 1.25rem; font-weight: bold; color: #991b1b; margin-bottom: 0.75rem;">Leak and Storm-Damage Repairs</h3>
-    <p style="margin-bottom: 0.5rem; color: #7f1d1d; font-weight: bold;">🔍 Call (754) 227-5605 — Scheduling Guaranteed Within 24 Hours</p>
+    <p style="margin-bottom: 0.5rem; color: #7f1d1d; font-weight: bold;">🔍 Call (754) 227-5605. A live person answers every call, scheduling guaranteed within 24 hours.</p>
     <p style="margin-bottom: 0; color: #7f1d1d;">Active leaks, storm damage, and missing shingles repaired throughout South Florida.</p>
   </div>
 
   <h2>Roof Repair: Your Questions Answered</h2>
-  <p><strong>Do you send someone out at 3 a.m.?</strong> Honestly, no — and that's a good thing for you. Working on a wet, dark roof is dangerous, and a middle-of-the-night visit would mean an emergency premium for work that can't be done safely or well in the dark. We reach back out at the start of the next business day to get you scheduled.</p>
-  <p><strong>How fast can you get here?</strong> A live person answers every call, and we guarantee scheduling within 24 hours. Urgent leaks are prioritized. Overnight and after-hours calls are scheduled first thing the next morning from our Deerfield Beach headquarters, serving Broward and Palm Beach County.</p>
-  <p><strong>What counts as a roofing emergency?</strong> An active interior leak, missing or storm-lifted shingles or tiles that expose the bare deck, a tree limb through the roof, or water entering around a chimney or skylight. If water is getting inside your home, call right away so we can get you booked and out to you as soon as possible.</p>
+  <p><strong>Do you come out in the middle of the night?</strong> No. Working on a wet, dark roof isn't safe, and the work can't be done well in the dark. We reach back out at the start of the next business day to get you scheduled.</p>
+  <p><strong>How soon can I get an inspection?</strong> A live person answers every call, scheduling guaranteed within 24 hours. Calls that come in after hours are returned the next business day from our Deerfield Beach headquarters, serving Broward and Palm Beach County.</p>
+  <p><strong>Which roof problems shouldn't wait?</strong> An active interior leak, missing or storm-lifted shingles or tiles that expose the bare deck, a tree limb through the roof, or water coming in around a chimney or skylight. If water is getting inside your home, call us to book an inspection.</p>
 
   <h2>What to Do While You Wait for a Roofer</h2>
   <p>A few quick steps can limit the damage until we arrive:</p>
@@ -1184,8 +1184,8 @@ function generateRoofRepairHubContent() {
     <li><strong>Protect the inside.</strong> Move furniture, electronics, and valuables away from the leak and put a bucket or bin under the drip.</li>
     <li><strong>Relieve a sagging ceiling.</strong> If a ceiling is bulging with trapped water, set a bucket underneath and pierce a small hole at the low point to drain it — a controlled drip is far safer than a sudden collapse.</li>
     <li><strong>Take photos.</strong> Snap a few pictures and note the time; it is a useful record of what happened and when.</li>
-    <li><strong>Stay off the roof.</strong> A wet or storm-damaged roof is dangerous — leave the exterior and any tarping to a licensed pro.</li>
-    <li><strong>Call (754) 227-5605.</strong> The sooner we get you booked, the sooner we can get a tarp or temporary patch in place and limit the water reaching your decking and interior.</li>
+    <li><strong>Stay off the roof.</strong> A wet or storm-damaged roof is dangerous — leave the roof to a licensed pro.</li>
+    <li><strong>Call (754) 227-5605.</strong> The sooner you're booked, the sooner we can find the source and limit the water reaching your decking and interior.</li>
   </ul>
 
   <h2>Helpful Roof Repair Resources</h2>
